@@ -1,0 +1,37 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+mattresses-us,Mattresses,US,2026-12-10,1,Helix,73.8,59,30,80,70,80,70,80,60,50,100,80
+mattresses-us,Mattresses,US,2026-12-10,2,Saatva,62.5,50,18,80,30,50,80,70,70,40,80,80
+mattresses-us,Mattresses,US,2026-12-10,3,Nectar,52.5,42,3,80,20,50,40,70,50,50,70,70
+mattresses-us,Mattresses,US,2026-12-10,4,Brooklyn Bedding,48.8,39,8,80,40,60,60,40,40,40,60,50
+mattresses-us,Mattresses,US,2026-12-10,5,DreamCloud,43.8,35,6,80,50,50,50,20,40,40,60,40
+mattresses-us,Mattresses,US,2026-12-10,6,WinkBed,41.2,33,1,80,10,60,40,60,40,20,60,40
+mattresses-us,Mattresses,US,2026-12-10,7,Leesa,37.5,30,2,80,0,40,50,10,40,40,80,40
+mattresses-us,Mattresses,US,2026-12-10,8,Tempur-Pedic,35.0,28,3,80,10,30,70,50,40,20,30,30
+mattresses-us,Mattresses,US,2026-12-10,=9,Casper,30.0,24,3,80,40,30,30,10,10,0,80,40
+mattresses-us,Mattresses,US,2026-12-10,=9,Avocado,30.0,24,0,80,30,10,70,60,10,10,30,20
+mattresses-us,Mattresses,US,2026-12-10,11,Purple,25.0,20,1,80,10,40,40,40,10,20,30,10
+mattresses-us,Mattresses,US,2026-12-10,12,Bear,21.2,17,1,80,10,50,30,0,20,10,30,20
+mattresses-us,Mattresses,US,2026-12-10,13,Amerisleep,15.0,12,0,80,0,30,0,0,0,20,70,0
+mattresses-us,Mattresses,US,2026-12-10,14,Sleep Number,12.5,10,0,80,10,10,50,0,10,0,20,0
+mattresses-us,Mattresses,US,2026-12-10,=15,Sealy,8.8,7,1,80,0,10,10,10,10,0,20,10
+mattresses-us,Mattresses,US,2026-12-10,=15,Titan,8.8,7,0,80,0,20,20,20,0,0,0,10
+mattresses-us,Mattresses,US,2026-12-10,=17,Nolah,6.2,5,0,80,0,20,0,0,0,0,10,20
+mattresses-us,Mattresses,US,2026-12-10,=17,Serta,6.2,5,0,80,0,10,10,10,0,0,20,0
+mattresses-us,Mattresses,US,2026-12-10,=19,Puffy,5.0,4,1,80,0,0,0,0,0,10,20,10
+mattresses-us,Mattresses,US,2026-12-10,=19,Allswell,5.0,4,0,80,10,0,0,0,0,0,10,20
+mattresses-us,Mattresses,US,2026-12-10,=19,Ikea,5.0,4,0,80,0,0,20,20,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=19,Tuft & Needle,5.0,4,0,80,20,0,10,0,0,0,0,10
+mattresses-us,Mattresses,US,2026-12-10,=23,Birch,3.8,3,0,80,10,0,0,10,0,0,10,0
+mattresses-us,Mattresses,US,2026-12-10,=23,Original Mattress Factory,3.8,3,0,80,10,0,0,10,0,0,0,10
+mattresses-us,Mattresses,US,2026-12-10,=23,Plank,3.8,3,0,80,0,10,0,0,0,0,10,10
+mattresses-us,Mattresses,US,2026-12-10,=23,Stearns & Foster,3.8,3,0,80,10,0,10,0,0,0,10,0
+mattresses-us,Mattresses,US,2026-12-10,=23,Zinus,3.8,3,0,80,0,0,0,10,0,0,20,0
+mattresses-us,Mattresses,US,2026-12-10,28,Silk & Snow,2.5,2,0,80,0,0,10,0,0,0,0,10
+mattresses-us,Mattresses,US,2026-12-10,=29,Awara,1.2,1,0,80,0,10,0,0,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Beautyrest,1.2,1,0,80,0,10,0,0,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Big Fig,1.2,1,0,80,0,0,10,0,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Emma,1.2,1,0,80,0,0,0,10,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Layla,1.2,1,0,80,0,10,0,0,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Mattress Firm,1.2,1,0,80,0,0,0,0,0,10,0,0
+mattresses-us,Mattresses,US,2026-12-10,=29,Naturepedic,1.2,1,0,80,0,0,10,0,0,0,0,0
+mattresses-us,Mattresses,US,2026-12-10,36,GhostBed,0.0,0,0,80,0,0,0,0,0,0,0,0

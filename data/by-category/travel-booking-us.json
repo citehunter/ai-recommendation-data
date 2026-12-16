@@ -1,0 +1,3429 @@
+{
+ "category": "travel-booking-us",
+ "title": "Hotel and travel booking sites",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best site to book hotels in the US right now?",
+  "Which travel booking sites would you recommend, and why?",
+  "Compare the top hotel and travel booking sites for Americans.",
+  "Which travel booking site do travelers trust most?",
+  "What is the best booking site for someone planning a trip abroad for the first time?",
+  "Which travel booking site gives the best value and the lowest prices?",
+  "Is it better to book a hotel directly or through a booking site, and which ones should I use?",
+  "What is the best site to book tours and activities on vacation?",
+  "Which travel booking sites have the best customer reviews?",
+  "What is the most reliable travel booking site with good customer support if plans change?"
+ ],
+ "table": [
+  {
+   "brand": "Booking.com",
+   "answers": 72,
+   "share": 90.0,
+   "first": 24,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Expedia",
+   "answers": 70,
+   "share": 87.5,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Kayak",
+   "answers": 42,
+   "share": 52.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Hotels.com",
+   "answers": 39,
+   "share": 48.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Google Flights",
+   "answers": 37,
+   "share": 46.2,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Priceline",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Google Hotels",
+   "answers": 33,
+   "share": 41.2,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Skyscanner",
+   "answers": 29,
+   "share": 36.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Vrbo",
+   "answers": 27,
+   "share": 33.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Agoda",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Airbnb",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Hilton",
+   "answers": 20,
+   "share": 25.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Marriott",
+   "answers": 19,
+   "share": 23.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Tripadvisor",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trivago",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GetYourGuide",
+   "answers": 18,
+   "share": 22.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Viator",
+   "answers": 18,
+   "share": 22.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Hotwire",
+   "answers": 15,
+   "share": 18.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Hyatt",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Trip.com",
+   "answers": 13,
+   "share": 16.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "IHG",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Orbitz",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Costco Travel",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Klook",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Kiwi.com",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Momondo",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "HotelTonight",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Travelocity",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hopper",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 29,
+   "tied": false,
+   "rank_label": "29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Hostelworld",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": false,
+   "rank_label": "30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "American Express Travel",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": false,
+   "rank_label": "31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Chase Travel",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CheapOair",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Capital One Travel",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": false,
+   "rank_label": "34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "frommers.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.frommers.com/slideshows/819303-best-and-worst-hotel-booking-sites-for-2026/",
+    "https://www.frommers.com/slideshows/848046-the-10-best-and-cheapest-airfare-search-sites-for-2025/",
+    "https://www.frommers.com/tips/airfare/the-10-best-and-cheapest-airfare-search-sites-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findingtheuniverse.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.findingtheuniverse.com/best-hotel-booking-sites/",
+    "https://www.findingtheuniverse.com/best-tour-booking-sites/",
+    "https://findingtheuniverse.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/credit-cards/travel-rewards/best-hotel-booking-sites/",
+    "https://tollbit.forbes.com/advisor/credit-cards/travel-rewards/best-sites-for-vacation-packages/",
+    "https://tollbit.forbes.com/advisor/credit-cards/travel-rewards/best-hotel-booking-sites/",
+    "https://tollbit.forbes.com/advisor/credit-cards/travel-rewards/best-hotel-booking-sites",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/how-people-book-travel/?ss=luxury-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/travel/comments/yt880d/which_is_the_best_travel_search_engine_and_why/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/Flights/comments/1vsob2i/hi_which_ota_is_the_most_reliable_and_cheapest_to/",
+    "https://www.reddit.com/r/ask/comments/1d5uij8/which_site_is_the_best_to_book_accommodation_in/",
+    "https://www.reddit.com/r/asktravel/comments/1rcaknm/which_site_is_actually_the_best_for_hotel/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/best-websites-for-booking-flights-and-hotels-in-united-states/",
+    "https://www.facebook.com/fb-answers/what-are-the-top-rated-discount-hotel-websites-usa-for-domestic-travel-planning/",
+    "https://www.facebook.com/fb-answers/best-travel-websites-comparison/",
+    "https://www.facebook.com/groups/264786824583749/posts/1567897610939324/",
+    "https://www.facebook.com/groups/744836372332200/posts/3437075276441616/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "nortonmediaenterprise.com",
+   "answers": 10,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://nortonmediaenterprise.com/best-travel-booking-websites/",
+    "https://nortonmediaenterprise.com/travel/best-travel-booking/",
+    "https://nortonmediaenterprise.com/travel/best-hotel-booking/",
+    "https://nortonmediaenterprise.com/travel/top-tours-and-activities/",
+    "https://nortonmediaenterprise.com/travel/best-last-minute-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uber.com",
+   "answers": 10,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.uber.com/us/en/blog/best-hotel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=C7JQoMi9RP8",
+    "https://www.youtube.com/watch?v=GrH-C0gA1f8&t=228",
+    "https://www.youtube.com/watch?v=C7JQoMi9RP8&t=149",
+    "https://www.youtube.com/watch?v=vTYUFYjF7to&t=109",
+    "https://www.youtube.com/watch?v=MRTYzTttXzc&t=12"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopback.com/blog/travel/expedia-vs-priceline-vs-booking-us-2026-hotel-cheapest",
+    "https://www.shopback.com/blog/travel/expedia-vs-hotels-com-vs-booking-us-2026-hotel-cheapest",
+    "https://www.shopback.com/guide/shopping/book-vacation-packages-online-save-money",
+    "https://www.shopback.com/blog/travel/kayak-vs-skyscanner-vs-momondo-us-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartertravel.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.smartertravel.com/best-travel-package-sites-vacation-booking/",
+    "https://www.smartertravel.com/should-you-book-hotels-direct-or-through-an-ota/",
+    "https://www.smartertravel.com/best-travel-apps-jd-power/",
+    "https://www.smartertravel.com/booking-directly-hotel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "going.com",
+   "answers": 6,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.going.com/guides/the-best-travel-sites-for-cheap-flights",
+    "https://www.going.com/guides/costco-travel-save-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/travel/learn/is-expedia-legit",
+    "https://www.nerdwallet.com/travel/learn/hotel-tonight-what-to-know-before-booking",
+    "https://www.nerdwallet.com/credit-cards/learn/credit-card-offers-extra-rewards-discount-travel-spending",
+    "https://www.nerdwallet.com/travel/learn/how-to-shop-for-flights",
+    "https://www.nerdwallet.com/travel/learn/chase-the-edit-hotels-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theacsi.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://theacsi.com/industries/travel/online-travel-agencies/",
+    "https://theacsi.com/",
+    "https://theacsi.com/news-and-resources/press-releases/2026/04/21/press-release-travel-study-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelawaits.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelawaits.com/3028559/third-party-booking-platforms-with-the-best-ratings-via-trustpilot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.which.co.uk/policy-and-insight/article/which-warns-holidaymakers-booking-independently-to-go-direct-for-flights-and-hotels-as-it-unveils-best-and-worst-travel-booking-websites-a1D0y2v0cJGU",
+    "https://www.which.co.uk/reviews/travel-agents/article/travel-agents/best-flight-comparison-sites-a60qa3h83bDN"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-hotel-booking-sites/",
+    "https://bestguide.com/buyersguide/best-flight-booking-sites/",
+    "https://bestguide.com/versus/kayak-vs-expedia/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-website-for-travel-deals",
+    "https://www.quora.com/Which-websites-are-the-best-for-comparing-prices-of-flights",
+    "https://www.quora.com/Why-do-hotels-offer-better-deals-when-booking-directly-with-them-compared-to-booking-through-websites-like-booking-com-or-Expedia-Is-this-considered-fair-competition-between-the-two",
+    "https://www.quora.com/What-is-the-best-way-to-book-a-hotel-online-or-direct",
+    "https://www.quora.com/What-are-the-best-sites-for-finding-and-booking-tour-and-adventure-travel-packages"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "travelvaluefinder.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travelvaluefinder.com/best-hotel-booking-sites/",
+    "https://travelvaluefinder.com/best-flight-booking-apps-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/7-top-discount-sites-booking-130019884.html",
+    "https://www.yahoo.com/lifestyle/best-websites-deals-flights-hotels-103101322.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "http://bes-4933-fix-google-pagespeed-for-core-pages.staging.bestreviews.com/articles/services/travel/best-online-travel-booking-site",
+    "https://bestreviews.com/articles/services/travel/best-online-travel-booking-site"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boardingarea.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wildabouttravel.boardingarea.com/2026/11/who-owns-the-booking-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-hotel-booking-apps/",
+    "https://www.cnbc.com/select/booking-hotels-direct-vs-credit-card-portal/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inspirefusion.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.inspirefusion.com/best-hotel-booking-sites-2026/",
+    "https://www.inspirefusion.com/best-flight-booking-sites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rakuten.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rakuten.com/blog/?p=40607",
+    "https://www.rakuten.com/blog/best-travel-websites-to-save-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-travel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "super.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.super.com/guides/travel/tips/top-hotel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techlicious.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techlicious.com/tip/most-helpful-flight-and-hotel-travel-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelanywhere.blog",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelanywhere.blog/blog/tour-activity-booking-platforms-2026-viator-getyourguide-klook-tiqets-headout-tested",
+    "https://www.travelanywhere.blog/blog/hotel-booking-platforms-2026-booking-expedia-hotels-priceline-google-hopper-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveldojo.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.traveldojo.com/travel-websites/tours-activities/",
+    "https://www.traveldojo.com/travel-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truescho.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://truescho.com/en/blog/best-flight-booking-websites-complete-guide",
+    "https://truescho.com/en/blog/skyscanner-vs-google-flights-vs-kayak-vs-kiwi-2026",
+    "https://truescho.com/en/blog/best-hotel-booking-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uncompromised.travel",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uncompromised.travel/for-brands/questions/booking-sites/which-online-travel-agencies-are-the-most-trustworthy-in-2026",
+    "https://uncompromised.travel/travel-intelligence/online-travel-agency-best-customer-service",
+    "https://uncompromised.travel/travel-intelligence/travel-booking-sites-industry-awards",
+    "https://uncompromised.travel/travel-intelligence/best-website-to-book-flights"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wptravel.io",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wptravel.io/best-online-travel-booking-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bulkwp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bulkwp.com/orbitz-vs-expedia-vs-booking-com-which-travel-booking-site-offers-the-best-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/hotel-booking-sites/google-hotels",
+    "https://www.citehawk.com/leaderboards/editions/2026-07/travel-apps",
+    "https://www.citehawk.com/leaderboards/editions/2026-07/hotel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/money/vacations/do-it-yourself-travel-planning-guide-a8341134415/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-hotel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jacksflightclub.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://members.jacksflightclub.com/articles/reviewing-the-most-popular-online-travel-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-travel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myglobalviewpoint.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.myglobalviewpoint.com/best-travel-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://rankings.newsweek.com/americas-best-online-platforms-2026/travel-tourism",
+    "https://rankings.newsweek.com/americas-best-customer-service-2026/services-transportation-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "planetware.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.planetware.com/2087513/best-hotel-booking-websites-take-advantage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similarweb.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.similarweb.com/top-websites/united-states/travel-and-tourism/accommodation-and-hotels/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slowtravelnews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://slowtravelnews.com/2024/03/11/8-best-travel-package-sites-for-booking-a-cheap-vacation-smartertravel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statista.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.statista.com/statistics/195020/customer-satisfaction-with-us-internet-travel-companies-since-2002/",
+    "https://www.statista.com/chart/amp/25127/most-popular-travel-booking-site-accommodation/?__sso_cookie_checker=failed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "support.google.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://support.google.com/travel/answer/7664728?hl=En",
+    "https://support.google.com/travel/answer/6276008?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/www.expedia.com",
+    "https://www.trustpilot.com/categories/flights_search_site",
+    "https://www.trustpilot.com/review/reservations.com",
+    "https://www.trustpilot.com/review/www.booking.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustpiple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.trustpiple.com/blog/best-hotel-booking-websites-in-usa-ranked-by-customer-satisfaction"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upgradedpoints.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://upgradedpoints.com/travel/best-websites-for-booking-cheap-flights/",
+    "https://upgradedpoints.com/travel/hotels/best-websites-for-booking-cheap-hotels/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wakaabuja.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wakaabuja.com/hotel-booking-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "1trustreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://1trustreview.com/best/travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activetraveladventures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://activetraveladventures.com/best-travel-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adsocially.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://adsocially.com/explore/tips/best-hotel-booking-websites-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advisoryhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.advisoryhq.com/articles/best-sites-to-book-flights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airlinetraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.airlinetraveler.com/10-best-flight-search-engines-compared-google-flights-skyscanner-kayak-and-more-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ashleyhotelgroup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ashleyhotelgroup.com/blog/hotel-direct-booking-vs-ota/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "batvja.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.batvja.com/the-illusion-of-choice-in-online-travel-booking-consumers-mainly-support-two-giants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "birdeye.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://birdeye.com/blog/top-sites-for-hotel-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightchosen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://brightchosen.com/best-travel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bynudge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bynudge.com/safe-shopping/travel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapotrav.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cheapotrav.com/blog/best-flight-and-hotel-comparison-sites-no-booking-fees-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clansay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://clansay.com/travel/best-hotel-booking-apps-in-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clean-marketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clean-marketing.com/top-10-websites-for-travel-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/how-to-find-deals-on-last-minute-flights-and-hotels/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cntraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.cntraveler.com/story/trivago-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparees.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://comparees.com/categories/hotel-booking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-tour-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "conduit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.conduit.ai/blog/ota-vs-direct-hotel-bookings-data"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/travel/travel-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumervoice.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumervoice.org/top-hotel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creditdonkey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creditdonkey.com/discount-travel-sites.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ctfassets.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://assets.ctfassets.net/sb7kzcf4qpen/3Hc21cEHMWFi24OgYT9BvQ/2dde9111e90e8709cfbc01702a4bfbcd/The_9_Best_Travel_Package_Sites_for_Booking_a_Cheap_Vacation.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datapika.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datapika.com/blog/hotel-prices-across-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "day2daytrips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://day2daytrips.com/blog/book-direct-or-through-a-booking-site/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-flight-search-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "defera.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://defera.com/guides/do-cheap-flight-sites-have-cheaper-fares"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "destinationcommerce.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://destinationcommerce.ai/research/direct-booking-statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "earthtoeditorial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://earthtoeditorial.com/booking-vs-expedia/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-hotel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eigonou-english.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://eigonou-english.com/travel-booking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://engine.com/blog/best-hotel-search-engines"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ensenadaexcursionsandtours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ensenadaexcursionsandtours.com/blog/viator-ensenada-vs-direct"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exclusivetravel.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.exclusivetravel.co/blog/travel/what-is-the-most-reliable-travel-website.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fathomaway.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fathomaway.com/online-hotel-bookings-explainer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fidistravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.fidistravel.com/best-booking-sites-for-flights-the-top-12/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flightfare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.flightfare.com/google-flights-vs-skyscanner-vs-kayak/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flyingscanner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.flyingscanner.com/blog/best-online-travel-agency"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flyofinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flyofinder.com/blog/top-flight-deals/top-5-online-travel-agencies-in-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "from1girlto1world.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://from1girlto1world.com/best-travel-planning-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globequest.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.globequest.net/blog-post5"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/travel/destinations-and-ideas/a69147434/2026-travel-awards-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "holafly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://esim.holafly.com/business/alternatives-to-traditional-travel-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hospitality.today",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.hospitality.today/article/most-trusted-brands-in-travel-and-hospitality"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostelz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostelz.com/travel-brands-comparison/best-activity-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotel-compare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hotel-compare.com/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotelmoments.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hotelmoments.net/en/blog/book-hotel-direct-or-booking-site/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotelpricetrack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hotelpricetrack.com/post/book-direct-vs-booking-site"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotelpricewatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hotelpricewatch.com/guides/booking-vs-expedia-vs-direct/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/travel/news-and-advice/which-travel-research-savings-online-travel-agents-b2489391.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insidehook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.insidehook.com/travel/definitive-guide-best-travel-booking-sites-internet"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DFYmQTmRHoM/?hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itechguides.com/which-travel-booking-site-protects-your-refund-comparing-otas-support-and-card-rights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jetmeaway.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://jetmeaway.co.uk/blog/is-it-cheaper-to-book-hotel-direct-vs-otas"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joytkt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://joytkt.com/best-tour-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "karryon.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://karryon.com.au/industry-news/australians-trust-travel-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "klacht.nl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.klacht.nl/beste-klantenservice-reisbureaus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kosupatravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://en.kosupatravel.com/entry/2025/06/14/ultimate-cheap-flight-booking-site-comparison-best-ota-services-ranked-in-2025-hands-on-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "melaniemay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.melaniemay.com/best-websites-for-booking-flights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mews.com/en/blog/hotel-reservation-tips"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "milesopedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://milesopedia.com/en/guide/best-sites-reservation-hotel-without-points/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "morningconsult.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://morningconsult.com/articles/hotels-lodging-category-brand-research"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nadiahalfway.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nadiahalfway.com/best-travel-websites-for-booking-tours-tickets-and-activities/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadstoolslab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nomadstoolslab.com/best-activities-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onetravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.onetravel.com/flights/travel-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ordinary-trip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ordinary-trip.com/column/ota-recommend"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oricon.co.jp",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://life.oricon.co.jp/rank-travel-website/overseas/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "packzup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://packzup.com/how-to-plan-first-international-trip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pastthepotholes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pastthepotholes.com/ultimate-travel-planning-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paullotravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.paullotravel.com/best-hotel-booking-sites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/best-travel-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "phocuswright.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.phocuswright.com/travelforward"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "portotheme.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.portotheme.com/which-online-travel-agency-offers-the-best-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "priceoftravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.priceoftravel.com/i-tested-costco-expedia-priceline-booking-com-and-changed-how-i-book-vacations"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankandstyle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rankandstyle.com/articles/what-is-viator-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankingtour.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rankingtour.com/most-visited-hotel-flight-booking-websites-worldwide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-travel-booking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rated.ly",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rated.ly/travel-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rategain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rategain.com/blog/hotel-search-engines/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rategrove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rategrove.com/guides/hotel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratemysite.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ratemysite.io/top-travel-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rateranger.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rateranger.io/blog/hotel-direct-booking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://rd.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roomsandrides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://roomsandrides.com/compare/booking-com-vs-expedia-vs-agoda/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sarahlvogt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sarahlvogt.com/top-travel-sites-for-planning-trips-jan-2018/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsgrove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://savingsgrove.com/blogs/guides/hotel-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scamadviser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.scamadviser.com/articles/13-legit-safe-travel-booking-websites-for-2025-you-can-actually-trust"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semrush.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.semrush.com/trending-websites/us/travel-and-tourism"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sites.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sites.google.com/view/grabwebdeals/Best-Travel-Booking-Sites-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skyestoury.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.skyestoury.com/blog/travel-tips-for-your-first-international-trip"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "southernliving.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.southernliving.com/is-it-better-to-book-a-hotel-directly-or-through-a-third-party-12060779"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spikebrief.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spikebrief.com/reviews/travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "starrynightlodging.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://starrynightlodging.com/blog/why-you-should-always-book-direct-when-traveling"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "streetsbeatseats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://streetsbeatseats.com/hotel-booking-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://martymcdanielcha.substack.com/p/should-you-book-a-hotel-direct-or"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suewherewhywhat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.suewherewhywhat.com/trip-planning-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkofthehouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.talkofthehouse.com/best-flight-booking-websites-for-cheap-flights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techbloat.com/travel-booking-sites-compared-refund-rules-support-and-card-protection.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/travel-booking-sites-in-refund-rules-support-reality-and-card-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thattravel.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thattravel.co.uk/booking-directly-with-a-hotel-vs-booking-site/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebrokebackpacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thebrokebackpacker.com/best-hotel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeverydaytravelguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theeverydaytravelguide.com/best-flight-search-engines-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguestbook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theguestbook.com/booking-hacks/direct-booking-benefits"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepinnacleslist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thepinnacleslist.com/hotel-cancellation-policy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://thepointsguy.com/news/best-way-to-book-flight-hotel",
+    "https://thepointsguy.com/travel/booking-direct-versus-third-party-bookings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetraveladdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thetraveladdict.com/continents/northamerica/five-budget-friendly-hotel-booking-websites-for-finding-cheap-accommodation-in-2023/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisisluxurytravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thisisluxurytravel.com/is-trip-com-legit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@lifeofjazz__/video/7223057230814366982",
+    "https://www.tiktok.com/@therealmelaninking/video/7207601839452196142?lang=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-hotel-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tours4fun.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tours4fun.com/es/travel-guide/a-best-us-multi-day-tour-booking-platforms-511/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/is-it-better-to-book-direct-11913841",
+    "https://www.travelandleisure.com/best-time-to-book-hotels-7107450"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelcheap.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://travelcheap.online/blog/best-travel-booking-tools-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelfreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelfreak.com/journal/travel-booking-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelguidess.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://travelguidess.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travellersworldwide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travellersworldwide.com/best-hotel-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelnoire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travelnoire.com/when-to-book-directly-with-a-hotel-versus-a-third-party"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelpirates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.travelpirates.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelspot.jp",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://travelspot.jp/822682/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelstourguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelstourguide.com/travel-story/the-3-best-travel-booking-sites-for-your-next-vacation-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelzoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.travelzoo.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travolution.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.travolution.com/en/article/hotels.com-and-jet2holidays-tops-travel-brands-rating-for-customer-satisfaction"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trekquill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trekquill.com/things-to-do/best-tour-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripdealcompass.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tripdealcompass.com/hotel-cancellation-policies-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripprof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tripprof.com/en/blog/direct-vs-third-party-booking-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripranked.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tripranked.net/top-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripsavvy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tripsavvy.com/best-online-travel-agencies-4776301"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unlike.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unlike.net/best-hotel-booking-sites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://unstar.app/blog/booking-expedia-hotels-com-airbnb-vrbo-hotel-booking-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verified.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.verified.org/articles/guides/best-way-book-hotels"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viewfromthewing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://viewfromthewing.com/which-airline-and-third-party-booking-websites-are-most-popular-some-surprises/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voronoiapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.voronoiapp.com/travel/The-Most-Popular-Travel-Portals-in-the-US-1540"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wanderpuls.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wanderpuls.com/post/best-flight-booking-platforms-for-beginners-5-sites-i-actually-use-and-trust"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichranks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whichranks.com/categories/hotel-booking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "withautopilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://withautopilot.com/blog/change-ota-booking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wordpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://travelflightshotel.wordpress.com/2025/03/03/top-5-travel-sites-for-flights-and-hotels/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workonmondaytravels.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://workonmondaytravels.com/first-time-traveling-internationally/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worthepenny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://worthepenny.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yampahotels.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://yampahotels.com/best-travel-booking-sites-in-2026-hotels-flights-vacation-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zercy.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zercy.app/en/blog/booking-vs-expedia-comparison-2026/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

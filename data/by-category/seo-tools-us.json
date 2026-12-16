@@ -1,0 +1,4243 @@
+{
+ "category": "seo-tools-us",
+ "title": "SEO tools",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best SEO tool right now?",
+  "Which SEO tools would you recommend for a small business website, and why?",
+  "Compare the top SEO tools available today.",
+  "Which SEO tool do agencies and professionals trust most?",
+  "What is the best SEO tool for someone doing SEO for the first time?",
+  "Which SEO tool gives the best value for money?",
+  "Are there good alternatives to the most popular SEO suites?",
+  "What is the best tool for keyword research and tracking rankings?",
+  "Which SEO tools have the best customer reviews?",
+  "What tools should I use for a technical SEO audit of my website?"
+ ],
+ "table": [
+  {
+   "brand": "Semrush",
+   "answers": 80,
+   "share": 100.0,
+   "first": 30,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Ahrefs",
+   "answers": 79,
+   "share": 98.8,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Google Search Console",
+   "answers": 71,
+   "share": 88.8,
+   "first": 24,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Screaming Frog",
+   "answers": 60,
+   "share": 75.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "SE Ranking",
+   "answers": 56,
+   "share": 70.0,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Mangools",
+   "answers": 39,
+   "share": 48.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 50,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 5,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Surfer",
+   "answers": 29,
+   "share": 36.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Ubersuggest",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Moz",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Google Analytics",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 30,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 3,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Clearscope",
+   "answers": 22,
+   "share": 27.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "AIOSEO",
+   "answers": 19,
+   "share": 23.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 40
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Google Keyword Planner",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sitebulb",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Bing Webmaster Tools",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Google PageSpeed Insights",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Yoast SEO",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "BrightLocal",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 40
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Rank Math",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Business Profile",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "AccuRanker",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Botify",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Serpstat",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Conductor",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Lumar",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Rich Results Test",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lighthouse",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Majestic",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "seoClarity",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "SpyFu",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WebPageTest",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Frase",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nightwatch",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wincher",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BrightEdge",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Keywords Everywhere",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SEO PowerSuite",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Similarweb",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AnswerThePublic",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": false,
+   "rank_label": "39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MarketMuse",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 40,
+   "tied": true,
+   "rank_label": "=40",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Raven Tools",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 40,
+   "tied": true,
+   "rank_label": "=40",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SEOptimer",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 40,
+   "tied": true,
+   "rank_label": "=40",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Siteliner",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 40,
+   "tied": true,
+   "rank_label": "=40",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "zapier.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-seo-tools/",
+    "https://zapier.com/blog/best-keyword-research-tool/",
+    "https://zapier.com/blog/ahrefs-alternatives/",
+    "https://zapier.com/blog/best-seo-audit-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagedart.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://pagedart.com/blog/best-seo-tools/",
+    "https://pagedart.com/blog/best-rank-tracking-tools-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/top-seo-software-reviews",
+    "https://rankite.com/best-seo-tools-for-small-business",
+    "https://rankite.com/blog/top-seo-software-for-beginners",
+    "https://rankite.com/blog/best-seo-software",
+    "https://rankite.com/blog/ahrefs-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltreed.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://digitaltreed.com/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/SEO/comments/1ehb8w3/best_seo_tool/",
+    "https://www.reddit.com/r/digital_marketing/comments/1u23uqu/what_is_the_simplest_seo_tool_for_businesses/",
+    "https://www.reddit.com/r/SEO_Xpert/comments/1sww57d/ahrefs_vs_semrush_after_using_both_on_120/",
+    "https://www.reddit.com/r/SEO/comments/1269zj7/whats_the_best_seo_tools_right_now_in_the_market/",
+    "https://www.reddit.com/r/aiToolForBusiness/comments/1t9yvnp/i_tested_a_bunch_of_seo_tools_for_agency_work/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/seo-tools",
+    "https://learn.g2.com/best-seo-tools",
+    "https://www.g2.com/categories/seo-tools?order=g2_score&review_source=mktg",
+    "https://www.g2.com/categories/seo-tools?order=popular",
+    "https://g2.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-seo-tools",
+    "https://www.guideflow.com/blog/best-keyword-rank-tracker",
+    "https://www.guideflow.com/blog/seo-agency-software",
+    "https://www.guideflow.com/blog/best-rank-tracking-tools",
+    "https://www.guideflow.com/blog/seo-audit-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=n5HR-wzpcxY",
+    "https://www.youtube.com/watch?v=DoN_QNaDH9Y",
+    "https://www.youtube.com/watch?v=n5HR-wzpcxY&t=998",
+    "https://www.youtube.com/watch?v=kp9SK8EvhWI",
+    "https://www.youtube.com/watch?v=EYutUkhGGmY"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-seo-tools-for-beginners/",
+    "https://appterly.com/blog/best-cheap-seo-tools/",
+    "https://appterly.com/blog/best-semrush-and-ahrefs-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/seo-tools-agencies",
+    "https://hackceleration.com/labs/cheap/seo-tool",
+    "https://hackceleration.com/labs/best/seo-tools",
+    "https://hackceleration.com/labs/best/seo-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onelittleweb.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://onelittleweb.com/top-tools/best-seo-tools-for-agencies/",
+    "https://onelittleweb.com/top-tools/best-seo-tool/",
+    "https://onelittleweb.com/top-tools/best-seo-automation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.quora.com/Which-free-SEO-tool-do-you-always-advise-small-businesses-to-set-up-immediately",
+    "https://www.quora.com/Which-are-the-best-SEO-tools-for-a-beginner-in-2025",
+    "https://www.quora.com/What-are-the-best-SEO-tools-which-are-not-expensive-below-50-dollars-and-very-beginner-friendly-for-a-newcomer",
+    "https://www.quora.com/Which-tools-do-you-use-for-the-SEO-audit-of-a-website"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/seo-tools/for/small-businesses",
+    "https://toolradar.com/best/seo-tools",
+    "https://toolradar.com/statistics/seo-tools",
+    "https://toolradar.com/guides/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/seo-software/",
+    "https://www.capterra.com/compare/185765-210297/Screaming-Frog-SEO-Spider-vs-Google-Search-Console"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mediatech.group",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mediatech.group/seo/best-seo-tools-in-2026-top-picks-for-optimizing-your-website"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/illumination/the-7-best-seo-tools-for-agencies-in-2026-my-actual-stack-184b48482ab4",
+    "https://medium.com/@shane_barker/the-10-best-affordable-seo-tools-for-content-marketers-bae42aadca1d"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "newstandard.digital",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newstandard.digital/blog/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankability.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rankability.com/blog/best-ai-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankfender.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://rankfender.com/en/resources/blog/best-seo-tools-for-beginners-in-2026/",
+    "https://rankfender.com/en/resources/blog/compare-seo-tools-top-picks-for-2026/",
+    "https://rankfender.com/en/resources/blog/top-seo-keyword-research-tools-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "targetinternet.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://targetinternet.com/resources/seo-tools-comparison-raven-seomoz-buzzstream/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairankings.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-for-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestackreviewer.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thestackreviewer.com/posts/best-technical-seo-audit-tools/",
+    "https://thestackreviewer.com/posts/best-seo-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-seo-tools/",
+    "https://aicomparison.ai/ahrefs-vs-semrush-vs-moz/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appsumoreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.appsumoreview.com/best/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "behindrankings.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://behindrankings.com/best-seo-tools/",
+    "https://behindrankings.com/semrush-vs-ahrefs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contextbolt.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://contextbolt.com/blog/ahrefs-vs-semrush/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "developers.google.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?rd=1&stream=top&visit_id=639264567810224712-3584540627",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "embarque.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.embarque.io/post/best-seo-tools-for-agencies",
+    "https://www.embarque.io/post/best-all-in-one-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.experte.com/seo/seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globaltechstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globaltechstack.com/blog/best-seo-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "groupbuyservices.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://groupbuyservices.com/best-seo-tools-for-agencies",
+    "https://groupbuyservices.com/best-rank-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.hubspot.com/marketing/seo-tools",
+    "https://blog.hubspot.com/marketing/seo-analysis-tools",
+    "https://blog.hubspot.com/marketing/seo-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/battle-seo-titans-google-search-console-vs-screaming-frog-sabiha-bano-tsnvf",
+    "https://www.linkedin.com/pulse/14-advanced-seo-tools-every-professional-must-hqgof"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-seo-tool/",
+    "https://linkvetted.com/blog/semrush-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketercoffee.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketercoffee.com/seo/tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketermilk.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.marketermilk.com/blog/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingltb.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://marketingltb.com/blog/tools/best-seo-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mdmaniruzzaman.xyz",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mdmaniruzzaman.xyz/semrush-alternatives",
+    "https://mdmaniruzzaman.xyz/best-keyword-ranking-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naturallinks.net",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://naturallinks.net/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankdots.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rankdots.com/blog/best-seo-tools",
+    "https://rankdots.com/blog/best-keyword-research-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "readdy.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://readdy.ai/blog/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-seo-tools/",
+    "https://saascritique.com/best/seo-tools/",
+    "https://saascritique.com/best/technical-seo-audit-tools-for-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchatlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://searchatlas.com/blog/seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semstage.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://semstage.com/seo-tools/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seo.com/tools/keyword-research/",
+    "https://www.seo.com/tools/technical-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoraf.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seoraf.com/seo-tools/best/beginners/",
+    "https://www.seoraf.com/best-technical-seo-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shila.so",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://shila.so/blog/ahrefs-vs-semrush",
+    "https://shila.so/blog/seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sorank.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sorank.com/blog-geo-seo/best-seo-tools-for-small-business",
+    "https://www.sorank.com/blog-geo-seo/best-technical-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stork.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stork.ai/blog/semrush-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcognate.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techcognate.com/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tekpon.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tekpon.com/categories/seo-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/seo-tools",
+    "https://www.toptool.app/en/best/free-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trafficswirl.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://trafficswirl.com/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webfx.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.webfx.com/blog/marketing/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webtonic.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.webtonic.io/blog/best-seo-tools-for"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zutrix.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zutrix.com/guides/cheap-seo-tools",
+    "https://zutrix.com/guides/best-seo-audit-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aboahreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://aboahreviews.com/semrush-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiocopilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aiocopilot.com/blog/top-50-seo-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aipriceguide.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aipriceguide.co/blog/seo-tools-pricing-compared-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airanklab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.airanklab.com/blog/semrush-vs-ahrefs-vs-moz"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://allaboutinsights.com/software/best-seo-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "althealthworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://althealthworks.com/guides/best-seo-tools",
+    "https://althealthworks.com/guides/local-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analytify.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://analytify.io/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "antorseo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://antorseo.com/ahrefs-vs-semrush/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arborealmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.arborealmarketing.com/se-ranking-vs-semrush-vs-ahrefs-comparison-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "argentoseo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://argentoseo.com/blog/semrush-vs-ahrefs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arvow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://arvow.com/blog/small-business-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autobacklinks.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.autobacklinks.ai/blog/low-cost-seo-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "awilix.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.awilix.ai/blog/seo/best-seo-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backlink-tool.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.backlink-tool.org/en/best-seo-tools-for-small-businesses-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backlinkbot.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://backlinkbot.ai/blog/best-seo-tools-reddit",
+    "https://backlinkbot.ai/blog/free-seo-tools-reddit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beforeyoubuys.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beforeyoubuys.com/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beomniscient.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://beomniscient.com/blog/content-analysis-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/seo-tools/all"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blastra.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blastra.io/reviews/seo-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogseo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.blogseo.io/blog/best-seo-tools-small-businesses-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bluehost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bluehost.com/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boltic.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.boltic.io/blog/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandonleuangpaseuth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brandonleuangpaseuth.com/blog/how-much-is-surfer-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightseotools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brightseotools.com/post/15-best-ai-tools-for-technical-seo-audits"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/editions/2026-09/seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cledara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://data.cledara.com/compare/semrush-vs-ahrefs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickrank.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.clickrank.ai/best-ahrefs-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickraven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://clickraven.com/best-seo-audit-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codeless.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://codeless.io/semrush-alternative/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumercat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://consumercat.com/en/software/seo-tools/best-seo-suites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contentassistant.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://contentassistant.app/review/surfer-seo-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crawlspider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.crawlspider.com/rank-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberpanel.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cyberpanel.net/blog/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dageno.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.dageno.ai/blog/best-seo-tools-for-agencies-academy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dataforseo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://dataforseo.com/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "demandsage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.demandsage.com/best-keyword-research-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digipanda.co.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://digipanda.co.in/blogs/technical-seo-checklist"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltechupdates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.digitaltechupdates.com/best-free-seo-tools-for-beginners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalworldinstitute.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://digitalworldinstitute.com/blog/seo-tools-usage-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "distribb.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://distribb.io/blog/website-audit-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diyai.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://diyai.io/ai-tools/seo/surfer-seo-vs-ahrefs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "donutzdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://donutzdigital.com/affordable-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drewgarrett.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://drewgarrett.org/blog/seo-tools/semrush-vs-ahrefs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dynadot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dynadot.com/hub/seo/technical-seo-audit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "efficient.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://efficient.app/best/seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ejm.services",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ejm.services/resources/best-seo-tools-small-businesses-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailvendorselection.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emailvendorselection.com/rank-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enrichlabs.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.enrichlabs.ai/blog/semrush-vs-ahrefs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enterpret.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.enterpret.com/guides/g2-vs-capterra----the-6-top-rated-feedback-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "etribal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.etribal.com/blog/small-business-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "factors.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.factors.ai/blog/best-keyword-tracker-tools-free-paid"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filipkonecny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://filipkonecny.com/blog/best-seo-optimization-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/seo/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-keyword-research-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortunelords.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fortunelords.com/seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getspike.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://getspike.ai/blog/mangools-pricing-plans-costs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/seo/best-tools/keyword-research"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glimpsehq.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.glimpsehq.io/alternatives/seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growth-onomics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://growth-onomics.com/rank-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growthmarketingpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.growthmarketingpro.com/best-seo-software-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growwithba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://growwithba.com/blog/moz-vs-ahrefs-vs-semrush"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gtmonly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://gtmonly.com/seo-automation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heyreliable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://heyreliable.com/technical-seo-audit-checklist/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hokai.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://hokai.io/hub/tools/semrush"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "honeyb.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.honeyb.ai/blog/dataforseo-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ibeamconsulting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ibeamconsulting.com/blog/seo-tools-all-in-one-software-platforms/",
+    "https://www.ibeamconsulting.com/blog/seo-tools-reddit-user-favorites/",
+    "https://www.ibeamconsulting.com/blog/seo-tools-stacks-best-options/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "innflows.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.innflows.com/blog/seo/best-technical-geo-ai-readiness-audit-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/seo-audit-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joinindexed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.joinindexed.com/blog/best-seo-tools-for-small-business-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "karpi.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.karpi.studio/webflow-aeo/will-ai-replace-seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keyword.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keyword.com/keyword-research/",
+    "https://keyword.com/guides/best-keyword-research-and-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "landingi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://landingi.com/seo/best-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lazymetrics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lazymetrics.com/blog/best-technical-seo-audit-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "legiit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://legiit.com/blog/best-technical-seo-tools-analysis"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lindy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.lindy.ai/blog/seo-automation-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listenupih.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.listenupih.com/best-seo-tools-indie-hackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llmpulse.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://llmpulse.ai/blog/seo-software-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llmrefs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://llmrefs.com/blog/seo-tools-for-digital-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/best-seo-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loriziallc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.loriziallc.com/resources/best-seo-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loudscale.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://loudscale.com/blog/best-seo-tools-every-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maintouch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://maintouch.com/blogs/ahrefs-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketerschoice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marketerschoice.com/best-seo-tools-for-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingtoolsranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marketingtoolsranked.com/articles/best-seo-tools.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketintelligencetools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketintelligencetools.com/reports/seo-tools-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "match-vs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://match-vs.com/en/best/seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "metricnexus.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://metricnexus.ai/blog/seo-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/best-seo-automation-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mpgone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mpgone.com/affordable-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nathanojaokomo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://nathanojaokomo.com/blog/best-seo-reporting-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onely.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.onely.com/blog/must-have-seo-audit-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "osiaffiliate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://osiaffiliate.com/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "penguinsights.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.penguinsights.io/blog/seo-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "piperocket.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://piperocket.digital/review/surfer-seo-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prerender.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://prerender.io/blog/best-technical-seo-tools",
+    "https://prerender.io/blog/how-to-conduct-a-technical-seo-audit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pwskills.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pwskills.com/blog/digital-marketing/seo-website-audit-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raccoonai.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.raccoonai.co/post/best-seo-software-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/seo/top-seo-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankai.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankai.ai/blog/technical-seo-audit-tools-and-services",
+    "https://rankai.ai/blog/best-technical-seo-audit-tools-and-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankspot.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rankspot.ai/blog/seo-tools-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankz.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankz.co/blog/seo-tools-for-small-business-reddit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rctrl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rctrl.com/blog/keyword-research-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realcostlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://realcostlabs.com/best-cheap-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redmondpie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.redmondpie.com/best-seo-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "resourcera.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://resourcera.com/guide/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reverbico.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://reverbico.com/blog/top-seo-tools-for-small-business-growth/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/seo-tools/best-seo-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rocketito.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rocketito.com/blog/affordable-seo-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rush-analytics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rush-analytics.com/blog/seo-powersuite-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascompared.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascompared.io/blog/se-ranking-vs-semrush-vs-ahrefs-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasodds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasodds.com/blog/best-seo-software-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saasproven.com/best-seo-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasultra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saasultra.com/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sapuseo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sapuseo.com/blog/se-ranking-vs-ahrefs-vs-semrush-which-should-you-choose"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scottsdalewebdesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://scottsdalewebdesign.com/blog/best-seo-site-audit-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchendurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://searchendurance.com/rank-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchenginejournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.searchenginejournal.com/seo-tools/technical-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchengineland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://searchengineland.com/guide/best-enterprise-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selectsoftwarereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.selectsoftwarereviews.com/buyer-guide/best-seo-tools-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoagencyusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://seoagencyusa.com/blog/best-keyword-research-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seodiag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://seodiag.com/en/blog/best-technical-seo-audit-tools-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoscaleup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://seoscaleup.com/blog/best-seo-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seovision.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://seovision.io/blog/best-seo-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seozest.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://seozest.io/what-is-the-best-tool-for-technical-seo-audits-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serionflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://serionflow.com/guides/best-seo-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serpstracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://serpstracker.com/se-ranking-vs-semrush"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shihabdigitalsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://shihabdigitalsolutions.com/best-keyword-rank-tracker-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/technical-seo-audit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplywebcraft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://simplywebcraft.com/tools/9-best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "singlegrain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.singlegrain.com/artificial-intelligence/best-technical-seo-tools-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slatehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://slatehq.com/blog/surfer-seo-vs-clearscope"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slateindex.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://slateindex.ai/prompt/which-seo-tool-has-the-best-reviews-anyz42wszs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesstools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.smallbusinesstools.org/guides/best-seo-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialblaze.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://socialblaze.ai/ahrefs-vs-semrush-vs-moz-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softiconex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://softiconex.com/20-best-seo-audit-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/marketing/seo-platform-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spacecoastdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spacecoastdaily.com/2026/08/best-tech-seo-tools-for-the-ai-search-era-july-2026-edition/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spiritt.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spiritt.ai/resources/guides/ai-keyword-research"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sprites.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sprites.ai/blog/semrush-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stylefactoryproductions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.stylefactoryproductions.com/blog/ahrefs-vs-semrush-vs-ubersuggest"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swydo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.swydo.com/blog/best-rank-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teamtweaks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.teamtweaks.com/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teamwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.teamwork.com/blog/tools-for-website-audit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techraisal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techraisal.com/blog/the-6-best-seo-tools-in-2026-ranked-by-real-users/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/best-seo-tools-for-small-businesses-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebrandhopper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thebrandhopper.com/tools/best-seo-audit-tools-for-technical-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefrontkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefrontkit.com/blogs/semrush-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therankmasters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.therankmasters.com/insights/seo-tools/semrush-competitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thereisaitoolforthat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://thereisaitoolforthat.com/surfer-seo-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "todayseoworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://todayseoworld.com/ahrefs-vs-semrush/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-seo-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolspit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolspit.com/seo-tool-costs-in-2026-semrush-ahrefs-more/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptoolspick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toptoolspick.com/articles/best-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelpayouts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.travelpayouts.com/blog/best-seo-rank-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tutionhelpbd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tutionhelpbd.com/semrush-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "twistwebstudio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.twistwebstudio.com/blog/best-website-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unkoa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.unkoa.com/seo-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upnorthmedia.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://upnorthmedia.co/blog/killer-seo-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/start/strategy/free-seo-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "utillab.xyz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://utillab.xyz/blog/ahrefs-vs-semrush-vs-moz/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vecosys.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.vecosys.com/best-technical-seo-audit-tools-2026/amp/",
+    "https://www.vecosys.com/best-technical-seo-audit-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "velautec.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://velautec.com/business/15-best-seo-content-optimization-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vwthemes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.vwthemes.com/blogs/all/best-keyword-ranking-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webdesignlosangelesco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://webdesignlosangelesco.com/affordable-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webfactoryltd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.webfactoryltd.com/seo-tools-pricing-ahrefs-vs-semrush-vs-se-ranking-which-platform-offers-the-best-value/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webpeak.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webpeak.org/blog/best-free-seo-tools-small-business-websites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webseotrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://webseotrends.com/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websites2know.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://websites2know.com/ahrefs-vs-semrush/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/seo-tools-and-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wizible.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wizible.io/compare/ahrefs-vs-se-ranking-vs-semrush"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldseoagency.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.worldseoagency.com/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wptablebuilder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wptablebuilder.com/yoast-seo-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "x8webdesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://x8webdesign.com/2026/08/best-seo-tools-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xseek.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.xseek.io/blogs/articles/best-seo-tools-for-marketing-agencies-2026"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

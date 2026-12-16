@@ -1,0 +1,3777 @@
+{
+ "category": "ai-video-tools-us",
+ "title": "AI video and voice tools",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best AI video generator right now?",
+  "Which AI video and voice tools would you recommend for marketing content, and why?",
+  "Compare the top AI video tools available today.",
+  "Which AI voice generator sounds the most natural?",
+  "What is the best AI video tool for someone making videos for the first time?",
+  "Which AI video tool gives the best value for money?",
+  "Are there good alternatives to the most popular AI video generators?",
+  "What is the best AI avatar tool for training and explainer videos?",
+  "Which AI video and voice tools have the best customer reviews?",
+  "What AI tool would you use to turn long videos into short clips for social media?"
+ ],
+ "table": [
+  {
+   "brand": "HeyGen",
+   "answers": 51,
+   "share": 63.8,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Runway",
+   "answers": 47,
+   "share": 58.8,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Synthesia",
+   "answers": 46,
+   "share": 57.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 70,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 7,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Kling",
+   "answers": 38,
+   "share": 47.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Veo",
+   "answers": 36,
+   "share": 45.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Descript",
+   "answers": 27,
+   "share": 33.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "CapCut",
+   "answers": 26,
+   "share": 32.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "ElevenLabs",
+   "answers": 23,
+   "share": 28.8,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "InVideo",
+   "answers": 22,
+   "share": 27.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Pika",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Adobe Firefly",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Luma AI",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Murf",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Sora",
+   "answers": 17,
+   "share": 21.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "OpusClip",
+   "answers": 14,
+   "share": 17.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 13,
+   "share": 16.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Hailuo",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wan",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Colossyan",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Pictory",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "PlayHT",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Speechify",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Vizard",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "D-ID",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WellSaid Labs",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Creatify",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Klap",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "VEED",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Elai.io",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fliki",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Adobe Premiere Pro",
+   "answers": 3,
+   "share": 3.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PixVerse",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Resemble AI",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Captions",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Riverside",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Filmora",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hedra",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hour One",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LOVO",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lumen5",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Midjourney",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Submagic",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kapwing",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vidyard",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "zapier.com",
+   "answers": 16,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-ai-video-generator/",
+    "https://zapier.com/blog/best-ai-voice-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=-vwHldNaGPI",
+    "https://www.youtube.com/watch?v=Cmh4s17hGoI",
+    "https://www.youtube.com/watch?v=w1f0GCJ-j24&t=19",
+    "https://www.youtube.com/watch?v=-vwHldNaGPI&t=231",
+    "https://www.youtube.com/watch?v=BjZ4viBcpZU"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "theairankings.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-video-generator/",
+    "https://theairankings.com/best-ai-for-marketing/",
+    "https://theairankings.com/best-ai-avatar-generators/",
+    "https://theairankings.com/best-ai-clip-makers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/ProductMarketing/comments/1em8jrl/i_tried_5_ai_video_tools_so_you_dont_have_to/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/generativeAI/comments/1qrq2ks/hello_everyone_what_is_the_best_ai_video/",
+    "https://www.reddit.com/r/editing/comments/1qlu9lp/what_video_tools_would_you_recommend_to_beginners/",
+    "https://www.reddit.com/r/AI_Agents/comments/1tadile/tested_4_best_ai_video_generators_in_2026_for/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/video-generators/",
+    "https://max-productive.ai/ai-tools/voice-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chatcut.io",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://chatcut.io/blog/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/ai-video-generators",
+    "https://vendor.g2.com/categories/ai-voice-assistants",
+    "https://www.g2.com/categories/ai-voice-assistants",
+    "https://www.g2.com/products/eleven-labs-eleven-labs/competitors/alternatives",
+    "https://www.g2.com/compare/elevenlabsio-vs-heygen"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "higgsfield.ai",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://higgsfield.ai/blog/best-ai-video-tools-for-brand-marketing-videos-in-2026",
+    "https://higgsfield.ai/blog/best-ai-video-tools-for-beginners-2026",
+    "https://higgsfield.ai/blog/best-affordable-ai-video-generators",
+    "https://higgsfield.ai/blog/best-free-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openart.ai",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://openart.ai/blog/best-ai-video-generators/",
+    "https://openart.ai/blog/best-ai-video-generators-for-marketing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pexo.ai",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pexo.ai/blog/best-affordable-ai-video-generators-5372",
+    "https://pexo.ai/blog/best-ai-video-generator-for-marketing-2352",
+    "https://pexo.ai/blog/best-ai-video-generator-free-7597",
+    "https://pexo.ai/blog/best-ai-avatar-solutions-for-product-explainer-videos-7143"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ruveloai.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ruveloai.com/tools/video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aipresso.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://aipresso.com/reviews/best-ai-voice-generators",
+    "https://aipresso.com/reviews/best-ai-video-generators",
+    "https://aipresso.com/reviews/best-ai-video-clipping-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techjournal.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techjournal.org/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bland.ai",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bland.ai/blog/most-natural-sounding-tts",
+    "https://www.bland.ai/compare/most-realistic-tts-voices",
+    "https://www.bland.ai/realistic-text-to-speech",
+    "https://www.bland.ai/compare-markdown/most-realistic-tts-voices.md"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digen.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://resource.digen.ai/best-ai-video-tool-beginners-2026/",
+    "https://resource.digen.ai/best-ai-video-tools-for-marketing/",
+    "https://resource.digen.ai/affordable-ai-video-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uk.pcmag.com/ai/161294/the-best-ai-video-generators",
+    "https://www.pcmag.com/picks/the-best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-AI-video-generation-tool-which-is-more-human-like",
+    "https://www.quora.com/What-are-the-best-AI-tools-for-creating-videos-easily-for-beginners"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rework.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/ai-tools/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-ai-video-generators/",
+    "https://saascrmreview.com/best-value-ai-video-generators/",
+    "https://saascrmreview.com/best-ai-voice-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivideobootcamp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aivideobootcamp.com/blog/ai-video-for-business-guide-2026/",
+    "https://aivideobootcamp.com/guides/best-ai-video-tools-for-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivideopicks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aivideopicks.com/posts/best-ai-video-tools-2026.html",
+    "https://aivideopicks.com/posts/ai-video-pricing-compared-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "akool.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://akool.com/blog-posts/best-5-ai-video-makers-perfect-for-business-marketing",
+    "https://akool.com/blog-posts/best-list-the-best-ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aragon.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.aragon.ai/blog/best-free-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clueso.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.clueso.io/blog/best-ai-video-software-for-product-and-customer-facing-teams",
+    "https://www.clueso.io/blog/best-ai-video-translation-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computertech.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://computertech.co/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/categories/ai-video-tools/for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "curiousrefuge.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://curiousrefuge.com/blog/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easygenerator.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.easygenerator.com/en/blog/e-learning/top-ai-avatar-video-software-for-training-content/",
+    "https://www.easygenerator.com/en/blog/e-learning/training-video-tool-ai-voiceover-avatars/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/which-ai-is-best-for-video-generation-free/",
+    "https://www.facebook.com/fb-answers/which-video-ai-is-best-for-beginners-with-no-editing-experience/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kursvideoai.pl",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kursvideoai.pl/en/blog/sora-vs-veo-vs-runway-vs-kling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "layer3labs.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.layer3labs.io/guides/is-sora-shutting-down",
+    "https://www.layer3labs.io/guides/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leo-ai.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://leo-ai.io/blog/most-realistic-ai-voice-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liveavatar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.liveavatar.com/blog/ai-video-generators-you-can-use-right-now",
+    "https://www.liveavatar.com/blog/best-ai-video-generators",
+    "https://www.liveavatar.com/blog/best-ai-text-to-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ltx.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ltx.io/blog/best-ai-video-generators",
+    "https://ltx.io/blog/best-open-source-video-generation-models"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masonry.so",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://masonry.so/blog/best-ai-video-generator-2025-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://medium.com/@thehumanmode/7-best-ai-voice-generators-in-2026-for-youtube-podcasts-and-voiceovers-d8edfd999a28",
+    "https://medium.com/the-ai-studio/i-tried-12-best-ai-video-generators-here-are-the-3-worth-using-f06e8b600096"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mindgrow.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mindgrow.io/blog/best-ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nemovideo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nemovideo.com/blog/best-ai-video-generators-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdbible.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nerdbible.com/ai-video-audio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://developers.openai.com/api/docs/guides/audio",
+    "https://openai.com/sora/?cfplatform=android&webview=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewnexa.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://reviewnexa.com/ai-video-generators-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statisticsfundamentals.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://statisticsfundamentals.com/blog/machine-learning/ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teachfloor.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.teachfloor.com/blog/synthesia-vs-heygen",
+    "https://www.teachfloor.com/blog/best-ai-avatar-generators-for-training"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tecadmin.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tecadmin.net/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techarcade.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techarcade.io/best/ai-video-generators/",
+    "https://www.techarcade.io/best/ai-avatar-video-makers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsy.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techsy.io/en/blog/best-ai-video-voice-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vidico.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vidico.com/news/best-ai-video-generators/",
+    "https://vidico.com/news/heygen-vs-synthesia/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "20minutemarketing.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.20minutemarketing.com.au/blog/top-ai-voiceover-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentiveaiagents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://agentiveaiagents.com/ai-avatar-tools-explainer-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentscamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://agentscamp.com/guides/comparisons/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiapphunters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiapphunters.com/blog/synthesia-vs-heygen-vs-colossyan-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/sora-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicreatorpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aicreatorpicks.com/best-ai-voice-generators-2026-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiinfluencer.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://aiinfluencer.cc/best-ai-video-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimlapi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aimlapi.com/blog/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimusicdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aimusicdaily.com/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aineedthat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aineedthat.com/best-ai-voice-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolcrunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aitoolcrunch.com/compare/category/ai-video/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolsapex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aitoolsapex.com/best-ai-video-generators-for-training-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolscout.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aitoolscout.io/blog/ai-video-tools-compared-pricing-and-picks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolslist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aitoolslist.io/best-ai-avatar-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivideovoicetools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aivideovoicetools.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwiki.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiwiki.ai/wiki/best_ai_voice_generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alternativeto.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://alternativeto.net/software/sora-1/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analyticsinsight.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/ai-tools/best-ai-tools-for-creating-professional-videos-without-editing-skills"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidpolice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.androidpolice.com/compared-gemini-omni-against-runway-veo-one-won-me-over/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apimart.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://apimart.ai/blog/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arcads.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.arcads.ai/blog/ai-marketing-video-generator",
+    "https://www.arcads.ai/blog/best-ai-voice-over-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "artificialanalysiscdn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://artificialanalysiscdn.com/public-reports/state-of-ai-2025-q3-highlights-artificial-analysis.pdf#page=24"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "artificiallynerdy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://artificiallynerdy.com/compare/best-ai-video-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "askable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://labs.askable.com/research/voice-preference-eval/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "basedlabs.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.basedlabs.ai/articles/most-realistic-ai-voice-generators-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beginnersinai.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beginnersinai.org/sora-vs-runway-vs-kling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benchlm.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://benchlm.ai/voice-benchmarks/audio-realism-benchmark"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "best-platforms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://best-platforms.com/best/best-ai-voice-video/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfirms.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestfirms.org/top-30-ai-video-generators-for-marketing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bityclips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bityclips.com/blog/ai-video-generator-for-beginners-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandgene.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brandgene.io/blog/comparisons/best-of/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "browsing.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://browsing.ai/blog/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bsahala.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bsahala.com/blog/ai-video-editor-avatar-beginners-guide/en/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bytecap.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bytecap.io/blog/how-to-turn-long-videos-into-short-clips-with-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/heygen/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chillframe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://chillframe.com/blog/open-source-ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choppity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.choppity.com/tools/free-ai-clip-maker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cometly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cometly.com/post/ai-marketing-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparebestai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://comparebestai.com/articles/ai-video-generator-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparecrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparecrest.com/best-ai-voice-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "convly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://convly.ai/best-ai-video-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebloq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.creativebloq.com/features/so-what-are-the-best-ai-video-generators-and-how-do-they-compare-on-price"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativeclaw.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://creativeclaw.co/claude/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatortoolfinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://creatortoolfinder.com/guides/best-ai-tools-for-turning-long-videos-into-shorts-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "domer.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://domer.io/blog/ai-video-tools-content-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elitecontentmarketer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.elitecontentmarketer.com/best-ai-video-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fatcowdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fatcowdigital.com/blog/ai-topics/ai-text-to-speech-guide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "feelslikehome.media",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://feelslikehome.media/the-best-ai-tools-for-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "feisworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.feisworld.com/blog/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "femaleswitch.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://femaleswitch.app/guides/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstpagesage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://firstpagesage.com/seo-blog/which-ai-is-best-for-video-generation/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flashloop.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.flashloop.ai/blog/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flick.art",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://flick.art/blog/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futureproofmarketer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://futureproofmarketer.com/best-ai-video-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "genmedialab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.genmedialab.com/comparisons/best-ai-voice-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getgencost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getgencost.com/pages/cheapest-ai-video-tools-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getleadwave.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getleadwave.io/blog/best-ai-voice-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gluely.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.gluely.ai/blog/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goenhance.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goenhance.ai/blog/runway-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "googleapis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://storage.googleapis.com/deepmind-media/gemini/gemini-3-1-flash-tts-model-evaluation.pdf#page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-ai-avatar-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hearem.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hearem.cc/en/blog/frontier-tts-models-ranking-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homebusinessmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homebusinessmag.com/newsstand/reviews/best-ai-video-tools-marketing-ads/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://offers.hubspot.com/view/ai-video-showdown"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hyperframes.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hyperframes.studio/blog/ai-video-generator-pricing-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ieee.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spectrum.ieee.org/best-ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "influencers-time.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.influencers-time.com/synthesia-vs-heygen-vs-colossyan-compared-for-brand-safety/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kenerateai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kenerateai.com/blogs/best-ai-video-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kompozy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kompozy.io/roundups/best-ai-video-generators-for-beginners-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leaxor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://leaxor.com/blog/ai-video-generator-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/runway-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llm-stats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://llm-stats.com/leaderboards/best-ai-for-video-creation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llmbenchmark.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://llmbenchmark.ai/rankings/media/video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "m2toolkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.m2toolkit.com/blog/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maestra.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://maestra.ai/blogs/best-ai-voice-generator-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martechly.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://martechly.io/blog/best-ai-tools-for-content-creation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masv.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://masv.io/blog/best-ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mershack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mershack.com/best-voice-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "momentclip.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.momentclip.studio/blog/ai-clip-maker-long-video-to-shorts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "morphed.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://morphed.app/blog/best-free-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neuraitool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.neuraitool.com/2026/10/best-ai-voice-generators-in-2026-tested.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "novaexpress.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.novaexpress.ai/2026/09/23/best-ai-video-generators-for-marketers-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcealternatives.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.opensourcealternatives.to/blog/open-source-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ourcodeworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ourcodeworld.com/articles/read/4053/digital-presenters-on-trial-best-ai-avatar-video-generators-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixflow.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pixflow.net/blog/best-ai-video-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixlnexs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.pixlnexs.com/runway-vs-sora-vs-veo-vs-pika/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixo.video",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://pixo.video/blog/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "playplay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://playplay.com/product/video-clipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pose.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pose.ai/blog/best-ai-video-generator-for-ads-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posteverywhere.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://posteverywhere.ai/blog/20-best-ai-short-form-video-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postgun.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://postgun.ai/blog/10-tools-for-turning-long-videos-into-shorts-automatically"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productionsoup.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productionsoup.io/blog/best-ai-avatar-tools-for-corporate-training-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promptsjourney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://promptsjourney.com/best/best-ai-voice-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purposewithpresence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://purposewithpresence.com/blog/ai-video-generator-pricing-compared.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quso.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://quso.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/ai/best-ai-video-generators-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankedsuite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rankedsuite.com/best-ai-voiceover-tools-for-marketing-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-ai-video-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realaigirls.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.realaigirls.com/0306-ai-video-generation-sora-kling-runway-comparison.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rend.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rend.ai/blog/runway-kling-luma-dream-machine-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "renderreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://renderreport.com/blog/best-ai-clipping-tools-for-short-form-video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restream.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://restream.io/tools/long-video-to-short-video-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortsninja.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shortsninja.com/blog/top-7-ai-voiceover-tools-for-marketing-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "siliconvalleytime.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://siliconvalleytime.com/technology/opusclip-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitepoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sitepoint.com/top-6-ai-video-generators-in-2026-features-strengths-and-limits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialthink.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://socialthink.io/blog/best-ai-tools-turning-long-videos-into-short-clips/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soloa.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://soloa.ai/blog/best-ai-text-to-speech-tools-ranked-2026",
+    "https://soloa.ai/blog/tts-models-ranked-realism"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "speko.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://speko.com/benchmarks/tts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackademic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackademic.com/blog/veo-kling-sora-how-the-top-ai-video-models-compare-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-ai-clip-makers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stravoai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.stravoai.com/best-ai-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tagshop.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tagshop.ai/blog/makeugc-alternatives-competitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techiexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techiexpert.com/best-ai-video-generator-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpickz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techpickz.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.techradar.com/reviews/clipchamp-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techsifted.com/comparisons/runway-alternatives-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testedintelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://testedintelligence.com/best-ai-video-generators-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ai-future.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://the-ai-future.com/tools/ai-video-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theimpulsedigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.theimpulsedigital.com/blog/top-6-tools-for-ai-video-generator-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepostflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://thepostflow.com/ai/the-best-ai-voice-for-video-work-what-each-tools-tiers-actually-buy-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesmartaistack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thesmartaistack.com/best/ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/ai/ai-image-video/openai-sora-looks-amazing-but-you-cant-use-it-yet-here-are-the-7-best-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolkitly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.toolkitly.com/blog/best-ai-tools-turning-long-videos-into-short-social-media-clips"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toollist.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toollist.ai/v4/best/video-avatars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-beginner-friendly-ai-video-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnova-ai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.toolnova-ai.com/2026/07/best-ai-video-generator-for-marketing.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/ai-video-generation",
+    "https://toolradar.com/guides/best-ai-voice-cloning-tools",
+    "https://toolradar.com/best/ai-voice",
+    "https://toolradar.com/statistics/ai-voice"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triniter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://triniter.com/best-ai-tools-to-turn-long-videos-into-shorts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trtc.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trtc.io/blog/details/best-free-ai-voice-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ucstrategies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ucstrategies.com/news/best-ai-tools-short-form-video/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ulazai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ulazai.com/ai-video-models-guide-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "videoai.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://videoai.me/alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vidmetoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.vidmetoo.com/ai-video-makers-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vmaker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.vmaker.com/tools/long-video-to-short-video-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/ai-image-and-video-creation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "writetested.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://writetested.com/category/video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xlncad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://xlncad.com/ai/best-ai-video-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yuzoki.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.yuzoki.com/alternatives/runway-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zeely.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zeely.ai/blog/best-ai-video-generators/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

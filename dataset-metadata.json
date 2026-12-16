@@ -1,0 +1,17 @@
+{
+ "title": "CiteHunter AI Recommendation Data",
+ "id": "citehunter/ai-recommendation-data",
+ "subtitle": "Which brands AI assistants name in buyer questions",
+ "description": "How often 6 AI assistants (ChatGPT, Claude, DeepSeek, Gemini, Grok, Perplexity) and 2 AI features of Google Search (Google AI Mode and Google AI Overviews) name each brand when asked buyer-style questions. 25 product categories, 250 questions, 1998 collected answers, 838 tracked brands (692 named at least once); US market, answers collected 2026-12-08 to 2026-12-10.",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0"
+  }
+ ],
+ "keywords": [
+  "artificial intelligence",
+  "marketing",
+  "search engines",
+  "nlp"
+ ]
+}

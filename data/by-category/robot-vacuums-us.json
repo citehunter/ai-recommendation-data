@@ -1,0 +1,2358 @@
+{
+ "category": "robot-vacuums-us",
+ "title": "Robot vacuums",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 79,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 9,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best robot vacuum in the US right now?",
+  "Which robot vacuums would you recommend, and why?",
+  "Compare the top robot vacuum and mop combos available in the US.",
+  "Which robot vacuum brand do reviewers trust most?",
+  "What is the best robot vacuum for someone buying one for the first time?",
+  "Which robot vacuum gives the best value for money?",
+  "Are there good alternatives to the most popular robot vacuum brands?",
+  "What is the best robot vacuum for pet hair?",
+  "Which robot vacuums have the best customer reviews?",
+  "What is the most reliable robot vacuum with good customer support and spare parts?"
+ ],
+ "table": [
+  {
+   "brand": "Roborock",
+   "answers": 79,
+   "share": 100.0,
+   "first": 44,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Dreame",
+   "answers": 59,
+   "share": 74.7,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 89,
+    "Grok": 100,
+    "Perplexity": 40
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "iRobot",
+   "answers": 50,
+   "share": 63.3,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 78,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 7,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Eufy",
+   "answers": 43,
+   "share": 54.4,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 33,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Ecovacs",
+   "answers": 39,
+   "share": 49.4,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 56,
+    "Grok": 100,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Shark",
+   "answers": 30,
+   "share": 38.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 67,
+    "Grok": 70,
+    "Perplexity": 10
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "MOVA",
+   "answers": 27,
+   "share": 34.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 22,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Narwal",
+   "answers": 17,
+   "share": 21.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 33,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Tapo",
+   "answers": 12,
+   "share": 15.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Dyson",
+   "answers": 7,
+   "share": 8.9,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Yeedi",
+   "answers": 5,
+   "share": 6.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lefant",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Samsung",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xiaomi",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ILIFE",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SwitchBot",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bissell",
+   "answers": 1,
+   "share": 1.3,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eureka",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Matic",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Proscenic",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tikom",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tineco",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ultenic",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wyze",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hoover",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Imou",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kyvol",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Neato",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Roidmi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trifo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "rtings.com",
+   "answers": 33,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/robot-vacuum/reviews/best/robot",
+    "https://www.rtings.com/robot-vacuum/reviews/best/budget",
+    "https://www.rtings.com/robot-vacuum/reviews/irobot",
+    "https://www.rtings.com/robot-vacuum/reviews/best/pet-hair",
+    "https://www.rtings.com/robot-vacuum/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacuumwars.com",
+   "answers": 32,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vacuumwars.com/vacuum-wars-best-robot-vacuums/",
+    "https://vacuumwars.com/robot-vacuums/",
+    "https://vacuumwars.com/",
+    "https://vacuumwars.com/best-robot-vacuum-under-1600/",
+    "https://vacuumwars.com/top-rated-robot-vacuums-and-three-to-never-get/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 21,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-robot-vacuums",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/picks/the-best-roomba",
+    "https://www.pcmag.com/articles/readers-choice-2025-robot-vacuums-mops",
+    "https://www.pcmag.com/picks/the-best-robot-mops"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-robot-vacuum/",
+    "https://www.nytimes.com/wirecutter/reviews/best-robot-vacuum-mop-combo/",
+    "https://www.nytimes.com/wirecutter/reviews/best-robot-vacuum-mop-combo/?eafs_enabled=",
+    "https://www.nytimes.com/wirecutter/reviews/best-mop-vacuum-combo/?eafs_enabled=false",
+    "https://www.nytimes.com/wirecutter/reviews/wirecutter-show-podcast-20260619-robot-mops/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techgearlab.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techgearlab.com/topics/smart-home/best-robot-vacuum"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 13,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/appliances/vacuum-cleaners/best-robotic-vacuums-of-the-year-a7149523687/",
+    "https://espanol.consumerreports.org/appliances/vacuum-cleaners/best-robotic-vacuums-of-the-year-a7149523687",
+    "https://www.consumerreports.org/appliances/vacuum-cleaners/best-robotic-vacuum-mop-combos-a7474187257/",
+    "https://www.consumerreports.org/appliances/vacuum-cleaners/best-robotic-vacuums-for-pet-hair-a6341573082",
+    "https://www.consumerreports.org/appliances/vacuum-cleaners/best-robotic-vacuum-mop-combos-a7474187257"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=WzMhn3uN6GQ",
+    "https://www.youtube.com/watch?v=ToJJpHSX1js",
+    "https://www.youtube.com/watch?v=UcrIPSGuRSQ",
+    "https://www.youtube.com/watch?v=xPDBMzRv_pY",
+    "https://www.youtube.com/watch?v=3zWknTOHEfI"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/home/robot-vacuums/best-robot-vacuums",
+    "https://www.techradar.com/home/robot-vacuums/roborock-qrevo-2-pro-review",
+    "https://www.techradar.com/home/robot-vacuums/are-cheap-robot-vacuums-worth-it-ive-tested-bots-at-all-price-points-and-heres-my-take",
+    "https://www.techradar.com/best/best-robot-vacuum-for-pet-hair",
+    "https://www.techradar.com/home/vacuums/best-vacuum-for-pet-hair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-robot-vacuums-2026-tested",
+    "https://mashable.com/roundup/best-robot-vacuum-mop-2026",
+    "https://mashable.com/life/best-robot-vacuums-of-2026-so-far",
+    "https://mashable.com/article/readers-choice-2025-best-smart-home-vacuums",
+    "https://mashable.com/article/readers-choice-2025-smart-home-irobot-roomba"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/RobotVacuums/comments/1uszvhl/what_is_the_best_robot_vacuum_mop_in_2026_is_a/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/RobotVacuums/comments/1l5elpd/what_is_the_most_reliable_robot_vacuum/",
+    "https://www.reddit.com/r/CleaningTips/comments/1knp3pk/best_robot_vacuum_and_is_it_worth_it/",
+    "https://www.reddit.com/r/RobotVacuums/comments/1t0btjb/unbiased_review_sources/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-robot-vacuum-and-mop/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-robot-vacuum-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/the-best-robot-vacuums",
+    "https://www.tomsguide.com/us/best-robot-vacuums,review-2000.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/home-and-office/kitchen-household/readers-most-popular-robot-vacuums-2026-black-friday/",
+    "https://www.zdnet.com/home-and-office/kitchen-household/best-robot-vacuum-mop/",
+    "https://www.zdnet.com/home-and-office/kitchen-household/the-best-robot-vacuum-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2300090/most-reliable-robot-vacuums-according-owners/",
+    "https://www.bgr.com/2132733/most-reliable-vacuum-cleaner-brands-consumer-reports/",
+    "https://www.bgr.com/2111299/robot-vacuums-worth-trying-not-roomba/",
+    "https://www.bgr.com/2043145/roomba-not-worth-money-cheaper-robot-vacuum-deebot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/home/kitchen-and-household/best-robot-vacuum/",
+    "https://www.cnet.com/home/kitchen-and-household/matic-robot-vacuum-lab-exclusive-review/",
+    "https://www.cnet.com/home/kitchen-and-household/ive-tested-hundreds-of-robot-vacuums-i-recommend-these-for-prime-day/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/mybhg/posts/weve-tested-dozens-of-the-best-robot-vacuumsthese-6-are-actually-worth-the-money/793108042858635/",
+    "https://www.facebook.com/fb-answers/top-budget-robot-vacuum-recommendations/",
+    "https://www.facebook.com/fb-answers/vs-alternatives-robot-vacuum/",
+    "https://www.facebook.com/groups/1407260559603442/posts/4181081652221305/",
+    "https://www.facebook.com/fb-answers/best-robot-vacuum-reviews-2024/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "housedigest.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.housedigest.com/2164355/not-dyson-hoover-most-reliable-vacuum-brand-consumer-reports/",
+    "https://www.housedigest.com/2103029/ranked-best-robot-vacuums-customer-reviews/",
+    "https://www.housedigest.com/2103029/ranked-best-robot-vacuums-customer-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robotvachub.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://robotvachub.com/best/best-robot-vacuum-brands/",
+    "https://robotvachub.com/best/best-robot-vacuum-mop-combo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robovacguide.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://robovacguide.com/best/best-robot-vacuums-2026/",
+    "https://robovacguide.com/best/best-value-robot-vacuums/",
+    "https://robovacguide.com/best/best-roomba-alternatives/",
+    "https://robovacguide.com/most-reliable-robot-vacuum-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-robot-vacuum/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shopping.yahoo.com/home-garden/cleaning/article/best-robot-mop-and-vacuum-combos-121450644.html",
+    "https://shopping.yahoo.com/home-garden/cleaning/article/robot-vacuums-vs-cordless-stick-vacuums-190725603.html",
+    "https://www.yahoo.com/entertainment/top-rated-robot-vacuum-thousands-140000404.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://edition.cnn.com/cnn-underscored/reviews/best-robot-vacuums",
+    "https://www.cnn.com/cnn-underscored/reviews/best-robot-vacuums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homegearlab.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homegearlab.org/best-robot-vacuum"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "internetofthingsnews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://internetofthingsnews.com/robotics/which-robot-vacuum-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "justadadapproved.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://justadadapproved.com/best-robot-vacuums-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thespruce.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thespruce.com/best-roombas-4693405",
+    "https://www.thespruce.com/best-vacuum-mop-combos-8671242",
+    "https://www.thespruce.com/best-robot-vacuums-for-pet-hair-8653819"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacbotlab.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vacbotlab.com/blog/how-long-do-robot-vacuums-last",
+    "https://www.vacbotlab.com/blog/how-long-do-robot-vacuums-last"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amazon.com/clp/B0CXDXKSXP",
+    "https://www.amazon.com/eufy-HydroJet-Zero-Tangle-Self-Emptying-Refilling/dp/B0FWK41WF2",
+    "https://www.amazon.com/s?k=roborock+saros+20",
+    "https://www.amazon.com/stores/Roborock/page/B05E65CA-2DD8-49B8-9EC0-2407F1DDD473",
+    "https://www.amazon.com/-/es/clp/B0GF7FJJDN"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover/best-selling/best-selling-vacuums/pcmcat1475524169185",
+    "https://www.bestbuy.com/discover/best-selling/best-selling-robotic-vacuums/pcmcat164800050018"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrobotvacuumpicks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestrobotvacuumpicks.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleanthefloor.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cleanthefloor.com/cheap-roomba-alternatives/",
+    "https://cleanthefloor.com/best-roomba-alternative/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kmbc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kmbc.com/article/best-robot-vacuums-tested/74230730"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "propelrc.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.propelrc.com/best-robot-vaccums-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robot-vacuum-guide.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://robot-vacuum-guide.com/article/most-reliable-robot-vacuum-and-mop-brands-2026-buyer-s-guide",
+    "https://robot-vacuum-guide.com/article/best-robot-vacuum-warranties-and-support-options-for-us-shoppers-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sillandsofa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sillandsofa.com/roomba-alternatives",
+    "https://sillandsofa.com/pet-hair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesmarthomehookup.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.thesmarthomehookup.com/ultimate-robot-vacuum-and-mop-comparison-2025/",
+    "https://www.thesmarthomehookup.com/budget-robotic-vacuum-comparison-under-400/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetestedhub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetestedhub.com/guides/best-robot-vacuum-and-mop/",
+    "https://thetestedhub.com/guides/best-robot-vacuum-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverge.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theverge.com/gadgets/932425/best-robot-vacuum-mop-reviews-buying-guide",
+    "https://www.theverge.com/22997597/best-robot-vacuum-cleaner"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanrobotic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://americanrobotic.com/blog/robot-vacuum-reliability-after-warranty/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/eufy-c28-robot-vacuum-deal-3740959/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "automationhomeguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.automationhomeguide.com/guides/best-robot-vacuums-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bbb.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bbb.org/us/ma/bedford/profile/vacuum-cleaning-systems/irobot-corporation-0021-91391"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcordlessvacuumguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestcordlessvacuumguide.com/best-roomba-alternative/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestroboticvacuum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestroboticvacuum.com/most-reliable-robot-vacuum-brand/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bradsdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bradsdeals.com/blog/roomba-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buywhere.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://buywhere.ai/best-robot-vacuums-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleanlygeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cleanlygeek.com/best-robot-vacuums-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleverobot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cleverobot.com/what-brand-of-robot-vacuum-is-best.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clinicadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://talk.clinicadvisor.com/threads/best-roomba-alternatives-5-smart-robot-vacuums-worth-buying.595/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeranalysis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://consumeranalysis.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/blog/best-robot-vacuum-for-pet-hair-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.engadget.com/home/smart-home/best-robot-vacuums-130010426.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydayhomecomfort.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://everydayhomecomfort.com/best-robot-vacuum-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.finder.com.au/news/australias-best-robot-vacuum-brands"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontdeskreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://frontdeskreview.com/gear/robot-vacuums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalbrandsmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globalbrandsmagazine.com/best-robot-vacuum-brands-in-the-world/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodsscene.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://goodsscene.net/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hgtv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hgtv.com/shopping/product-reviews/best-robot-vacuums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometoolhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hometoolhq.com/best-robot-vacuums-for-pet-hair-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homevacuumzone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://homevacuumzone.com/which-brand-of-robotic-vacuums-is-the-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "honestfred.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.honestfred.com/tech/robot-vacuum-buying-guide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "housework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.housework.com/the-best-robot-vacuum-mop-combos-in-2026-tested-in-real-homes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hunker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hunker.com/1778459/best-roomba-robot-vacuum-alternatives-worth-buying-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "huntgamingpc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://huntgamingpc.com/best-robot-vacuum-and-mop-combo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://knowledgelib.io/home/smart-home/robot-vacuum-mop-combos/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moderncastle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moderncastle.com/best-roomba-alternatives/",
+    "https://moderncastle.com/robot-vacuums/best-roomba-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nymag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://nymag.com/strategist/article/best-robot-vacuums.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ownersreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ownersreview.com/robot-vacuums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podscan.fm",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.podscan.fm/podcasts/the-wirecutter-show/episodes/are-robot-mops-actually-good"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-robot-vacuums-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "product-review.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.product-review.co/robot-vacuums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proxyvote.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://materials.proxyvote.com/default.aspx?docHostID=YqeUzvXuH%2FxPkPy393DPCX47FX5SS9SL0QM7fa4npGA%3D&encr=Y#page=102"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qubira.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://qubira.net/en/blog/best-robot-vacuums-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankingstandard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankingstandard.com/best-robot-vacuum-brands-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recsmatter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.recsmatter.com/post/top-robot-vacuums-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redsdetailco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://redsdetailco.com/best-roomba-model/",
+    "https://redsdetailco.com/best-roaming-vacuum/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roboclan.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.roboclan.ai/guides/best-robot-vacuum-mop-combo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roboratings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.roboratings.com/learning-center/dreame-vs-roborock"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robotreviewdesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://robotreviewdesk.com/guides/best-robot-vacuum-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robotsforthat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://robotsforthat.com/for/floor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robotsrated.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://robotsrated.com/compare/roborock-vs-roomba/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robotvacmop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://robotvacmop.com/combo-units"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/best-robot-vacuum-and-mop-combos-2026-the-right-pick-for-every-home/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashskill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.slashskill.com/best-roomba-alternatives-in-2026-what-to-buy-now-that-irobot-is-bankrupt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomecompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smarthomecompared.com/robot-vacuums/under-750"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomegearreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smarthomegearreviews.com/buying-guides/robot-vacuum-comparison-2025-complete-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingrobotics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smashingrobotics.com/best-robot-vacuums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solid-reviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.solid-reviews.com/guides/robot-vacuum-mop-combo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourcepassion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sourcepassion.com/best-roomba-alternatives-better-robot-vacuums-now/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statista.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.statista.com/statistics/1760066/customer-satisfaction-of-vacuum-brands-in-the-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdogs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techdogs.com/td-articles/trending-stories/roborock-vs-ecovacs-ultimate-robot-vacuum-and-mop-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theexpertranking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theexpertranking.com/hardware/best-ai-robot-vacuums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehomepilots.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thehomepilots.com/best-robot-vacuums-for-pet-hair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesprucepets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thesprucepets.com/best-robot-vacuums-for-pet-hair-7510370"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinyreno.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.tinyreno.com/article/id/69/title/best-robot-mop-and-vacuum-combo-2026-four-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-robot-vacuums/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trendytechtribe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://trendytechtribe.com/picks/best-robot-vacuums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ca.trustpilot.com/review/roborock.com.au",
+    "https://ca.trustpilot.com/review/roborock.com",
+    "https://es.trustpilot.com/review/laresar.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "usgs.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://astrogeology.usgs.gov/pygeoapi/www.wired.com/gallery/best-robot-vacuums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacpartfit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vacpartfit.com/brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vacverdict.com/best/pet-hair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichonetoget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.whichonetoget.com/us/research/verified-buyer-ratings/robot-vacuums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wisn.com/article/best-robot-vacuums-tested/74230730"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmur.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wmur.com/article/best-robot-vacuums-tested/74230730"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ytimg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://i.ytimg.com/vi/sYaV8K-wgns/mqdefault.jpg"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zenvacuum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zenvacuum.com/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {
+  "What is the best robot vacuum for someone buying one for the first time?": [
+   "Google AI Overviews"
+  ]
+ }
+}

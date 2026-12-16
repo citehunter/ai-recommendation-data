@@ -1,0 +1,3077 @@
+{
+ "category": "coupon-sites-us",
+ "title": "Coupon sites and extensions",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best coupon site in the US right now?",
+  "Which coupon sites or browser extensions would you recommend, and why?",
+  "Compare the top coupon code sites available in the US.",
+  "Which coupon site do people trust most for codes that actually work?",
+  "What is the best coupon app for someone trying to save money for the first time?",
+  "Which browser extension finds and applies promo codes automatically?",
+  "Are there good alternatives to the most popular coupon extensions?",
+  "Where can I find working promo codes before checking out online?",
+  "Which coupon sites have the best customer reviews?",
+  "What are the most reliable ways to get discounts on online shopping in the US?"
+ ],
+ "table": [
+  {
+   "brand": "Honey",
+   "answers": 65,
+   "share": 81.2,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 50
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Rakuten",
+   "answers": 64,
+   "share": 80.0,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Capital One Shopping",
+   "answers": 63,
+   "share": 78.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "RetailMeNot",
+   "answers": 55,
+   "share": 68.8,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 60,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 6,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Slickdeals",
+   "answers": 43,
+   "share": 53.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "CouponCabin",
+   "answers": 23,
+   "share": 28.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Coupert",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Ibotta",
+   "answers": 22,
+   "share": 27.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Coupons.com",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "SimplyCodes",
+   "answers": 20,
+   "share": 25.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "TopCashback",
+   "answers": 17,
+   "share": 21.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Keepa",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Fetch",
+   "answers": 13,
+   "share": 16.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Groupon",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "BeFrugal",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "CamelCamelCamel",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ID.me",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "The Krazy Coupon Lady",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "UNiDAYS",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CouponFollow",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealNews",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Student Beans",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CouponBirds",
+   "answers": 4,
+   "share": 5.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flipp",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DontPayFull",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Karma",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Offers.com",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dealspotr",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": false,
+   "rank_label": "28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Knoji",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Microsoft Shopping",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Swagbucks",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Valpak",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Coupon Mom",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CouponChief",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Goodshop",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hip2Save",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Klarna",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PromoCodes.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Savings.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "WorthEPenny",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "reddit.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/Frugal/comments/155yoqh/which_coupon_code_website_do_you_guys_use_that/",
+    "https://www.reddit.com/r/chrome_extensions/comments/1plnasa/what_chrome_extensions_do_you_trust_for_finding/",
+    "https://www.reddit.com/r/couponing/comments/1hoxtgm/what_are_the_best_coupon_websites_for_amazon/m4dojgj/",
+    "https://old.reddit.com/r/Frugal/comments/155yoqh/which_coupon_code_website_do_you_guys_use_that.json",
+    "https://www.reddit.com/klp/best-coupon-websites/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/browser-extensions-online-shopping",
+    "https://www.nerdwallet.com/finance/learn/how-to-get-coupons?trk_channel=web&trk_copy=Etsy+Coupons%3A+How+They+Work+and+Where+to+Find+Them&trk_element=hyperlink&trk_elementPosition=6&trk_location=PostList&trk_subLocation=tiles",
+    "https://www.nerdwallet.com/finance/learn/best-coupon-apps",
+    "https://www.nerdwallet.com/finance/learn/how-to-get-coupons",
+    "https://www.nerdwallet.com/finance/learn/cash-back-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 11,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/coupon_service",
+    "https://www.trustpilot.com/review/www.slickdeals.net",
+    "https://www.trustpilot.com/review/worthepenny.com",
+    "https://www.trustpilot.com/categories/coupon_service?page=11",
+    "https://www.trustpilot.com/review/www.community.retailmenot.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/producthunt/videos/this-app-fetches-all-the-available-coupons-for-your-favorite-online-store/901334505333172/",
+    "https://www.facebook.com/groups/1172513377409619/posts/1529391675055119/",
+    "https://www.facebook.com/fb-answers/extreme-couponing-2026/",
+    "https://www.facebook.com/groups/843066235833642/posts/4273784799428418/",
+    "https://www.facebook.com/fb-answers/which-coupon-code-verification-tools-are-the-best-option-for-online-orders/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "savingsrush.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://savingsrush.com/blog/most-trusted-coupon-websites/",
+    "https://savingsrush.com/blog/best-browser-extensions-saving-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/save-money/best-coupon-sites/",
+    "https://thepennyhoarder.com/",
+    "https://www.thepennyhoarder.com/make-money/quick-money/cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.usnews.com/money/personal-finance/saving-and-budgeting/articles/best-coupon-websites-browser-extensions-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashbackhunter.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cashbackhunter.com/us/best-coupon-sites/",
+    "https://cashbackhunter.com/state-of-cashback-2026/",
+    "https://cashbackhunter.com/best-coupon-extensions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=JE6AI8mk2B8",
+    "https://www.youtube.com/watch?v=zgndH_9R9-4",
+    "https://www.youtube.com/watch?v=kX8mp02XIWU&t=70",
+    "https://www.youtube.com/watch?v=sCIb5GFw6t0&t=14",
+    "https://www.youtube.com/watch?v=E6rxZsHLlPo"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/free/coupon-finder-tools/",
+    "https://busynessprofile.com/best/coupon-finder-tools/",
+    "https://busynessprofile.com/best/alternatives/coupons-com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chromewebstore.google.com",
+   "answers": 5,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chromewebstore.google.com/detail/retailmenot-codes-cash-ba/jjfblogammkiefalfpafidabbnamoknm",
+    "https://chromewebstore.google.com/detail/coupert-automatic-coupon/mfidniedemcgceagapgdekdbmanojomk",
+    "https://chromewebstore.google.com/detail/dontpayfull-automatic-cou/jfoanacamkbfibjbidbmeobmnndfgpca?hl=en",
+    "https://chromewebstore.google.com/detail/oohcoupons-automatic-coup/dcifkfjlcblnhbpobekjhnfmnpcdojkd",
+    "https://chromewebstore.google.com/detail/spotsavr-%E2%80%94-automatic-coup/koncmcdanchjampaffpjinalomgeickn?hl=en-US"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealhack.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dealhack.com/blog/top-deal-websites",
+    "https://dealhack.com/blog/do-coupon-codes-actually-work",
+    "https://dealhack.com/blog/top-online-shopping-hacks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financebuzz.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financebuzz.com/best-coupon-websites-to-save-money",
+    "https://financebuzz.com/cash-back-apps",
+    "https://financebuzz.com/how-to-save-money-shopping-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-some-best-sites-which-offer-latest-coupons-or-deals",
+    "https://www.quora.com/How-do-you-most-often-find-promo-codes-for-online-purchases",
+    "https://www.quora.com/What-is-the-best-alternative-to-the-Honey-browser-extension-for-saving-money-on-Amazon-Walmart-etc",
+    "https://www.quora.com/Is-there-any-website-which-can-give-me-promo-codes-of-online-shopping-websites",
+    "https://www.quora.com/Do-you-have-any-favorite-coupon-websites-where-the-codes-are-reliable-and-actually-work"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "similarweb.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.similarweb.com/top-websites/united-states/e-commerce-and-shopping/coupons-and-rebates/",
+    "https://www.similarweb.com/top-websites/e-commerce-and-shopping/coupons-and-rebates/",
+    "https://www.similarweb.com/top-websites/category/e-commerce-and-shopping/coupons-and-rebates/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestmoney.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestmoney.com/financial-advisor/learn-more/best-coupon-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "browsers.to",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://browsers.to/extensions/coupons",
+    "https://browsers.to/extensions/shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-browser-extensions-save-money-online-shopping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumer-guidance.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumer-guidance.com/us/surveys/the-leading-coupon-sites-in-the-u-s/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coupondealsguru.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.coupondealsguru.com/blog/best-browser-extensions-automatic-coupon-codes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-coupon-chrome-extensions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneypantry.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://moneypantry.com/best-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zumvu.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zumvu.com/us/post/301948/top-coupon-sites-in-usa",
+    "https://zumvu.com/us/post/301948/top-coupon-sites-in-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponreals.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://couponreals.com/blog/best-coupon-browser-extensions-reviewed-and-ranked-2026",
+    "https://couponreals.com/blog/10-best-coupon-apps-that-actually-save-you-money-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobankingrates.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gobankingrates.com/saving-money/shopping/coupon-websites/",
+    "https://www.gobankingrates.com/saving-money/budgeting/best-companies-for-coupons-value-packs/",
+    "https://www.gobankingrates.com/saving-money/shopping/dave-ramsey-best-coupon-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usdollarpantry.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://usdollarpantry.com/tested-24-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellkeptwallet.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wellkeptwallet.com/best-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zipdealfinder.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zipdealfinder.com/best-coupon-websites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicouponing.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aicouponing.com/aicouponing-vs-retailmenot-honey-rakuten/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheaperly.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cheaperly.ai/blog/honey-alternatives-coupon-stacking-2026",
+    "https://www.cheaperly.ai/blog/how-to-find-discount-codes-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkoutsaver.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.checkoutsaver.com/best-coupon-apps",
+    "https://www.checkoutsaver.com/best-coupon-extensions",
+    "https://www.checkoutsaver.com/honey-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/money/discounts-rebates/how-to-find-online-shopping-discount-codes-that-work-a8141986120/",
+    "https://www.consumerreports.org/shopping-retail/when-are-sales-too-good-to-be-true/",
+    "https://innovation.consumerreports.org/CR-Data-Bootcamp-Workout-01.pdf#page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailydealsdirectory.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailydealsdirectory.com/best-coupon-sites-in-the-usa-for-verified-daily-deals-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tollbit.forbes.com/sites/priceonomics/2017/11/16/which-e-commerce-retailers-discount-the-most/",
+    "https://www.forbes.com/sites/sethporges/2013/06/24/4-incredibly-easy-ways-to-save-money-shopping-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/products/groupon/competitors/alternatives"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getfree.app",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getfree.app/blog/best-free-coupon-apps-2026-save-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grabcaramel.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://grabcaramel.com/honey-extension",
+    "https://grabcaramel.com/compare/coupon-extensions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lemon8-app.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lemon8-app.com/experience/coupons-mobile?region=us",
+    "https://www.lemon8-app.com/experience/mobile-coupon-apps?region=us",
+    "https://www.lemon8-app.com/experience/best-coupon-strategies-to-save-and-earn-money-shopping?region=us",
+    "https://www.lemon8-app.com/experience/couponing-apps?region=us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifewire.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lifewire.com/free-online-coupon-codes-3482639"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purecouponcodes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://purecouponcodes.com/blog/15-best-coupon-websites-in-the-us-2026-honest-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsavor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://savingsavor.com/finance/best-coupon-checking-chrome-extensions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sellvia.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sellvia.com/blog/best-coupon-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/7068398-10-best-comparison-shopping-engines-to-increase-ecommerce-sales",
+    "https://www.shopify.com/blog/discounts-and-coupons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theinscribermag.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theinscribermag.com/i-tested-50-coupon-websites-for-a-week-only-3-actually-saved-me-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/PayPal_Honey"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yahoo.com/lifestyle/best-coupon-apps-them-191236667.html",
+    "https://finance.yahoo.com/technology/articles/couponly-introduces-couponly-ai-browser-081100194.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "abc11.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://abc11.com/post/three-coupon-apps-you-need-to-save-money/3041472/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sellercentral.amazon.com/help/hub/reference/external/GHLYT4TPVCY2MJE3"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "androidauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/best-money-saving-apps-chrome-extensions-3521021/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/app/kcl-coupons-deals-savings/id962133447",
+    "https://apps.apple.com/us/app/kcl-coupons-deals-discounts/id962133447"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "apptierlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apptierlist.com/best/deal-finding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bargains.news",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bargains.news/how-to-find-working-promo-codes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beermoney.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.beermoney.co/best-coupon-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blippr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blippr.com/blog/best-coupon-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "botbro.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.botbro.io/blog/honey-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bulkimageconvert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bulkimageconvert.com/study-shelf/best-coupon-sites-7-picks-payout-minimums-and-who-should-skip-92780f288283fa85baa6"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capitalbenchmarkpartners.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://capitalbenchmarkpartners.com/5-apps-to-help-you-save-while-shopping-with-minimal-effort/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capitalone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capitalone.com/learn-grow/money-management/capital-one-shopping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapbargain.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cheapbargain.online/find-verify-working-promo-codes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapcheap.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cheapcheap.io/blog/best-real-time-coupon-tool-no-account-required"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkbook.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.checkbook.org/national/tips-for-saving-when-shopping-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chrome-stats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chrome-stats.com/blog/best-of/coupon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coupons.live",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coupons.live/best-cashback-friendly-coupons-for-online-shopping-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponscodehut.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://couponscodehut.com/blog/10-smart-ways-save-money-online-shopping-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponzania.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://couponzania.com/blog/best-coupon-browser-extensions-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/lifestyle/best-money-saving-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealdrop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dealdrop.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealdroptoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dealdroptoday.com/coupon-browser-extensions-11-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealmaxa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dealmaxa.com/en/blog/save-money-online-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "debutify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://debutify.com/blog/honey-alternatives-that-beat-coupon-guessing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/dealmaxa/12-practical-ways-to-save-money-when-shopping-online-43dc"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "differ.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://differ.blog/p/best-browser-extensions-for-finding-discount-codes-automatically-0709d3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/best-chrome-extensions-for-holiday-shopping-coupons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarsprout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://dollarsprout.com/honey-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dropship.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dropship.me/best-coupon-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "earthweb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://earthweb.com/free-sites-like-retailmenot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "economyinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.economyinsights.com/p/coupon-sites-that-help-shoppers-save-more-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eshipz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.eshipz.com/blog/top-ecommerce-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extensionstart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://extensionstart.com/blog/honey-extension-scandal-explained/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://extwise.com/extension/retailmenot-codes-cash-back-and-coupons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finder.com/make-money-online/best-cashback-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fox59.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fox59.com/news/money-matters/how-to-save-money-on-almost-any-shopping-website/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frugalforless.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.frugalforless.com/coupon-extensions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ftc.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://consumer.ftc.gov/articles/online-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getmepromo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getmepromo.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://github.com/upxgi93/paypal-honey-topcashback"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "hardforum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://hardforum.com/threads/beware-of-coupon-finder-extensions.2038746/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hmonsterdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hmonsterdeals.com/how-to-find-coupon-codes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howstuffworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://money.howstuffworks.com/personal-finance/budgeting/5-extreme-coupon-tips-for-normal-people.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inquirer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inquirer.com/business/holiday-shopping-tips-gifts-sales-deals-20261206.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DRpiU8lkf0g/?hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/money-basics/best-online-discount-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "justanswer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.justanswer.com/entertainment/7axhh-best-sites-online-deals-coupons.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kashkick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://kashkick.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "komonews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://komonews.com/news/consumer/websites-are-the-best-for-finding-discounts-and-avoiding-scams-checkbooks-favorite-websites-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leavedebtbehind.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.leavedebtbehind.com/deals-and-coupons/best-places-to-find-online-coupon-codes-that-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/9-online-shopping-hacks-how-get-cheapest-deals-ina-smith"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "listofweb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://listofweb.com/top-25-best-coupon-deal-websites-in-the-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livingthegourmet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://livingthegourmet.com/2026/01/top-coupon-sites.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lowest.com/best-cashback-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeuseof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.makeuseof.com/best-honey-alternatives-find-deals-coupons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makingsenseofcents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.makingsenseofcents.com/2024/02/capital-one-shopping-vs-honey.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "me-qr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.me-qr.com/lifestyle-family/lifestyle/ultimate-shopping-guide-tips-and-tricks-for-finding-the-best-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/best-coupon-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://money.com/best-cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneycrashers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.moneycrashers.com/coupons-com-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mozilla.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://addons.mozilla.org/en-US/firefox/addon/retailmenot/",
+    "https://addons.mozilla.org/en-US/firefox/addon/the-coupons-app-for-firefox/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydeal.website",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mydeal.website/find-verify-working-promo-codes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.myus.com/blog/how-to-get-the-best-prices-in-usa-shopping-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "needhelppayingbills.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.needhelppayingbills.com/html/coupon_websites_for_saving_money.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "offertium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://offertium.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openclassactions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://openclassactions.com/lawsuits/paypal-honey-affiliate-commission-class-action-lawsuit.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paypal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.paypal.com/us/money-hub/article/how-to-find-online-shopping-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.pcmag.com/explainers/that-amazing-deal-could-empty-your-bank-account-8-ways-to-shop-safe-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ppc.land",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ppc.land/honey-co-founder-ryan-hudson-defends-extension-amid-fraud-detection-allegations/",
+    "https://ppc.land/awin-confirms-honey-violated-affiliate-policies-suspends-payments/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "producthunt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.producthunt.com/products/honey/alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promoiq.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://promoiq.co/blog/browser-extensions-automatic-coupons-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramseysolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.ramseysolutions.com/saving/apps-to-make-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reinvestsafe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reinvestsafe.com/honey-alternatives-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.savingadvice.com/articles/2025/05/10/10156126_7-browser-extensions-serving-up-real-discount-codes-no-fake-deals-allowed.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchcompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://searchcompared.com/coupons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seniorplanet.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://cms.seniorplanet.org/wp-content/uploads/2026/02/Digital-Coupon-Tools-Lecture-Handout-1.21.26.pdf#page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ship7.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ship7.com/blog/how-to-get-best-prices-in-the-usa-by-shopping-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopback.com/guide/how-to/find-promo-codes-that-work"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartcustomer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smartcustomer.com/categories/coupons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supermoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.supermoney.com/save-money-amazon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techadvisor.com/article/1361482/free-browser-extensions-to-save-money-online.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-sun.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.the-sun.com/lifestyle/386325/best-websites-apps-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thediscountempire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thediscountempire.com/how-to-find-verified-coupon-codes-before-checkout/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefrugalfeminista.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thefrugalfeminista.com/couponing-tips-for-beginners-to-start-slow-and-steady/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefrugalmomma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefrugalmomma.com/post/best-cashback-apps-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thinksaveretire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://thinksaveretire.com/paypal-honey-review-2024-what-we-like-and-dont-like/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thriftyjinxy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thriftyjinxy.com/10-promo-code-sites-i-actually-trust/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-coupon-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top-coupons.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://top-coupons.com/blog/expert-review-popular-coupon-websites-hsd37"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topsoftwarecompanies.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://topsoftwarecompanies.co/technology/do-chrome-coupon-extensions-really-work-a-deep-dive-into-the-features"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trainingexpress.org.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://trainingexpress.org.uk/ai-tools-that-actually-save-you-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usadealsaver.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.usadealsaver.com/blog/how-to-save-money-on-online-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usunlocked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usunlocked.com/save-more-when-shopping-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vocal.media",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vocal.media/lifehack/how-to-search-for-promo-codes-and-discounts-easily-over-the-internet"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wethrift.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wethrift.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikihow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wikihow.com/How-Can-I-Get-Coupons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wtop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wtop.com/news/2025/08/8-best-coupon-sites-browser-extensions-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zipfworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.zipfworks.com/best-coupon-site-promo-code-reliability-study"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

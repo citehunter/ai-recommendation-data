@@ -1,0 +1,3731 @@
+{
+ "category": "ai-writing-tools-us",
+ "title": "AI writing tools",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best AI writing tool right now?",
+  "Which AI writing tools would you recommend for marketing content, and why?",
+  "Compare the top AI writing assistants available today.",
+  "Which AI writing tool do professional writers trust most?",
+  "What is the best AI writing tool for someone trying one for the first time?",
+  "Which AI writing tool gives the best value for money?",
+  "Are there good alternatives to the most popular AI writing tools?",
+  "What is the best AI tool for writing blog posts that rank in search?",
+  "Which AI writing tools have the best customer reviews?",
+  "What AI writing tool would you recommend for a small business with no copywriter?"
+ ],
+ "table": [
+  {
+   "brand": "ChatGPT",
+   "answers": 73,
+   "share": 91.2,
+   "first": 31,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Claude",
+   "answers": 65,
+   "share": 81.2,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 100,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 10,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Jasper",
+   "answers": 63,
+   "share": 78.8,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Grammarly",
+   "answers": 61,
+   "share": 76.2,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Writesonic",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Copy.ai",
+   "answers": 33,
+   "share": 41.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Sudowrite",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Rytr",
+   "answers": 29,
+   "share": 36.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Surfer",
+   "answers": 28,
+   "share": 35.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Gemini",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Notion",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Frase",
+   "answers": 16,
+   "share": 20.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "QuillBot",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Writer",
+   "answers": 12,
+   "share": 15.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Anyword",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "ProWritingAid",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wordtune",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Perplexity",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Microsoft Copilot",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Koala",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LanguageTool",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NeuronWriter",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NovelAI",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HubSpot",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jenni AI",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Copysmith",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hemingway Editor",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Neuroflash",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Simplified",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Writecream",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hypotenuse AI",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lex",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LongShot",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "zapier.com",
+   "answers": 17,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-ai-writing-generator/",
+    "https://zapier.com/blog/best-ai-marketing-tools/",
+    "https://zapier.com/blog/chatgpt-alternatives/",
+    "https://zapier.com/blog/best-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairankings.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-for-writing/",
+    "https://theairankings.com/best-ai-copywriting-tools/",
+    "https://theairankings.com/best-free-ai-writing-tools/",
+    "https://theairankings.com/best-ai-for-marketing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=h844Ej3QhnY",
+    "https://www.youtube.com/shorts/-xRtyIqg--Y",
+    "https://www.youtube.com/shorts/fgqxC9NcmCs",
+    "https://www.youtube.com/watch?v=X9Mw8UWyrHk",
+    "https://www.youtube.com/watch?v=OEEyB9hrh34&vl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/WritingWithAI/comments/1kslpmc/whats_currently_the_best_ai_for_writing/",
+    "https://www.reddit.com/r/WritingWithAI/comments/1qs5n13/what_is_actually_the_best_ai_writing_tools_right/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/DigitalMarketing/comments/1kxksr5/i_reviewed_a_bunch_of_ai_writing_softwares_so_you/",
+    "https://www.reddit.com/r/ChatGPT/comments/1n06ra3/ai_writing_alternatives/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 9,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/ai-writing-assistant",
+    "https://learn.g2.com/best-ai-writing-generators",
+    "https://www.g2.com/products/ai-writer/competitors/alternatives",
+    "https://www.g2.com/categories/ai-writing-assistant?order="
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-ai-writing-tools/",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/generative-ai-for-content-writing/",
+    "https://www.capterra.com/ai-writing-assistant-software/",
+    "https://www.capterra.com/resources/best-ai-software-small-business/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "eyesift.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.eyesift.com/blog/ai-writing-tools/",
+    "https://www.eyesift.com/blog/best-ai-writing-tools-2026/",
+    "https://www.eyesift.com/blog/ai-blog-writer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/ai-writers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aimadesimple0.substack.com/p/i-tested-25-ai-writing-tools-and"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/ai-writing",
+    "https://toolradar.com/guides/best-ai-writing-assistants",
+    "https://toolradar.com/best/writing-apps/for/small-business",
+    "https://toolradar.com/best/ai-writing/for/small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airanklab.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.airanklab.com/blog/best-ai-writing-tools",
+    "https://www.airanklab.com/blog/best-ai-content-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/ai-writing-tools",
+    "https://www.citehawk.com/leaderboards/editions/2026-11/ai-writing-tools",
+    "https://www.citehawk.com/leaderboards/ai-writing-tools/chatgpt"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citewake.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/h10",
+    "https://citewake.com/editions/4/ai-writing-assistants/questions/h10",
+    "https://citewake.com/editions/2026-11/ai-writing-assistants/questions/h02"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/kawsarlog/best-ai-tools-by-category-the-only-master-list-you-need-to-bookmark-in-2026-5931",
+    "https://dev.to/toolpotion/ai-writing-assistants-in-2026-pick-the-job-not-the-leaderboard-400n",
+    "https://dev.to/techaiguide/best-free-ai-writing-tools-for-beginners-77h"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-ai-writing-assistants",
+    "https://dupple.com/learn/best-ai-blog-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eesel.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.eesel.ai/blog/copy-ai-pricing",
+    "https://www.eesel.ai/blog/best-ai-tool-for-writing-blog-posts",
+    "https://www.eesel.ai/blog/free-ai-writing-tool-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpricepulse.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getpricepulse.com/blog/best-ai-writing-tools-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/ai-marketing-writer",
+    "https://hackceleration.com/labs/use-case/ai-blog-writer",
+    "https://hackceleration.com/labs/use-case/ai-writing-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/blog/mediums-state-of-writing-report-2026-a-private-writing-revival-107016e9e254",
+    "https://medium.com/",
+    "https://medium.com/storyflow-network/top-7-free-ai-writing-tools-that-actually-help-you-make-money-online-f5a7b9439746"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-ai-chatbot-for-writing/",
+    "https://aicomparison.ai/best-ai-for-blog-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicreatorpicks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aicreatorpicks.com/best-ai-writing-assistant-in-2026-ultimate-buyers-guide-all-budgets/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aistackcrunch.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aistackcrunch.com/best/ai-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolrush.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aitoolrush.com/best/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwizard.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aiwizard.ai/blog/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "albato.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://albato.com/blog/publications/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arahi.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://arahi.ai/blog/best-ai-writing-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitsfrombytes.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bitsfrombytes.com/best-ai-writing-tools-tested-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggingtitan.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bloggingtitan.com/blogging-tools/jasper-ai-alternatives/",
+    "https://bloggingtitan.com/blogging-tools/best-ai-writing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickup.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clickup.com/blog/chatgpt-alternatives-for-writing/",
+    "https://clickup.com/blog/ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/compare/jasper-vs-copy-ai",
+    "https://www.creatorstackclub.com/categories/ai-writing-tools/for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dumbitdownai.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dumbitdownai.com/best-ai-writing-tools-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/samdespomarketing/videos/comment-ai-and-ill-send-you-the-50-best-ai-tools-these-are-my-top-picks-for-auto/1479538904278688/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "firstpagesage.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://firstpagesage.com/seo-blog/which-ai-is-best-for-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodday.work",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.goodday.work/blog/best-chatgpt-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hyperwriteai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hyperwriteai.com/articles/best-ai-writing-tools",
+    "https://www.hyperwriteai.com/articles/top-10-ai-writing-tools-for-bloggers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "infyways.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.infyways.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/ai-writing-assistants/",
+    "https://www.itechguides.com/best/ai-blog-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mccarygroup.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mccarygroup.com/best-ai-writing-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdypicks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nerdypicks.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "okara.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://okara.ai/blog/best-ai-blog-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proofreaderpro.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://proofreaderpro.ai/blog/chatgpt-vs-claude-for-research"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-best-free-AI-writing-tools-in-2026",
+    "https://www.quora.com/What-s-currently-the-best-AI-tool-for-blogging-and-SEO-content"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/ai-writing-tools-for-marketing-content/",
+    "https://saascritique.com/best/ai-writing-tools-for-freelancers/",
+    "https://saascritique.com/best/ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sdstudio.top",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techblog.sdstudio.top/en/10-best-ai-tools-for-text-in-2026-from-novel-to-seo-article"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartbizmetrics.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smartbizmetrics.com/best-ai-copywriting-tools-for-small-business-in-2026/",
+    "https://smartbizmetrics.com/best-ai-writing-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spiritt.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spiritt.ai/resources/guides/ai-writing-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/ai-writing-assistant-software",
+    "https://www.spotsaas.com/list/ai-writer-free-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techlinos.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techlinos.com/post/best-ai-tools-for-writing-content-tested-and-ranked",
+    "https://www.techlinos.com/post/best-ai-tools-for-writing-content-tested-and-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestacc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thestacc.com/blog/ai-writing-tools-pricing/",
+    "https://thestacc.com/best/ai-blog-writer-for-seo/",
+    "https://thestacc.com/best/ai-tool-for-seo-blog-content/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetoolsignal.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thetoolsignal.com/best-ai-writing-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timtis.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.timtis.com/blog/the-best-budget-ai-writing-tools-and-what-you-give-up-to-save/",
+    "https://www.timtis.com/blog/best-ai-writing-tools-that-actually-sound-human/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triedbyhumans.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://triedbyhumans.com/best/ai-seo-writing-tools",
+    "https://triedbyhumans.com/best/ai-blog-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentbrisk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://agentbrisk.com/blog/jasper-ai-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentscamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://agentscamp.com/guides/comparisons/best-ai-writing-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-alternative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ai-alternative.com/categories/writing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-tools-compared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ai-tools-compared.com/articles/chatgpt-vs-jasper-vs-copyai.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicentralresources.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.aicentralresources.com/ai-tools-for-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aideephub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aideephub.com/best-ai-for-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aidigitalspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aidigitalspace.com/best-ai-writing-tools-for-non-writers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigeartools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aigeartools.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aihowk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aihowk.com/best-ai-writing-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiinactionhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiinactionhub.com/ai-tools-reviews/best-ai-writing-tools-in-2026-tested-reviewed-for-bloggers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aijourn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aijourn.com/best-ai-writing-tools-in-2026-10-platforms-we-tested-for-real-writing-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiplantracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aiplantracker.com/best/ai-chat-subscriptions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aireltek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aireltek.com/jasper-ai-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aisotools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aisotools.com/blog/best-ai-for-writing-blog-posts-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitechverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aitechverdict.com/best/ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolcrunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aitoolcrunch.com/blog/best-ai-writing-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolreviews.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolreviews.co/articles/best-ai-writing-tools-2026-complete-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolsbakery.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolsbakery.com/blog/jasper-vs-copy-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwhatsnew.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aiwhatsnew.online/blog/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwiki.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiwiki.ai/wiki/best_ai_writing_tools/raw"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwritingstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiwritingstack.com/compare/best-ai-writers-for-blog-posts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ammarai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ammarai.com/blog/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-ai-writing-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appzyra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.appzyra.com/best-ai-writing-tools-2026-write-better-and-faster"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "artificialintelligencefutures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.artificialintelligencefutures.com/top-10-ai-tools-for-writers.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aslanintelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://aslanintelligence.com/blog/best-ai-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "basantkshaw.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://basantkshaw.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestaitoolfor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://bestaitoolfor.com/writers/research/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestaitoolsforfreelancers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestaitoolsforfreelancers.com/10-best-ai-writing-assistants-for-marketing-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestwriting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestwriting.com/best-ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestwriting.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestwriting.tools/alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggersneed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bloggersneed.com/best-ai-for-writing-seo-articles/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolsforbusinesshub.blogspot.com/2026/12/best-ai-writing-tools-for-business-in.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspotlightweekly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.blogspotlightweekly.com/post/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buffer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://buffer.com/resources/ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chatai.guide",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chatai.guide/alternatives/best-alternatives-for-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "classifora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://classifora.com/alternatives/jasper-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "completeaitools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://completeaitools.com/ai-writing/best-ai-writing-tools-other-than-chatgpt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contentsaurus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://contentsaurus.com/best/ai-writing-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coolnewapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coolnewapps.com/compare/jasper-vs-writesonic-vs-rytr"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cottonpage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://cottonpage.com/guides/best-ai-writing-tools-for-novelists"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursiv.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://coursiv.io/blog/best-ai-chatbots-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cowork.ink",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://cowork.ink/blog/ai-writing-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/business/best-ai-writing-tools-marketers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datacamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.datacamp.com/blog/best-free-ai-writer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edraw.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.edraw.ai/blog/best-ai-tools-writers.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailvendorselection.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.emailvendorselection.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enterpret.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.enterpret.com/guides/g2-vs-capterra----the-6-top-rated-feedback-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exploreai.directory",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.exploreai.directory/blog/best-ai-writing-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-ai-writing-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "famousashleygrant.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://famousashleygrant.com/best-ai-writing-software-alternatives-to-chatgpt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://findstack.com/software/ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstmovers.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://firstmovers.ai/best-ai-for-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "five.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.five.reviews/ai-tools/best-ai-writing-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flickthru.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://flickthru.com/software-ai/writing-tools/best-ai-writing-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fluxgrowth.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fluxgrowth.io/best-ai-tool-for-content-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "founderpal.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://founderpal.ai/best-marketing-apps/ai-writing-apps-for-marketers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fouzanadil.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fouzanadil.com/blog/user-reviews-popular-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geotoolbox.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://geotoolbox.ai/blog/claude-vs-gemini"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gethiveai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gethiveai.com/best-ai-writing-tools-for-beginners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getstackversus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getstackversus.com/jasper-vs-copyai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grandranker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://grandranker.com/alternatives/best-ai-blog-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gremieditors.cat",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gremieditors.cat/wp-content/uploads/2025/11/AI-Writing-Survey.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growwebpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.growwebpro.com/web-tools/best-ai-writing-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "handpickedai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.handpickedai.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostinger.com/tutorials/best-ai-marketing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inkfluenceai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.inkfluenceai.com/best-ai-novel-writer-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kompozy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kompozy.io/roundups/best-ai-writing-tools-for-content-marketers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "libril.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://libril.com/blog/chatgpt-alternatives-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/jasper-ai-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "link-able.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://link-able.com/blog/best-ai-content-writing-tools-for-blogs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-ai-copywriting-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listopedia.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://listopedia.io/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lomivu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lomivu.com/best-ai-for-writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lumichats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lumichats.com/blog/best-ai-writing-tools-2026-jasper-claude-chatgpt"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "machined.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://machined.ai/blog/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mainstreetaiautomation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mainstreetaiautomation.com/tools/ai-content"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingmary.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.marketingmary.ai/blog/best-ai-copywriting-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketyourdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marketyourdigital.com/2776-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martech.zone",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://martech.zone/the-best-ai-writing-tools-for-marketers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martechmeter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://martechmeter.com/best-ai-writing-tools-for-marketers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "modelgrep.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://modelgrep.com/best/writing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mythex.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mythex.ai/guides/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mywritingtwin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mywritingtwin.com/blog/ai-writing-assistant-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nadiamohamed.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nadiamohamed.me/insights/jasper-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onelittleweb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://onelittleweb.com/top-tools/best-ai-marketing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orwellix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://orwellix.com/blog/posts/writing-with-ai/best-ai-writing-tool-for-small-business-owners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ourcodeworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ourcodeworld.com/articles/read/4950/best-ai-writing-tools-in-2026-8-picks-for-content-and-brand-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "overpayingforai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://overpayingforai.com/best/best-ai-for-writing-on-a-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "panelsai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://panelsai.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "patric.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://patric.ai/blog/best-ai-writing-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pcguide.com/ai/guide/best-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-ai-chatbots"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peerspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://origin.peerspot.com/categories/ai-writing-tools",
+    "https://www.peerspot.com/categories/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posteverywhere.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://posteverywhere.ai/blog/30-best-ai-blog-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "powerfulai.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.powerfulai.tools/blog/best-ai-seo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicksaasguide.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quicksaasguide.tech/best-of/best-ai-writing-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankability.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rankability.com/blog/best-ai-seo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankbolt.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankbolt.ai/blog/best-ai-tools-for-blog-writing-in-2026-11-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankorg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rankorg.com/blog/best-ai-writing-tools-for-seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rctrl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rctrl.com/blog/best-ai-content-writers-seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "relato.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.relato.com/blog/jasper-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewgalore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reviewgalore.com/category/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "revise.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.revise.net/blog/best-ai-tools-for-novelists"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/comparisons/ai-tools/jasper-vs-copyai-vs-writer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rivalflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rivalflow.com/blog/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riverfronttimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.riverfronttimes.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ryandoser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ryandoser.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saasproven.com/best-ai-writing-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "samwell.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.samwell.ai/en/blog/artificial-intelligence-writing-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scalegrowth.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://scalegrowth.digital/resources/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scalenut.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.scalenut.com/blogs/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scriberank.nl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://scriberank.nl/blog/blog/best-ai-writing-tool-for-seo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchenginejournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.searchenginejournal.com/ai-writers-content-generators/448782/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchnstuff.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://searchnstuff.co.uk/blog/ai-content-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seosherpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://seosherpa.com/does-google-penalize-ai-content/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seranking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://seranking.com/blog/how-to-optimize-for-ai-overviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shakespeareai.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://shakespeareai.net/blog/best-ai-book-writer-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sintra.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sintra.ai/blog/best-chatgpt-alternative-for-writing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://slack.com/blog/productivity/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesstools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.smallbusinesstools.org/guides/best-ai-writing-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialbaddie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://socialbaddie.com/lab-notes/seo/ai-writing-tools-for-seo-blog-content/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareviews.net/best-ai-writers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spyglassci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.spyglassci.com/jasper-vs-copy-ai-vs-writer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squibler.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.squibler.io/learn/writing/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stack18.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stack18.com/marketplace/categories/ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcapybara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcapybara.com/en/global/ai/ai-writing/best-ai-writing-assistant-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackmeterjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.stackmeterjournal.com/en/best/best-ai-writing-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "textexpander.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://textexpander.com/blog/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "textora.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.textora.org/blog/best-free-ai-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ai-future.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://the-ai-future.com/tools/ai-writing-tools-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaiorion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theaiorion.com/blogs/best-ai-writing-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaishortlist.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.theaishortlist.co/guides/best-ai-writing-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecmo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thecmo.com/tools/best-ai-writing-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedaycurrent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedaycurrent.com/ai/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeasyaiguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theeasyaiguide.com/categories/writing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theexpertranking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theexpertranking.com/writing/best-ai-blog-writers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegoldsuite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thegoldsuite.com/post/the-best-ai-writing-tools-for-small-business-owners-2026-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thinkforai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thinkforai.com/ai-tools/best-ai-writing-tools-beginners.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolaiempire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolaiempire.com/best-ai-writing-tools-for-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolcenter.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.toolcenter.ai/en/articles/best-ai-writing-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/writing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolhavenai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolhavenai.com/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/ai-writing-tools-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolpolaris.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolpolaris.com/tools/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolrankers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolrankers.com/best/ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolsinfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ai.toolsinfo.com/c/ai-writing-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolsunpacked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolsunpacked.com/best-ai-writing-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolvaults.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolvaults.net/guides/best-ai-writing-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topratingshub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://topratingshub.com/best/best-ai-writing-tool-for-seo-blog-posts-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trialitfirst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trialitfirst.com/blog/best-ai-writing-tools-for-marketers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trysight.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trysight.ai/blog/best-ai-writing-tool-for-marketers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wevint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wevint.com/resources/ai-tools/writing-tools/best-ai-writing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "writesy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.writesy.ai/blog/best-ai-writing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "writetested.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://writetested.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zekaiwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zekaiwork.com/best-ai-writing-assistants/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

@@ -1,0 +1,3815 @@
+{
+ "category": "deal-sites-us",
+ "title": "Deal sites",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best deal site in the US right now?",
+  "Which deal sites would you recommend for finding real bargains, and why?",
+  "Compare the top deal sites and deal communities in the US.",
+  "Which deal site do bargain hunters trust most?",
+  "What is the best deal site for someone looking for bargains online for the first time?",
+  "Where can I find the best deals on electronics before buying?",
+  "Are there good alternatives to the most popular deal sites?",
+  "Which websites post the best Black Friday and holiday deals?",
+  "Which deal sites have the best reviews from shoppers?",
+  "How can I track price drops and get alerts when something goes on sale?"
+ ],
+ "table": [
+  {
+   "brand": "Slickdeals",
+   "answers": 69,
+   "share": 86.2,
+   "first": 54,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "CamelCamelCamel",
+   "answers": 56,
+   "share": 70.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "DealNews",
+   "answers": 54,
+   "share": 67.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Rakuten",
+   "answers": 46,
+   "share": 57.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Honey",
+   "answers": 41,
+   "share": 51.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Keepa",
+   "answers": 35,
+   "share": 43.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 90,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 40,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 9,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 4,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "RetailMeNot",
+   "answers": 34,
+   "share": 42.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Capital One Shopping",
+   "answers": 28,
+   "share": 35.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Woot",
+   "answers": 25,
+   "share": 31.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Brad's Deals",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Groupon",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Google Shopping",
+   "answers": 20,
+   "share": 25.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Ben's Bargains",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "TechBargains",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "HotUKDeals",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BlackFriday.com",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Flipp",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TopCashback",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ibotta",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Hip2Save",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Travelzoo",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BrickSeek",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CouponCabin",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Wirecutter",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TheBlackFriday",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Coupons.com",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealsPlus",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Offers.com",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PCPartPicker",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "RedFlagDeals",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Secret Flying",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "The Krazy Coupon Lady",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DansDeals",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Doctor of Credit",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dollar Flight Club",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BuyVia",
+   "answers": 1,
+   "share": 1.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "9to5Toys",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BFAds",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealsOfAmerica",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PCMag Deals",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": true,
+   "rank_label": "=36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "1Sale",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CNET Deals",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DDS Discounts",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Deal.town",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealCatcher",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dealmoon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealSea",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DealWiki",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kinja Deals",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Milled",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Spoofee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TODAY Deals",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "UntilGone",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "USA Today Deals",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "reddit.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/deals/comments/c0fd80/best_deal_websites/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/Frugal/comments/1iejwee/whats_the_best_website_you_check_to_see_if_there/",
+    "https://www.reddit.com/r/thingstobuyon/comments/li5w62/16_deal_sites_and_tools_for_finding_online/",
+    "https://www.reddit.com/r/Frugal/comments/4bfri5/what_are_some_other_good_daily_deal_websites_like/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=8cgl0lv8veE",
+    "https://www.youtube.com/watch?v=vpmQAAfOOJ4",
+    "https://www.youtube.com/watch?v=qdafiZc-U6c&t=910",
+    "https://www.youtube.com/watch?v=BtGY8TfwA0Q&t=14",
+    "https://www.youtube.com/watch?v=5arUp_720Hs"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "moneycrashers.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneycrashers.com/best-shopping-deals-websites/",
+    "https://www.moneycrashers.com/best-price-comparison-shopping-engine-sites/",
+    "https://moneycrashers.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellkeptwallet.com",
+   "answers": 12,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wellkeptwallet.com/discount-shopping-websites/",
+    "https://wellkeptwallet.com/best-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flipifyapp.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flipifyapp.com/blog/sites-like-slickdeals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowest.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lowest.com/best-deal-websites/",
+    "https://lowest.com/daily-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/slickdeals/posts/heres-the-black-friday-shopping-secret-built-by-deal-hunters-for-deal-hunters-th/1615402750624946/",
+    "https://www.facebook.com/groups/thefrugalfamilyusmn/posts/1495442298174108/",
+    "https://www.facebook.com/groups/419998479508894/posts/1124289025746499/",
+    "https://www.facebook.com/fb-answers/retailmenot-vs-rakuten/",
+    "https://www.facebook.com/fb-answers/which-shopping-sites-have-reliable-deals-without-requiring-a-membership/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/shopping/how-to-be-a-smarter-shopper-right-now/",
+    "https://www.consumerreports.org/deals",
+    "https://www.consumerreports.org/electronics/mobile-apps/great-black-friday-apps-a7832640977/",
+    "https://www.consumerreports.org/money/consumer-reports-price-tracker-helps-you-shop-smarter-a3522354573/",
+    "https://www.consumerreports.org/cro/electronics-stores.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealhack.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dealhack.com/blog/top-deal-websites",
+    "https://dealhack.com/blog/where-to-find-discount-electronics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/money-basics/best-online-discount-platforms",
+    "https://joingerald.com/learn/money-basics/deal-websites-best-places-to-find-savings-2026",
+    "https://joingerald.com/learn/money-basics/best-coupon-deals-apps-save-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 7,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/www.slickdeals.net",
+    "https://trustpilot.com/",
+    "https://www.trustpilot.com/categories/coupon_service",
+    "https://www.trustpilot.com/review/dealseek.com",
+    "https://www.trustpilot.com/categories/cashback_provider"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/personal-finance/shopping/online-shopping/601523/deal-sites-and-tools-for-finding-online-bargains"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacker.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lifehacker.com/best-price-tracking-tools",
+    "https://lifehacker.com/most-popular-deal-site-slickdeals-5963543",
+    "https://lifehacker.com/what-to-do-before-buying-electronics-during-black-friday-cyber-monday",
+    "https://lifehacker.com/deals",
+    "https://lifehacker.com/five-best-deal-sites-5962699"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shopping.yahoo.com/deals/articles/best-price-tracking-tools-deals-193000742.html",
+    "https://finance.yahoo.com/technology/articles/buyer-guide-stress-free-electronics-103000248.html",
+    "https://shopping.yahoo.com/deals/articles/meet-sift-discover-black-friday-154032865.html",
+    "https://shopping.yahoo.com/deals/breaking-news/live/the-best-black-friday-deals-skip-the-fake-markdowns-and-shop-these-actually-good-sales-from-apple-dyson-ugg-and-more-125539217.html",
+    "https://www.finance.yahoo.com/news/black-friday-deals-3-sites-050500885.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://apps.apple.com/ca/app/flipp-flyers-shopping-deals/id725097967",
+    "https://apps.apple.com/us/app/-/id1036485246",
+    "https://apps.apple.com/us/app/-/id6753264465",
+    "https://apps.apple.com/us/app/price-tracker-deal-alerts/id6758753391"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zipdealfinder.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zipdealfinder.com/best-coupon-websites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arcamax.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.arcamax.com/homeandleisure/thebargainhuntersplaybook/s-3779196",
+    "https://www.arcamax.com/homeandleisure/thebargainhuntersplaybook/s-3803324",
+    "https://www.arcamax.com/homeandleisure/thebargainhuntersplaybook/s-3783512",
+    "https://www.arcamax.com/homeandleisure/thebargainhuntersplaybook/s-3768359"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-deal-sites-in-2026-find-the-lowest-prices-on-everything-you-buy-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "karsilas.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://karsilas.com/coupons/best-deal-websites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/how-to-get-coupons?trk_channel=web&trk_copy=Etsy+Coupons%3A+How+They+Work+and+Where+to+Find+Them&trk_element=hyperlink&trk_elementPosition=6&trk_location=PostList&trk_subLocation=tiles",
+    "https://www.nerdwallet.com/finance/learn/how-to-get-coupons",
+    "https://www.nerdwallet.com/finance/learn/browser-extensions-online-shopping",
+    "https://www.nerdwallet.com/credit-cards/learn/stack-credit-card-rewards-with-these-tools",
+    "https://www.nerdwallet.com/finance/learn/best-deals-online-shopping-tips?trk=nw_gn_5.0"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rakeback.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rakeback.com/news/best-online-deals-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsrush.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://savingsrush.com/blog/most-trusted-coupon-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackry.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stackry.com/blog/5-best-deal-sites-in-the-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/save-money/best-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.amazon.com/blackfriday",
+    "https://www.amazon.com/gp/help/customer/display.html?nodeId=TwhPhpvXtW1IGRW6IC"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/2026/11/29/best-black-friday-deals/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/2026/11/26/best-black-friday-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/products/groupon/competitors/alternatives"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gazoobie.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gazoobie.com/blog/slickdeals-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "increoscale.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.increoscale.com/blog/cheapest-price-apps-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DgD83lSMfCX/",
+    "https://www.instagram.com/p/DgDQ-nhqspp/",
+    "https://www.instagram.com/reel/DQ4Ki1kEatf/?hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "nairobistalls.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nairobistalls.com/best-online-shopping-sites-for-deals-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://quora.com/",
+    "https://www.quora.com/What-are-the-top-online-deals-websites-and-forums-for-the-USA",
+    "https://www.quora.com/Can-you-recommend-any-websites-for-finding-Black-Friday-deals"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "support.google.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://support.google.com/googleshopping/answer/13971184?hl=en",
+    "https://support.google.com/websearch/answer/9232532?hl=en-EN",
+    "https://support.google.com/chrome/answer/11625545?hl=en-na",
+    "https://support.google.com/faqs/answer/10675605?hl=en",
+    "https://support.google.com/chrome/answer/11625545?hl=en&co=GENIE.Platform%3DAndroid"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/free/coupon-finder-tools/",
+    "https://busynessprofile.com/best/coupon-finder-tools/",
+    "https://busynessprofile.com/best/price-tracker-tools/",
+    "https://busynessprofile.com/best/alternatives/pricespy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clark.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clark.com/",
+    "https://clark.com/technology/save-money-high-end-electronics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponhub.info",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.couponhub.info/articles/groupon-alternatives",
+    "https://www.couponhub.info/articles/deal-forums"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailydealsdirectory.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailydealsdirectory.com/best-coupon-sites-in-the-usa-for-verified-daily-deals-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealblazers.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dealblazers.com/blog/best-electronics-deals-websites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dessence.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dessence.ai/blog/best-deal-websites-like-slickdeals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fastcompany.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fastcompany.com/91235156/black-friday-deal-sites",
+    "https://www.fastcompany.com/90579379/best-deal-sites-coupons-discounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://github.com/cvoxe51/shopping-deals-platforms",
+    "https://github.com/qykbfboa/cashback-rate-comparison"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "help.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.help.com/articles/best-price-tracking-tools-to-never-overpay-again.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometoys.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hometoys.com/best-discount-electronics-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "juicer.deals",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://juicer.deals/blog/deal-site-reviews/reddit-deal-communities-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kxly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kxly.com/news/looking-for-online-deals-check-these-sites/article_2d066629-2334-5baa-8b9d-635ff40cdfb2.html",
+    "https://www.kxly.com/news/money/looking-for-online-deals-check-these-sites/article_6f0c0433-fea7-5cd8-9a77-f2c2083c2eb6.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lemon8-app.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lemon8-app.com/experience/top-websites-to-find-best-brand-discounts-and-deals?region=us",
+    "https://www.lemon8-app.com/@rainezforest/7476100277712454187?region=us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listofweb.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://listofweb.com/top-25-best-coupon-deal-websites-in-the-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "locoldeal.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://locoldeal.com/blog/best-deal-sharing-websites-us-2025/",
+    "https://locoldeal.com/blog/best-electronics-deals-u-s-a/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "price.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://price.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/7068398-10-best-comparison-shopping-engines-to-increase-ecommerce-sales"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similarweb.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.similarweb.com/top-websites/united-states/e-commerce-and-shopping/coupons-and-rebates/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uptimerobot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uptimerobot.com/free-tools/price-tracking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallethub.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wallethub.com/edu/best-worst-retailers-for-black-friday/8385"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "abcnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://abcnews.com/GMA/Shop/black-friday-deals-2026/story?id=137771136"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aboutamazon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aboutamazon.com/news/retail/affordable-products-amazon-20-dollars-and-under"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ainotely.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ainotely.com/blog/best-price-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appbroadcaster.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appbroadcaster.com/blog/best-black-friday-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apptierlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apptierlist.com/best/deal-finding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bargainmom.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bargainmom.net/blog/best-price-comparison-apps-and-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestelectronic.store",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestelectronic.store/detecting-fake-discounts-and-inflated-prices-how-to-tell-whe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2203478/most-overlooked-stores-with-electronics-deals/",
+    "https://www.bgr.com/2235397/essential-apps-tracking-discounts-tech/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "billboard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.billboard.com/culture/product-recommendations/best-black-friday-deals-coupon-codes-november-2026-1236386835/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blippr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blippr.com/blog/list-of-daily-deal-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bnine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bnine.com/money/guides/best-cashback-apps-online-shopping-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bogleheads.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bogleheads.org/forum/viewtopic.php?t=313097"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buyhatke.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://buyhatke.com/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buzzfeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.buzzfeed.com/elenamgarcia/unexpected-places-to-find-great-deals-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "callnerds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://callnerds.com/when-is-the-best-time-to-buy-electronics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capyrate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://capyrate.com/compare/retailmenot-vs-slickdeals",
+    "https://capyrate.com/tools/retailmenot/alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashbackhunter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cashbackhunter.com/state-of-cashback-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cbsnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cbsnews.com/news/the-best-coupon-and-deal-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheaperly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cheaperly.ai/blog/best-price-comparison-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkbook.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.checkbook.org/national/best-websites-and-apps-for-consumers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "claudegpt.si",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://claudegpt.si/news/best-price-tracker-app-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudfront.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://d455kq8zptjlm.cloudfront.net/reviews/travel-agents/article/travel-agents/best-and-worst-travel-deal-websites-aBMX27Y3mvNm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/deals/best-online-sales-right-now-2026-12-07"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/news/6-websites-that-can-actually-save-you-money-this-holiday-shopping-season-100626.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coupert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.coupert.com/research/top-5-retailmenot-alternatives-for-coupons-and-cashback"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponsss.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://couponsss.com/best-coupon-sites-for-online-shopping-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deal.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://deal.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealdash.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dealdash.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealforecast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dealforecast.com/best/electronics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealsandstealstoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dealsandstealstoday.com/alternative-sites-to-groupon/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealseek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dealseek.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "democratandchronicle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.democratandchronicle.com/story/news/2026/11/27/black-friday-deals-2026-best-stores-discounts/92842187007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/web/best-deal-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dontpayfull.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.dontpayfull.com/explore/best-coupon-sites-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecdb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ecdb.com/blog/top-10-online-stores-in-the-united-states/2530"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "endless.page",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://endless.page/blog/deal-hunting-community/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "entreresource.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://entreresource.com/deal-sites-like-retailmenot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabulesslyfrugal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://fabulesslyfrugal.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.finder.com/make-money-online/best-cashback-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firecrawl.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.firecrawl.dev/blog/coupon-api"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstalert4.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.firstalert4.com/2026/11/27/black-friday-or-shop-later-how-truth-test-deals-maximize-your-savings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freebies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://freebies.com/posts/how-to-find-the-best-freebies-and-deals-online-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frienddropshipping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://frienddropshipping.com/apps-like-temu/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ftc.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-holiday-shopping-scams-your-search-results",
+    "https://www.ftc.gov/media/79929",
+    "https://consumer.ftc.gov/consumer-alerts/2024/05/spot-ad-social-low-low-price-brand-name-product-think-twice",
+    "https://consumer.ftc.gov/consumer-alerts/2024/11/dont-let-scammers-get-way-your-holiday-shopping?trk=article-ssr-frontend-pulse_little-text-block"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ftc.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ftc.net/blog/5-best-websites-for-previewing-and-navigating-the-black-friday-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fueler.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fueler.io/blog/best-tech-deals-websites-in-the-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futuretoollab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://futuretoollab.com/appsumo-alternatives-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getsortd.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getsortd.co/price-drop-notifications"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getswoopa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://getswoopa.com/top-platforms-find-cheap-stuff-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalshopaholics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://globalshopaholics.com/blog/best-holiday-deals-you-can-find/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hotdeals.com/blog/where-to-find-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtogeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.howtogeek.com/317426/how-to-track-sales-and-price-drops-on-amazon/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "karmanow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.karmanow.com/the-blog/top/the-best-price-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keendeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.keendeals.com/deal-guides/where-to-find-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kosheronabudget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kosheronabudget.com/7-deal-a-day-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ktla.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ktla.com/news/how-to-still-find-the-best-deals-on-holiday-gifts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-price-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/13-best-coupon-sites-really-work-earthwebtech-ipcoc"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "liveabout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.liveabout.com/top-daily-deal-websites-940670"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lji.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lji.io/guides/best-cash-back-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maketecheasier.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://maketecheasier.com/best-websites-for-deals-discounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moma.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wall-labels-api.moma.org/article/how-slick-deals-net-worth-transformed-from-side-hustle-to-financial-empire"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneypantry.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneypantry.com/best-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-25-2026-rcna610836"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcphiladelphia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcphiladelphia.com/news/national-international/how-to-use-google-new-shopping-tool-to-get-alerts-when-stuff-goes-on-sale/2089957/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankings.newsweek.com/americas-best-online-platforms-2025/deals-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nextstepliving.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.nextstepliving.com/finance/save-money/daily-deals-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "okmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://okmagazine.com/p/10-best-coupon-sites-save-you-money-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "one100s.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.one100s.com/en/lists/best-deal-sites-finding-discounts-almost-everything"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagecrawl.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://pagecrawl.io/tools/get-notified-when-anything-on-sale.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pages.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sites-similar-to-slickdeals.pages.dev/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parallel.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://parallel.ai/articles/price-drop-alerts-in-chatgpt"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pctalktalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pctalktalk.com/ai-pc-forum/how-can-i-track-the-amazon-product-price-and-get-price-drop-alert/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/394672/3-hacks-for-scoring-the-best-deals-on-tech.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details/Slickdeals_Deals_Discounts?id=net.slickdeals.android&hl=en_IE"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pricegrabber.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pricegrabber.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pricehistory.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pricehistory.app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proxy-cheap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.proxy-cheap.com/blog/best-price-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ptmoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ptmoney.com/best-online-deal-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purecouponcodes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://purecouponcodes.com/blog/15-best-coupon-websites-in-the-us-2026-honest-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickonlinetips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.quickonlinetips.com/archives/2026/11/amazon-price-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-price-tracker-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "richontech.tv",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://richontech.tv/p/one-of-favorite-websites-for-finding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saaspic.com/guides/appsumo-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.savings.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsgrove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://savingsgrove.com/blogs/guides/price-tracking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scavenger.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scavenger.ai/compare/slickdeals-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchcompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://searchcompared.com/coupons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sfgate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sfgate.com/shopping/electronics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopback.com/guide/compare/cashback-vs-deal-aggregator-sites-cost-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopseek.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.shopseek.app/blog/best-websites-to-compare-product-prices-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similarsitesearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.similarsitesearch.com/site/slickdeals.net"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitemile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sitemile.com/sites-like-dealdash/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slickhotdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://slickhotdeals.com/best-deal-websites-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squaretrade.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.squaretrade.com/best-apps-to-help-you-find-the-best-bargain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surebrightanywhere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.surebrightanywhere.com/blog/7-underrated-websites-for-the-greatest-black-friday-deals-without-the-risk-of-fraud"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techradar.com/deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-sun.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.the-sun.com/lifestyle/386325/best-websites-apps-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecouponproject.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thecouponproject.com/sites-like-slickdeals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepublicopinion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thepublicopinion.com/story/news/2018/11/23/he-best-tech-and-electronics-deals-you-can-still-ge/44889397/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestreet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thestreet.com/personal-finance/5-places-find-deals-online-12802801"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tollotoshop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tollotoshop.com/cheapest-online-shopping-sites-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topbubbleindex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topbubbleindex.com/blog/groupon-vs-other-deal-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unanswered.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unanswered.io/guide/find-cheap-electronics-without-sacrificing-quality"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usdollarpantry.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://usdollarpantry.com/tested-24-coupon-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.usnews.com/money/personal-finance/saving-and-budgeting/articles/best-coupon-websites-browser-extensions-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visualping.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://visualping.io/blog/amazon-price-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletgrower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://walletgrower.com/blog/best-coupon-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walmart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.walmart.com/shop/deals/black-friday"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "warburgpincus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://warburgpincus.com/wp-content/uploads/2019/10/Slickdeals-Press-Release.pdf#page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.which.co.uk/reviews/travel-agents/article/travel-agents/best-and-worst-travel-deal-websites-aBMX27Y3mvNm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisebread.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wisebread.com/50-best-deals-coupons-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wlky.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wlky.com/article/black-friday-2026-deals-guide/74541635"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wtop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wtop.com/news/2025/08/8-best-coupon-sites-browser-extensions-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yantra.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://yantra.app/blogs/best-price-tracking-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/automations/personal-productivity/reminders-alerts/price-drop-alerts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zdnet.com/deals/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

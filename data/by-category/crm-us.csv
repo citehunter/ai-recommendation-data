@@ -1,0 +1,44 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+crm-us,CRM software,US,2026-12-10,1,HubSpot,100.0,80,37,80,100,100,100,100,100,100,100,100
+crm-us,CRM software,US,2026-12-10,2,Zoho CRM,96.2,77,8,80,90,100,100,90,100,100,100,90
+crm-us,CRM software,US,2026-12-10,3,Pipedrive,81.2,65,8,80,50,90,100,100,50,80,90,90
+crm-us,CRM software,US,2026-12-10,4,Salesforce,80.0,64,17,80,90,60,80,90,60,80,100,80
+crm-us,CRM software,US,2026-12-10,5,Freshsales,33.8,27,0,80,0,50,40,20,10,20,80,50
+crm-us,CRM software,US,2026-12-10,6,Bigin,32.5,26,1,80,60,20,20,30,30,10,60,30
+crm-us,CRM software,US,2026-12-10,7,monday.com,31.2,25,0,80,20,40,10,40,20,40,50,30
+crm-us,CRM software,US,2026-12-10,8,Microsoft Dynamics 365,26.2,21,0,80,30,30,60,20,0,10,30,30
+crm-us,CRM software,US,2026-12-10,9,Close CRM,21.2,17,2,80,10,40,20,30,30,0,10,30
+crm-us,CRM software,US,2026-12-10,10,Less Annoying CRM,20.0,16,6,80,20,30,30,10,10,10,40,10
+crm-us,CRM software,US,2026-12-10,11,Attio,17.5,14,0,80,0,30,0,20,10,20,30,30
+crm-us,CRM software,US,2026-12-10,12,Capsule CRM,10.0,8,0,80,0,10,30,0,10,10,10,10
+crm-us,CRM software,US,2026-12-10,=13,Bitrix24,8.8,7,0,80,10,10,20,20,0,10,0,0
+crm-us,CRM software,US,2026-12-10,=13,EspoCRM,8.8,7,0,80,0,20,20,10,0,0,20,0
+crm-us,CRM software,US,2026-12-10,=15,ActiveCampaign,7.5,6,0,80,10,0,0,10,0,10,10,20
+crm-us,CRM software,US,2026-12-10,=15,Copper,7.5,6,0,80,0,10,10,20,0,0,0,20
+crm-us,CRM software,US,2026-12-10,=15,Odoo,7.5,6,0,80,0,10,20,10,0,0,20,0
+crm-us,CRM software,US,2026-12-10,18,SuiteCRM,6.2,5,0,80,0,10,20,10,0,0,10,0
+crm-us,CRM software,US,2026-12-10,=19,Airtable,5.0,4,0,80,0,0,0,20,10,10,0,0
+crm-us,CRM software,US,2026-12-10,=19,EngageBay,5.0,4,0,80,0,10,0,0,10,20,0,0
+crm-us,CRM software,US,2026-12-10,=19,Kylas,5.0,4,0,80,10,10,0,0,0,0,10,10
+crm-us,CRM software,US,2026-12-10,=19,NetHunt CRM,5.0,4,0,80,0,30,0,0,0,0,10,0
+crm-us,CRM software,US,2026-12-10,=19,Notion,5.0,4,0,80,0,0,0,20,10,10,0,0
+crm-us,CRM software,US,2026-12-10,=19,Streak,5.0,4,0,80,0,10,10,20,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=19,SugarCRM,5.0,4,0,80,0,0,30,0,0,0,10,0
+crm-us,CRM software,US,2026-12-10,=19,Twenty,5.0,4,0,80,0,20,0,0,0,0,20,0
+crm-us,CRM software,US,2026-12-10,=27,Creatio,3.8,3,0,80,0,10,10,0,0,0,0,10
+crm-us,CRM software,US,2026-12-10,=27,Keap,3.8,3,0,80,0,0,30,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=27,Nutshell,3.8,3,0,80,20,0,10,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=27,SAP,3.8,3,0,80,0,0,20,10,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=31,Apollo.io,2.5,2,1,80,0,0,0,10,0,10,0,0
+crm-us,CRM software,US,2026-12-10,=31,ClickUp,2.5,2,0,80,0,0,10,0,0,10,0,0
+crm-us,CRM software,US,2026-12-10,=31,Follow Up Boss,2.5,2,0,80,0,0,20,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=31,Oracle,2.5,2,0,80,0,0,20,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=31,Salesflare,2.5,2,0,80,0,20,0,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=31,Vtiger,2.5,2,0,80,0,10,10,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=37,Agile CRM,1.2,1,0,80,0,0,10,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=37,folk,1.2,1,0,80,0,0,0,10,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=37,noCRM.io,1.2,1,0,80,0,0,0,0,10,0,0,0
+crm-us,CRM software,US,2026-12-10,=37,Salesmate,1.2,1,0,80,0,0,10,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=37,Zendesk Sell,1.2,1,0,80,0,0,0,0,0,0,10,0
+crm-us,CRM software,US,2026-12-10,=42,Insightly,0.0,0,0,80,0,0,0,0,0,0,0,0
+crm-us,CRM software,US,2026-12-10,=42,Nimble,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -1,0 +1,45 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,1,HeyGen,63.8,51,12,80,40,80,70,80,30,50,80,80
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,2,Runway,58.8,47,8,80,50,60,60,70,60,60,70,40
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,3,Synthesia,57.5,46,6,80,40,70,70,60,30,70,70,50
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,4,Kling,47.5,38,12,80,30,60,40,40,40,60,60,50
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,5,Veo,45.0,36,7,80,30,60,40,30,50,50,60,40
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,6,Descript,33.8,27,0,80,20,20,70,60,10,30,30,30
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,7,CapCut,32.5,26,3,80,10,10,70,50,10,10,60,40
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,8,ElevenLabs,28.8,23,12,80,20,30,30,30,30,30,30,30
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=9,InVideo,27.5,22,4,80,10,20,40,40,10,40,40,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=9,Pika,27.5,22,0,80,40,30,40,20,10,20,50,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=11,Adobe Firefly,22.5,18,0,80,20,40,40,0,30,30,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=11,Luma AI,22.5,18,0,80,30,20,30,30,0,20,30,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=11,Murf,22.5,18,0,80,0,30,30,20,30,30,20,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,14,Sora,21.2,17,5,80,20,20,30,20,40,20,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,15,OpusClip,17.5,14,7,80,10,10,30,50,0,10,10,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=16,Canva,16.2,13,1,80,10,20,20,0,10,20,20,30
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=16,Hailuo,16.2,13,0,80,0,20,30,40,10,10,20,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,18,Wan,13.8,11,0,80,0,10,20,10,20,0,40,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,19,Colossyan,11.2,9,0,80,10,10,20,10,10,10,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=20,Pictory,8.8,7,0,80,10,0,10,0,0,20,10,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=20,PlayHT,8.8,7,0,80,0,20,30,10,0,10,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=20,Speechify,8.8,7,0,80,0,0,0,10,20,20,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=23,Vizard,7.5,6,1,80,10,10,0,10,10,0,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=23,D-ID,7.5,6,0,80,10,0,20,10,0,0,10,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=23,WellSaid Labs,7.5,6,0,80,0,10,20,0,0,30,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=26,Creatify,6.2,5,0,80,10,10,0,0,0,0,20,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=26,Klap,6.2,5,0,80,10,10,10,10,0,0,10,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=26,VEED,6.2,5,0,80,10,0,20,0,0,0,0,20
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=29,Elai.io,5.0,4,0,80,0,0,20,10,0,0,10,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=29,Fliki,5.0,4,0,80,0,0,0,0,0,0,40,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=31,Adobe Premiere Pro,3.8,3,1,80,10,0,0,0,20,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=31,PixVerse,3.8,3,0,80,0,0,10,10,0,10,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=31,Resemble AI,3.8,3,0,80,0,0,20,0,0,10,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=34,Captions,2.5,2,0,80,10,0,0,0,0,0,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=34,Riverside,2.5,2,0,80,0,10,0,0,0,0,10,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Filmora,1.2,1,0,80,10,0,0,0,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Hedra,1.2,1,0,80,0,0,0,10,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Hour One,1.2,1,0,80,0,0,10,0,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,LOVO,1.2,1,0,80,0,0,0,0,0,10,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Lumen5,1.2,1,0,80,0,0,10,0,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Midjourney,1.2,1,0,80,0,0,0,0,0,0,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=36,Submagic,1.2,1,0,80,0,0,10,0,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=43,Kapwing,0.0,0,0,80,0,0,0,0,0,0,0,0
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,=43,Vidyard,0.0,0,0,80,0,0,0,0,0,0,0,0

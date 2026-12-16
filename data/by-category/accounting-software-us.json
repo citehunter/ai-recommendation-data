@@ -1,0 +1,3466 @@
+{
+ "category": "accounting-software-us",
+ "title": "Accounting software",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best accounting software for a small business in the US right now?",
+  "Which accounting software would you recommend for a freelancer, and why?",
+  "Compare the top accounting software for small businesses.",
+  "Which accounting software do accountants and bookkeepers trust most?",
+  "What is the best accounting software for a business setting up its books for the first time?",
+  "Which accounting software gives the best value for money?",
+  "Are there good alternatives to the most popular small business accounting software?",
+  "What is the best invoicing and bookkeeping tool for a service business?",
+  "Which accounting software has the best customer reviews?",
+  "What accounting software would you choose for a growing company with inventory?"
+ ],
+ "table": [
+  {
+   "brand": "QuickBooks",
+   "answers": 80,
+   "share": 100.0,
+   "first": 53,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Xero",
+   "answers": 72,
+   "share": 90.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Zoho Books",
+   "answers": 70,
+   "share": 87.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 60,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 6,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "FreshBooks",
+   "answers": 64,
+   "share": 80.0,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 80,
+    "Grok": 80,
+    "Perplexity": 90
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 8,
+    "Grok": 8,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Wave",
+   "answers": 59,
+   "share": 73.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Sage",
+   "answers": 29,
+   "share": 36.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "NetSuite",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Odoo",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Patriot Software",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Microsoft Dynamics 365 Business Central",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GnuCash",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Gusto",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AccountEdge",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Acumatica",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bonsai",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FreeAgent",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HoneyBook",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Stripe",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TurboTax",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PayPal",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Quicken",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Ramp",
+   "answers": 1,
+   "share": 1.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Akaunting",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bill.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Invoice Ninja",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Puzzle",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ZipBooks",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "1-800Accountant",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bench",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bookkeeper360",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Brex",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Digits",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Expensify",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Found",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kashoo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kick",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Melio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pilot",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Square",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 25,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-small-business-accounting-software",
+    "https://uk.pcmag.com/smb-accounting/32761/the-best-small-business-accounting-software",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/reviews/zoho-books"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/the-best-accounting-software-for-small-business-8780908"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/business/software/best/accounting-software",
+    "https://www.nerdwallet.com/business/software/learn/accounting-software",
+    "https://www.nerdwallet.com/business/software/best/accounting-bookkeeping-apps",
+    "https://www.nerdwallet.com/business/software/best/quickbooks-online-alternatives",
+    "https://www.nerdwallet.com/business/software/best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/smallbusiness/comments/1hw68kd/owners_who_run_their_own_businesses_what/",
+    "https://www.reddit.com/r/smallbusiness/comments/1qvmalx/what_accounting_software_has_worked_best_for_your/",
+    "https://www.reddit.com/r/Bookkeeping/comments/pmdfy8/looking_for_inexpensive_or_free_bookkeeping/",
+    "https://www.reddit.com/r/Bookkeeping/comments/1g1p7uy/what_bookkeeping_software_do_tax_accountants_cpas/",
+    "https://www.reddit.com/r/Bookkeeping/comments/1j4jwom/best_bookkeeping_software_for_easy_entry_multiple/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 11,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=j40zkXUv2zc&vl=en-US&t=442",
+    "https://www.youtube.com/watch?v=j40zkXUv2zc",
+    "https://www.youtube.com/watch?v=4ApH7m-vJVk",
+    "https://www.youtube.com/watch?v=dsZTkvtBrZs",
+    "https://www.youtube.com/watch?v=qGHKiAAY9ms&t=349"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-quickbooks-alternatives/",
+    "https://www.forbes.com/advisor/business/software/best-accounting-software/",
+    "https://www.forbes.com/advisor/business/software/best-invoicing-software/",
+    "https://www.forbes.com/advisor/l/best-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 10,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/accounting",
+    "https://www.g2.com/categories/accounting/small-business",
+    "https://learn.g2.com/best-accounting-software",
+    "https://www.g2.com/categories/accounting?order=g2_score",
+    "https://g2.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-small-business-accounting-software/",
+    "https://fitsmallbusiness.com/accounting-software-buyers-guide-fb/",
+    "https://fitsmallbusiness.com/best-quickbooks-alternative/",
+    "https://fitsmallbusiness.com/best-accounting-software-for-freelancers/",
+    "https://fitsmallbusiness.com/best-startup-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/accounting-software/",
+    "https://www.capterra.com/accounting-software/s/small-businesses/",
+    "https://www.capterra.com/resources/accounting-software-pricing-report/",
+    "https://capterra.com/",
+    "https://www.capterra.com/p/142390/FreshBooks/pricing/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tgg-accounting.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tgg-accounting.com/best-accounting-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/categories/accounting-software/",
+    "https://www.business.com/articles/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-accounting-software-small-business",
+    "https://dupple.com/learn/best-invoicing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/bookkeeping-software-for-accountants",
+    "https://www.guideflow.com/blog/billing-and-invoicing-software",
+    "https://www.guideflow.com/blog/field-service-invoicing-software",
+    "https://www.guideflow.com/blog/enterprise-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-accounting-software-for-freelancers",
+    "https://rankite.com/blog/top-10-accounting-software-in-usa",
+    "https://rankite.com/blog/best-small-business-accounting-software",
+    "https://rankite.com/blog/best-accounting-software-for-beginners",
+    "https://rankite.com/blog/best-accounting-software-in-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/run/finance/free-accounting-tools-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business-software.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business-software.com/blog/best-accounting-software-small-business/",
+    "https://www.business-software.com/blog/user-friendly-accounting-software/",
+    "https://www.business-software.com/blog/quickbooks-alternatives-on-premise-and-cloud-accounting-solutions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-accounting-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deliberatedirections.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://deliberatedirections.com/quickbooks-alternatives-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecombuilderinsider.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecombuilderinsider.com/",
+    "https://ecombuilderinsider.com/best-accounting-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://technologyadvice.com/blog/accounting/best-free-accounting-software/",
+    "https://technologyadvice.com/blog/accounting/best-self-employed-accounting-software/",
+    "https://technologyadvice.com/accounting/best-free-cloud-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-accounting-software-small-business",
+    "https://toolradar.com/guides/best-bookkeeping-software",
+    "https://toolradar.com/guides/best-invoicing-software",
+    "https://toolradar.com/statistics/accounting",
+    "https://toolradar.com/reports/accounting-software-statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bluevine.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bluevine.com/blog/quickbooks-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesssoftwareconsensusindex.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://businesssoftwareconsensusindex.com/accounting-and-financial-management-software/general-purpose-small-business-accounting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cpaforge.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cpaforge.com/best/best-accounting-software-freelancers-self-employed",
+    "https://www.cpaforge.com/best/best-accounting-software-small-business",
+    "https://www.cpaforge.com/best/best-invoice-apps-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/61569354306639/posts/i-finally-asked-a-cpa-the-question-weve-all-been-afraid-to-ask-why-does-quickboo/122169674990645143/",
+    "https://www.facebook.com/groups/SmallBusinessHelper/posts/1251312868816089/",
+    "https://www.facebook.com/groups/598196738112057/posts/1707645710500482/",
+    "https://www.facebook.com/MerchantMaverick/videos/quickbooks-online-review-who-quickbooks-is-best-for/798296399331954/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "sdocpa.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sdocpa.com/bookkeeping-software-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startcosts.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://startcosts.com/guides/best-accounting-software-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tonicoftech.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tonicoftech.com/best-small-business-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/accounting-bookkeeping-software-freelance/",
+    "https://zapier.com/blog/best-accounting-software/",
+    "https://zapier.com/blog/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-small-business-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arealnews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arealnews.com/best-accounting-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beltstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.beltstack.com/accounting/best-for/freelancers",
+    "https://www.beltstack.com/invoicing/guides/best-invoicing-software-for-service-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/for/small-business/accounting-software-for-small-business-tools/",
+    "https://busynessprofile.com/best/inventory-accounting-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleverence.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cleverence.com/articles/for-business/best-accounting-software-with-inventory-3842/",
+    "https://www.cleverence.com/articles/for-business/best-accounting-software-for-inventory-management-4729/",
+    "https://www.cleverence.com/articles/for-business/best-accounting-software-with-inventory-management-4827/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-accounting-software-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finaleinventory.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finaleinventory.com/guides/accounting-and-inventory-software/inventory-and-accounting-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/accounting/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstreviewers.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://software.firstreviewers.com/best-accounting-software-freelancers/",
+    "https://software.firstreviewers.com/best-accounting-software-inventory/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fueler.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fueler.io/blog/best-accounting-software-for-small-businesses-in-the-us",
+    "https://fueler.io/blog/best-accounting-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/accounting-firm-software",
+    "https://hackceleration.com/labs/best/invoicing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inc.com/tanza-loudenback/the-best-small-business-accounting-software/91365795"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/best-business-accounting-software-2026-comparison/",
+    "https://kurums.com/best-accounting-software-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ledgertreefinancialgroup.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ledgertreefinancialgroup.com/quickbooks-vs-xero-vs-freshbooks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "numerawisesolutions.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.numerawisesolutions.com/freshbooks-vs-quickbooks-vs-xero/",
+    "https://www.numerawisesolutions.com/top-bookkeeping-tools-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "perfectcoats.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.perfectcoats.com/best-accounting-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productsverdict.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.productsverdict.com/best-accounting-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rho.co",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rho.co/blog/best-invoicing-tools-for-startups",
+    "https://www.rho.co/blog/best-invoicing-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/accounting/",
+    "https://www.softwareadvice.com/accounting/online-accounting-software-comparison/",
+    "https://www.softwareadvice.com/category/506-small-business-accounting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareworld.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareworld.co/accounting-software-usa/",
+    "https://www.softwareworld.co/billing-and-invoicing-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/best-accounting-software-for-small-businesses-2026-5-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "successknocks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://successknocks.com/quickbooks-vs-xero-vs-freshbooks/",
+    "https://successknocks.com/best-accounting-software-for-small-business-3/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techjockey.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techjockey.com/us/category/accounting-software/small-business",
+    "https://www.techjockey.com/us/category/billing-invoicing-software/small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accoru.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://accoru.com/blog/best-accounting-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accountingfreedom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.accountingfreedom.com/quickbooks-vs-xero-small-business-taxes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accountingseed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.accountingseed.com/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acculinkcpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://acculinkcpa.com/blog/quickbooks-online-vs-xero-vs-sage-vs-freshbooks-vs-zoho-books-complete-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acobloom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.acobloom.com/blog/accounting-software-usa-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adagemarketers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://adagemarketers.com/accounting/bookkeeping-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airwallex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airwallex.com/en-us/blog/best-billing-and-software-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apsense.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.apsense.com/article/848442-top-10-accounting-software-for-businesses-in-the-usa-2025.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arhamdigitals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://arhamdigitals.com/quickbooks-vs-xero-vs-wave-vs-zoho-books/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/best-accounting-software-tested-scored/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankreconciler.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bankreconciler.app/blog/quickbooks-vs-xero-vs-freshbooks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/01/27/best-accounting-software-small-business-complete-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "becker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.becker.com/blog/career/accounting-software-for-accountants-and-cpa-firms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/site/shop/accounting-software-for-service-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterbusinessadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://betterbusinessadvice.com/best-accounting-software-for-small-business-april-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "billtoolbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://billtoolbox.com/quickbooks-solopreneur-review-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizle.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bizle.ai/learn/accounting-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizstackhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bizstackhub.com/best/accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bookkeepers.org.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bookkeepers.org.uk/out/312482/Bookkeeper-Technology-Index-2026.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boulaygroup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://boulaygroup.com/the-best-accounting-software-for-outsourced-bookkeeping-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.org/finance/accounting/best-accounting-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/7543-best-accounting-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buyersprint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://buyersprint.com/2026/04/24/quickbooks-vs-xero-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "certumsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.certumsolutions.com/library/best-accounting-software-for-small-business-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cfopresso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cfopresso.com/reviews/best-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapestaccountingsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cheapestaccountingsoftware.com/freelancer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparedge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparedge.com/best/accounting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://costbench.com/best/accounting-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cpapracticeadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cpapracticeadvisor.com/2026/05/11/2026-readers-choice-awards-spotlight-the-best-accounting-tax-small-business-tech/182723/",
+    "https://www.cpapracticeadvisor.com/2025/05/09/accountants-and-tax-pros-rank-their-favorite-tech-2025-readers-choice-award-winners-announced/160262/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crowdreviews.com/best-small-business-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "curatesuite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://curatesuite.com/accounting/articles/accounting-software-for-small-business-with-inventory"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "danielsonservices.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://danielsonservices.com/guide/best-accounting-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deelo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.deelo.ai/best/accounting-for-accounting-firms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dynamicssquare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dynamicssquare.com/blog/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "essencevitae.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://essencevitae.com/best-quickbooks-alternatives-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertmarket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.expertmarket.com/accounting/best-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financial-cents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financial-cents.com/resources/articles/top-apps-for-accountants-bookkeepers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finitac.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://finitac.com/best-accounting-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fintechessential.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.fintechessential.com/business-finance/accounting/best-accounting-software-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firecrawl.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.firecrawl.dev/alexandria/alternatives/quickbooks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortune.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.fortune.com/article/accounting-software-inventory-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortunly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fortunly.com/business/best-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freelancepick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.freelancepick.com/accounting-software",
+    "https://www.freelancepick.com/blog/best-accounting-software-freelancers-2026-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freelancer-rate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freelancer-rate.com/guides/accounting-software-freelancers.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freelancerguidehub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freelancerguidehub.com/articles/best-accounting-software-freelancers.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getply.com/blog/best-inventory-management-software-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gitnux.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gitnux.org/best/inventory-management-and-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "handifox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.handifox.com/handifox-blog/best-accounting-software-with-inventory-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "happay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://happay.com/blog/best-bookkeeping-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hellobooks.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://hellobooks.ai/best-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostinger.com/tutorials/best-invoicing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/business-software/accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/popular/best-accounting-software-for-small-business-with-inventory/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "invoicefly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://invoicefly.com/academy/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.itpro.com/business-operations/accounting/362310/best-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jetpackworkflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://jetpackworkflow.com/accounting-software-for-cpa-firms-bookkeepers-accountants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "johngaltfinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://johngaltfinance.com/blog/quickbooks-vs-xero-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "journalofaccountancy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.journalofaccountancy.com/issues/2026/sep/2026-tax-software-survey/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jupid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jupid.com/blog/best-accounting-software-freelancers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-accounting-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kissingerassoc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kissingerassoc.com/blog/erp-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kmkventures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kmkventures.com/freshbooks-vs-quickbooks-vs-xero/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-accounting-software-for-small-business-with-inventory/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logiframe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://logiframe.com/us/insights/quickbooks-vs-xero-vs-netsuite"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "milestone.inc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://milestone.inc/blog/what-program-do-most-accountants-use"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mitti.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mitti.com/apps/inventory-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-accounting-software-for-small-business/?xid=mcclatchy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myofficeops.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://myofficeops.com/resources/accounting-software-for-small-business-with-inventory/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nationaldebtrelief.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nationaldebtrelief.com/blog/financial-wellness/budgeting/the-best-free-accounting-software-for-home-and-personal-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ncacpahub.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://ncacpahub.org/resource/g2-for-accounting-5-top-rated-accounting-software-options-for-midsize-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nimblechapps.finance",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://nimblechapps.finance/resources/blog/is-wave-accounting-still-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onebridgeaccounting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://onebridgeaccounting.com/blog/best-accounting-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outsourceaccelerator.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.outsourceaccelerator.com/articles/accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plugbooks.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://plugbooks.io/best-accounting-system-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posnation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.posnation.com/blog/best-accounting-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "predawnaccounting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://predawnaccounting.com/accounting-software-for-cpa-firms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "procstat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://procstat.com/knowledge-center/blog/quickbooks-vs-xero-vs-wave-which-one-really-fits-your-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qelmorix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://qelmorix.com/blogs/news/best-accounting-software-programs-to-buy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quillforms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quillforms.com/best-invoicing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramosaccounting.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ramosaccounting.net/blog-posts/best-bookkeeping-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reconcileiq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reconcileiq.com/blog/quickbooks-vs-xero-vs-freshbooks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remogrid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.remogrid.com/blog/freelancing/best-accounting-software-for-freelancers-wave-vs-freshbooks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remotesbook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://remotesbook.com/quickbooks-vs-xero-vs-netsuite/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/erp-finance/best-accounting-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rssing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://accounting6432.rssing.com/chan-77439476/article65.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runsmartguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://runsmartguide.com/quickbooks-alternative.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-accounting-software/",
+    "https://saascritique.com/best/accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-accounting-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saassoftware.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saassoftware.org/best/bookkeeping-and-accountancy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasversus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.saasversus.com/compare/quickbooks-vs-xero-vs-freshbooks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/product/ramp-management/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/financial-management-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seperacollege.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.seperacollege.com/the-10-most-popular-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesshq.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smallbusinesshq.co/quickbooks-vs-xero/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareindustryreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.softwareindustryreviews.com/pages/best-accounting-small-business.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/bookkeeping/for-startup/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "staila.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://staila.app/reports/accounting-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-accounting-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suitedash.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://suitedash.com/best-invoicing-software-for-service-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "synder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://synder.com/blog/8-best-free-quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tajaccountants.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tajaccountants.co.uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/accounting-software/best-accounting-software-self-employed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbigs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techbigs.com/use-cases/accounting-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techraisal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techraisal.com/blog/best-invoicing-software-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techsifted.com/roundups/best-accounting-software-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tellonefinancialservicesscholarship.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tellonefinancialservicesscholarship.com/7-best-software-for-small-business-accounting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theccbb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://theccbb.com/small-business-tools-for-tax-bookkeeping-top-quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecfoclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thecfoclub.com/tools/best-cheap-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguidex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theguidex.com/resources/best-accounting-software-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehartford.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thehartford.com/insights-center/business-management/best-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theledgerlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theledgerlabs.com/xero-vs-netsuite-an-accountants-side-by-side-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesaaspicker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thesaaspicker.com/best-accounting-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesaninfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thesaninfo.com/best-accounting-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesoftwarebrief.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thesoftwarebrief.com/best/accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechhacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechhacker.com/2026/11/08/best-accounting-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thrdwn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thrdwn.com/reports/xero"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truearo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://truearo.com/quickbooks-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/efile4biz.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wordpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://weaccountax.wordpress.com/2018/06/08/5-best-accounting-programs-for-small-businesses-other-than-quickbooks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldmetrics.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://worldmetrics.org/best/bookkeepers-software/",
+    "https://worldmetrics.org/best/accountants-accounting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xconcile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://xconcile.com/blog/the-10-best-accounting-and-bookkeeping-software-for-accounting-firms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zendikt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zendikt.com/top-10-small-business-accounting-software/united-states"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

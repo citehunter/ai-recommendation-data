@@ -1,0 +1,3952 @@
+{
+ "category": "crm-us",
+ "title": "CRM software",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best CRM for a small business in the US right now?",
+  "Which CRM software would you recommend for a 10-person sales team, and why?",
+  "Compare the top CRM platforms for small and mid-sized companies.",
+  "Which CRM do sales teams trust most?",
+  "What is the easiest CRM to set up for a company using one for the first time?",
+  "Which CRM gives the best value for money as the team grows?",
+  "Are there good alternatives to the most popular CRM platforms?",
+  "What should a B2B company look for when choosing a CRM, and which ones meet those criteria?",
+  "Which CRM software has the best customer reviews?",
+  "What is the best free or low-cost CRM for a startup?"
+ ],
+ "table": [
+  {
+   "brand": "HubSpot",
+   "answers": 80,
+   "share": 100.0,
+   "first": 37,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Zoho CRM",
+   "answers": 77,
+   "share": 96.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Pipedrive",
+   "answers": 65,
+   "share": 81.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Salesforce",
+   "answers": 64,
+   "share": 80.0,
+   "first": 17,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Freshsales",
+   "answers": 27,
+   "share": 33.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Bigin",
+   "answers": 26,
+   "share": 32.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "monday.com",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Microsoft Dynamics 365",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Close CRM",
+   "answers": 17,
+   "share": 21.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Less Annoying CRM",
+   "answers": 16,
+   "share": 20.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Attio",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Capsule CRM",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bitrix24",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EspoCRM",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ActiveCampaign",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Copper",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Odoo",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SuiteCRM",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Airtable",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EngageBay",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kylas",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "NetHunt CRM",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Notion",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Streak",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SugarCRM",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Twenty",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Creatio",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Keap",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nutshell",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SAP",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Apollo.io",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ClickUp",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Follow Up Boss",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Oracle",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Salesflare",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vtiger",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Agile CRM",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "folk",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "noCRM.io",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Salesmate",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zendesk Sell",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Insightly",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nimble",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "g2.com",
+   "answers": 12,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/crm",
+    "https://www.g2.com/articles/best-crm-software",
+    "https://www.g2.com/categories/crm?order=popular",
+    "https://www.g2.com/categories/crm?category=cms&amp%3Border=g2_score&amp%3Bpage=7",
+    "https://www.g2.com/categories/sales-performance-management"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-crm-software",
+    "https://www.pcmag.com/picks/the-best-small-business-crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=FdO8GzQ8c90",
+    "https://www.youtube.com/watch?v=0p92peQETVk&t=365",
+    "https://www.youtube.com/watch?v=jw56mA9e91E",
+    "https://www.youtube.com/watch?v=8VznUtvIpLE&vl=en",
+    "https://www.youtube.com/watch?v=t2KHDUHCCyo&vl=en&t=29"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/best-crm-software-reviews-analysis/",
+    "https://www.capterra.com/small-business-crm-software/",
+    "https://www.capterra.com/customer-relationship-management-software/trending-topics/is-it-worth-leaving-salesforce-for-a-simpler-crm-when-an-11-50-person-team-uses-only-a/",
+    "https://capterra.com/",
+    "https://www.capterra.com/customer-relationship-management-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-crm-software/",
+    "https://www.forbes.com/advisor/business/software/best-crm-small-business/",
+    "https://www.forbes.com/advisor/business/software/best-free-crms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gilzor.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gilzor.com/insights/best-b2b-crm",
+    "https://www.gilzor.com/insights/best-crm-for-sales-teams",
+    "https://www.gilzor.com/insights/best-crm-for-small-business",
+    "https://www.gilzor.com/insights/best-free-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/CRM/comments/1mbg7r2/whats_a_good_simple_alternative_to_crms_for_small/",
+    "https://www.reddit.com/r/CRMSoftware/comments/1uqqe44/zoho_vs_hubspot_vs_salesforce_for_a_10person_team/",
+    "https://www.reddit.com/r/CRMSoftware/comments/1sv06lp/whats_the_best_crm_for_small_business_owners/",
+    "https://www.reddit.com/r/CRM/comments/1y5t7zx/best_crm_for_small_businesses/",
+    "https://www.reddit.com/r/CRMSoftware/comments/1t7tp4e/best_crm_for_sales_reps_to_track_leads_and_close/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-crms-for-small-business/",
+    "https://zapier.com/blog/salesforce-alternatives/",
+    "https://zapier.com/blog/hubspot-alternatives/",
+    "https://zapier.com/blog/best-crm-app/",
+    "https://zapier.com/blog/best-free-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/crm",
+    "https://toolradar.com/guides/best-crm-for-b2b",
+    "https://toolradar.com/best/crm/for/small-businesses",
+    "https://toolradar.com/guides/best-crm-for-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/best-crm-software-2026-reviews-pricing-feature-comparison",
+    "https://www.spotsaas.com/blog/best-crm-alternatives-2026",
+    "https://www.spotsaas.com/blog/best-crm-for-startups",
+    "https://www.spotsaas.com/blog/best-free-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pipelinecrm.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pipelinecrm.com/blog/best-sales-crm-software/",
+    "https://pipelinecrm.com/blog/sales-team-management-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-a-good-CRM-software-for-repeat-sales-to-same-customers",
+    "https://www.quora.com/What-are-some-alternatives-to-using-a-CRM-like-Salesforce",
+    "https://www.quora.com/What-are-a-few-important-things-to-consider-when-choosing-a-CRM-vendor",
+    "https://www.quora.com/What-s-the-best-CRM-for-a-growing-B2B-company"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-crm-for-sales-teams/",
+    "https://saascrmreview.com/crm-pricing/",
+    "https://saascrmreview.com/best-crm-for-b2b/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-crms-for-small-business",
+    "https://emergent.sh/learn/best-free-crms-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-simple-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gain.io",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gain.io/blog/best-crm-software-for-small-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/product/sales-execution-crm/alternatives",
+    "https://www.gartner.com/reviews/market/crm-customer-engagement-center"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/crm-startups",
+    "https://hackceleration.com/labs/best/crm-sales-teams",
+    "https://hackceleration.com/labs/best/crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/crm-software/",
+    "https://www.itechguides.com/best/small-business-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maximizer.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://uk.maximizer.com/blog/best-simple-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotio.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spotio.com/blog/crm-for-sales-reps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/best/crm-sales"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcrmplatforms.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestcrmplatforms.com/",
+    "https://bestcrmplatforms.com/best-crm-for-small-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/7839-best-crm-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clarify.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.clarify.ai/blog/easy-to-use-crm",
+    "https://www.clarify.ai/blog/best-crms-for-b2b-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "delveant.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://delveant.com/blog/easy-to-use-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fayedigital.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://fayedigital.com/blog/best-sales-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-crm-software",
+    "https://www.flozic.ai/blog/alternatives/pipedrive-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getcoherence.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getcoherence.io/blog/best-crm-tools-small-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "larksuite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.larksuite.com/en_us/blog/crm-alternatives",
+    "https://www.larksuite.com/en_us/blog/affordable-crm-software",
+    "https://www.larksuite.com/en_us/blog/crm-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/simplest-crm-small-business-start-with/",
+    "https://www.lilachbullock.com/best-crm-for-b2b/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "novo.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.novo.co/software/best-crm-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onepagecrm.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.onepagecrm.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagedart.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pagedart.com/blog/best-crm-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/guides/choosing-software/how-to-choose-a-crm-for-b2b-sales",
+    "https://resources.rework.com/guides/crm-implementation/crm-buyers-checklist"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rox.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rox.com/articles/crm-for-b2b",
+    "https://www.rox.com/articles/best-sales-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runsonwhat.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.runsonwhat.com/blog/best-crm-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sales-surge.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sales-surge.io/resources/crm-comparison/",
+    "https://www.sales-surge.io/compare/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scrap.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://scrap.io/best-crm-for-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "setshape.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://setshape.com/blog/best-sales-crm-for-sales-teams",
+    "https://setshape.com/blog/best-crm-for-customer-service-support"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/crm/",
+    "https://www.softwareadvice.com/crm/online-crm-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-crm-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stamina.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://stamina.io/blog/best-crm-for-sales-teams",
+    "https://stamina.io/blog/best-free-crm-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "superdupr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://superdupr.com/blog/salesforce-alternatives",
+    "https://superdupr.com/blog/pipedrive-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surveysparrow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://surveysparrow.com/blog/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techsifted.com/comparisons/hubspot-alternative-2026/",
+    "https://www.techsifted.com/roundups/best-crm-for-startups-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecrmforce.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.thecrmforce.com/blog/best-crm-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vettlo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://vettlo.com/tools/best-crm-for-small-business/",
+    "https://vettlo.com/tools/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "woofresh.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://woofresh.com/best-crm-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xero.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.xero.com/us/guides/crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "1solutions.biz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.1solutions.biz/best-free-crms-for-startups-and-smbs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acp-24.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kb.acp-24.com/crm-pricing-comparison-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adagemarketers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://adagemarketers.com/crm/crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiola.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aiola.ai/blog/salesforce-data-quality-trust/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolpick.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolpick.org/blog/best-crm-tools-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aixoria.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aixoria.com/which-crm-is-beginner-friendly/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "algorcomp.pl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.algorcomp.pl/en/knowledge-base/how-to-choose-crm-mid-sized-company-decision-criteria"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appvizer.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appvizer.co.uk/magazine/customer/client-relationship-mgt/crm-b2b"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arealnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arealnews.com/best-crm-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "argentocrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://argentocrm.com/blog/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "automationclarityhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://automationclarityhub.com/crms/best-crm-for-sales-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axiomworkspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://axiomworkspace.com/articles/best-sales-crm-systems-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "b2bsaastools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://b2bsaastools.com/blog/choosing-b2b-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcrmforstartups.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestcrmforstartups.com/free-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcrmpick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestcrmpick.com/guides/best-crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizstackreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bizstackreview.com/email-marketing/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandclickx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brandclickx.com/crm-software-in-the-world/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builts.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://builts.ai/blog/best-crm-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busicdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://busicdigital.com/insights/which-crm-best-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesslang.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://businesslang.com/best/best-crm-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "careercloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://careercloud.com/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citewake.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citewake.com/editions/2026-11/crm-software/questions/h17"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickreach.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.clickreach.io/blog/simple-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codroiditlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://codroiditlabs.com/best-crm-for-sales-team/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "commercepundit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.commercepundit.com/blog/best-crm-software-2026-top-7-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "credence-intel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://credence-intel.com/guides/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creditforstartups.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://creditforstartups.com/resources/free-crm-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crmfullform.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://crmfullform.com/blog/most-popular-crm-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crmpickers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://crmpickers.com/best-crm/best-crm-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crmpickle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://crmpickle.com/best-crm-for-sales-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crms.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://crms.to/articles/best-crms-for-growing-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crmswitch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://crmswitch.com/buying-crm/crm-software-selection-criteria/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crozdesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://crozdesk.com/customer-service-crm/crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cxtoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cxtoday.com/gartner-magic-quadrant-crm-sales-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cynthiaconcierge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cynthiaconcierge.com/blog/best-crm-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "databox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://databox.com/best-crm-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "decisioncircuit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.decisioncircuit.com/crm/best/best-simple-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dmflows.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dmflows.com/top-crms-for-sales/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-crm-for-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "efficient.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://efficient.app/best/crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "effiqs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.effiqs.com/blog/crm-selection-b2b-saas"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elidayjuma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://elidayjuma.com/10-best-crm-for-startups-free-and-paid/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailvendorselection.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emailvendorselection.com/hubspot-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enterpret.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.enterpret.com/guides/g2-vs-capterra----the-6-top-rated-feedback-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europeansealing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.europeansealing.com/news/how-to-choose-the-right-crm-for-your-b2b-company"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertmarket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.expertmarket.com/crm/best-simple-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fincrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fincrm.com/the-best-free-crm-for-small-business-a-complete-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/crm/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findymail.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.findymail.com/blog/b2b-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "founderpaths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://founderpaths.com/post/crm-software-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeinsteadof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freeinsteadof.com/blog/open-source-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fueler.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fueler.io/blog/best-crm-software-for-small-businesses-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getapp.com/customer-management-software/customer-satisfaction/f/crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getbigfoot360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getbigfoot360.com/feeds/blog/best-crm-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getgangly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getgangly.com/best/crm-for-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpricepulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.getpricepulse.com/blog/crm-pricing-guide-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getsales.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getsales.io/blog/best-crm-for-sales-productivity-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globaltechstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globaltechstack.com/blog/best-crm-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gohighlevel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gohighlevel.com/post/top-crms-for-small-businesses-that-dont-want-a-complicated-setup"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gushwork.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gushwork.ai/feeds/blog/best-crm-software-sales-reps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heypond.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://heypond.app/blog/easiest-crm-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hikko.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hikko.com/blog/salesforce-vs-other-enterprise-crms-an-honest-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostinger.com/tutorials/top-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hy.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hy.digital/blog/buyers-guide-to-choosing-the-right-crm-for-your-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "infyways.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.infyways.com/best-crm-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instantly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://instantly.ai/blog/best-crm-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "interakt.shop",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.interakt.shop/sales-crm/best-small-teams-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iseeit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://now.iseeit.com/best-crms-for-sales-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itbrandpulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itbrandpulse.com/wp-content/uploads/2026/05/Brand-Leader-Report_CRM-Platforms_May-2026.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "juicygooseycrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.juicygooseycrm.com/best-free-crm-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "junepoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://junepoint.com/reviews/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krauss-gmbh.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.krauss-gmbh.com/blog/crm-auswahl-kriterien-b2b-mittelstand"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lairedigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lairedigital.com/blog/hubspot-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "layer3labs.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.layer3labs.io/comparisons/hubspot-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leader.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://leader.net/2025/12/14/best-crm-for-small-businesses-in-the-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/choosing-your-crm-comprehensive-guide-essential-features"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "loca.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://loca.us/blog/crm-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicballs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://logicballs.com/blog/best-simple-crm-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luacrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://luacrm.com/zm/blog-detail/startup-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makesuccessonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://makesuccessonline.com/best-tools/crm-software-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingeye.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.marketingeye.com/choosing-a-crm-what-growing-b2b-companies-get-wrong-before-they-even-start/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martech.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.martech.blog/best-tools/crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/crm-sales-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mean.ceo",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.mean.ceo/alternatives-to-salesforce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "npws.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.npws.net/blog/crm-buyers-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytech.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nytech.in/best-crm-for-sales-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ones.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ones.com/blog/10-best-crm-software-picks-for-growing-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcecrms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://opensourcecrms.com/blog/most-starred-open-source-crms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ottokit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ottokit.com/blog/best-crm-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parlel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://parlel.com/guides/best-crm-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "process.st",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.process.st/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productsverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.productsverdict.com/blog/best-crm-software-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prospectok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://prospectok.com/blog/best-crm-software-b2b-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prospeo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://prospeo.io/s/crm-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purist.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.purist.online/pages/blog/best-crm-for-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "questo.media",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://leadspark.questo.media/pages/crm-pricing-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ramp.com/vendors/categories/crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "randgroup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.randgroup.com/insights/microsoft/dynamics-365/customer-engagement/sales/best-crm-software-for-mid-sized-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reevo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reevo.ai/blog/salesforce-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remotereps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://remotereps.com/services/sales-outsourcing/comparison-on-the-top-5-crm-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "revspire.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.revspire.io/resources/blogs/top-10-crm-software-of-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rings.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rings.ai/blog/b2b-crm-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "routine-automation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://routine-automation.com/blog/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasgoodies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saasgoodies.com/crm-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/list/top-crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "salesbond.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://salesbond.app/blog/best-crm-software-by-business-type/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "salestechspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.salestechspace.com/solutions/crm-lead-management/best-b2b-sales-crms-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sasanova.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sasanova.com/guides/crm-cost-over-3-years"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scalry.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://scalry.com/blogs/best-crm-for-small-business-2026-how-to-choose-by-team-size-and-budget"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seesaa.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://darsadastam.seesaa.net/article/509108373.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "singleclic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://singleclic.com/best-crm-software-for-mid-size-business-3/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slateindex.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://slateindex.ai/prompt/alternatives-to-the-most-popular-crm-qx5zxm4ysc"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesssoftwareguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smallbusinesssoftwareguide.com/guides/best-crm-software-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smart-it.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ce.smart-it.com/en/blog-post/best-crm-systems-ranking-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softexit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softexit.com/pipedrive-vs-hubspot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "software-develop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://software-develop.com/blog/best-crm-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwarereviews.com/awards/data-quadrant-awards-2024-lead-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solutionscompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://solutionscompared.com/compare/top-10-crms-small-medium-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackkite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stackkite.com/compare/zoho-crm-vs-hubspot-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackreporter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackreporter.com/crm/best-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacksheriff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stacksheriff.com/tools/best-crm-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startupowl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://startupowl.com/grow/crm-for-startups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startups.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://startups.co.uk/crm-software/best-crm-for-small-business-uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stingosales.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.stingosales.com/best-crm-software-for-b2b"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "synebo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.synebo.io/blog/how-to-choose-a-crm-system-for-your-b2b-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/crm-software/simplest-crm-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbuzzireland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techbuzzireland.com/2026/02/09/8-alternatives-to-crm-software-are-they-worth-the-hassle/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://technologyadvice.com/?p=139831"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.techradar.com/reviews/hubspot-crm-review",
+    "https://www.techradar.com/pro/software-services/less-annoying-crm-review",
+    "https://www.techradar.com/reviews/pipedrive-crm-review",
+    "https://www.techradar.com/best/best-crm-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtarget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techtarget.com/news/How-to-choose-the-right-CRM-software-for-your-organization/849168/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecrmscout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thecrmscout.com/guides/simple-crms-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefrontkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefrontkit.com/blogs/hubspot-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theoutboundgame.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theoutboundgame.com/best-crm-for-sales/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therevenuethesis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://therevenuethesis.com/sales/crm-for-b2b"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechbasket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thetechbasket.com/hubspot-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thinkcapadvisors.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thinkcapadvisors.com/post/best-crm-software-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinyfish.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tinyfish.ai/deep-work/which-crm-should-a-10-person-team-pick"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomba.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tomba.io/blog/best-crm-for-sales-reps",
+    "https://tomba.io/blog/best-crm-for-sales-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topchoicefor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topchoicefor.com/business/software-saas/crm/best-crm-for-sales-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/crm-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triedandpaid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://triedandpaid.com/crm/guides/what-is-the-easiest-crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trinitywired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trinitywired.com/best-crm-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trulycritic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trulycritic.com/blog/best-crm-software-for-sales-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "twilead.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://twilead.com/whats-the-best-crm-for-a-10person-sales-team/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upwisepro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://upwisepro.com/the-comparison-of-the-best-crms-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ventureharbour.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://ventureharbour.com/crm-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vycte.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.vycte.com/en/blog/elegir-crm-pyme-b2b"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websoftreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://websoftreview.com/blog/best-free-crm-software-for-startups-and-small-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webzeto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://webzeto.com/best-crm-tools-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichcrms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whichcrms.com/alternatives-to-hubspot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisestamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.wisestamp.com/blog/crm-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/crm/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpdailylive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wpdailylive.com/crm/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-small-business-crm-software/",
+    "https://www.zdnet.com/article/best-crm-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zeeg.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zeeg.me/en/blog/post/simple-crm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zelitesolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://zelitesolutions.com/how-to-choose-the-right-crm/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

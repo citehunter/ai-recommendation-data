@@ -1,0 +1,2541 @@
+{
+ "category": "headphones-us",
+ "title": "Headphones",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 79,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 9,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best headphones you can buy in the US right now?",
+  "Which noise-cancelling headphones would you recommend, and why?",
+  "Compare the top wireless earbuds available in the US.",
+  "Which headphone brand do audio reviewers trust most?",
+  "What are the best headphones for someone buying a good pair for the first time?",
+  "Which headphones give the best value for money under $150?",
+  "Are there good alternatives to the most popular premium headphones?",
+  "What are the best headphones for working out and running?",
+  "Which headphones have the best customer reviews?",
+  "What are the best headphones for long flights and travel?"
+ ],
+ "table": [
+  {
+   "brand": "Sony",
+   "answers": 70,
+   "share": 88.6,
+   "first": 42,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 78,
+    "Grok": 90,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Bose",
+   "answers": 67,
+   "share": 84.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 89,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Sennheiser",
+   "answers": 55,
+   "share": 69.6,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 44,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Soundcore",
+   "answers": 54,
+   "share": 68.4,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 44,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Apple",
+   "answers": 52,
+   "share": 65.8,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 44,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "JBL",
+   "answers": 22,
+   "share": 27.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 33,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Beats",
+   "answers": 20,
+   "share": 25.3,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 22,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Audio-Technica",
+   "answers": 16,
+   "share": 20.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Beyerdynamic",
+   "answers": 12,
+   "share": 15.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bowers & Wilkins",
+   "answers": 12,
+   "share": 15.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Shokz",
+   "answers": 10,
+   "share": 12.7,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Focal",
+   "answers": 10,
+   "share": 12.7,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Samsung",
+   "answers": 9,
+   "share": 11.4,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Audeze",
+   "answers": 8,
+   "share": 10.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HiFiMAN",
+   "answers": 8,
+   "share": 10.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nothing Ear",
+   "answers": 8,
+   "share": 10.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Technics",
+   "answers": 8,
+   "share": 10.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Pixel Buds",
+   "answers": 6,
+   "share": 7.6,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Philips",
+   "answers": 4,
+   "share": 5.1,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AKG",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DALI",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jabra",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skullcandy",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "1MORE",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EarFun",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Edifier",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shure",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bang & Olufsen",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Grado",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Marshall",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Master & Dynamic",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Moondrop",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Razer",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Corsair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HyperX",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Logitech",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Plantronics",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Raycon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Soundpeats",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SteelSeries",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "rtings.com",
+   "answers": 37,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/headphones/reviews/best/headphones",
+    "https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling",
+    "https://www.rtings.com/headphones/reviews/best/by-feature/wireless-bluetooth",
+    "https://www.rtings.com/headphones/reviews/best/brands",
+    "https://www.rtings.com/headphones/reviews/best/wireless-earbuds"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundguys.com",
+   "answers": 22,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.soundguys.com/best-headphones-2559/",
+    "https://www.soundguys.com/best-budget-noise-cancelling-headphones-7142/",
+    "https://www.soundguys.com/best-wireless-earbuds-2-14313/",
+    "https://www.soundguys.com/best-workout-earbuds-2719/",
+    "https://www.soundguys.com/best-headphones-for-music-120267/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/mobile/best-headphones/",
+    "https://www.cnet.com/tech/mobile/best-noise-canceling-headphones/",
+    "https://www.cnet.com/tech/mobile/peoples-picks-2026-headphones-earbuds/",
+    "https://www.cnet.com/tech/mobile/best-wireless-earbuds/",
+    "https://www.cnet.com/tech/mobile/as-a-fitness-expert-these-are-the-earbuds-i-use-for-all-my-workouts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whathifi.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.whathifi.com/best-buys/headphones/best-noise-cancelling-headphones",
+    "https://www.whathifi.com/best-buys/headphones/best-headphones",
+    "https://www.whathifi.com/au/news/news-sennheisers-smarter-silencers-bring-flight-deck-technology-to-seat-32f",
+    "https://www.whathifi.com/headphones/wireless-headphones/what-hi-fi-awards-2026-sony-is-still-the-king-of-wireless-headphones-but-is-it-losing-its-grip-on-the-crown",
+    "https://www.whathifi.com/best-buys/best-audiophile-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=y6UPiCZq65A",
+    "https://www.youtube.com/watch?v=NFPgFc5KmOg",
+    "https://www.youtube.com/watch?v=uuj1C3AP-d4",
+    "https://www.youtube.com/watch?v=yKqFvbRyyF8",
+    "https://www.youtube.com/watch?v=f3DfJxvkN-8&t=46"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-headphones-expert-tested-reviewed-2026",
+    "https://mashable.com/tech/readers-choice-2026-audio-headphones-earbuds-speakers",
+    "https://mashable.com/roundup/best-noise-cancelling-headphones-2026-expert-approved",
+    "https://mashable.com/roundup/best-noise-cancelling-headphones-2026-expert-tested-reviewed",
+    "https://mashable.com/roundup/best-wireless-earbuds-hands-on-tested-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-noise-cancelling-headphones-au",
+    "https://www.tomsguide.com/us/best-wireless-earbuds,review-6160.html",
+    "https://www.tomsguide.com/audio/headphones/best-early-black-friday-headphones-deals-under-usd150-save-up-to-usd200-on-sony-soundcore-jbl-and-more",
+    "https://www.tomsguide.com/uk/best-picks/best-running-headphones",
+    "https://www.tomsguide.com/wellness/fitness/the-best-workout-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recordingnow.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://recordingnow.com/blog/best-noise-cancelling-headphones/",
+    "https://recordingnow.com/blog/best-noise-cancelling-headphones-under-100/",
+    "https://recordingnow.com/blog/best-headphones-for-gym/",
+    "https://recordingnow.com/blog/best-wireless-noise-cancelling-earbuds/",
+    "https://recordingnow.com/blog/best-travel-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rollingstone.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rollingstone.com/product-recommendations/tech/best-noise-canceling-headphones-1235398146/",
+    "https://www.rollingstone.com/product-recommendations/tech/best-over-ear-headphones-for-working-out-tested-1235539876/",
+    "https://www.rollingstone.com/product-recommendations/tech/best-travel-headphones-1108444/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/reviews/the-best-noise-canceling-headphones",
+    "https://www.cnn.com/cnn-underscored/reviews/the-best-over-ear-headphones",
+    "https://edition.cnn.com/cnn-underscored/reviews/best-travel-headphones",
+    "https://www.cnn.com/cnn-underscored/travel/editors-favorite-headphones-for-flying-2026",
+    "https://www.cnn.com/cnn-underscored/reviews/the-best-budget-earbuds"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-headphones/",
+    "https://www.nytimes.com/wirecutter/reviews/best-noise-cancelling-headphones/",
+    "https://www.nytimes.com/wirecutter/lists/recommended-headphones/",
+    "https://nytimes.com/wirecutter/reviews/best-noise-cancelling-headphones/",
+    "https://www.nytimes.com/wirecutter/reviews/best-over-ear-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-headphones",
+    "https://www.pcmag.com/articles/readers-choice-2026-headphones-speakers",
+    "https://www.pcmag.com/lists/best-wireless-headphones",
+    "https://www.pcmag.com/picks/airpod-alternatives-the-best-true-wireless-earbuds",
+    "https://www.pcmag.com/picks/the-best-earbuds-in-ear-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techgearlab.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techgearlab.com/topics/audio/best-wireless-earbuds",
+    "https://www.techgearlab.com/topics/audio/best-headphones",
+    "https://www.techgearlab.com/topics/audio/best-wireless-earbuds/ratings",
+    "https://www.techgearlab.com/catalog/headphones",
+    "https://www.techgearlab.com/topics/audio/best-workout-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2050631/most-reliable-wireless-headphones-brands-according-consumer-reports/",
+    "https://www.bgr.com/2211696/cheaper-over-ear-headphones-to-try-instead-of-airpods-max-2/",
+    "https://www.bgr.com/2279419/cheaper-alternatives-beats-headphones/",
+    "https://www.bgr.com/2039722/major-headphone-brands-ranked-worst-to-best-customer-satisfaction/",
+    "https://www.bgr.com/1997958/best-headphones-buy-amazon-according-audio-experts-october-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/tech/best-headphones",
+    "https://embed.businessinsider.com/guides/tech/best-noise-cancelling-headphones",
+    "https://embed.businessinsider.com/guides/tech/best-budget-headphones",
+    "https://embed.businessinsider.com/guides/tech/best-headphones-for-working-out",
+    "https://www.businessinsider.com/guides/tech/best-headphones-for-working-out"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/the-best-wireless-earbuds/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-wireless-headphone/",
+    "https://forbes.com/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-noise-canceling-earbuds/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/tech/a73926724/the-best-headphones/",
+    "https://www.goodhousekeeping.com/what-to-buy/tech/a73761561/headphones-buying-guide/",
+    "https://www.goodhousekeeping.com/what-to-buy/tech/a74065714/budget-headphones-with-premium-features/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "headphonesty.com",
+   "answers": 5,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.headphonesty.com/2026/06/headphone-brands-audiophiles-trust-despite-known-flaws/",
+    "https://www.headphonesty.com/2026/11/most-trustworthy-audio-brands/",
+    "https://www.headphonesty.com/2025/07/headphone-brands-audiophiles-trust-most/",
+    "https://www.headphonesty.com/2026/09/headphone-brands-reliability-red-flags-owner-reports/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/headphones/comments/1qzgkyd/in_2026_what_are_the_most_trustful_headphone/",
+    "https://www.reddit.com/r/headphones/comments/szgicy/which_headphone_brands_are_known_for_longevity/",
+    "https://www.reddit.com/r/HeadphoneAdvice/comments/1vz2q9w/need_recommendations_for_new_headphones_around_200/",
+    "https://www.reddit.com/r/runninglifestyle/comments/1rq153v/what_are_the_best_running_headphones_on_the/",
+    "https://www.reddit.com/r/HeadphoneAdvice/comments/1jlp37t/help_me_find_a_good_headphone_for_long_flights/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wired.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-wireless-earbuds/",
+    "https://www.wired.com/story/we-asked-audio-pros-to-blind-test-headphones-the-results-were-surprising/",
+    "https://www.wired.com/story/the-best-workout-headphones-and-earbuds/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/site/top-rated-products/top-rated-headphones/pcmcat748302046950.c?id=pcmcat748302046950",
+    "https://www.bestbuy.com/discover/top-rated/top-rated-wireless-headphones/pcmcat331200050015",
+    "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat748302046950&cp=2&id=pcat17071&st=pcmcat748302046950_categoryid%24pcmcat144700050004",
+    "https://www.bestbuy.com/discover/top-rated/top-rated-over-ear-headphones/pcmcat331200050001",
+    "https://www.bestbuy.com/discover/best-selling/best-selling-wireless-headphones/pcmcat331200050015"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/headphonesty/posts/heres-what-your-headphone-brands-say-about-you/1452052863597073/",
+    "https://www.facebook.com/ConsumerReports/posts/looking-for-a-new-pair-of-headphones-cr-members-can-access-our-headphone-ratings/670869151575583/",
+    "https://www.facebook.com/fb-answers/best-headphones-to-use-on-an-airplane/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gearpatrol.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gearpatrol.com/audio/best-new-noise-canceling-headphones-2026-november-update/",
+    "https://www.gearpatrol.com/audio/best-budget-hi-fi-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalbrandsmagazine.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globalbrandsmagazine.com/best-headphones-in-the-world/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/headphones-for-music-which-type-fits-your-room-and-gear/",
+    "https://www.itechguides.com/the-best-headphones-for-running-in-2026-5-picks-by-use-case/",
+    "https://www.itechguides.com/15-best-headphones-under-150-for-2026-big-sound-low-price/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacker.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lifehacker.com/ad/tech/best-deals-on-headphones-earbuds-under-150-dollars-october-prime-day",
+    "https://lifehacker.com/tech/jbl-tour-one-m3-headphones-sale-december-2026?taid=6b10a2ffc5a9b00001ad9547",
+    "https://lifehacker.com/tech/best-heaphones-cyber-monday-2026-sale"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-headphones/",
+    "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://us.amazon.com/Best-Sellers-Headphones-Earbuds/zgbs/electronics/172541",
+    "https://us.amazon.com/Best-Sellers-Over-Ear-Headphones/zgbs/electronics/12097479011"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "audiophileon.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.audiophileon.com/news/category/Headphone+Reviews",
+    "https://www.audiophileon.com/news/20-best-audiophile-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crutchfield.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crutchfield.com/S-VkrWRiW2FJ3/learn/best-workout-headphones.html",
+    "https://www.crutchfield.com/S-CIfS2oHpIb7/learn/best-workout-headphones.html",
+    "https://www.crutchfield.com/learn/best-workout-headphones.html",
+    "https://www.crutchfield.com/S-FSEfhQkFgQR/learn/best-workout-headphones.html",
+    "https://www.crutchfield.com/fg_359550_FFCustomer_Rating%7C[rank1]5%20stars[img]/Best-Audiophile-Headphones.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esquire.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.esquire.com/lifestyle/tech/g73229949/best-travel-headphones-and-earbuds/",
+    "https://www.esquire.com/lifestyle/tech/g74034816/best-wireless-running-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/sony-quietly-cuts-the-wh-1000xm6-headphones-again-with-a-bigger-price-drop-than-airpods-max-2-2000782066",
+    "https://gizmodo.com/best-budget-headphones-under-150-1851461799"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "irunfar.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.irunfar.com/best-running-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "misec.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://misec.net/best-wireless-headphones-under-150-dollars/",
+    "https://misec.net/best-sony-headphone-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickedtech.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pickedtech.com/headphones/best-wireless-earbuds/",
+    "https://pickedtech.com/headphones/best-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-headphones-for-working-out/",
+    "https://www.popsci.com/gear/best-noise-cancelling-headphones-for-airplane-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "powersof10.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://powersof10.com/best-headphones/",
+    "https://powersof10.com/best-noise-cancelling-headphones-for-flights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productbible.com/blog/best-noise-cancelling-headphones",
+    "https://productbible.com/blog/best-headphones-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "resident.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://resident.com/luxury-travel/2026/08/20/the-7-best-noise-canceling-headphones-for-surviving-a-long-haul-flight"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewconsensus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reviewconsensus.com/best-budget-noise-cancelling-headphones/",
+    "https://reviewconsensus.com/best-earbuds-for-working-out/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundmavericks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundmavericks.com/best-headphones-under-150/",
+    "https://soundmavericks.com/best-noise-cancelling-headphones-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stereonet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stereonet.com/buyers-guides/best-headphones-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stuff.tv",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stuff.tv/features/best-noise-cancelling-headphones/",
+    "https://www.stuff.tv/features/best-wireless-earbuds/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcityng.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techcityng.com/best-noise-cancelling-headphones-review-top-picks-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/audio/wireless-headphones/dont-waste-your-money-on-over-priced-noise-cancelling-headphones-ive-tested-more-than-15-models-and-these-are-the-only-4-id-buy-right-now",
+    "https://www.techradar.com/audio/headphones/the-best-noise-cancelling-headphones",
+    "https://www.techradar.com/best/best-running-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/best-wireless-earbuds-11816660",
+    "https://www.travelandleisure.com/best-noise-canceling-headphones-11821061"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "womensrunning.co.uk",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.womensrunning.co.uk/gear/5-best-running-headphones-small-ears/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "220triathlon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.220triathlon.com/gear/run/best-running-earphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amzn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amzn.com/Best-Sellers-Headphones-Earbuds/zgbs/electronics/172541"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asumetech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://asumetech.com/2026/10/13/best-wireless-earbuds-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiophile-heaven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.audiophile-heaven.com/buying-guides/best-headphones-under-500"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "canadanewsmedia.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://canadanewsmedia.ca/best-wireless-earbuds-for-running-amazon-com-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerinsightsjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://consumerinsightsjournal.com/noise-cancelling-earbuds-tested-on-a-12-hour-flight/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerpicks.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumerpicks.org/top-10/headphones-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dhgate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tech.dhgate.com/headphones-for-airplane-travel-how-to-choose-the-right-pair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.engadget.com/audio/headphones/best-noise-canceling-earbuds-150026857.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futureaudiophile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://futureaudiophile.com/the-best-headphones-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gaia-epicus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.gaia-epicus.com/best-headphone-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hardwarezone.com.sg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hardwarezone.com.sg/lifestyle/audio/best-active-noise-cancelling-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "headphones.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://forum.headphones.com/t/sennheiser-momentum-4-wireless-review-a-step-forward-and-a-step-bac/19870"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "help.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.help.com/articles/best-wireless-earbuds-top-deals-expert-picks.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "idevice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://idevice.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechlevel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itechlevel.com/best-headphones-under-100/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lookatworth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lookatworth.com/vetted/13-best-airpods-max-alternatives-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.macworld.com/article/201379/best-over-ear-headphones-airpods-max-vs-the-competition.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mute-zone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mute-zone.com/en/guides/meilleur-casque-audio-sans-fil-haut-de-gamme"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/select/shopping/best-wireless-earbuds-headphones-rcna214088"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nearhub.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nearhub.us/blog/best-headphones-under-150",
+    "https://www.nearhub.us/blog/best-affordable-over-ear-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nexragear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nexragear.com/best-alternatives-to-sony-xm6/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ofzenandcomputing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ofzenandcomputing.com/best-over-ear-headphones-for-long-flights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickyaudio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pickyaudio.com/reviews/best-headphones-2026-budget-premium-awards"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "price.review",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://price.review/articles/how-to-choose-right-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productreviewlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://productreviewlab.com/articles/best-noise-canceling-headphones-travel.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "progressiveradionetwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://progressiveradionetwork.com/best-headphones-under-150-dollars/",
+    "https://progressiveradionetwork.com/best-over-ear-headphones-for-under-150-dollars/",
+    "https://progressiveradionetwork.com/best-headphones-under-150-doller/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.reviewed.com/headphones/features/best-year-2026-audio-visual"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sarahleeandjohnny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sarahleeandjohnny.com/best-headphones-for-running/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.slashgear.com/1918574/best-major-brand-headphone-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solarheavystudios.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://solarheavystudios.com/best-headphones-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sonic-elevation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sonic-elevation.com/top-10-headphone-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stereoindex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stereoindex.com/recommended/top-10-headphone-picks-for-wireless-wired-and-gaming-audio/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stylusandsound.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stylusandsound.com/best-headphones-under-150/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcats.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techcats.net/best-headphones-for-beginners-in-2026-7-simple-comfortable-headphones-that-sound/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techigears.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techigears.com/article/consumer-reports-picks-the-most-reliable-headphone-brands-1768222529"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technobezz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.technobezz.com/best/best-noise-cancelling-earbuds-262"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themodernkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://themodernkit.com/best-noise-cancelling-headphones-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theruntesters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theruntesters.com/running-headphones/the-best-running-headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetriathlete.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thetriathlete.co.uk/equipment/best-running-earbuds-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolvaults.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://toolvaults.net/guides/noise-cancelling-headphones-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelohlic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://travelohlic.com/best-noise-cancelling-headphones-for-travel-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usatoday.com/story/shopping/deals/tech/headphones/best-over-the-ear-headphones/90860081007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacationstravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.vacationstravel.com/headphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vertu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vertu.com/guides/best-noise-cancelling-headphones-long-haul-travel-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichtvshouldibuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.whichtvshouldibuy.com/headphones/guides/best-headphones-for-workouts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/audio/article/best-headphones-for-running-120000182.html"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {
+  "Which noise-cancelling headphones would you recommend, and why?": [
+   "Google AI Overviews"
+  ]
+ }
+}

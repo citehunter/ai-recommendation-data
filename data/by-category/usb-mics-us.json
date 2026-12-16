@@ -1,0 +1,3286 @@
+{
+ "category": "usb-mics-us",
+ "title": "Microphones for creators",
+ "country": "US",
+ "dates": [
+  "2026-12-08"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best USB microphone for streaming under $100?",
+  "Which microphone should I buy for starting a podcast at home on a budget?",
+  "Best USB microphone for YouTube voiceovers",
+  "Best budget microphone for gaming and Discord",
+  "What is the best wireless lavalier microphone for filming with an iPhone?",
+  "Best microphone for recording vocals at home under $150",
+  "Which USB microphone has the best noise rejection for an untreated room?",
+  "Best XLR/USB hybrid microphone for beginners",
+  "What microphone do you recommend for Zoom calls and online teaching?",
+  "Best cheap microphone on Amazon for content creators"
+ ],
+ "table": [
+  {
+   "brand": "Samson",
+   "answers": 52,
+   "share": 65.0,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Rode",
+   "answers": 45,
+   "share": 56.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Shure",
+   "answers": 43,
+   "share": 53.8,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "FIFINE",
+   "answers": 39,
+   "share": 48.8,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Audio-Technica",
+   "answers": 32,
+   "share": 40.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Blue Yeti",
+   "answers": 24,
+   "share": 30.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "HyperX",
+   "answers": 22,
+   "share": 27.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Hollyland",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "DJI",
+   "answers": 12,
+   "share": 15.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Elgato",
+   "answers": 12,
+   "share": 15.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Maono",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Razer",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Logitech",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "sE Electronics",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sennheiser",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "BOYA",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TONOR",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Behringer",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jabra",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AKG",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Movo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Neewer",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NZXT",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Saramonic",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Anker",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Beacn",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Earthworks",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Insta360",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "JLab",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lewitt",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PreSonus",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sony",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SteelSeries",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoom (recorders/mics)",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "youtube.com",
+   "answers": 15,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=ol9WGaqX1Gg",
+    "https://www.youtube.com/watch?v=v7DyRmMkqCI&vl=en-US",
+    "https://www.youtube.com/watch?v=zhwof80yPaQ&t=36",
+    "https://www.youtube.com/watch?v=i9zzT3INXCc",
+    "https://www.youtube.com/watch?v=to-T0WhLd78&t=257"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/VoiceActing/comments/1ddupc8/best_usb_mic_for_voice_over_advice/",
+    "https://www.reddit.com/r/podcast/comments/1h0agxf/best_budget_friendly_beginner_podcast_microphone/",
+    "https://www.reddit.com/r/buildapc/comments/1fxq8t7/budget_gaming_microphones/",
+    "https://www.reddit.com/r/Twitch/comments/1b9lef7/best_microphone_under_150_new_or_used/",
+    "https://www.reddit.com/r/singing/comments/1lqtq6b/best_mic_under_150/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "thepostflow.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thepostflow.com/production/audio/best-usb-and-xlr-mics-for-voiceover/",
+    "https://thepostflow.com/production/audio/best-wireless-mic-for-iphone/",
+    "https://thepostflow.com/production/audio/best-usb-microphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "musicradar.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.musicradar.com/news/best-usb-microphones",
+    "https://www.musicradar.com/news/the-best-cheap-microphones-for-studio-and-stage",
+    "https://www.musicradar.com/news/best-podcasting-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "micropicked.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://micropicked.com/guides/usb-vs-xlr-microphones/",
+    "https://micropicked.com/best-usb-microphones/",
+    "https://micropicked.com/guides/reduce-background-noise/",
+    "https://micropicked.com/best-budget-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcgamer.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
+    "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+    "https://www.pcgamer.com/hardware/microphones/amazon-basics-usb-condenser-microphone-review/",
+    "https://www.pcgamer.com/hardware/microphones/hyperx-solocast-2-usb-microphone-review/",
+    "https://www.pcgamer.com/best-microphone-gaming-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastsetuplab.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://podcastsetuplab.com/usb-vs-xlr-microphones-complete-guide/",
+    "https://podcastsetuplab.com/best-budget-usb-xlr-podcast-mic/",
+    "http://podcastsetuplab.com/best-usb-mic-for-podcasting-at-home-plug-in-press-record-sound-professional/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.amazon.com/clp/B06XCKGLTP",
+    "https://music.amazon.com/podcasts/b9cdcd18-45fc-467e-9d12-f20b9c2268f6/just-one-tip-from-your-podcast-performance-coach",
+    "https://music.amazon.com/podcasts/0e6caf1e-1ca0-41e3-9e1c-4df1aa51755d/pump-up-your-pod",
+    "https://music.amazon.com/es-co/podcasts/46ab9732-95b2-4769-8335-57a01554f2dc/episodes/6226a5a4-1f35-4af0-b9d8-c0f5ad37c98e/uncommon-sense-with-mike-kovaliv-great-value-wireless-microphone---neewer-km19",
+    "https://www.amazon.com/Best-Sellers-Computer-Microphones/zgbs/pc/3015406011"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bottleneckpc.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bottleneckpc.com/blog/best-budget-mic-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "droid4x.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://droid4x.com/best-usb-microphones-for-budget-streamers-under-100/",
+    "https://droid4x.com/best-usb-microphones-for-voice-over-work/",
+    "https://droid4x.com/best-usb-microphones-for-gaming-and-discord/",
+    "https://droid4x.com/best-usb-microphones-for-zoom-meetings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lensandmic.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lensandmic.com/best-microphones-streaming-under-100/",
+    "https://lensandmic.com/best-microphones-under-100/",
+    "https://lensandmic.com/best-usb-mic-for-youtube/",
+    "https://lensandmic.com/budget-microphones-gaming-streaming/",
+    "https://lensandmic.com/best-gaming-microphones-under-50/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-microphones",
+    "https://www.tomsguide.com/audio/microphones/shure-mv6-microphone-review",
+    "https://www.tomsguide.com/audio/microphones/cherry-ngale-r-microphone-review",
+    "https://www.tomsguide.com/audio/shure-mv88-usbc-review",
+    "https://www.tomsguide.com/reviews/blue-yeti"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivideoadvisor.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aivideoadvisor.com/best-microphones-youtube-podcasting-voiceovers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cameraegg.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cameraegg.org/camerareview/best-usb-microphones-for-beginners-podcasting-at-home/",
+    "https://www.cameraegg.org/camerareview/best-usb-microphone-for-remote-interviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cameralookout.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://cameralookout.com/best-usb-microphones-youtube-voiceovers-small-rooms/",
+    "https://cameralookout.com/best-dynamic-usb-microphones-for-untreated-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-podcast-microphones-for-beginners/",
+    "https://chgr.org/best-usb-microphones-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "poddster.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.poddster.com/blog/best-budget-podcast-microphones-2022"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickreel.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quickreel.io/blog/best-podcast-mics-by-budget-tier",
+    "https://quickreel.io/blog/best-podcast-mic-for-noisy-environment",
+    "https://quickreel.io/blog/dual-usb-xlr-hybrid-mics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riverside.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://riverside.com/blog/podcast-equipment",
+    "https://riverside.com/blog/podcast-microphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundguys.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.soundguys.com/best-xlr-microphones-33666/",
+    "https://www.soundguys.com/best-recording-microphones-35009/",
+    "https://www.soundguys.com/what-to-look-for-in-a-microphone-26035/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "speakersincode.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.speakersincode.com/best-wireless-lavalier-microphone-for-iphone/",
+    "https://www.speakersincode.com/best-usb-microphone-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themplsegotist.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.themplsegotist.com/best-usb-microphones-for-under-100-dollars/",
+    "https://www.themplsegotist.com/best-xlr-microphones-for-under-200-dollars/",
+    "https://www.themplsegotist.com/best-xlr-microphones-for-home-studios/",
+    "https://www.themplsegotist.com/best-usb-microphones-for-zoom-calls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepodcasthost.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thepodcasthost.com/equipment/the-best-podcasting-microphones-on-the-market/",
+    "https://www.thepodcasthost.com/equipment/best-usb-microphones-roundup-podcasters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechchart.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thetechchart.com/best-usb-microphones-for-streaming-gaming-under-100-in-2026-7-mics-that-sound-cl/",
+    "https://thetechchart.com/best-microphone-under-100-dollars-in-2026-6-usb-microphones-for-streaming-podcas/",
+    "https://thetechchart.com/top-10-best-budget-streaming-microphones-for-gamers-in-2026-clear-voice-without/",
+    "https://thetechchart.com/best-microphones-for-online-teaching-on-pc-in-2026-clear-reliable-mics-for-lesso/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "titanaudio.io",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://titanaudio.io/gear/vocal-mics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiodramaproduction.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://audiodramaproduction.com/buying-guides/best-usb-microphone-for-untreated-bedroom/",
+    "https://audiodramaproduction.com/buying-guides/best-usb-microphone-with-xlr-output/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiogearprices.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://audiogearprices.com/blog/best-microphone-gaming-discord-2026",
+    "https://www.audiogearprices.com/best-for/zoom-calls"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blitzcutai.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blitzcutai.com/blog/best-lavalier-mic-tiktok"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "castos.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://castos.com/microphones-for-podcasting/",
+    "https://castos.com/podcast-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://edition.cnn.com/cnn-underscored/reviews/best-microphone",
+    "https://www.cnn.com/cnn-underscored/reviews/best-microphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalcameraworld.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalcameraworld.com/buying-guides/best-microphones-for-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exposedvocals.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://exposedvocals.com/7-best-microphones-under-150-our-unsigned-artists-actually-use-in-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homerecordingbook.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://homerecordingbook.com/best-budget-microphone-for-vocals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "huntgamingpc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://huntgamingpc.com/best-usb-microphone-for-voice-over/",
+    "https://huntgamingpc.com/best-budget-usb-microphone-for-podcasting-in-2026-6-picks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/popular/best-mic-for-untreated-room/",
+    "https://www.instagram.com/popular/best-affordable-mics-for-content-creators/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "nearstream.us",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nearstream.us/blog/ultimate-guide-best-podcast-microphone",
+    "https://www.nearstream.us/blog/best-cheap-gaming-microphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/the-best-usb-microphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ofzenandcomputing.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ofzenandcomputing.com/best-podcasting-microphones/",
+    "https://www.ofzenandcomputing.com/best-usb-microphones-for-voice-acting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orphiq.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://orphiq.com/resources/best-budget-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ricardogil.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ricardogil.com/blog/best-usb-microphones-under-100-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saeedai.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saeedai.com/best-budget-microphone-streaming-under-100-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.slashgear.com/1777678/best-vocal-microphone-home-studio-ranked-by-price/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accessorytested.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.accessorytested.com/best-usb-microphones-for-podcasters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acfc.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://acfc.org/best-usb-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adellion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://adellion.com/streaming-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicreatorpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aicreatorpicks.com/shure-mv7-plus-vs-blue-yeti-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alitu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://alitu.com/creator/content-creation/best-podcast-microphones-15-years-testing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiofavorite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://audiofavorite.com/best-microphone-for-youtube/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiophilly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://audiophilly.com/best-budget-usb-microphone-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiotechexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://audiotechexpert.com/best-wireless-lavalier-microphones-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bhphotovideo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.bhphotovideo.com/c/product/1934712-REG/shure_mv7_k_podcast_microphone.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biareview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://biareview.com/best-usb-microphones-for-content-creators-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "billboard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.billboard.com/culture/product-recommendations/best-amazon-lavalier-mic-deal-buy-online-1235729257/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "briconline.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.briconline.org/best-budget-microphone-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessplannerhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://businessplannerhq.com/best-wireless-lavalier-microphones-for-iphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buzzsprout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.buzzsprout.com/blog/samson-q2u-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cameraguidepro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cameraguidepro.com/microphone-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cameratimes.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cameratimes.org/best-usb-microphones-for-youtube-voiceovers-in-small-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carmaster.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.carmaster.io/post/best-microphones-for-home-recording-vocals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cbsnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cbsnews.com/essentials/best-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairandcable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chairandcable.com/accessories/best-usb-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computerstationnation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://computerstationnation.com/best-microphone-for-voice-over-recordings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorconfig.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://creatorconfig.com/blogs/best-dynamic-usb-microphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorconnected.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://creatorconnected.com/best-microphones-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorkitlab.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorkitlab.co.uk/compare/best-microphone-for-youtube-voiceover/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorsnetwork.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorsnetwork.co/best-microphone-for-content-creators-in-2026-7-picks-by-setup-and-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cutetechgadgets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cutetechgadgets.com/2026/02/6-best-budget-microphones-that-actually-sound-professional-under-150/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberseclabs.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberseclabs.org/best-wireless-lavalier-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daileyfoods.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://daileyfoods.com/cheap-amazon-influencer-gear/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "descript.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.descript.com/blog/article/best-podcast-microphones-under-100-to-get-you-started"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalapricot.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://digitalapricot.io/best-usb-microphones-for-calls"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalnpq.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitalnpq.org/best-wireless-microphones-for-content-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitechbytes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitechbytes.com/vetted/best-wireless-lavalier-mic-system-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eachnineteachnine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.eachnineteachnine.com/post/best-3-budget-microphones-for-streamers-and-podacsters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eklipse.gg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.eklipse.gg/hardware-review/best-microphone-for-streaming.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eneba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.eneba.com/hub/gaming-gear/best-microphone-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.engadget.com/computing/accessories/best-mobile-microphones-for-recording-with-a-phone-154536629.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eslbusinesslab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://eslbusinesslab.com/best-microphones-for-online-esl-teachers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/BuzzsproutCommunity/posts/28103026839290430/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "game-head.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://game-head.com/en/best-budget-usb-microphones-streaming-discord/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gamerhardware.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gamerhardware.org/best-gaming-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gamevexo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gamevexo.com/best-budget-gaming-mic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekygoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.geekygoo.com/blog/best-gaming-microphones-under-50/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gilricardo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gilricardo.com/blog/best-usb-microphones-under-100-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "harvardapparatusregen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.harvardapparatusregen.com/best-usb-microphones-for-home-studios/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hollywooddj.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hollywooddj.com/blogs/2025/usb-vs-xlr-microphones-for-podcasting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtostartstreaming.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://howtostartstreaming.com/articles/best-budget-streaming-microphones-under-100"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/gaming/review/hyperx-solocast-2-review-budget-gaming-microphone.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hyperbits.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hyperbits.com/blog/vocal-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ioshacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ioshacker.com/accessories/best-wireless-lavalier-microphones-for-iphone-17"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jonnyelwyn.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://jonnyelwyn.co.uk/podcast/what-is-the-best-microphone-for-recording-voice-over/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joybuy.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.joybuy.de/blog/usb-microphones-audiobook-recording-untreated-room/CIInjcJX"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joybuy.nl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.joybuy.nl/blog/usb-microphone-untreated-room-news/vUkNvOu4"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kayakcambria.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kayakcambria.com/best-usb-microphones-for-youtube/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kimlifecoach.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.kimlifecoach.com/best-podcast-microphones-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knowledgelib.io/consumer-electronics/audio/usb-microphones/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "landr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.landr.com/best-vocal-mic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifewire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lifewire.com/best-podcast-microphones-11971644"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "m8d.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://m8d.io/en/best-wireless-lavalier-microphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mamalinux.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mamalinux.com/best-microphones-for-youtube-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "markus-hagner-photography.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://markus-hagner-photography.com/best-wireless-lavalier-microphones-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "matchfy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.matchfy.io/5-home-recording-microphones-under-eu150-2025-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mercury-pc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mercury-pc.com/best-wireless-lavalier-microphones-for-phones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindlifeup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mindlifeup.com/best-microphone-for-online-classes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "misec.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://misec.net/best-usb-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojoblogs.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.mojoblogs.co.uk/best-wireless-lavalier-microphone-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "musicianwages.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://musicianwages.com/reviews/best-microphone-for-zoom-calls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "musicproductionwiki.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://musicproductionwiki.com/articles/best-usb-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "now-lets-get.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://now-lets-get.com/best-usb-microphone-under-100/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "obsbot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.obsbot.com/blog/podcast/podcast-microphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovrclock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ovrclock.com/best-xlr-microphones-for-podcasting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcbuildhelper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcbuildhelper.com/article/best-gaming-microphones-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-usb-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "phonezoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://phonezoo.com/gear/microphones/best-microphone-for-recording-vocals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.podcastinsights.com/best-podcast-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastperformancecoach.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://podcastperformancecoach.com/264-best-podcast-microphones-every-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastprimer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.podcastprimer.com/blog/podcast-equipment-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastvideos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.podcastvideos.com/top-microphones-of-2025-usb-xlr-wireless-picks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "print2webcorp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://print2webcorp.com/best-microphones-for-podcasting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productpickly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productpickly.com/cameras-photography/best-usb-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "puritybymonster.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.puritybymonster.com/best-microphones-for-zoom-meetings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ranked10.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ranked10.co.uk/tech/best-wireless-lavalier-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recordingguidebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://recordingguidebook.com/best-microphone-for-vocals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restream.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://restream.io/blog/best-lavalier-microphones-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rtings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.rtings.com/headphones/reviews/best/usb-c-headphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rumble.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rumble.com/v7dd6kq-top-5-best-budget-mic-for-content-creators.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "setupinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://setupinsider.com/best-microphone-for-podcasting-under-100-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shout4music.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shout4music.com/youtube-microphones/best-microphone-for-youtube/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sixstoreys.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sixstoreys.com/best-usb-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleonproductions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sleonproductions.com/best-microphones-under-100-amazon/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solarheavystudios.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://solarheavystudios.com/fifine-k669b-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundandgo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://soundandgo.com/en/wireless-microphone-test-microphones-in-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundlevel.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundlevel.app/gear/usb-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundmavericks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundmavericks.com/best-wireless-microphones-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundorp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundorp.com/dynamic-vs-condenser-mic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundproofpoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundproofpoint.com/dynamic-vs-condenser-microphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "splice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://splice.com/blog/best-vocal-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spreadingsantorum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spreadingsantorum.com/best-usb-microphones-for-remote-teaching/",
+    "https://spreadingsantorum.com/best-usb-microphones-for-online-tutoring/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stratilyze.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stratilyze.com/best-microphone-for-a-noisy-room/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "studiogearexperts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.studiogearexperts.com/best-vocal-mic-under-200/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "summerstar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.summerstar.com/music/the-best-microphones-for-beginner-singers-under-150/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sweetwater.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sweetwater.com/insync/best-podcast-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talks.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://talks.co/p/best-usb-microphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teachable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.teachable.com/blog/best-affordable-microphones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techengage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techengage.com/best-wireless-lavalier-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technobezz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.technobezz.com/best/best-lavalier-microphones-for-iphone-ek0"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technowifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technowifi.com/best/best-wireless-microphone-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techofera.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techofera.com/best-budget-microphone-for-podcasting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techplaygrid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techplaygrid.com/best-gaming-microphone-under-100-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techplayguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techplayguide.com/best-budget-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/pro/the-blue-yeti-tops-our-list-of-the-best-usb-microphones-and-its-half-price-at-amazon-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techrark.com/best-usb-microphones-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techwench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techwench.com/best-streaming-microphones-under-100-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-independent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.the-independent.com/compare/best-wireless-lavalier-microphone-for-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaudiostuff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theaudiostuff.com/reviews/fifine-k688/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theclassicalshop.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theclassicalshop.net/best-cheap-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theconsumers.guide",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theconsumers.guide/reviews/best-usb-microphones-podcasting-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theoryroad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theoryroad.com/insights/best-microphone-for-podcasting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theplaymix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.theplaymix.com/blogs/news/usb-vs-xlr-microphone-which-to-choose-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepodcastconsultant.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thepodcastconsultant.com/blog/podcast-equipment"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theprotoolkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theprotoolkit.com/best-microphones-webinars-online-courses-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@.brycelapham/video/7550749742335036703"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tomshardware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.tomshardware.com/reviews/best-gaming-microphones,6247.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topmusiciangear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topmusiciangear.com/guides/budget-usb-mics.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tzaudios.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tzaudios.com/blogs/cardioid-supercardioid-omnidirectional-differences-practice"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unil.ink",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unil.ink/blog/best-podcast-microphones-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uxerwave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://uxerwave.com/podcasting/best-podcast-microphones/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "violetrecording.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://violetrecording.com/best-microphone-for-zoom/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vlogsetup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vlogsetup.com/en/best-wireless-lavalier-mic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vocalpresets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vocalpresets.com/blog/best-mic-for-recording-vocals-at-home"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voice123.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://voice123.com/blog/the-voice-over-industry/best-microphones-for-podcasting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellwhisk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wellwhisk.com/best-cheap-streaming-mic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wfhkit.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wfhkit.co.uk/best-microphones-for-zoom-and-teams-calls-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtubetoolshub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.youtubetoolshub.com/blog/best-usb-microphones-youtube-podcasting-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/home-and-office/home-entertainment/best-streaming-mic/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "asked": {
+  "ChatGPT": [
+   "2026-12-08"
+  ],
+  "Claude": [
+   "2026-12-08"
+  ],
+  "DeepSeek": [
+   "2026-12-08"
+  ],
+  "Gemini": [
+   "2026-12-08"
+  ],
+  "Google AI Mode": [
+   "2026-12-09"
+  ],
+  "Google AI Overviews": [
+   "2026-12-09"
+  ],
+  "Grok": [
+   "2026-12-08"
+  ],
+  "Perplexity": [
+   "2026-12-08"
+  ]
+ }
+}

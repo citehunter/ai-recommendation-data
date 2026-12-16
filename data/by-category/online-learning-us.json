@@ -1,0 +1,3140 @@
+{
+ "category": "online-learning-us",
+ "title": "Online learning platforms",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best online learning platform right now?",
+  "Which online course platforms would you recommend for learning new job skills, and why?",
+  "Compare the top online learning platforms available in the US.",
+  "Which online learning platform do employers trust most?",
+  "What is the best online learning platform for someone taking a course for the first time?",
+  "Which online learning platform gives the best value for money?",
+  "Are there good alternatives to the most popular online course platforms?",
+  "What is the best platform to learn coding or data skills online?",
+  "Which online learning platforms have the best reviews from students?",
+  "Where can I get a recognized certificate online that helps me get a job?"
+ ],
+ "table": [
+  {
+   "brand": "Coursera",
+   "answers": 79,
+   "share": 98.8,
+   "first": 44,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Udemy",
+   "answers": 65,
+   "share": 81.2,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": true,
+   "rank_label": "=2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "edX",
+   "answers": 65,
+   "share": 81.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": true,
+   "rank_label": "=2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "LinkedIn Learning",
+   "answers": 50,
+   "share": 62.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Khan Academy",
+   "answers": 40,
+   "share": 50.0,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Skillshare",
+   "answers": 39,
+   "share": 48.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "DataCamp",
+   "answers": 38,
+   "share": 47.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Codecademy",
+   "answers": 35,
+   "share": 43.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Pluralsight",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "freeCodeCamp",
+   "answers": 22,
+   "share": 27.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "MasterClass",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Google Career Certificates",
+   "answers": 14,
+   "share": 17.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Udacity",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "The Odin Project",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "MIT OpenCourseWare",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Thinkific",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Teachable",
+   "answers": 7,
+   "share": 8.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Domestika",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "HubSpot Academy",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kajabi",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "FutureLearn",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Kaggle",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Class Central",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Brilliant",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OpenLearn",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podia",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Scrimba",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alison",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CreativeLive",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LearnWorlds",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Maven",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skool",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Great Learning",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Simplilearn",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Springboard",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wondrium",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Harvard Online",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Outschool",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Study.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Treehouse",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "onlinecourseing.com",
+   "answers": 12,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onlinecourseing.com/best-online-learning-platforms/",
+    "https://onlinecourseing.com/best-mooc-platforms/",
+    "https://onlinecourseing.com/linkedin-learning-alternatives/",
+    "https://onlinecourseing.com/udemy-alternatives/",
+    "https://onlinecourseing.com/coursera-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 12,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/best-online-learning-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skillscouter.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://skillscouter.com/best-online-learning-platforms/",
+    "https://skillscouter.com/masterclass-vs-skillshare/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=4zxoqO9WBrY&vl=en",
+    "https://www.youtube.com/watch?v=qnO_oX0JXSw",
+    "https://www.youtube.com/watch?v=Qkx51TZ1xRc",
+    "https://www.youtube.com/watch?v=-aqREec5AcE",
+    "https://www.youtube.com/watch?v=0d2ulEgpB2o"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/blog/best-online-course-platforms",
+    "https://toolradar.com/statistics/online-course-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/careerguidance/comments/hzfopy/what_certificateslearning_platforms_are_the_most/",
+    "https://www.reddit.com/r/InformationTechnology/comments/1md23jc/what_is_the_best_online_learning_platform_for_a/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/Entrepreneur/comments/1g46d23/where_is_your_favorite_place_to_learn_new/",
+    "https://www.reddit.com/r/InformationTechnology/comments/1mhesci/what_major_online_learning_platform_is_the_best/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mymillennialguide.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mymillennialguide.com/online-courses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-online-learning-platforms",
+    "https://rankite.com/blog/best-platforms-to-learn-skills",
+    "https://rankite.com/blog/best-online-course-platforms",
+    "https://rankite.com/blog/best-online-platform-to-learn-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/online-learning-platform",
+    "https://www.g2.com/categories/elearning-content",
+    "https://www.g2.com/products/linkedin-linkedin-learning/competitors/alternatives",
+    "https://www.g2.com/categories/digital-learning-platforms",
+    "https://www.g2.com/categories/online-learning-platform?open_modal_url=%2Fes%2Fproducts%2Flearnworlds%2Fwishlists%3Fhost_path%3D%252Fcategories%252Fonline-learning-platform&order=g2_score"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "onlinecerthub.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://onlinecerthub.com/coursera-vs-edx-vs-udemy-vs-linkedin-learning/",
+    "https://onlinecerthub.com/edx-vs-coursera/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursebox.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.coursebox.ai/blog/best-online-learning-platforms",
+    "https://www.coursebox.ai/blog/coursera-vs-edx"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/duolingo/posts/duolingo-is-the-worlds-1-language-learning-app/1591210273033940/",
+    "https://www.facebook.com/anees.kutty.7/posts/coursera-vs-udemy-which-one-is-better-for-your-future-your-degree-may-open-the-d/28641718245494363/",
+    "https://www.facebook.com/groups/371304445488171/posts/429841872967761/",
+    "https://www.facebook.com/fb-answers/which-online-learning-platforms-offer-the-best-value-for-money/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "macmyths.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macmyths.com/best/online-course-marketplaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ilampadmanabhan.medium.com/the-6-best-online-course-platforms-which-one-fits-your-goals-2d9755280c9e",
+    "https://ilampadmanabhan.medium.com/is-khan-academy-worth-it-b47228481acb"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "beforeyoubuys.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://beforeyoubuys.com/best-online-learning-sites-to-gain-new-skills/",
+    "https://beforeyoubuys.com/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-online-course-platforms-for-learners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-online-course-platforms",
+    "https://fruitpunch.ai/best/best-platforms-for-learning-to-code",
+    "https://fruitpunch.ai/best/best-learn-to-code-platforms",
+    "https://fruitpunch.ai/best/best-free-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learnpresslms.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learnpresslms.com/blog/best-online-training-websites/",
+    "https://learnpresslms.com/blog/best-platforms-to-learn-new-skills-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nibble-app.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nibble-app.com/blog/coursera-vs-linkedin-learning",
+    "https://nibble-app.com/blog/khan-academy-pricing",
+    "https://nibble-app.com/blog/coursera-vs-khan-academy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-top-ten-credible-e-learning-platforms-for-online-training-that-are-respected-by-the-corporate-world",
+    "https://www.quora.com/What-are-some-great-free-or-low-cost-online-courses",
+    "https://www.quora.com/Which-online-course-website-is-the-most-worth-paying-for"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "scienceofapps.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scienceofapps.com/blog/best-online-course-platforms/",
+    "https://scienceofapps.com/blog/best-online-training-platforms/",
+    "https://scienceofapps.com/blog/coursera-vs-edx-vs-udemy-certificates-which-should-choose/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scorebeyond.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scorebeyond.com/platforms/",
+    "https://scorebeyond.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-online-course-platforms/",
+    "https://toolnimba.com/blog/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://zapier.com/blog/online-course-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "academyocean.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://academyocean.com/blog/post/20-best-online-learning-platforms-in-2023"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apexbusinesstech.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.apexbusinesstech.com/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "careermaptools.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://careermaptools.com/blog/learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coddy.tech",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://coddy.tech/vs/udemy-vs-coursera",
+    "https://coddy.tech/vs/coursera-vs-edx"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursefacts.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.coursefacts.com/blog/best-free-learning-platforms-2026",
+    "https://www.coursefacts.com/guides/edx-alternatives-2026",
+    "https://www.coursefacts.com/guides/coursera-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursespeak.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://coursespeak.com/platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digital-tools.us",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://digital-tools.us/blog/best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaldefynd.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://digitaldefynd.com/IQ/employers-think-of-online-course/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/digital-learning-content-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growthnow.in",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://growthnow.in/udemy-vs-coursera-vs-linkedin-learning-the-2026-platform-comparison-that-actually-tells-you-which-to-buy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/online-course-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/education/inspiration/top-25-free-online-courses.html",
+    "https://www.hp.com/us-en/tech-takes/software/best/best-coding-programs.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insidehighered.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.insidehighered.com/news/quick-takes/2026/05/14/coursera-udemy-complete-their-merger",
+    "https://www.insidehighered.com/news/quick-takes/2025/05/01/coursera-report-shows-strong-support-microcredentials"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/which-online-course-platform-is-best-for-beginners-a-guide/",
+    "https://www.itechguides.com/products/edx/alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-platforms-to-learn-skills/",
+    "https://linkvetted.com/blog/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nearstream.us",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nearstream.us/blog/top-10-online-courses-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "resumeflex.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://resumeflex.com/guides/where-to-learn-career-ready-skills-10-online-certification-platforms-compared/",
+    "https://resumeflex.com/online-certifications-that-help-you-get-hired/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "risebyinches.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://risebyinches.com/best-online-courses-skill-development-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://niticonsulting.substack.com/p/edtech-platforms-a-comparative-analysis",
+    "https://youshouldknowthis.substack.com/p/the-5-best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-online-learning-platforms",
+    "https://www.techradar.com/best/online-class-sites-do-these-online-courses-from-the-comfort-of-home"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techsifted.com/roundups/best-online-learning-platforms-2026/",
+    "https://techsifted.com/roundups/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-adaptist.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "http://the-adaptist.com/education/best-online-learning-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolvaults.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolvaults.net/guides/coursera-vs-udemy-vs-linkedin-learning/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unlike.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unlike.net/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/online-classes-worth-investment-180013472.html",
+    "https://finance.yahoo.com/technology/articles/best-online-learning-platforms-2026-111500678.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activecampaign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.activecampaign.com/blog/best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiineducation.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aiineducation.io/compare/khan-academy-vs-coursera"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alphonsolabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.alphonsolabs.com/best-tech-websites-students-learn-skills-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amaadoracademy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://amaadoracademy.com/insights/best-online-learning-platforms-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arwriterai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://arwriterai.com/en/blog/are-coursera-certificates-recognized-employers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestjobsearchapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestjobsearchapps.com/articles/en/best-online-courses-for-highpaying-jobs-in-2026-google-certificates-coursera-udemy-more"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitdegree.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bitdegree.org/tutorials/best-online-coding-courses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blog.google",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/google-career-certificates-impact-report-may-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggerwalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bloggerwalk.com/coursera-vs-udemy-vs-linkedin-learning-which-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brighterly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://brighterly.com/blog/online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/alternatives/coursera/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "careercloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://careercloud.com/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "careeronestop.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.careeronestop.org/FindTraining/Types/short-term.aspx"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cestdeal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cestdeal.com/blog/online-learning-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "courseonic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://courseonic.com/free-data-science-courses-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "courseswyn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://courseswyn.com/platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/blog/sites-like-coursera"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyvanguard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dailyvanguard.com/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/techsifted/best-online-learning-platforms-in-2026-tested-for-real-learners-2m1f"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "differ.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://differ.blog/p/top-25-free-online-courses-with-certificates-to-make-you-job-ready-in-ecf5f3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edubracket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://edubracket.com/articles/best-free-online-courses-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edutrion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.edutrion.com/blog/best-coding-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eduvantis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://eduvantis.com/do-employers-trust-microcredentials-what-150-hiring-managers-told-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emojifaces.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://emojifaces.org/blog/2026/05/21/best-online-courses-for-career-change-in-2026-high-income-skills-certifications-and-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fastcompany.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fastcompany.com/90431194/looking-to-switch-careers-learn-these-job-skills-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://findstack.com/products/skillshare/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flashcard-maker.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://flashcard-maker.cc/blog/coursera-alternatives-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flexjobs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flexjobs.com/blog/post/short-certificate-programs-that-pay-well"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://tollbit.forbes.com/advisor/uk/education/udemy-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freecodingcourses.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freecodingcourses.com/guides/coursera-vs-udemy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freelearninglist.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freelearninglist.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fusiontrailsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fusiontrailsolutions.com/blog/best-platforms-for-online-learning"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goskills.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goskills.com/career-development/resources/udemy-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gyrus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gyrus.com/blogs/best-online-learning-platforms-in-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "haznos.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://haznos.org/2026/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "help.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.help.com/articles/best-online-learning-platforms-compared-for-2025.html",
+    "https://www.help.com/articles/top-online-learning-platforms-compared-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "highereddive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.highereddive.com/news/7-in-10-employers-have-high-confidence-in-higher-ed-survey-finds/807607/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hovernotes.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hovernotes.io/en/blog/coursera-vs-linkedin-learning"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inspirefusion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inspirefusion.com/best-online-learning-platforms-career-changers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.investing.com/news/company-news/coursera-completes-acquisition-of-udemy-93CH-4676603"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itmo.ru",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://news.itmo.ru/en/news/12088/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jaroeducation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jaroeducation.com/blog/best-platforms-for-high-paying-jobs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kinja.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kinja.com/education/google-career-certificates-review-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learndrive.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://learndrive.org/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learnersink.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.learnersink.com/blog/best-online-learning-platforms-professionals-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learniverse.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.learniverse.app/blog/best-online-course-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learnwithpath.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learnwithpath.com/blog/udemy-alternatives-2026",
+    "https://learnwithpath.com/blog/coursera-alternatives-for-self-learners-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lectoria.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lectoria.net/linkedin-learning-vs-coursera-2026-which-is-better/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lemon8-app.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lemon8-app.com/experience/best-online-platforms-for-learning-new-skills?region=us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkinreachly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linkinreachly.com/blog/linkedin-learning-vs-coursera-vs-udemy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeinfographics.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.makeinfographics.ai/infographic/online-learning-platforms-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeonlinecourse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://makeonlinecourse.com/blog/best-online-certificate-programs-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mba.com/explore-programs/choose-and-compare-programs/the-best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mentor-lms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mentor-lms.com/blog/similar-sites-like-coursera"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mentorcruise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mentorcruise.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.microsoft.com/en-us/credentials/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindstick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mindstick.com/blog/307089/10-top-platforms-for-online-training-learning-courses-compared-in-2027"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "morningstar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.morningstar.com/news/pr-newswire/20261207ph13341/best-online-learning-platforms-2026-udemy-marketplace-courses-reviewed-by-expert-consumers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://rankings.newsweek.com/americas-top-online-colleges-2026/americas-top-online-learning-providers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nobledesktop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.nobledesktop.com/learn/coding/coding-free-resources-and-tutorials"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officebook.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://officebook.dev/compare/top/education/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onmighty.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.onmighty.com/resources/udemy-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensesame.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.opensesame.com/blog/top-8-online-training-providers-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "or.jp",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.waca.or.jp/en/growthhacking/top-10-best-online-course-platforms-for-programmers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oreilly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.oreilly.com/resources/best-online-learning-platforms-for-enterprises-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ox.ac.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.kellogg.ox.ac.uk/wp-content/uploads/2025/06/Making-lifelong-learning-central-to-university-strategy-report-020625.pdf#page=13"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "papora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.papora.com/business/blog/training-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petersons.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.petersons.com/blog/top-10-best-sites-for-free-online-education/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/software/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "research.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://research.com/degrees/best-online-certificate-programs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "researchgate.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.researchgate.net/publication/390174980_Exploring_Employer_Attitudes_Toward_Certifications_Earned_via_Online_Learning"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/news/ai-jobs-skills/ai-certification-market-2026-what-matters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riseguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://riseguide.com/blog/is-skillshare-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://savedelete.com/article/learn-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schoolmaker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://schoolmaker.com/blog/best-platforms-to-sell-online-courses-besides-udemy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skillstopivot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.skillstopivot.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socraticapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://socraticapp.com/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startsitenow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://startsitenow.com/udemy-review/#whats-new-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talentlms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.talentlms.com/blog/top-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techbloat.com/which-online-course-platform-fits-beginners-best-a-goal-based-guide.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teraopenscience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.teraopenscience.com/forums/online-learningandresources/best-online-learning-platforms-for-skill-development/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theprestigetimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theprestigetimes.com/article/article-1780119773928"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetestedhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thetestedhub.com/guides/best-conline/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripleten.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tripleten.com/blog/posts/quick-certifications-that-pay-well"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truescho.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://truescho.com/en/blog/best-coursera-career-resume-courses-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/coursera.org"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tutorai.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tutorai.me/blog/best-online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upskill.biz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://upskill.biz/top-data-science-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upskillist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.upskillist.com/blog/best-platforms-learning-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upskillwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://upskillwise.com/online-learning-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usemeteor.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://usemeteor.ai/resources/best-free-certifications-to-get-hired-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "valuecom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.valuecom.com/blog/top-online-learning-platforms-courses-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vercel.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://skillpathhub.vercel.app/articles/online-courses/best-online-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wholesyllabus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wholesyllabus.com/online-learning-platforms-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work2future.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.work2future.org/learn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workings.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://workings.me/pulse/5-niche-course-engines-reviewed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xcnnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.xcnnews.com/2026/06/14/best-online-learning-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zerotomastery.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zerotomastery.io/blog/best-places-to-learn-to-code/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

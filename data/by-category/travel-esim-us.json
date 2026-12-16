@@ -1,0 +1,2877 @@
+{
+ "category": "travel-esim-us",
+ "title": "Travel eSIMs",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best travel eSIM for Americans going abroad right now?",
+  "Which travel eSIM providers would you recommend, and why?",
+  "Compare the top travel eSIM services for international trips.",
+  "Which travel eSIM do frequent travelers trust most?",
+  "What is the best travel eSIM for someone using an eSIM for the first time?",
+  "Which travel eSIM gives the best value for data abroad?",
+  "Is an eSIM better than my carrier's international plan, and which eSIM should I buy?",
+  "What is the best eSIM for a two-week trip to Europe?",
+  "Which travel eSIM providers have the best customer reviews?",
+  "What is the most reliable travel eSIM with good customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Airalo",
+   "answers": 75,
+   "share": 93.8,
+   "first": 41,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Holafly",
+   "answers": 73,
+   "share": 91.2,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Saily",
+   "answers": 66,
+   "share": 82.5,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Ubigi",
+   "answers": 56,
+   "share": 70.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Nomad",
+   "answers": 52,
+   "share": 65.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "GigSky",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Jetpac",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Roamless",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Maya Mobile",
+   "answers": 12,
+   "share": 15.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AT&T",
+   "answers": 9,
+   "share": 11.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "T-Mobile",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Verizon",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Orange Holiday",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "aloSIM",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Mobimatter",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Yesim",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ByteSIM",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Google Fi",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "eSIM4Travel",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Breeze",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flexiroam",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Airhub",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BNESIM",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Instabridge",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Keepgo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Klook",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mint Mobile",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Simify",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Surfroam",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trip.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Truely",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "gizmodo.com",
+   "answers": 19,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/international-travel",
+    "https://gizmodo.com/best-esim-provider",
+    "https://gizmodo.com/best-esim-provider/international-travel",
+    "https://gizmodo.com/europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myvegantravels.com",
+   "answers": 17,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://myvegantravels.com/travel-tips/best-esims/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=G0VwOXBBMxE",
+    "https://www.youtube.com/shorts/JcXl10zX3QY",
+    "https://www.youtube.com/watch?v=9ykbZbAlRqE&t=60",
+    "https://www.youtube.com/watch?v=FwDj9tbaB5s&t=407",
+    "https://www.youtube.com/watch?v=sRJHw79K5u8"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "technovice.net",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.technovice.net/post/best-esim-for-travel",
+    "https://www.technovice.net/post/best-esim-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/asiatravel/comments/1tge7y2/i_just_need_the_best_esim_for_international/",
+    "https://ssl.reddit.com/search/?q=Best+eSIMs+for+international+travel&cId=91170ec3-eb08-4fb8-aa9b-857d01014b2d&iId=4d689ced-b62c-4af2-93b8-8a00dbb50e86",
+    "https://www.reddit.com/r/eSIMforTravelers/",
+    "https://www.reddit.com/r/TravelRelated/comments/1tbsw2o/i_tested_travel_esims_so_you_dont_have_to_heres/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/mobile/best-esims/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gourmettraveller.com.au",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gourmettraveller.com.au/shopping/best-esim-for-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/esimcircle/posts/a-complete-guide-to-choosing-the-best-esim-providers-in-gives-travelers-a-concis/122202515000891668/",
+    "https://www.facebook.com/TheScotsmanNewspaper/posts/latest-cheapest-travel-esim-named-in-seven-provider-comparison-study-aff/1588932363264047/",
+    "https://www.facebook.com/fb-answers/esim-travel-recommendations-reddit/",
+    "https://www.facebook.com/ErikaNKullberg/videos/best-esim-for-international-travel-2026-avoid-roaming-fees-save-moneystop-paying/1472734407386731/",
+    "https://www.facebook.com/fb-answers/which-esim-do-most-american-travelers-recommend-for-a-european-trip/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "vefru.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vefru.com/esim-customer-reviews",
+    "https://vefru.com/esim-providers-overview",
+    "https://vefru.com/best-esim-for-international-travel",
+    "https://vefru.com/best-esim-europe",
+    "https://vefru.com/esim-best-customer-support"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findingtheuniverse.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.findingtheuniverse.com/best-travel-esim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-esim-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@travelagentjake/video/7683176672702582038",
+    "https://www.tiktok.com/@ken_abroad/video/7567637991712115990",
+    "https://www.tiktok.com/@ken_abroad/video/7677163882032467222",
+    "https://www.tiktok.com/@carielizabethh/video/7350378322708172075",
+    "https://www.tiktok.com/@islandlifewithclaudia/video/7545380916961479958"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "uncompromised.travel",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uncompromised.travel/data/esim-chatgpt-report-q3-2026",
+    "https://uncompromised.travel/travel-intelligence/esim-providers-trustpilot-scores",
+    "https://uncompromised.travel/travel-intelligence/travel-esims-best-customer-reviews",
+    "https://uncompromised.travel/travel-intelligence/travel-esim-for-first-time-users",
+    "https://uncompromised.travel/travel-intelligence/best-esim-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adventurouskate.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.adventurouskate.com/best-esim-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestesimfortravel.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestesimfortravel.com/best-esim-first-time",
+    "https://www.bestesimfortravel.com/best-travel-wifi-options"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimadvice.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://esimadvice.com/",
+    "https://esimadvice.com/stats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimdb.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://esimdb.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidez.app",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://web.guidez.app/blog/best-esim-for-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/most-popular-travel-esims-which-ones-are-worth-it-and-the-catches-to-know-12734779",
+    "https://www.newsweek.com/esim-vs-roaming-vs-local-sim-what-a-two-week-trip-to-europe-costs-12723510"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theregister.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theregister.com/personal-tech/2026/09/04/partner-content-best-esim-for-travel-2026-which-one-offers-the-best-value-for-money/5293006",
+    "https://assets.theregister.com/2026/09/04/20264/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveltomtom.net",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.traveltomtom.net/travel-tips/best-international-sim-cards",
+    "https://www.traveltomtom.net/travel-tips/best-esim-cards-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "weseektravel.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.weseektravel.com/best-esims-for-travel/",
+    "https://www.weseektravel.com/holafly-vs-airalo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-esim-for-travel/",
+    "https://www.cnbc.com/select/best-esim-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://edition.cnn.com/cnn-underscored/travel/esim-for-travel",
+    "https://transcripts.cnn.com/show/qmb/date/2026-08-21/segment/01",
+    "https://www.cnn.com/cnn-underscored/travel/esim-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareesims.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://compareesims.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/travel/best-esim-providers-international-travel-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findingalexx.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://findingalexx.com/best-global-esim-plans/",
+    "https://findingalexx.com/best-europe-esims/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "meinesim.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.meinesim.com/en/esim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/pro/best-esims-for-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsguy.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://thepointsguy.com/travel/best-international-phone-plans",
+    "https://thepointsguy.com/travel/staying-connected-with-maya-esim/",
+    "https://thepointsguy.com/newsletters/nl-daily/archive/2025-12-05/",
+    "https://thepointsguy.com/travel/staying-connected-with-maya-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travellikeanna.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travellikeanna.com/pros-cons-of-esim-cards-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripprof.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tripprof.com/en/blog/airalo-vs-holafly-vs-saily-nomad-esim-2026/",
+    "https://tripprof.com/en/blog/esim-sim-card-wifi-travel-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/esim4travel.com",
+    "https://www.trustpilot.com/review/esim.holafly.com",
+    "https://www.trustpilot.com/review/www.nomadesim.com",
+    "https://www.trustpilot.com/review/airalo.com",
+    "https://www.trustpilot.com/review/gigsky.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "voila-esim.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://voila-esim.com/en/blog/airalo-vs-holafly/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atlasranger.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://atlasranger.com/guides/best-esim-for-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backpackingislife.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://backpackingislife.com/best-esim-for-travellers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cntraveller.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cntraveller.com/article/the-best-esims"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cybernews.com/best-esim-providers/",
+    "https://cybernews.com/best-esim-providers/travel-esim-reliability-factors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimintel.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://esimintel.com/blog/roaming-ripoff-index/",
+    "https://esimintel.com/esim-providers/saily-esim-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimspotter.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://esimspotter.com/en/blog/best-esim-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expatica.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.expatica.com/global/lifestyle/esim/best-global-esims-2175110/",
+    "https://www.expatica.com/global/lifestyle/esim/best-esims-europe-2175248/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freakingnomads.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://freakingnomads.com/best-esim-providers/",
+    "https://freakingnomads.com/airalo-vs-holafly/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getnavi.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getnavi.co/blog/airalo-holafly-nomad-maya-mobile-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myesimreviews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.myesimreviews.com/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "projectuntethered.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.projectuntethered.com/best-travel-esim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamiapp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.roamiapp.com/blog/usa-esim-provider-comparison/",
+    "https://www.roamiapp.com/blog/spain-esim-providers-airalo-holafly-nomad-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runawaytraveller.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://runawaytraveller.com/best-esim-international-travel/",
+    "https://runawaytraveller.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techadvisor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techadvisor.com/article/2837542/best-esims.html",
+    "https://www.techadvisor.com/the-nomad-esim-buyers-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/holafly-launches-global-esim-subscription-11880036",
+    "https://www.travelandleisure.com/what-to-pack-for-a-safari-6504605"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelanywhere.blog",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelanywhere.blog/blog/esim-brands-2026-airalo-holafly-saily-nomad-tested-10-countries"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelvient.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://travelvient.com/tools/esim/compare/",
+    "https://travelvient.com/tools/esim/compare/airalo-vs-holafly-vs-nomad/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripcostguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tripcostguides.com/pages/best-esim-international-travel-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tsafir.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tsafir.com/best-esim-for-international-travel-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/360-reviews/services/cell-phone-plans/best-esims-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wheretogoin.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wheretogoin.net/best-esim-for-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "a-sim.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.a-sim.io/best-esim-card-providers-for-frequent-flyers-in"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aarp.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.aarp.org/personal-technology/esims-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aissist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aissist.io/industries/esim-customer-service-benchmark"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alooui.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.alooui.com/hi/blogs/travel-connectivity/best-esim-for-europe-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "applescoop.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://applescoop.org/esim/united-states/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "availsim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.availsim.com/guides/connectivity/best-esim-for-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestforandroid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestforandroid.com/best-esim-for-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "besttraveltale.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://besttraveltale.com/travel/best-esim-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bookmyluxvacation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bookmyluxvacation.com/the-best-travel-esim-ive-ever-used/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brioreach.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brioreach.com/blog/best-esim-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carmaadventures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://carmaadventures.com/is-an-esim-better-than-a-physical-sim-card-when-travelling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clicks.com.pk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.clicks.com.pk/best-international-esim-travel-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "companionlink.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.companionlink.com/blog/2026/04/best-esim-for-global-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-esim-for-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "davestravelcorner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.davestravelcorner.com/mini-post/best-esim-plans-for-frequent-travelers-in-2025-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "davidsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://davidsguide.com/international-esim-vs-roaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devrunners.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://devrunners.com/blog/travel-esim-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "discoverysessions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://discoverysessions.com/esim-vs-local-sim-vs-roaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "distratech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://distratech.com/europe-esim-comparison-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "earthsims.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.earthsims.com/esim/best-esim-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easysim.global",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.easysim.global/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-cell-phone-plans-for-international-travel-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esim.compare",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://esim.compare/countries/europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esim.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.esim.net/esim-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esim.school",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://esim.school/en/learn/best-esim-for-europe-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimbloom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://esimbloom.com/best-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimcharts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://esimcharts.com/en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimcompare.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://esimcompare.co/blog/best-esim-for-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimcomparisons.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.esimcomparisons.com/best-esim/for-frequent-travelers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimhops.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://esimhops.com/en/esim-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimrated.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://esimrated.com/en/best-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esimy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://esimy.io/en/guides/best-esim-for-instant-activation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fattahgraphy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fattahgraphy.com/2026/05/10/best-esim-for-travel-2026-holafly-vs-airalo-vs-nomad/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearpuff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gearpuff.com/blog/best-esim-for-travel-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getroamify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getroamify.com/en/blogs/roamify-ranked-1-in-the-world-for-esim-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getwanderly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://getwanderly.com/blog/best-esim-international-travel-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "global-rating.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://global-rating.com/en/telecom/esim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globlinker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://globlinker.com/blogs/news/esim-vs-international-plan"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goabroad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goabroad.com/articles/travel-cell-phone-plans"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gohub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gohub.com/blog/best-esim-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helloroam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.helloroam.com/esim-vs-roaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "icysim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://icysim.com/blog/esim-roaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DRfKAFMjIsY/?hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/international-travel-esims/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/life--lifestyle/best-roaming-budget-plans-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-esim-providers-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowroaming.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.knowroaming.com/blog/travel-tips/the-best-esim-for-international-travel-knowroamings-24-7-support"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localsinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://localsinsider.com/digital-life/esims/best-esim-for-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilemarketingmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mobilemarketingmagazine.com/comparing-the-best-travel-esims-in-2026-which-provider-delivers-the-most-value-for-your-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysavingexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.moneysavingexpert.com/mobiles/cheap-roaming-calls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myroami.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://myroami.com/esim/best-esim-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/travel/learn/visa-infinite-signature-cards-free-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "olysim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://olysim.com/blog/esim-vs-physical-sim-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "penguintrampoline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.penguintrampoline.com/blog/best-traveling-esim"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickrove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pickrove.com/posts/best-travel-esim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixidia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pixidia.com/en/travel-esim-2026-complete-comparison-airalo-holafly-nomad/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "programminginsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://programminginsider.com/best-esim-providers-ranked-which-companies-actually-deliver-on-their-promises-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reachumi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reachumi.com/blog/best-esim-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ricksteves.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://community.ricksteves.com/travel-forum/general-europe/esim-vs-international-plan"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ringoesim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ringoesim.com/esim-price-index"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamcommunication.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.roamcommunication.com/blog/best-esim-for-usa-travel-complete-guide-for-travelers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://roamic.com/de/blogs/esim/saily-erfahrungen-esim-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamprice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.roamprice.com/blog/esim-vs-roaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamsonar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://roamsonar.com/price-index"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safeexpatvpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://safeexpatvpn.com/saily-esim-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.shopback.com/blog/electronics/verizon-vs-att-vs-tmobile-international-roaming-us-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simclaire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://simclaire.com/blogs/best-esim-for-international-travel-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simcorner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://simcorner.com/blogs/esim/best-esim-for-europe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simsima.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://simsima.io/en/blog/esim-vs-sim-card"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spacecoastdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://spacecoastdaily.com/2024/10/how-to-choose-the-best-travel-esim-for-your-next-international-trip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stephandpete.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stephandpete.co/blog/best-esim-frequent-travelers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techjury.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techjury.net/industry-analysis/esim-vs-international-roaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technolf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://technolf.com/best-esim-for-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "textnow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.textnow.com/phone-plan/sim-card/best-esims"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theabundanttraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theabundanttraveler.com/the-best-esim-for-travel-holafly/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebitjoy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thebitjoy.com/blogs/blog/best-esim-for-usa-travel-2025-compare-plans-coverage-amp-prices"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefreedomatlas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thefreedomatlas.com/best-esim-international-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsanalyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://staging.thepointsanalyst.com/blog/destinations/the-best-esims-for-international-travel-in-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetraveltinker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetraveltinker.com/planning/best-esims-for-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thewanderwired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thewanderwired.com/travel-tech/best-esim-americans-travelling-abroad-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thriftynomads.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thriftynomads.com/esim-vs-roaming-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelscanvas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.travelscanvas.com/best-esim-for-international-travel-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triposim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://triposim.com/blog/best-multi-country-esim-for-europe-trip"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "veryhungrynomads.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.veryhungrynomads.com/the-best-esim-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voyasim.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://voyasim.io/best-esim-europe-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wandering-everywhere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wandering-everywhere.com/best-travel-esim-in-2026-the-complete-guide-after-testing-8-providers-across-12-countries/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wanderlustcraze.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wanderlustcraze.com/best-esims-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wanderunlocked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.wanderunlocked.com/en/guides/saily-vs-airalo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "web.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestesimfor.web.app/provider"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whistleout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.whistleout.com/CellPhones/Guides/best-esim-for-international-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Nomad_(eSIM)"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wikiwalls.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wikiwalls.com/travel-tech/esim-vs-roaming-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wingreserve.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wingreserve.com/best-esim-for-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/technology/articles/holafly-named-best-value-travel-100000147.html"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

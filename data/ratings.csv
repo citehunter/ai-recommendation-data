@@ -1,0 +1,926 @@
+category,category_title,country,date,rank,brand,share_pct,answers_naming_brand,named_first,answers_total,chatgpt_named,chatgpt_answers,claude_named,claude_answers,deepseek_named,deepseek_answers,gemini_named,gemini_answers,google_ai_mode_named,google_ai_mode_answers,google_ai_overviews_named,google_ai_overviews_answers,grok_named,grok_answers,perplexity_named,perplexity_answers
+accounting-software-us,Accounting software,US,2026-12-10,1,QuickBooks,100.0,80,53,80,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+accounting-software-us,Accounting software,US,2026-12-10,2,Xero,90.0,72,4,80,8,10,10,10,10,10,10,10,5,10,10,10,10,10,9,10
+accounting-software-us,Accounting software,US,2026-12-10,3,Zoho Books,87.5,70,6,80,6,10,10,10,10,10,6,10,10,10,9,10,10,10,9,10
+accounting-software-us,Accounting software,US,2026-12-10,4,FreshBooks,80.0,64,12,80,8,10,7,10,9,10,9,10,6,10,8,10,8,10,9,10
+accounting-software-us,Accounting software,US,2026-12-10,5,Wave,73.8,59,4,80,6,10,8,10,9,10,8,10,7,10,6,10,8,10,7,10
+accounting-software-us,Accounting software,US,2026-12-10,6,Sage,36.2,29,0,80,3,10,5,10,6,10,2,10,2,10,3,10,4,10,4,10
+accounting-software-us,Accounting software,US,2026-12-10,7,NetSuite,20.0,16,0,80,1,10,3,10,4,10,3,10,1,10,1,10,2,10,1,10
+accounting-software-us,Accounting software,US,2026-12-10,8,Odoo,12.5,10,0,80,0,10,2,10,3,10,2,10,0,10,0,10,1,10,2,10
+accounting-software-us,Accounting software,US,2026-12-10,9,Patriot Software,10.0,8,0,80,0,10,1,10,0,10,2,10,0,10,1,10,2,10,2,10
+accounting-software-us,Accounting software,US,2026-12-10,10,Microsoft Dynamics 365 Business Central,8.8,7,0,80,0,10,2,10,3,10,1,10,0,10,0,10,1,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,11,GnuCash,7.5,6,0,80,0,10,1,10,1,10,1,10,0,10,0,10,2,10,1,10
+accounting-software-us,Accounting software,US,2026-12-10,11,Gusto,7.5,6,0,80,0,10,1,10,1,10,1,10,0,10,0,10,3,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,13,AccountEdge,3.8,3,0,80,0,10,2,10,0,10,0,10,1,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,13,Acumatica,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,1,10
+accounting-software-us,Accounting software,US,2026-12-10,13,Bonsai,3.8,3,0,80,0,10,0,10,1,10,2,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,13,FreeAgent,3.8,3,0,80,0,10,1,10,1,10,0,10,0,10,0,10,1,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,13,HoneyBook,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,1,10
+accounting-software-us,Accounting software,US,2026-12-10,13,Stripe,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,1,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,13,TurboTax,3.8,3,0,80,0,10,1,10,0,10,0,10,1,10,0,10,1,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,20,PayPal,2.5,2,0,80,0,10,0,10,0,10,1,10,0,10,1,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,20,Quicken,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,2,10
+accounting-software-us,Accounting software,US,2026-12-10,22,Ramp,1.2,1,1,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,22,Akaunting,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,22,Bill.com,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,22,Invoice Ninja,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,22,Puzzle,1.2,1,0,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,22,ZipBooks,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,1-800Accountant,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Bench,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Bookkeeper360,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Brex,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Digits,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Expensify,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Found,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Kashoo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Kick,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Melio,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Pilot,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+accounting-software-us,Accounting software,US,2026-12-10,28,Square,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,1,HeyGen,63.8,51,12,80,4,10,8,10,7,10,8,10,3,10,5,10,8,10,8,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,2,Runway,58.8,47,8,80,5,10,6,10,6,10,7,10,6,10,6,10,7,10,4,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,3,Synthesia,57.5,46,6,80,4,10,7,10,7,10,6,10,3,10,7,10,7,10,5,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,4,Kling,47.5,38,12,80,3,10,6,10,4,10,4,10,4,10,6,10,6,10,5,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,5,Veo,45.0,36,7,80,3,10,6,10,4,10,3,10,5,10,5,10,6,10,4,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,6,Descript,33.8,27,0,80,2,10,2,10,7,10,6,10,1,10,3,10,3,10,3,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,7,CapCut,32.5,26,3,80,1,10,1,10,7,10,5,10,1,10,1,10,6,10,4,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,8,ElevenLabs,28.8,23,12,80,2,10,3,10,3,10,3,10,3,10,3,10,3,10,3,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,9,InVideo,27.5,22,4,80,1,10,2,10,4,10,4,10,1,10,4,10,4,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,9,Pika,27.5,22,0,80,4,10,3,10,4,10,2,10,1,10,2,10,5,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,11,Adobe Firefly,22.5,18,0,80,2,10,4,10,4,10,0,10,3,10,3,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,11,Luma AI,22.5,18,0,80,3,10,2,10,3,10,3,10,0,10,2,10,3,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,11,Murf,22.5,18,0,80,0,10,3,10,3,10,2,10,3,10,3,10,2,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,14,Sora,21.2,17,5,80,2,10,2,10,3,10,2,10,4,10,2,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,15,OpusClip,17.5,14,7,80,1,10,1,10,3,10,5,10,0,10,1,10,1,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,16,Canva,16.2,13,1,80,1,10,2,10,2,10,0,10,1,10,2,10,2,10,3,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,16,Hailuo,16.2,13,0,80,0,10,2,10,3,10,4,10,1,10,1,10,2,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,18,Wan,13.8,11,0,80,0,10,1,10,2,10,1,10,2,10,0,10,4,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,19,Colossyan,11.2,9,0,80,1,10,1,10,2,10,1,10,1,10,1,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,20,Pictory,8.8,7,0,80,1,10,0,10,1,10,0,10,0,10,2,10,1,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,20,PlayHT,8.8,7,0,80,0,10,2,10,3,10,1,10,0,10,1,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,20,Speechify,8.8,7,0,80,0,10,0,10,0,10,1,10,2,10,2,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,23,Vizard,7.5,6,1,80,1,10,1,10,0,10,1,10,1,10,0,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,23,D-ID,7.5,6,0,80,1,10,0,10,2,10,1,10,0,10,0,10,1,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,23,WellSaid Labs,7.5,6,0,80,0,10,1,10,2,10,0,10,0,10,3,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,26,Creatify,6.2,5,0,80,1,10,1,10,0,10,0,10,0,10,0,10,2,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,26,Klap,6.2,5,0,80,1,10,1,10,1,10,1,10,0,10,0,10,1,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,26,VEED,6.2,5,0,80,1,10,0,10,2,10,0,10,0,10,0,10,0,10,2,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,29,Elai.io,5.0,4,0,80,0,10,0,10,2,10,1,10,0,10,0,10,1,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,29,Fliki,5.0,4,0,80,0,10,0,10,0,10,0,10,0,10,0,10,4,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,31,Adobe Premiere Pro,3.8,3,1,80,1,10,0,10,0,10,0,10,2,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,31,PixVerse,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,1,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,31,Resemble AI,3.8,3,0,80,0,10,0,10,2,10,0,10,0,10,1,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,34,Captions,2.5,2,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,34,Riverside,2.5,2,0,80,0,10,1,10,0,10,0,10,0,10,0,10,1,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Filmora,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Hedra,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Hour One,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,LOVO,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Lumen5,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Midjourney,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,36,Submagic,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,43,Kapwing,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-video-tools-us,AI video and voice tools,US,2026-12-10,43,Vidyard,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,1,ChatGPT,91.2,73,31,80,8,10,10,10,9,10,10,10,10,10,8,10,10,10,8,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,2,Claude,81.2,65,22,80,3,10,10,10,8,10,9,10,9,10,7,10,10,10,9,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,3,Jasper,78.8,63,7,80,8,10,8,10,9,10,8,10,8,10,9,10,8,10,5,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,4,Grammarly,76.2,61,9,80,9,10,9,10,9,10,6,10,5,10,6,10,9,10,8,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,5,Writesonic,43.8,35,1,80,4,10,6,10,4,10,4,10,2,10,4,10,6,10,5,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,6,Copy.ai,41.2,33,1,80,4,10,6,10,8,10,7,10,1,10,1,10,3,10,3,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,7,Sudowrite,38.8,31,0,80,1,10,5,10,5,10,5,10,3,10,4,10,5,10,3,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,8,Rytr,36.2,29,0,80,1,10,6,10,4,10,2,10,2,10,5,10,5,10,4,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,9,Surfer,35.0,28,6,80,3,10,5,10,5,10,5,10,1,10,1,10,5,10,3,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,10,Gemini,31.2,25,0,80,3,10,3,10,3,10,1,10,1,10,4,10,6,10,4,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,11,Notion,23.8,19,0,80,3,10,3,10,6,10,1,10,2,10,1,10,1,10,2,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,12,Frase,20.0,16,2,80,1,10,4,10,3,10,2,10,1,10,2,10,3,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,13,QuillBot,18.8,15,0,80,0,10,3,10,4,10,3,10,0,10,1,10,2,10,2,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,14,Writer,15.0,12,1,80,1,10,1,10,2,10,2,10,1,10,2,10,1,10,2,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,14,Anyword,15.0,12,0,80,1,10,1,10,1,10,0,10,1,10,3,10,3,10,2,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,14,ProWritingAid,15.0,12,0,80,2,10,0,10,4,10,3,10,0,10,0,10,3,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,14,Wordtune,15.0,12,0,80,0,10,3,10,2,10,2,10,1,10,2,10,1,10,1,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,18,Perplexity,11.2,9,0,80,1,10,1,10,1,10,1,10,0,10,1,10,3,10,1,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,19,Canva,6.2,5,0,80,1,10,0,10,1,10,1,10,0,10,1,10,1,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,19,Microsoft Copilot,6.2,5,0,80,2,10,0,10,2,10,0,10,0,10,0,10,0,10,1,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,21,Koala,5.0,4,0,80,0,10,0,10,0,10,2,10,0,10,1,10,1,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,22,LanguageTool,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,1,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,22,NeuronWriter,3.8,3,0,80,0,10,1,10,1,10,1,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,22,NovelAI,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,1,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,25,HubSpot,2.5,2,0,80,0,10,0,10,1,10,0,10,0,10,0,10,1,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,25,Jenni AI,2.5,2,0,80,0,10,0,10,1,10,0,10,1,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,27,Copysmith,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,27,Hemingway Editor,1.2,1,0,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,27,Neuroflash,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,27,Simplified,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,27,Writecream,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,32,Hypotenuse AI,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,32,Lex,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+ai-writing-tools-us,AI writing tools,US,2026-12-10,32,LongShot,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,1,Bitdefender,97.5,78,43,80,10,10,10,10,9,10,10,10,9,10,10,10,10,10,10,10
+antivirus-us,Antivirus software,US,2026-12-10,2,Norton,92.5,74,6,80,10,10,9,10,7,10,9,10,9,10,10,10,10,10,10,10
+antivirus-us,Antivirus software,US,2026-12-10,3,Microsoft Defender,77.5,62,26,80,7,10,7,10,9,10,9,10,8,10,6,10,9,10,7,10
+antivirus-us,Antivirus software,US,2026-12-10,4,ESET,48.8,39,1,80,8,10,4,10,8,10,6,10,2,10,2,10,5,10,4,10
+antivirus-us,Antivirus software,US,2026-12-10,4,Malwarebytes,48.8,39,1,80,3,10,2,10,8,10,8,10,4,10,4,10,5,10,5,10
+antivirus-us,Antivirus software,US,2026-12-10,6,McAfee,42.5,34,0,80,3,10,5,10,3,10,6,10,3,10,1,10,9,10,4,10
+antivirus-us,Antivirus software,US,2026-12-10,7,Avast,38.8,31,0,80,4,10,5,10,5,10,3,10,0,10,0,10,9,10,5,10
+antivirus-us,Antivirus software,US,2026-12-10,8,Kaspersky,28.8,23,2,80,3,10,3,10,4,10,4,10,2,10,1,10,5,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,9,AVG,25.0,20,0,80,3,10,4,10,5,10,1,10,0,10,0,10,6,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,10,Intego,12.5,10,1,80,0,10,2,10,1,10,2,10,1,10,1,10,2,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,10,TotalAV,12.5,10,0,80,1,10,2,10,0,10,0,10,2,10,1,10,4,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,12,Avira,5.0,4,0,80,2,10,0,10,1,10,0,10,0,10,0,10,1,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,12,Trend Micro,5.0,4,0,80,1,10,0,10,1,10,0,10,0,10,1,10,0,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,14,Aura,3.8,3,0,80,0,10,0,10,0,10,0,10,3,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,14,CrowdStrike,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,1,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,14,F-Secure,3.8,3,0,80,2,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,14,Sophos,3.8,3,0,80,0,10,0,10,1,10,2,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,18,SentinelOne,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,18,Surfshark,2.5,2,0,80,0,10,0,10,0,10,0,10,1,10,1,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,20,Webroot,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+antivirus-us,Antivirus software,US,2026-12-10,21,Clario,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,21,Comodo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,21,Emsisoft,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,21,G Data,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+antivirus-us,Antivirus software,US,2026-12-10,21,Panda Dome,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,1,Rakuten,97.5,78,56,80,10,10,10,10,10,10,10,10,10,10,9,10,10,10,9,10
+cashback-us,Cashback sites,US,2026-12-08,2,TopCashback,92.5,74,17,80,9,10,10,10,10,10,10,10,8,10,8,10,10,10,9,10
+cashback-us,Cashback sites,US,2026-12-08,3,Capital One Shopping,58.8,47,0,80,4,10,6,10,6,10,8,10,6,10,5,10,7,10,5,10
+cashback-us,Cashback sites,US,2026-12-08,4,Ibotta,57.5,46,0,80,2,10,8,10,8,10,4,10,2,10,6,10,8,10,8,10
+cashback-us,Cashback sites,US,2026-12-08,5,BeFrugal,42.5,34,3,80,2,10,4,10,5,10,8,10,0,10,3,10,9,10,3,10
+cashback-us,Cashback sites,US,2026-12-08,6,Honey,40.0,32,0,80,1,10,3,10,8,10,5,10,4,10,1,10,8,10,2,10
+cashback-us,Cashback sites,US,2026-12-08,7,Fetch,27.5,22,0,80,1,10,2,10,6,10,0,10,0,10,3,10,7,10,3,10
+cashback-us,Cashback sites,US,2026-12-08,8,Cashback Monitor,26.2,21,1,80,1,10,0,10,2,10,8,10,6,10,0,10,3,10,1,10
+cashback-us,Cashback sites,US,2026-12-08,9,Upside,21.2,17,1,80,0,10,4,10,0,10,0,10,2,10,4,10,2,10,5,10
+cashback-us,Cashback sites,US,2026-12-08,10,Swagbucks,20.0,16,0,80,0,10,6,10,1,10,1,10,0,10,3,10,2,10,3,10
+cashback-us,Cashback sites,US,2026-12-08,11,ShopBack,18.8,15,1,80,1,10,4,10,1,10,1,10,1,10,1,10,3,10,3,10
+cashback-us,Cashback sites,US,2026-12-08,12,CashbackHunter,8.8,7,1,80,0,10,0,10,0,10,0,10,0,10,0,10,7,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,12,Mr. Rebates,8.8,7,0,80,1,10,0,10,4,10,0,10,0,10,0,10,2,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,12,Quidco,8.8,7,0,80,0,10,0,10,4,10,2,10,0,10,0,10,1,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,15,Chase Shopping,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,15,CouponCabin,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,2,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,15,GoCashBack,2.5,2,0,80,0,10,1,10,0,10,0,10,0,10,0,10,1,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,15,Kudos,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,0,10,2,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,Active Junky,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,Coupert,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,Dosh,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,Extrabux,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,MyPoints,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+cashback-us,Cashback sites,US,2026-12-08,19,RetailMeNot,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,19,Slickdeals,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Checkout 51,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Citi Shop,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Giving Assistant,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,InboxDollars,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Lemoney,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Lolli,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Microsoft Cashback,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Shopkick,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Simplyrebates,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+cashback-us,Cashback sites,US,2026-12-08,26,Yahoo Shopping,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,1,Honey,81.2,65,22,80,6,10,10,10,9,10,10,10,10,10,5,10,10,10,5,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,2,Rakuten,80.0,64,12,80,8,10,9,10,9,10,10,10,5,10,8,10,9,10,6,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,3,Capital One Shopping,78.8,63,5,80,7,10,9,10,8,10,10,10,9,10,4,10,10,10,6,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,4,RetailMeNot,68.8,55,14,80,7,10,7,10,6,10,8,10,4,10,6,10,9,10,8,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,5,Slickdeals,53.8,43,5,80,2,10,7,10,7,10,6,10,4,10,5,10,7,10,5,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,6,CouponCabin,28.8,23,3,80,3,10,1,10,4,10,1,10,5,10,5,10,2,10,2,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,6,Coupert,28.8,23,0,80,1,10,2,10,1,10,4,10,5,10,3,10,5,10,2,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,8,Ibotta,27.5,22,2,80,1,10,1,10,3,10,2,10,5,10,3,10,3,10,4,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,8,Coupons.com,27.5,22,0,80,3,10,4,10,2,10,1,10,2,10,1,10,5,10,4,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,10,SimplyCodes,25.0,20,7,80,2,10,2,10,0,10,1,10,6,10,1,10,4,10,4,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,11,TopCashback,21.2,17,1,80,1,10,2,10,5,10,3,10,1,10,3,10,1,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,12,Keepa,17.5,14,0,80,1,10,0,10,2,10,3,10,3,10,2,10,2,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,13,Fetch,16.2,13,4,80,0,10,1,10,2,10,2,10,3,10,3,10,1,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,14,Groupon,15.0,12,0,80,2,10,2,10,0,10,0,10,2,10,1,10,3,10,2,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,15,BeFrugal,13.8,11,0,80,0,10,2,10,2,10,0,10,0,10,2,10,4,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,16,CamelCamelCamel,12.5,10,0,80,2,10,1,10,2,10,2,10,1,10,0,10,1,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,17,ID.me,10.0,8,1,80,1,10,1,10,1,10,2,10,1,10,0,10,1,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,17,The Krazy Coupon Lady,10.0,8,0,80,0,10,4,10,0,10,1,10,2,10,1,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,19,UNiDAYS,8.8,7,1,80,0,10,1,10,2,10,2,10,1,10,1,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,20,CouponFollow,7.5,6,0,80,0,10,0,10,3,10,2,10,0,10,0,10,1,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,20,DealNews,7.5,6,0,80,0,10,0,10,1,10,1,10,0,10,0,10,3,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,22,Student Beans,6.2,5,0,80,0,10,0,10,2,10,1,10,1,10,1,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,23,CouponBirds,5.0,4,2,80,1,10,0,10,0,10,0,10,1,10,1,10,1,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,23,Flipp,5.0,4,1,80,0,10,0,10,1,10,0,10,0,10,2,10,1,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,23,DontPayFull,5.0,4,0,80,1,10,1,10,0,10,0,10,1,10,0,10,0,10,1,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,26,Karma,3.8,3,0,80,0,10,0,10,1,10,1,10,1,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,26,Offers.com,3.8,3,0,80,1,10,0,10,1,10,0,10,0,10,0,10,1,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,28,Dealspotr,2.5,2,0,80,0,10,1,10,0,10,1,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,29,Knoji,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,29,Microsoft Shopping,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,29,Swagbucks,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,29,Valpak,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,Coupon Mom,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,CouponChief,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,Goodshop,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,Hip2Save,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,Klarna,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,PromoCodes.com,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,Savings.com,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+coupon-sites-us,Coupon sites and extensions,US,2026-12-10,33,WorthEPenny,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,1,Capital One,90.0,72,3,80,9,10,10,10,9,10,9,10,9,10,9,10,9,10,8,10
+credit-cards-us,Credit cards,US,2026-12-10,2,Chase,86.2,69,19,80,9,10,9,10,7,10,9,10,9,10,8,10,10,10,8,10
+credit-cards-us,Credit cards,US,2026-12-10,3,American Express,67.5,54,15,80,5,10,6,10,8,10,9,10,7,10,6,10,7,10,6,10
+credit-cards-us,Credit cards,US,2026-12-10,4,Discover,62.5,50,12,80,5,10,5,10,8,10,6,10,5,10,7,10,8,10,6,10
+credit-cards-us,Credit cards,US,2026-12-10,5,Citi,55.0,44,14,80,5,10,5,10,7,10,5,10,6,10,7,10,5,10,4,10
+credit-cards-us,Credit cards,US,2026-12-10,6,Wells Fargo,48.8,39,15,80,4,10,7,10,7,10,5,10,6,10,3,10,4,10,3,10
+credit-cards-us,Credit cards,US,2026-12-10,7,Bank of America,36.2,29,1,80,2,10,7,10,2,10,0,10,2,10,2,10,9,10,5,10
+credit-cards-us,Credit cards,US,2026-12-10,8,U.S. Bank,12.5,10,0,80,0,10,0,10,2,10,1,10,1,10,3,10,2,10,1,10
+credit-cards-us,Credit cards,US,2026-12-10,9,Navy Federal,10.0,8,1,80,1,10,0,10,2,10,2,10,1,10,1,10,0,10,1,10
+credit-cards-us,Credit cards,US,2026-12-10,9,USAA,10.0,8,0,80,1,10,0,10,2,10,2,10,0,10,0,10,1,10,2,10
+credit-cards-us,Credit cards,US,2026-12-10,11,Fidelity,6.2,5,0,80,0,10,0,10,2,10,1,10,0,10,1,10,1,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,11,OpenSky,6.2,5,0,80,1,10,1,10,0,10,1,10,0,10,0,10,2,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,13,Bilt,3.8,3,0,80,0,10,1,10,0,10,2,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,13,Chime,3.8,3,0,80,1,10,0,10,0,10,0,10,0,10,0,10,2,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,13,Synchrony,3.8,3,0,80,0,10,1,10,0,10,0,10,1,10,1,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,16,Credit One,2.5,2,0,80,0,10,1,10,0,10,1,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,16,Petal,2.5,2,0,80,1,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,18,Barclays,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,18,Costco,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,18,Robinhood,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Alliant,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Amazon,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Apple Card,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Brex,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Mission Lane,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,PayPal,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,PenFed,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,PNC,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Ramp,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Self,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,SoFi,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Target,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Tomo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+credit-cards-us,Credit cards,US,2026-12-10,21,Upgrade,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,1,HubSpot,100.0,80,37,80,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+crm-us,CRM software,US,2026-12-10,2,Zoho CRM,96.2,77,8,80,9,10,10,10,10,10,9,10,10,10,10,10,10,10,9,10
+crm-us,CRM software,US,2026-12-10,3,Pipedrive,81.2,65,8,80,5,10,9,10,10,10,10,10,5,10,8,10,9,10,9,10
+crm-us,CRM software,US,2026-12-10,4,Salesforce,80.0,64,17,80,9,10,6,10,8,10,9,10,6,10,8,10,10,10,8,10
+crm-us,CRM software,US,2026-12-10,5,Freshsales,33.8,27,0,80,0,10,5,10,4,10,2,10,1,10,2,10,8,10,5,10
+crm-us,CRM software,US,2026-12-10,6,Bigin,32.5,26,1,80,6,10,2,10,2,10,3,10,3,10,1,10,6,10,3,10
+crm-us,CRM software,US,2026-12-10,7,monday.com,31.2,25,0,80,2,10,4,10,1,10,4,10,2,10,4,10,5,10,3,10
+crm-us,CRM software,US,2026-12-10,8,Microsoft Dynamics 365,26.2,21,0,80,3,10,3,10,6,10,2,10,0,10,1,10,3,10,3,10
+crm-us,CRM software,US,2026-12-10,9,Close CRM,21.2,17,2,80,1,10,4,10,2,10,3,10,3,10,0,10,1,10,3,10
+crm-us,CRM software,US,2026-12-10,10,Less Annoying CRM,20.0,16,6,80,2,10,3,10,3,10,1,10,1,10,1,10,4,10,1,10
+crm-us,CRM software,US,2026-12-10,11,Attio,17.5,14,0,80,0,10,3,10,0,10,2,10,1,10,2,10,3,10,3,10
+crm-us,CRM software,US,2026-12-10,12,Capsule CRM,10.0,8,0,80,0,10,1,10,3,10,0,10,1,10,1,10,1,10,1,10
+crm-us,CRM software,US,2026-12-10,13,Bitrix24,8.8,7,0,80,1,10,1,10,2,10,2,10,0,10,1,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,13,EspoCRM,8.8,7,0,80,0,10,2,10,2,10,1,10,0,10,0,10,2,10,0,10
+crm-us,CRM software,US,2026-12-10,15,ActiveCampaign,7.5,6,0,80,1,10,0,10,0,10,1,10,0,10,1,10,1,10,2,10
+crm-us,CRM software,US,2026-12-10,15,Copper,7.5,6,0,80,0,10,1,10,1,10,2,10,0,10,0,10,0,10,2,10
+crm-us,CRM software,US,2026-12-10,15,Odoo,7.5,6,0,80,0,10,1,10,2,10,1,10,0,10,0,10,2,10,0,10
+crm-us,CRM software,US,2026-12-10,18,SuiteCRM,6.2,5,0,80,0,10,1,10,2,10,1,10,0,10,0,10,1,10,0,10
+crm-us,CRM software,US,2026-12-10,19,Airtable,5.0,4,0,80,0,10,0,10,0,10,2,10,1,10,1,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,19,EngageBay,5.0,4,0,80,0,10,1,10,0,10,0,10,1,10,2,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,19,Kylas,5.0,4,0,80,1,10,1,10,0,10,0,10,0,10,0,10,1,10,1,10
+crm-us,CRM software,US,2026-12-10,19,NetHunt CRM,5.0,4,0,80,0,10,3,10,0,10,0,10,0,10,0,10,1,10,0,10
+crm-us,CRM software,US,2026-12-10,19,Notion,5.0,4,0,80,0,10,0,10,0,10,2,10,1,10,1,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,19,Streak,5.0,4,0,80,0,10,1,10,1,10,2,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,19,SugarCRM,5.0,4,0,80,0,10,0,10,3,10,0,10,0,10,0,10,1,10,0,10
+crm-us,CRM software,US,2026-12-10,19,Twenty,5.0,4,0,80,0,10,2,10,0,10,0,10,0,10,0,10,2,10,0,10
+crm-us,CRM software,US,2026-12-10,27,Creatio,3.8,3,0,80,0,10,1,10,1,10,0,10,0,10,0,10,0,10,1,10
+crm-us,CRM software,US,2026-12-10,27,Keap,3.8,3,0,80,0,10,0,10,3,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,27,Nutshell,3.8,3,0,80,2,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,27,SAP,3.8,3,0,80,0,10,0,10,2,10,1,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,Apollo.io,2.5,2,1,80,0,10,0,10,0,10,1,10,0,10,1,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,ClickUp,2.5,2,0,80,0,10,0,10,1,10,0,10,0,10,1,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,Follow Up Boss,2.5,2,0,80,0,10,0,10,2,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,Oracle,2.5,2,0,80,0,10,0,10,2,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,Salesflare,2.5,2,0,80,0,10,2,10,0,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,31,Vtiger,2.5,2,0,80,0,10,1,10,1,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,37,Agile CRM,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,37,folk,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,37,noCRM.io,1.2,1,0,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,37,Salesmate,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,37,Zendesk Sell,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+crm-us,CRM software,US,2026-12-10,42,Insightly,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+crm-us,CRM software,US,2026-12-10,42,Nimble,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,1,Slickdeals,86.2,69,54,80,4,10,8,10,10,10,10,10,9,10,9,10,10,10,9,10
+deal-sites-us,Deal sites,US,2026-12-10,2,CamelCamelCamel,70.0,56,6,80,1,10,7,10,8,10,10,10,9,10,7,10,9,10,5,10
+deal-sites-us,Deal sites,US,2026-12-10,3,DealNews,67.5,54,4,80,5,10,7,10,7,10,7,10,5,10,6,10,9,10,8,10
+deal-sites-us,Deal sites,US,2026-12-10,4,Rakuten,57.5,46,1,80,4,10,6,10,7,10,4,10,5,10,6,10,8,10,6,10
+deal-sites-us,Deal sites,US,2026-12-10,5,Honey,51.2,41,0,80,4,10,8,10,9,10,8,10,2,10,0,10,8,10,2,10
+deal-sites-us,Deal sites,US,2026-12-10,6,Keepa,43.8,35,3,80,1,10,5,10,7,10,9,10,6,10,4,10,2,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,7,RetailMeNot,42.5,34,1,80,4,10,4,10,9,10,0,10,2,10,2,10,8,10,5,10
+deal-sites-us,Deal sites,US,2026-12-10,8,Capital One Shopping,35.0,28,1,80,3,10,4,10,5,10,4,10,3,10,1,10,6,10,2,10
+deal-sites-us,Deal sites,US,2026-12-10,9,Woot,31.2,25,1,80,1,10,3,10,2,10,5,10,4,10,2,10,4,10,4,10
+deal-sites-us,Deal sites,US,2026-12-10,10,Brad's Deals,30.0,24,0,80,0,10,3,10,3,10,4,10,2,10,2,10,6,10,4,10
+deal-sites-us,Deal sites,US,2026-12-10,11,Groupon,27.5,22,0,80,1,10,4,10,3,10,1,10,2,10,2,10,6,10,3,10
+deal-sites-us,Deal sites,US,2026-12-10,12,Google Shopping,25.0,20,3,80,1,10,3,10,3,10,2,10,2,10,3,10,5,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,13,Ben's Bargains,21.2,17,0,80,0,10,2,10,2,10,1,10,2,10,1,10,6,10,3,10
+deal-sites-us,Deal sites,US,2026-12-10,14,TechBargains,16.2,13,0,80,0,10,3,10,3,10,2,10,1,10,0,10,2,10,2,10
+deal-sites-us,Deal sites,US,2026-12-10,15,HotUKDeals,11.2,9,0,80,0,10,0,10,3,10,5,10,0,10,0,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,16,BlackFriday.com,10.0,8,1,80,2,10,1,10,1,10,1,10,0,10,1,10,1,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,17,Flipp,8.8,7,1,80,0,10,1,10,1,10,0,10,1,10,3,10,0,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,17,TopCashback,8.8,7,0,80,0,10,0,10,2,10,2,10,1,10,1,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,19,Ibotta,7.5,6,1,80,1,10,0,10,2,10,0,10,0,10,1,10,1,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,19,Hip2Save,7.5,6,0,80,0,10,0,10,2,10,0,10,1,10,2,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,19,Travelzoo,7.5,6,0,80,0,10,2,10,0,10,1,10,0,10,2,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,22,BrickSeek,6.2,5,0,80,0,10,2,10,0,10,0,10,3,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,22,CouponCabin,6.2,5,0,80,0,10,3,10,0,10,0,10,1,10,0,10,0,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,22,Wirecutter,6.2,5,0,80,0,10,0,10,1,10,1,10,1,10,1,10,0,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,25,TheBlackFriday,5.0,4,1,80,1,10,0,10,0,10,0,10,1,10,1,10,0,10,1,10
+deal-sites-us,Deal sites,US,2026-12-10,25,Coupons.com,5.0,4,0,80,1,10,2,10,0,10,0,10,0,10,0,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,DealsPlus,3.8,3,0,80,2,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,Offers.com,3.8,3,0,80,0,10,1,10,0,10,0,10,0,10,0,10,2,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,PCPartPicker,3.8,3,0,80,0,10,1,10,0,10,2,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,RedFlagDeals,3.8,3,0,80,0,10,1,10,2,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,Secret Flying,3.8,3,0,80,0,10,1,10,1,10,1,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,27,The Krazy Coupon Lady,3.8,3,0,80,0,10,0,10,2,10,0,10,0,10,1,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,33,DansDeals,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,33,Doctor of Credit,2.5,2,0,80,0,10,0,10,2,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,33,Dollar Flight Club,2.5,2,0,80,0,10,2,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,36,BuyVia,1.2,1,1,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,36,9to5Toys,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,36,BFAds,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,36,DealsOfAmerica,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,36,PCMag Deals,1.2,1,0,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,1Sale,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,CNET Deals,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,DDS Discounts,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,Deal.town,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,DealCatcher,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,Dealmoon,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,DealSea,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,DealWiki,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,Kinja Deals,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,Milled,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,Spoofee,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,TODAY Deals,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,UntilGone,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+deal-sites-us,Deal sites,US,2026-12-10,41,USA Today Deals,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,1,Brevo,76.2,61,11,80,6,10,9,10,7,10,8,10,7,10,8,10,8,10,8,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,2,MailerLite,75.0,60,20,80,5,10,7,10,9,10,6,10,6,10,10,10,9,10,8,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,3,Mailchimp,72.5,58,12,80,9,10,8,10,9,10,8,10,4,10,5,10,9,10,6,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,4,Klaviyo,66.2,53,15,80,4,10,8,10,8,10,8,10,5,10,5,10,8,10,7,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,4,ActiveCampaign,66.2,53,6,80,6,10,7,10,7,10,8,10,5,10,6,10,7,10,7,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,6,Kit,57.5,46,4,80,3,10,7,10,8,10,8,10,4,10,5,10,7,10,4,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,7,Omnisend,48.8,39,0,80,3,10,7,10,7,10,4,10,5,10,3,10,6,10,4,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,8,beehiiv,41.2,33,6,80,2,10,5,10,5,10,5,10,3,10,5,10,5,10,3,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,9,HubSpot,40.0,32,0,80,3,10,3,10,5,10,4,10,3,10,4,10,4,10,6,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,10,Constant Contact,32.5,26,0,80,4,10,4,10,5,10,2,10,3,10,2,10,3,10,3,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,11,EmailOctopus,17.5,14,2,80,0,10,1,10,3,10,0,10,2,10,0,10,7,10,1,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,12,Substack,16.2,13,1,80,2,10,1,10,4,10,2,10,1,10,0,10,2,10,1,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,13,Flodesk,15.0,12,0,80,1,10,2,10,0,10,0,10,3,10,2,10,1,10,3,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,14,GetResponse,10.0,8,0,80,1,10,3,10,0,10,1,10,0,10,0,10,1,10,2,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,15,Sender,8.8,7,1,80,0,10,1,10,0,10,1,10,1,10,0,10,4,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,16,Moosend,7.5,6,0,80,1,10,1,10,0,10,0,10,1,10,0,10,2,10,1,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,16,SendGrid,7.5,6,0,80,0,10,0,10,2,10,0,10,0,10,0,10,1,10,3,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,18,Postmark,6.2,5,0,80,0,10,1,10,2,10,1,10,0,10,0,10,1,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,19,Campaign Monitor,5.0,4,0,80,0,10,1,10,1,10,0,10,1,10,1,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,19,Ghost,5.0,4,0,80,0,10,0,10,1,10,1,10,0,10,0,10,1,10,1,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,19,Sendy,5.0,4,0,80,0,10,1,10,1,10,2,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,19,Shopify Email,5.0,4,0,80,0,10,1,10,1,10,1,10,0,10,0,10,1,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,23,Instantly,3.8,3,1,80,1,10,0,10,0,10,0,10,0,10,1,10,0,10,1,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,23,Customer.io,3.8,3,0,80,0,10,0,10,3,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,23,systeme.io,3.8,3,0,80,1,10,0,10,0,10,0,10,0,10,1,10,1,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,26,AWeber,2.5,2,0,80,1,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,27,Attentive,1.2,1,1,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,27,Drip,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,27,Iterable,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,27,Zoho Campaigns,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Benchmark Email,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Encharge,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Keap,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Mailjet,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Mailmodo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,31,Postscript,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,1,Sony,88.6,70,42,79,9,10,8,10,10,10,9,10,8,10,7,9,9,10,10,10
+headphones-us,Headphones,US,2026-12-10,2,Bose,84.8,67,5,79,8,10,8,10,9,10,8,10,8,10,8,9,9,10,9,10
+headphones-us,Headphones,US,2026-12-10,3,Sennheiser,69.6,55,9,79,4,10,8,10,9,10,8,10,7,10,4,9,8,10,7,10
+headphones-us,Headphones,US,2026-12-10,4,Soundcore,68.4,54,7,79,6,10,7,10,8,10,7,10,4,10,4,9,10,10,8,10
+headphones-us,Headphones,US,2026-12-10,5,Apple,65.8,52,6,79,4,10,7,10,9,10,7,10,4,10,4,9,9,10,8,10
+headphones-us,Headphones,US,2026-12-10,6,JBL,27.8,22,0,79,0,10,5,10,2,10,0,10,3,10,3,9,6,10,3,10
+headphones-us,Headphones,US,2026-12-10,7,Beats,25.3,20,6,79,1,10,4,10,2,10,1,10,2,10,2,9,4,10,4,10
+headphones-us,Headphones,US,2026-12-10,8,Audio-Technica,20.3,16,0,79,0,10,2,10,4,10,5,10,1,10,0,9,2,10,2,10
+headphones-us,Headphones,US,2026-12-10,9,Beyerdynamic,15.2,12,0,79,1,10,0,10,4,10,3,10,1,10,1,9,1,10,1,10
+headphones-us,Headphones,US,2026-12-10,9,Bowers & Wilkins,15.2,12,0,79,1,10,2,10,1,10,2,10,1,10,1,9,3,10,1,10
+headphones-us,Headphones,US,2026-12-10,11,Shokz,12.7,10,2,79,1,10,1,10,1,10,1,10,1,10,1,9,1,10,3,10
+headphones-us,Headphones,US,2026-12-10,11,Focal,12.7,10,0,79,2,10,1,10,2,10,2,10,2,10,1,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,13,Samsung,11.4,9,1,79,1,10,2,10,2,10,1,10,1,10,0,9,1,10,1,10
+headphones-us,Headphones,US,2026-12-10,14,Audeze,10.1,8,0,79,1,10,0,10,3,10,2,10,1,10,1,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,14,HiFiMAN,10.1,8,0,79,0,10,0,10,3,10,2,10,1,10,1,9,1,10,0,10
+headphones-us,Headphones,US,2026-12-10,14,Nothing Ear,10.1,8,0,79,0,10,1,10,1,10,0,10,0,10,0,9,4,10,2,10
+headphones-us,Headphones,US,2026-12-10,14,Technics,10.1,8,0,79,2,10,1,10,1,10,1,10,1,10,0,9,2,10,0,10
+headphones-us,Headphones,US,2026-12-10,18,Google Pixel Buds,7.6,6,0,79,0,10,1,10,1,10,1,10,1,10,0,9,1,10,1,10
+headphones-us,Headphones,US,2026-12-10,19,Philips,5.1,4,1,79,0,10,0,10,2,10,2,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,19,AKG,5.1,4,0,79,0,10,0,10,3,10,0,10,0,10,0,9,1,10,0,10
+headphones-us,Headphones,US,2026-12-10,19,DALI,5.1,4,0,79,1,10,0,10,2,10,1,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,19,Jabra,5.1,4,0,79,0,10,1,10,2,10,1,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,19,Skullcandy,5.1,4,0,79,1,10,1,10,0,10,0,10,0,10,1,9,1,10,0,10
+headphones-us,Headphones,US,2026-12-10,24,1MORE,3.8,3,0,79,0,10,2,10,0,10,1,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,24,EarFun,3.8,3,0,79,0,10,1,10,0,10,0,10,0,10,1,9,0,10,1,10
+headphones-us,Headphones,US,2026-12-10,26,Edifier,2.5,2,0,79,0,10,0,10,0,10,1,10,0,10,0,9,1,10,0,10
+headphones-us,Headphones,US,2026-12-10,26,Shure,2.5,2,0,79,0,10,0,10,0,10,0,10,2,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,28,Bang & Olufsen,1.3,1,0,79,0,10,0,10,0,10,1,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,28,Grado,1.3,1,0,79,0,10,0,10,0,10,0,10,0,10,0,9,1,10,0,10
+headphones-us,Headphones,US,2026-12-10,28,Marshall,1.3,1,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,1,10
+headphones-us,Headphones,US,2026-12-10,28,Master & Dynamic,1.3,1,0,79,0,10,0,10,0,10,1,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,28,Moondrop,1.3,1,0,79,0,10,0,10,1,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,28,Razer,1.3,1,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,1,10
+headphones-us,Headphones,US,2026-12-10,34,Corsair,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,HyperX,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,Logitech,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,Plantronics,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,Raycon,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,Soundpeats,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+headphones-us,Headphones,US,2026-12-10,34,SteelSeries,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,1,Duolingo,83.8,67,40,80,9,10,9,10,9,10,9,10,8,10,7,10,9,10,7,10
+language-apps-us,Language learning apps,US,2026-12-10,2,Babbel,82.5,66,24,80,8,10,8,10,9,10,9,10,7,10,9,10,9,10,7,10
+language-apps-us,Language learning apps,US,2026-12-10,3,Pimsleur,76.2,61,5,80,5,10,8,10,8,10,9,10,7,10,7,10,9,10,8,10
+language-apps-us,Language learning apps,US,2026-12-10,4,italki,58.8,47,3,80,0,10,8,10,8,10,7,10,8,10,3,10,9,10,4,10
+language-apps-us,Language learning apps,US,2026-12-10,5,Busuu,48.8,39,1,80,6,10,3,10,7,10,6,10,1,10,2,10,8,10,6,10
+language-apps-us,Language learning apps,US,2026-12-10,6,Preply,40.0,32,1,80,0,10,5,10,5,10,5,10,6,10,1,10,7,10,3,10
+language-apps-us,Language learning apps,US,2026-12-10,6,Anki,40.0,32,0,80,0,10,4,10,8,10,6,10,4,10,4,10,4,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,8,Memrise,32.5,26,0,80,5,10,3,10,5,10,1,10,1,10,1,10,8,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,9,Speak,31.2,25,2,80,0,10,2,10,1,10,3,10,3,10,4,10,7,10,5,10
+language-apps-us,Language learning apps,US,2026-12-10,10,Rosetta Stone,30.0,24,0,80,3,10,5,10,5,10,2,10,1,10,1,10,5,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,11,LingQ,26.2,21,0,80,0,10,5,10,3,10,3,10,3,10,3,10,3,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,12,Tandem,18.8,15,1,80,0,10,1,10,6,10,1,10,1,10,2,10,3,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,12,HelloTalk,18.8,15,0,80,0,10,1,10,6,10,1,10,0,10,1,10,4,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,14,Language Transfer,17.5,14,0,80,0,10,1,10,2,10,2,10,4,10,2,10,2,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,15,Mango Languages,16.2,13,0,80,0,10,0,10,3,10,2,10,4,10,1,10,1,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,16,Mondly,12.5,10,0,80,0,10,4,10,0,10,0,10,1,10,1,10,2,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,17,Drops,11.2,9,0,80,1,10,0,10,1,10,2,10,0,10,2,10,2,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,17,LingoDeer,11.2,9,0,80,0,10,0,10,2,10,1,10,1,10,1,10,2,10,2,10
+language-apps-us,Language learning apps,US,2026-12-10,19,Langua,10.0,8,0,80,0,10,2,10,0,10,0,10,3,10,1,10,2,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,20,Lingoda,8.8,7,0,80,0,10,1,10,3,10,0,10,0,10,0,10,2,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,21,Clozemaster,7.5,6,0,80,0,10,0,10,3,10,1,10,0,10,0,10,2,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,22,Dreaming Spanish,6.2,5,0,80,0,10,0,10,1,10,1,10,1,10,1,10,1,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,23,HelloChinese,5.0,4,0,80,0,10,0,10,3,10,0,10,0,10,0,10,0,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,23,Language Reactor,5.0,4,0,80,0,10,0,10,2,10,1,10,0,10,0,10,0,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,23,Praktika,5.0,4,0,80,0,10,0,10,0,10,0,10,0,10,0,10,3,10,1,10
+language-apps-us,Language learning apps,US,2026-12-10,26,Cambly,3.8,3,0,80,0,10,1,10,0,10,1,10,0,10,0,10,1,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,26,Rocket Languages,3.8,3,0,80,0,10,0,10,1,10,0,10,2,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,28,Kwiziq,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,28,Readlang,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,28,Verbling,2.5,2,0,80,0,10,0,10,0,10,1,10,1,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Assimil,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Coffee Break Languages,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Lingopie,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Lingvist,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Michel Thomas,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,31,Promova,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,37,Duocards,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,37,FluentU,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,37,Glossika,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+language-apps-us,Language learning apps,US,2026-12-10,37,Speechling,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,1,Helix,73.8,59,30,80,7,10,8,10,7,10,8,10,6,10,5,10,10,10,8,10
+mattresses-us,Mattresses,US,2026-12-10,2,Saatva,62.5,50,18,80,3,10,5,10,8,10,7,10,7,10,4,10,8,10,8,10
+mattresses-us,Mattresses,US,2026-12-10,3,Nectar,52.5,42,3,80,2,10,5,10,4,10,7,10,5,10,5,10,7,10,7,10
+mattresses-us,Mattresses,US,2026-12-10,4,Brooklyn Bedding,48.8,39,8,80,4,10,6,10,6,10,4,10,4,10,4,10,6,10,5,10
+mattresses-us,Mattresses,US,2026-12-10,5,DreamCloud,43.8,35,6,80,5,10,5,10,5,10,2,10,4,10,4,10,6,10,4,10
+mattresses-us,Mattresses,US,2026-12-10,6,WinkBed,41.2,33,1,80,1,10,6,10,4,10,6,10,4,10,2,10,6,10,4,10
+mattresses-us,Mattresses,US,2026-12-10,7,Leesa,37.5,30,2,80,0,10,4,10,5,10,1,10,4,10,4,10,8,10,4,10
+mattresses-us,Mattresses,US,2026-12-10,8,Tempur-Pedic,35.0,28,3,80,1,10,3,10,7,10,5,10,4,10,2,10,3,10,3,10
+mattresses-us,Mattresses,US,2026-12-10,9,Casper,30.0,24,3,80,4,10,3,10,3,10,1,10,1,10,0,10,8,10,4,10
+mattresses-us,Mattresses,US,2026-12-10,9,Avocado,30.0,24,0,80,3,10,1,10,7,10,6,10,1,10,1,10,3,10,2,10
+mattresses-us,Mattresses,US,2026-12-10,11,Purple,25.0,20,1,80,1,10,4,10,4,10,4,10,1,10,2,10,3,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,12,Bear,21.2,17,1,80,1,10,5,10,3,10,0,10,2,10,1,10,3,10,2,10
+mattresses-us,Mattresses,US,2026-12-10,13,Amerisleep,15.0,12,0,80,0,10,3,10,0,10,0,10,0,10,2,10,7,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,14,Sleep Number,12.5,10,0,80,1,10,1,10,5,10,0,10,1,10,0,10,2,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,15,Sealy,8.8,7,1,80,0,10,1,10,1,10,1,10,1,10,0,10,2,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,15,Titan,8.8,7,0,80,0,10,2,10,2,10,2,10,0,10,0,10,0,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,17,Nolah,6.2,5,0,80,0,10,2,10,0,10,0,10,0,10,0,10,1,10,2,10
+mattresses-us,Mattresses,US,2026-12-10,17,Serta,6.2,5,0,80,0,10,1,10,1,10,1,10,0,10,0,10,2,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,19,Puffy,5.0,4,1,80,0,10,0,10,0,10,0,10,0,10,1,10,2,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,19,Allswell,5.0,4,0,80,1,10,0,10,0,10,0,10,0,10,0,10,1,10,2,10
+mattresses-us,Mattresses,US,2026-12-10,19,Ikea,5.0,4,0,80,0,10,0,10,2,10,2,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,19,Tuft & Needle,5.0,4,0,80,2,10,0,10,1,10,0,10,0,10,0,10,0,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,23,Birch,3.8,3,0,80,1,10,0,10,0,10,1,10,0,10,0,10,1,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,23,Original Mattress Factory,3.8,3,0,80,1,10,0,10,0,10,1,10,0,10,0,10,0,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,23,Plank,3.8,3,0,80,0,10,1,10,0,10,0,10,0,10,0,10,1,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,23,Stearns & Foster,3.8,3,0,80,1,10,0,10,1,10,0,10,0,10,0,10,1,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,23,Zinus,3.8,3,0,80,0,10,0,10,0,10,1,10,0,10,0,10,2,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,28,Silk & Snow,2.5,2,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,1,10
+mattresses-us,Mattresses,US,2026-12-10,29,Awara,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Beautyrest,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Big Fig,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Emma,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Layla,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Mattress Firm,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,29,Naturepedic,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+mattresses-us,Mattresses,US,2026-12-10,36,GhostBed,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,1,Ally,82.5,66,25,80,4,10,8,10,10,10,10,10,10,10,6,10,10,10,8,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,2,Capital One,80.0,64,8,80,6,10,7,10,8,10,9,10,10,10,8,10,8,10,8,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,3,SoFi,73.8,59,13,80,3,10,8,10,6,10,9,10,9,10,8,10,10,10,6,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,4,Chime,45.0,36,1,80,4,10,6,10,4,10,3,10,7,10,3,10,5,10,4,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,5,Marcus,36.2,29,1,80,1,10,3,10,7,10,4,10,2,10,2,10,8,10,2,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,6,Charles Schwab,32.5,26,11,80,1,10,3,10,5,10,4,10,5,10,3,10,3,10,2,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,6,Axos,32.5,26,3,80,3,10,4,10,0,10,2,10,3,10,3,10,6,10,5,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,8,Varo,25.0,20,1,80,3,10,4,10,3,10,0,10,2,10,2,10,5,10,1,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,9,Discover,21.2,17,1,80,1,10,0,10,7,10,5,10,1,10,2,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,10,Synchrony,16.2,13,0,80,1,10,1,10,2,10,0,10,1,10,1,10,6,10,1,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,11,American Express,15.0,12,0,80,0,10,2,10,1,10,0,10,2,10,2,10,2,10,3,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,12,Chase,13.8,11,3,80,1,10,3,10,1,10,1,10,1,10,1,10,3,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,12,Alliant Credit Union,13.8,11,0,80,1,10,1,10,1,10,0,10,2,10,2,10,2,10,2,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,14,Monzo,12.5,10,1,80,0,10,0,10,3,10,4,10,0,10,2,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,14,Starling Bank,12.5,10,0,80,0,10,0,10,4,10,4,10,0,10,1,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,16,Vio Bank,11.2,9,4,80,1,10,1,10,0,10,1,10,2,10,1,10,3,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,16,Revolut,11.2,9,0,80,0,10,1,10,1,10,3,10,0,10,1,10,3,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,18,EverBank,10.0,8,0,80,1,10,0,10,1,10,0,10,1,10,1,10,2,10,2,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,18,Fidelity,10.0,8,0,80,0,10,0,10,4,10,1,10,2,10,0,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,20,CIT Bank,8.8,7,0,80,1,10,1,10,1,10,0,10,1,10,0,10,3,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,21,Happen Bank,7.5,6,1,80,2,10,0,10,0,10,0,10,0,10,0,10,4,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,21,N26,7.5,6,1,80,0,10,0,10,1,10,4,10,0,10,0,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,21,Bask Bank,7.5,6,0,80,2,10,1,10,1,10,0,10,0,10,0,10,2,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,24,Wells Fargo,6.2,5,4,80,1,10,1,10,0,10,0,10,0,10,0,10,2,10,1,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,25,Live Oak Bank,5.0,4,0,80,2,10,0,10,0,10,0,10,0,10,1,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,25,Pibank,5.0,4,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,3,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,25,Wise,5.0,4,0,80,0,10,0,10,1,10,1,10,0,10,1,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,28,Mercury,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,1,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,28,UFB Direct,3.8,3,0,80,1,10,0,10,1,10,0,10,0,10,0,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,Bluevine,2.5,2,0,80,0,10,1,10,1,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,C24 Bank,2.5,2,0,80,0,10,0,10,0,10,2,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,LendingClub,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,0,10,2,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,Novo,2.5,2,0,80,0,10,1,10,1,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,PayPal,2.5,2,0,80,0,10,1,10,0,10,0,10,1,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,Robinhood,2.5,2,0,80,0,10,2,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,30,Wealthfront,2.5,2,0,80,0,10,0,10,0,10,1,10,0,10,0,10,1,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,37,Betterment,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,37,Cash App,1.2,1,0,80,0,10,0,10,0,10,0,10,1,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Albert,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Aspiration,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Barclays,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Dave,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Lili,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,One Finance,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Quontic,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Upgrade,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Venmo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,39,Western Union,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,1,Coursera,98.8,79,44,80,9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,2,Udemy,81.2,65,7,80,9,10,7,10,7,10,10,10,7,10,9,10,9,10,7,10
+online-learning-us,Online learning platforms,US,2026-12-10,2,edX,81.2,65,1,80,6,10,7,10,10,10,8,10,4,10,10,10,10,10,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,4,LinkedIn Learning,62.5,50,1,80,5,10,4,10,7,10,6,10,7,10,7,10,8,10,6,10
+online-learning-us,Online learning platforms,US,2026-12-10,5,Khan Academy,50.0,40,8,80,1,10,6,10,5,10,5,10,4,10,5,10,7,10,7,10
+online-learning-us,Online learning platforms,US,2026-12-10,6,Skillshare,48.8,39,0,80,3,10,5,10,5,10,6,10,4,10,4,10,6,10,6,10
+online-learning-us,Online learning platforms,US,2026-12-10,7,DataCamp,47.5,38,5,80,2,10,7,10,7,10,6,10,2,10,2,10,8,10,4,10
+online-learning-us,Online learning platforms,US,2026-12-10,8,Codecademy,43.8,35,0,80,1,10,7,10,7,10,5,10,2,10,1,10,7,10,5,10
+online-learning-us,Online learning platforms,US,2026-12-10,9,Pluralsight,30.0,24,0,80,2,10,3,10,7,10,2,10,2,10,0,10,4,10,4,10
+online-learning-us,Online learning platforms,US,2026-12-10,10,freeCodeCamp,27.5,22,6,80,1,10,3,10,4,10,3,10,1,10,3,10,4,10,3,10
+online-learning-us,Online learning platforms,US,2026-12-10,11,MasterClass,20.0,16,0,80,1,10,2,10,5,10,0,10,1,10,0,10,5,10,2,10
+online-learning-us,Online learning platforms,US,2026-12-10,12,Google Career Certificates,17.5,14,5,80,1,10,3,10,2,10,1,10,1,10,2,10,3,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,13,Udacity,15.0,12,0,80,0,10,2,10,3,10,2,10,1,10,0,10,2,10,2,10
+online-learning-us,Online learning platforms,US,2026-12-10,14,The Odin Project,11.2,9,0,80,0,10,1,10,2,10,2,10,1,10,1,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,15,MIT OpenCourseWare,10.0,8,0,80,0,10,2,10,2,10,2,10,0,10,0,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,15,Thinkific,10.0,8,0,80,1,10,0,10,1,10,0,10,4,10,1,10,0,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,17,Teachable,8.8,7,2,80,1,10,0,10,1,10,1,10,1,10,1,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,17,Domestika,8.8,7,0,80,0,10,2,10,1,10,1,10,1,10,0,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,19,HubSpot Academy,7.5,6,0,80,0,10,1,10,1,10,1,10,1,10,1,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,19,Kajabi,7.5,6,0,80,1,10,0,10,1,10,0,10,3,10,0,10,0,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,21,FutureLearn,6.2,5,0,80,0,10,0,10,1,10,1,10,0,10,1,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,21,Kaggle,6.2,5,0,80,0,10,1,10,1,10,1,10,0,10,0,10,1,10,1,10
+online-learning-us,Online learning platforms,US,2026-12-10,23,Class Central,5.0,4,1,80,0,10,0,10,1,10,1,10,0,10,0,10,2,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,23,Brilliant,5.0,4,0,80,0,10,0,10,1,10,3,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,23,OpenLearn,5.0,4,0,80,0,10,1,10,1,10,1,10,0,10,0,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,23,Podia,5.0,4,0,80,1,10,0,10,1,10,0,10,1,10,0,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,23,Scrimba,5.0,4,0,80,0,10,1,10,0,10,2,10,0,10,0,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,28,Alison,3.8,3,0,80,0,10,1,10,0,10,0,10,0,10,0,10,2,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,28,CreativeLive,3.8,3,0,80,0,10,0,10,1,10,1,10,0,10,0,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,28,LearnWorlds,3.8,3,0,80,1,10,0,10,1,10,0,10,1,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,28,Maven,3.8,3,0,80,0,10,0,10,1,10,1,10,1,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,28,Skool,3.8,3,0,80,1,10,0,10,0,10,0,10,2,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,33,Great Learning,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,33,Simplilearn,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,33,Springboard,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,33,Wondrium,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,37,Harvard Online,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,37,Outschool,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,37,Study.com,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,37,Treehouse,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,1,Bitwarden,98.8,79,43,80,10,10,10,10,10,10,10,10,10,10,9,10,10,10,10,10
+password-managers-us,Password managers,US,2026-12-10,2,1Password,97.5,78,30,80,8,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+password-managers-us,Password managers,US,2026-12-10,3,Proton Pass,61.2,49,0,80,4,10,7,10,7,10,6,10,6,10,4,10,10,10,5,10
+password-managers-us,Password managers,US,2026-12-10,4,NordPass,47.5,38,2,80,2,10,8,10,5,10,4,10,2,10,3,10,9,10,5,10
+password-managers-us,Password managers,US,2026-12-10,5,Keeper,43.8,35,0,80,2,10,6,10,4,10,2,10,2,10,6,10,8,10,5,10
+password-managers-us,Password managers,US,2026-12-10,6,Dashlane,40.0,32,0,80,7,10,7,10,6,10,1,10,0,10,3,10,5,10,3,10
+password-managers-us,Password managers,US,2026-12-10,7,Apple Passwords,32.5,26,2,80,1,10,2,10,4,10,5,10,1,10,2,10,6,10,5,10
+password-managers-us,Password managers,US,2026-12-10,7,LastPass,32.5,26,0,80,1,10,1,10,7,10,4,10,3,10,2,10,4,10,4,10
+password-managers-us,Password managers,US,2026-12-10,9,Google Password Manager,26.2,21,1,80,0,10,2,10,3,10,3,10,2,10,1,10,6,10,4,10
+password-managers-us,Password managers,US,2026-12-10,9,KeePass,26.2,21,0,80,2,10,3,10,6,10,5,10,1,10,2,10,2,10,0,10
+password-managers-us,Password managers,US,2026-12-10,11,RoboForm,15.0,12,2,80,0,10,2,10,1,10,0,10,2,10,3,10,4,10,0,10
+password-managers-us,Password managers,US,2026-12-10,12,Enpass,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,0,10,1,10,1,10
+password-managers-us,Password managers,US,2026-12-10,13,Zoho Vault,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Aura,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Avira Password Manager,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Microsoft Edge Password Manager,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Norton Password Manager,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Passbolt,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Psono,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Sticky Password,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+password-managers-us,Password managers,US,2026-12-10,14,Total Password,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,1,Asana,87.5,70,21,80,9,10,9,10,10,10,9,10,8,10,8,10,9,10,8,10
+project-management-us,Project management tools,US,2026-12-10,2,ClickUp,83.8,67,21,80,9,10,9,10,9,10,9,10,7,10,7,10,10,10,7,10
+project-management-us,Project management tools,US,2026-12-10,3,monday.com,75.0,60,10,80,7,10,9,10,8,10,8,10,6,10,6,10,10,10,6,10
+project-management-us,Project management tools,US,2026-12-10,4,Jira,70.0,56,7,80,6,10,9,10,8,10,8,10,4,10,8,10,8,10,5,10
+project-management-us,Project management tools,US,2026-12-10,5,Trello,61.2,49,6,80,7,10,6,10,7,10,6,10,5,10,6,10,6,10,6,10
+project-management-us,Project management tools,US,2026-12-10,6,Basecamp,41.2,33,2,80,1,10,5,10,5,10,5,10,1,10,6,10,5,10,5,10
+project-management-us,Project management tools,US,2026-12-10,7,Smartsheet,40.0,32,0,80,4,10,4,10,4,10,2,10,3,10,5,10,5,10,5,10
+project-management-us,Project management tools,US,2026-12-10,8,Notion,37.5,30,0,80,3,10,3,10,6,10,5,10,2,10,3,10,4,10,4,10
+project-management-us,Project management tools,US,2026-12-10,9,Teamwork.com,32.5,26,7,80,1,10,4,10,3,10,2,10,3,10,3,10,6,10,4,10
+project-management-us,Project management tools,US,2026-12-10,9,Wrike,32.5,26,0,80,2,10,3,10,5,10,1,10,1,10,3,10,5,10,6,10
+project-management-us,Project management tools,US,2026-12-10,11,Linear,31.2,25,5,80,1,10,4,10,6,10,5,10,3,10,0,10,3,10,3,10
+project-management-us,Project management tools,US,2026-12-10,12,Zoho Projects,16.2,13,0,80,0,10,2,10,0,10,1,10,1,10,3,10,3,10,3,10
+project-management-us,Project management tools,US,2026-12-10,13,GitLab,13.8,11,0,80,0,10,2,10,1,10,6,10,1,10,1,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,13,Microsoft Project,13.8,11,0,80,0,10,1,10,3,10,0,10,2,10,2,10,2,10,1,10
+project-management-us,Project management tools,US,2026-12-10,15,Airtable,12.5,10,0,80,0,10,2,10,3,10,1,10,1,10,0,10,1,10,2,10
+project-management-us,Project management tools,US,2026-12-10,16,GitHub Projects,11.2,9,0,80,1,10,2,10,2,10,1,10,1,10,0,10,1,10,1,10
+project-management-us,Project management tools,US,2026-12-10,16,Productive,11.2,9,0,80,0,10,1,10,1,10,1,10,1,10,1,10,3,10,1,10
+project-management-us,Project management tools,US,2026-12-10,18,Plane,7.5,6,0,80,0,10,3,10,1,10,1,10,0,10,0,10,1,10,0,10
+project-management-us,Project management tools,US,2026-12-10,19,GanttPRO,6.2,5,1,80,0,10,0,10,1,10,0,10,1,10,0,10,1,10,2,10
+project-management-us,Project management tools,US,2026-12-10,19,Azure DevOps,6.2,5,0,80,0,10,0,10,2,10,0,10,1,10,0,10,1,10,1,10
+project-management-us,Project management tools,US,2026-12-10,19,Confluence,6.2,5,0,80,0,10,0,10,1,10,2,10,0,10,0,10,2,10,0,10
+project-management-us,Project management tools,US,2026-12-10,19,OpenProject,6.2,5,0,80,0,10,0,10,1,10,1,10,0,10,0,10,2,10,1,10
+project-management-us,Project management tools,US,2026-12-10,19,Scoro,6.2,5,0,80,0,10,0,10,1,10,1,10,0,10,1,10,2,10,0,10
+project-management-us,Project management tools,US,2026-12-10,19,Shortcut,6.2,5,0,80,0,10,1,10,2,10,0,10,1,10,0,10,1,10,0,10
+project-management-us,Project management tools,US,2026-12-10,25,Hive,5.0,4,0,80,1,10,1,10,1,10,0,10,0,10,0,10,1,10,0,10
+project-management-us,Project management tools,US,2026-12-10,26,ProofHub,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,0,10,1,10,1,10
+project-management-us,Project management tools,US,2026-12-10,27,Accelo,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,1,10,1,10,0,10
+project-management-us,Project management tools,US,2026-12-10,27,Coda,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,27,Height,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,27,YouTrack,2.5,2,0,80,0,10,1,10,1,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,31,Celoxis,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,31,Taskade,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,31,Workamajig,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Kantata,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Motion,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Nifty,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,nTask,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Paymo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Podio,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,TeamGantt,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Todoist,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+project-management-us,Project management tools,US,2026-12-10,34,Zoho Sprints,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,1,Roborock,100.0,79,44,79,10,10,10,10,10,10,10,10,10,10,9,9,10,10,10,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,2,Dreame,74.7,59,10,79,4,10,8,10,7,10,10,10,8,10,8,9,10,10,4,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,3,iRobot,63.3,50,11,79,3,10,8,10,9,10,8,10,3,10,7,9,6,10,6,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,4,Eufy,54.4,43,3,79,3,10,8,10,7,10,8,10,3,10,3,9,7,10,4,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,5,Ecovacs,49.4,39,1,79,4,10,6,10,1,10,3,10,5,10,5,9,10,10,5,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,6,Shark,38.0,30,2,79,1,10,7,10,3,10,2,10,3,10,6,9,7,10,1,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,7,MOVA,34.2,27,6,79,8,10,2,10,1,10,0,10,1,10,2,9,8,10,5,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,8,Narwal,21.5,17,1,79,0,10,2,10,2,10,1,10,2,10,3,9,4,10,3,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,9,Tapo,15.2,12,0,79,0,10,3,10,0,10,1,10,1,10,1,9,1,10,5,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,10,Dyson,8.9,7,0,79,2,10,2,10,0,10,0,10,1,10,0,9,2,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,11,Yeedi,6.3,5,0,79,0,10,1,10,1,10,1,10,0,10,0,9,1,10,1,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,12,Lefant,5.1,4,0,79,0,10,1,10,1,10,1,10,1,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,13,Samsung,3.8,3,0,79,2,10,0,10,0,10,0,10,0,10,0,9,1,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,13,Xiaomi,3.8,3,0,79,0,10,0,10,2,10,1,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,15,ILIFE,2.5,2,0,79,0,10,0,10,0,10,0,10,1,10,1,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,15,SwitchBot,2.5,2,0,79,0,10,0,10,0,10,1,10,1,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Bissell,1.3,1,1,79,1,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Eureka,1.3,1,0,79,0,10,0,10,0,10,1,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Matic,1.3,1,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,1,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Proscenic,1.3,1,0,79,0,10,0,10,1,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Tikom,1.3,1,0,79,0,10,1,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Tineco,1.3,1,0,79,0,10,0,10,1,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Ultenic,1.3,1,0,79,0,10,0,10,1,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,17,Wyze,1.3,1,0,79,0,10,0,10,1,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Hoover,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Imou,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Kyvol,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Neato,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Roidmi,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+robot-vacuums-us,Robot vacuums,US,2026-12-10,25,Trifo,0.0,0,0,79,0,10,0,10,0,10,0,10,0,10,0,9,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,1,Semrush,100.0,80,30,80,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10
+seo-tools-us,SEO tools,US,2026-12-10,2,Ahrefs,98.8,79,7,80,10,10,10,10,10,10,10,10,9,10,10,10,10,10,10,10
+seo-tools-us,SEO tools,US,2026-12-10,3,Google Search Console,88.8,71,24,80,5,10,10,10,9,10,9,10,9,10,9,10,10,10,10,10
+seo-tools-us,SEO tools,US,2026-12-10,4,Screaming Frog,75.0,60,1,80,5,10,8,10,9,10,8,10,8,10,6,10,9,10,7,10
+seo-tools-us,SEO tools,US,2026-12-10,5,SE Ranking,70.0,56,13,80,5,10,9,10,7,10,7,10,7,10,4,10,10,10,7,10
+seo-tools-us,SEO tools,US,2026-12-10,6,Mangools,48.8,39,1,80,1,10,7,10,5,10,6,10,5,10,3,10,7,10,5,10
+seo-tools-us,SEO tools,US,2026-12-10,7,Surfer,36.2,29,0,80,2,10,5,10,3,10,4,10,1,10,6,10,5,10,3,10
+seo-tools-us,SEO tools,US,2026-12-10,8,Ubersuggest,31.2,25,0,80,1,10,4,10,2,10,4,10,2,10,4,10,6,10,2,10
+seo-tools-us,SEO tools,US,2026-12-10,9,Moz,30.0,24,0,80,5,10,3,10,3,10,2,10,1,10,2,10,6,10,2,10
+seo-tools-us,SEO tools,US,2026-12-10,10,Google Analytics,28.8,23,0,80,2,10,1,10,4,10,2,10,3,10,4,10,3,10,4,10
+seo-tools-us,SEO tools,US,2026-12-10,11,Clearscope,27.5,22,1,80,1,10,2,10,3,10,4,10,1,10,4,10,4,10,3,10
+seo-tools-us,SEO tools,US,2026-12-10,12,AIOSEO,23.8,19,3,80,2,10,2,10,1,10,3,10,3,10,3,10,1,10,4,10
+seo-tools-us,SEO tools,US,2026-12-10,12,Google Keyword Planner,23.8,19,0,80,0,10,3,10,5,10,1,10,1,10,1,10,7,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,14,Sitebulb,21.2,17,0,80,1,10,1,10,4,10,5,10,1,10,0,10,2,10,3,10
+seo-tools-us,SEO tools,US,2026-12-10,15,Bing Webmaster Tools,20.0,16,0,80,0,10,2,10,6,10,3,10,0,10,0,10,4,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,16,Google PageSpeed Insights,16.2,13,0,80,1,10,1,10,2,10,1,10,1,10,1,10,3,10,3,10
+seo-tools-us,SEO tools,US,2026-12-10,16,Yoast SEO,16.2,13,0,80,0,10,4,10,3,10,2,10,0,10,1,10,2,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,18,BrightLocal,15.0,12,0,80,0,10,1,10,3,10,1,10,1,10,1,10,1,10,4,10
+seo-tools-us,SEO tools,US,2026-12-10,18,Rank Math,15.0,12,0,80,0,10,4,10,3,10,2,10,0,10,1,10,2,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,20,Google Business Profile,11.2,9,0,80,0,10,1,10,2,10,1,10,1,10,2,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,21,AccuRanker,10.0,8,0,80,0,10,1,10,2,10,2,10,0,10,1,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,21,Botify,10.0,8,0,80,1,10,0,10,3,10,2,10,0,10,1,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,21,Serpstat,10.0,8,0,80,1,10,2,10,1,10,1,10,0,10,2,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,24,Conductor,7.5,6,0,80,0,10,0,10,2,10,0,10,0,10,1,10,1,10,2,10
+seo-tools-us,SEO tools,US,2026-12-10,24,Lumar,7.5,6,0,80,0,10,1,10,1,10,2,10,0,10,1,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,26,Google Rich Results Test,6.2,5,0,80,1,10,0,10,1,10,1,10,0,10,0,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,26,Lighthouse,6.2,5,0,80,1,10,0,10,1,10,1,10,0,10,0,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,26,Majestic,6.2,5,0,80,0,10,1,10,1,10,0,10,0,10,0,10,1,10,2,10
+seo-tools-us,SEO tools,US,2026-12-10,26,seoClarity,6.2,5,0,80,1,10,1,10,1,10,0,10,0,10,0,10,0,10,2,10
+seo-tools-us,SEO tools,US,2026-12-10,26,SpyFu,6.2,5,0,80,1,10,1,10,1,10,0,10,0,10,0,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,26,WebPageTest,6.2,5,0,80,1,10,0,10,1,10,1,10,1,10,0,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,32,Frase,5.0,4,0,80,1,10,1,10,0,10,1,10,0,10,1,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,32,Nightwatch,5.0,4,0,80,0,10,1,10,0,10,1,10,0,10,1,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,32,Wincher,5.0,4,0,80,1,10,0,10,1,10,1,10,0,10,0,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,35,BrightEdge,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,0,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,35,Keywords Everywhere,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,1,10,1,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,35,SEO PowerSuite,3.8,3,0,80,0,10,0,10,1,10,0,10,0,10,0,10,1,10,1,10
+seo-tools-us,SEO tools,US,2026-12-10,35,Similarweb,3.8,3,0,80,1,10,1,10,1,10,0,10,0,10,0,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,39,AnswerThePublic,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,40,MarketMuse,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,40,Raven Tools,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,40,SEOptimer,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+seo-tools-us,SEO tools,US,2026-12-10,40,Siteliner,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,1,Booking.com,90.0,72,24,80,9,10,10,10,9,10,9,10,8,10,9,10,9,10,9,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,2,Expedia,87.5,70,11,80,8,10,10,10,8,10,8,10,9,10,9,10,9,10,9,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,3,Kayak,52.5,42,0,80,3,10,6,10,6,10,1,10,5,10,7,10,9,10,5,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,4,Hotels.com,48.8,39,0,80,3,10,6,10,5,10,7,10,4,10,6,10,5,10,3,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,5,Google Flights,46.2,37,18,80,3,10,4,10,5,10,6,10,5,10,4,10,5,10,5,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,6,Priceline,42.5,34,0,80,2,10,6,10,4,10,3,10,4,10,4,10,7,10,4,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,7,Google Hotels,41.2,33,10,80,3,10,5,10,4,10,5,10,4,10,3,10,5,10,4,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,8,Skyscanner,36.2,29,1,80,2,10,3,10,3,10,3,10,3,10,6,10,5,10,4,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,9,Vrbo,33.8,27,0,80,1,10,3,10,3,10,6,10,4,10,3,10,5,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,10,Agoda,32.5,26,0,80,0,10,3,10,5,10,5,10,4,10,3,10,4,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,11,Airbnb,31.2,25,0,80,2,10,2,10,5,10,1,10,3,10,4,10,5,10,3,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,12,Hilton,25.0,20,0,80,1,10,4,10,3,10,5,10,2,10,0,10,3,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,13,Marriott,23.8,19,4,80,1,10,3,10,3,10,5,10,2,10,0,10,3,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,13,Tripadvisor,23.8,19,0,80,3,10,4,10,1,10,1,10,3,10,3,10,4,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,13,Trivago,23.8,19,0,80,2,10,2,10,1,10,2,10,3,10,2,10,6,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,16,GetYourGuide,22.5,18,4,80,1,10,1,10,4,10,4,10,2,10,2,10,2,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,16,Viator,22.5,18,4,80,1,10,1,10,4,10,4,10,2,10,2,10,2,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,18,Hotwire,18.8,15,1,80,0,10,2,10,1,10,0,10,3,10,3,10,3,10,3,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,18,Hyatt,18.8,15,0,80,1,10,1,10,3,10,5,10,2,10,0,10,1,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,20,Trip.com,16.2,13,3,80,0,10,1,10,1,10,3,10,1,10,0,10,6,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,20,IHG,16.2,13,0,80,1,10,2,10,3,10,3,10,1,10,0,10,1,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,22,Orbitz,13.8,11,0,80,0,10,0,10,1,10,1,10,2,10,1,10,6,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,23,Costco Travel,11.2,9,0,80,0,10,1,10,3,10,4,10,1,10,0,10,0,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,23,Klook,11.2,9,0,80,1,10,2,10,2,10,1,10,1,10,0,10,1,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,25,Kiwi.com,8.8,7,0,80,0,10,1,10,1,10,2,10,0,10,0,10,2,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,25,Momondo,8.8,7,0,80,0,10,1,10,1,10,0,10,1,10,0,10,3,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,27,HotelTonight,7.5,6,0,80,1,10,0,10,1,10,1,10,0,10,0,10,1,10,2,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,27,Travelocity,7.5,6,0,80,0,10,0,10,1,10,1,10,2,10,0,10,2,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,29,Hopper,6.2,5,0,80,0,10,1,10,0,10,1,10,0,10,1,10,1,10,1,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,30,Hostelworld,5.0,4,0,80,0,10,0,10,1,10,2,10,0,10,0,10,1,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,31,American Express Travel,3.8,3,0,80,0,10,0,10,0,10,2,10,1,10,0,10,0,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,32,Chase Travel,2.5,2,0,80,0,10,0,10,0,10,1,10,1,10,0,10,0,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,32,CheapOair,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+travel-booking-us,Hotel and travel booking sites,US,2026-12-10,34,Capital One Travel,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,1,Airalo,93.8,75,41,80,10,10,8,10,10,10,10,10,9,10,10,10,10,10,8,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,2,Holafly,91.2,73,11,80,8,10,10,10,10,10,10,10,7,10,10,10,10,10,8,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,3,Saily,82.5,66,9,80,2,10,9,10,9,10,9,10,9,10,9,10,10,10,9,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,4,Ubigi,70.0,56,6,80,6,10,10,10,10,10,7,10,4,10,2,10,9,10,8,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,5,Nomad,65.0,52,1,80,4,10,4,10,9,10,9,10,5,10,4,10,10,10,7,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,6,GigSky,22.5,18,0,80,4,10,0,10,3,10,0,10,0,10,2,10,6,10,3,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,7,Jetpac,16.2,13,0,80,0,10,3,10,2,10,1,10,0,10,0,10,4,10,3,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,7,Roamless,16.2,13,0,80,0,10,0,10,0,10,1,10,4,10,3,10,3,10,2,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,9,Maya Mobile,15.0,12,1,80,3,10,2,10,1,10,5,10,0,10,0,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,10,AT&T,11.2,9,6,80,1,10,1,10,0,10,4,10,2,10,0,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,11,T-Mobile,10.0,8,0,80,1,10,1,10,0,10,3,10,2,10,0,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,12,Verizon,8.8,7,0,80,1,10,1,10,0,10,2,10,2,10,0,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,13,Orange Holiday,7.5,6,1,80,0,10,1,10,2,10,1,10,1,10,1,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,14,aloSIM,6.2,5,1,80,0,10,1,10,2,10,0,10,1,10,0,10,0,10,1,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,14,Mobimatter,6.2,5,1,80,0,10,0,10,1,10,2,10,0,10,1,10,0,10,1,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,14,Yesim,6.2,5,1,80,0,10,3,10,0,10,0,10,0,10,1,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,14,ByteSIM,6.2,5,0,80,0,10,1,10,0,10,0,10,0,10,1,10,2,10,1,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,18,Google Fi,3.8,3,0,80,0,10,1,10,2,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,19,eSIM4Travel,2.5,2,1,80,1,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,19,Breeze,2.5,2,0,80,0,10,0,10,0,10,0,10,2,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,21,Flexiroam,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,1,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Airhub,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,BNESIM,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Instabridge,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Keepgo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Klook,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Mint Mobile,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Simify,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Surfroam,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Trip.com,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+travel-esim-us,Travel eSIMs,US,2026-12-10,22,Truely,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,1,Samson,65.0,52,20,80,2,10,8,10,9,10,6,10,8,10,4,10,8,10,7,10
+usb-mics-us,Microphones for creators,US,2026-12-08,2,Rode,56.2,45,5,80,5,10,7,10,4,10,5,10,5,10,6,10,8,10,5,10
+usb-mics-us,Microphones for creators,US,2026-12-08,3,Shure,53.8,43,18,80,5,10,6,10,6,10,6,10,5,10,4,10,6,10,5,10
+usb-mics-us,Microphones for creators,US,2026-12-08,4,FIFINE,48.8,39,12,80,1,10,7,10,3,10,5,10,4,10,6,10,6,10,7,10
+usb-mics-us,Microphones for creators,US,2026-12-08,5,Audio-Technica,40.0,32,7,80,3,10,4,10,6,10,4,10,4,10,4,10,4,10,3,10
+usb-mics-us,Microphones for creators,US,2026-12-08,6,Blue Yeti,30.0,24,4,80,2,10,2,10,5,10,3,10,1,10,1,10,6,10,4,10
+usb-mics-us,Microphones for creators,US,2026-12-08,7,HyperX,27.5,22,4,80,2,10,3,10,4,10,3,10,2,10,3,10,2,10,3,10
+usb-mics-us,Microphones for creators,US,2026-12-08,8,Hollyland,16.2,13,0,80,1,10,2,10,1,10,1,10,2,10,3,10,1,10,2,10
+usb-mics-us,Microphones for creators,US,2026-12-08,9,DJI,15.0,12,7,80,1,10,2,10,1,10,2,10,2,10,1,10,2,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,9,Elgato,15.0,12,2,80,0,10,0,10,2,10,3,10,2,10,1,10,3,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,11,Maono,12.5,10,0,80,2,10,3,10,0,10,0,10,1,10,2,10,0,10,2,10
+usb-mics-us,Microphones for creators,US,2026-12-08,11,Razer,12.5,10,0,80,0,10,4,10,2,10,3,10,0,10,0,10,1,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,13,Logitech,7.5,6,0,80,1,10,1,10,1,10,0,10,0,10,0,10,2,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,14,sE Electronics,6.2,5,1,80,0,10,1,10,0,10,1,10,1,10,1,10,0,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,15,Sennheiser,5.0,4,0,80,0,10,1,10,1,10,0,10,0,10,1,10,0,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,16,BOYA,3.8,3,0,80,0,10,0,10,0,10,1,10,0,10,1,10,0,10,1,10
+usb-mics-us,Microphones for creators,US,2026-12-08,16,TONOR,3.8,3,0,80,0,10,1,10,0,10,0,10,0,10,0,10,2,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,18,Behringer,2.5,2,0,80,0,10,0,10,1,10,0,10,1,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,18,Jabra,2.5,2,0,80,0,10,0,10,1,10,1,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,20,AKG,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,20,Movo,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,20,Neewer,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,20,NZXT,1.2,1,0,80,1,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,20,Saramonic,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Anker,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Beacn,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Earthworks,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Insta360,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,JLab,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Lewitt,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,PreSonus,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Sony,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,SteelSeries,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+usb-mics-us,Microphones for creators,US,2026-12-08,25,Zoom (recorders/mics),0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,1,NordVPN,93.8,75,37,80,9,10,10,10,9,10,9,10,9,10,10,10,10,10,9,10
+vpn-us,VPN services,US,2026-12-10,2,Proton VPN,92.5,74,13,80,8,10,10,10,10,10,7,10,9,10,10,10,10,10,10,10
+vpn-us,VPN services,US,2026-12-10,3,Surfshark,77.5,62,7,80,6,10,9,10,8,10,9,10,7,10,9,10,9,10,5,10
+vpn-us,VPN services,US,2026-12-10,4,ExpressVPN,75.0,60,9,80,8,10,10,10,8,10,5,10,5,10,9,10,9,10,6,10
+vpn-us,VPN services,US,2026-12-10,5,Mullvad,57.5,46,13,80,3,10,4,10,10,10,6,10,4,10,3,10,8,10,8,10
+vpn-us,VPN services,US,2026-12-10,6,Private Internet Access,26.2,21,0,80,2,10,3,10,4,10,3,10,0,10,2,10,4,10,3,10
+vpn-us,VPN services,US,2026-12-10,7,Windscribe,21.2,17,0,80,0,10,0,10,4,10,1,10,2,10,0,10,7,10,3,10
+vpn-us,VPN services,US,2026-12-10,8,IVPN,16.2,13,0,80,0,10,1,10,3,10,3,10,2,10,0,10,3,10,1,10
+vpn-us,VPN services,US,2026-12-10,9,CyberGhost,11.2,9,0,80,0,10,1,10,2,10,2,10,0,10,0,10,3,10,1,10
+vpn-us,VPN services,US,2026-12-10,10,PureVPN,2.5,2,1,80,0,10,1,10,0,10,0,10,0,10,0,10,1,10,0,10
+vpn-us,VPN services,US,2026-12-10,10,IPVanish,2.5,2,0,80,0,10,1,10,0,10,0,10,1,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,10,TunnelBear,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,2,10
+vpn-us,VPN services,US,2026-12-10,13,hide.me,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,13,Hola VPN,1.2,1,0,80,0,10,0,10,0,10,1,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,13,Hotspot Shield,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,AirVPN,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Astrill,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Atlas VPN,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Avast,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Bitdefender,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Cloudflare WARP,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Ivacy,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Kaspersky,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,McAfee,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Mozilla VPN,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,Norton,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,PrivadoVPN,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+vpn-us,VPN services,US,2026-12-10,16,VyprVPN,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,1,Hostinger,96.2,77,41,80,9,10,9,10,10,10,10,10,9,10,10,10,10,10,10,10
+web-hosting-us,Web hosting providers,US,2026-12-10,2,SiteGround,87.5,70,22,80,7,10,9,10,9,10,9,10,8,10,9,10,10,10,9,10
+web-hosting-us,Web hosting providers,US,2026-12-10,3,Bluehost,52.5,42,5,80,6,10,7,10,2,10,8,10,1,10,5,10,8,10,5,10
+web-hosting-us,Web hosting providers,US,2026-12-10,4,DreamHost,50.0,40,0,80,4,10,5,10,7,10,6,10,1,10,4,10,8,10,5,10
+web-hosting-us,Web hosting providers,US,2026-12-10,5,Kinsta,48.8,39,4,80,2,10,6,10,9,10,7,10,2,10,4,10,6,10,3,10
+web-hosting-us,Web hosting providers,US,2026-12-10,6,WP Engine,42.5,34,0,80,2,10,4,10,9,10,7,10,0,10,3,10,5,10,4,10
+web-hosting-us,Web hosting providers,US,2026-12-10,7,Cloudways,40.0,32,0,80,1,10,4,10,8,10,7,10,3,10,1,10,6,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,8,Google Cloud,35.0,28,0,80,0,10,1,10,5,10,10,10,4,10,1,10,5,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,9,DigitalOcean,30.0,24,0,80,0,10,2,10,9,10,9,10,3,10,1,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,10,Liquid Web,23.8,19,2,80,1,10,3,10,5,10,0,10,3,10,0,10,2,10,5,10
+web-hosting-us,Web hosting providers,US,2026-12-10,11,Amazon Web Services,22.5,18,0,80,0,10,0,10,5,10,8,10,3,10,1,10,1,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,12,InMotion Hosting,21.2,17,0,80,1,10,5,10,1,10,0,10,0,10,0,10,4,10,6,10
+web-hosting-us,Web hosting providers,US,2026-12-10,13,Vultr,20.0,16,0,80,0,10,2,10,8,10,4,10,0,10,1,10,1,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,14,IONOS,18.8,15,0,80,1,10,2,10,0,10,0,10,3,10,0,10,6,10,3,10
+web-hosting-us,Web hosting providers,US,2026-12-10,15,Namecheap,17.5,14,0,80,3,10,1,10,2,10,2,10,2,10,2,10,1,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,16,GoDaddy,16.2,13,0,80,2,10,1,10,1,10,2,10,2,10,2,10,2,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,16,ScalaHosting,16.2,13,0,80,1,10,1,10,0,10,0,10,1,10,5,10,3,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,18,A2 Hosting,15.0,12,0,80,1,10,3,10,3,10,1,10,0,10,0,10,2,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,19,Wix,12.5,10,0,80,0,10,1,10,2,10,1,10,1,10,1,10,2,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,20,Rocket.net,11.2,9,4,80,0,10,1,10,2,10,1,10,1,10,1,10,2,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,21,Hetzner,10.0,8,0,80,1,10,1,10,2,10,4,10,0,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,21,Linode,10.0,8,0,80,0,10,1,10,5,10,1,10,0,10,1,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,21,Squarespace,10.0,8,0,80,0,10,0,10,2,10,2,10,0,10,1,10,2,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,24,HostGator,8.8,7,1,80,0,10,0,10,0,10,2,10,0,10,0,10,2,10,3,10
+web-hosting-us,Web hosting providers,US,2026-12-10,24,Shopify,8.8,7,0,80,0,10,1,10,1,10,1,10,1,10,1,10,0,10,2,10
+web-hosting-us,Web hosting providers,US,2026-12-10,26,GreenGeeks,7.5,6,0,80,0,10,0,10,3,10,0,10,0,10,1,10,1,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,27,InterServer,6.2,5,0,80,0,10,2,10,1,10,0,10,0,10,0,10,2,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,27,Pressable,6.2,5,0,80,0,10,1,10,1,10,1,10,0,10,0,10,1,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,29,Flywheel,5.0,4,0,80,0,10,0,10,3,10,0,10,0,10,1,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,29,Nexcess,5.0,4,0,80,0,10,0,10,2,10,0,10,2,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,31,KnownHost,3.8,3,0,80,0,10,0,10,2,10,1,10,0,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,31,Netlify,3.8,3,0,80,0,10,0,10,2,10,0,10,1,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,31,Porkbun,3.8,3,0,80,0,10,0,10,0,10,1,10,0,10,0,10,1,10,1,10
+web-hosting-us,Web hosting providers,US,2026-12-10,34,WordPress.com,2.5,2,0,80,0,10,0,10,0,10,1,10,0,10,1,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,35,FastComet,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,35,Hostwinds,1.2,1,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,35,Vercel,1.2,1,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,0,10
+web-hosting-us,Web hosting providers,US,2026-12-10,38,HostPapa,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,1,Squarespace,97.5,78,8,80,10,10,10,10,9,10,10,10,10,10,10,10,10,10,9,10
+website-builders-us,Website builders,US,2026-12-10,2,Wix,92.5,74,44,80,9,10,10,10,7,10,9,10,10,10,10,10,10,10,9,10
+website-builders-us,Website builders,US,2026-12-10,3,WordPress,77.5,62,5,80,7,10,6,10,10,10,8,10,5,10,9,10,10,10,7,10
+website-builders-us,Website builders,US,2026-12-10,4,Shopify,73.8,59,9,80,5,10,8,10,9,10,8,10,8,10,5,10,9,10,7,10
+website-builders-us,Website builders,US,2026-12-10,5,Hostinger,65.0,52,6,80,2,10,8,10,4,10,6,10,8,10,8,10,9,10,7,10
+website-builders-us,Website builders,US,2026-12-10,6,Webflow,55.0,44,2,80,4,10,4,10,6,10,7,10,5,10,5,10,7,10,6,10
+website-builders-us,Website builders,US,2026-12-10,7,Framer,31.2,25,2,80,1,10,5,10,3,10,3,10,2,10,2,10,6,10,3,10
+website-builders-us,Website builders,US,2026-12-10,8,Carrd,27.5,22,0,80,0,10,3,10,5,10,4,10,0,10,1,10,5,10,4,10
+website-builders-us,Website builders,US,2026-12-10,9,GoDaddy,15.0,12,0,80,2,10,3,10,1,10,0,10,0,10,1,10,2,10,3,10
+website-builders-us,Website builders,US,2026-12-10,10,WooCommerce,13.8,11,0,80,2,10,1,10,3,10,2,10,0,10,1,10,2,10,0,10
+website-builders-us,Website builders,US,2026-12-10,11,Elementor,10.0,8,1,80,0,10,1,10,2,10,3,10,0,10,0,10,2,10,0,10
+website-builders-us,Website builders,US,2026-12-10,12,Duda,8.8,7,1,80,1,10,0,10,3,10,1,10,0,10,0,10,2,10,0,10
+website-builders-us,Website builders,US,2026-12-10,12,BigCommerce,8.8,7,0,80,1,10,0,10,2,10,1,10,0,10,1,10,2,10,0,10
+website-builders-us,Website builders,US,2026-12-10,12,Ghost,8.8,7,0,80,0,10,1,10,1,10,2,10,0,10,1,10,1,10,1,10
+website-builders-us,Website builders,US,2026-12-10,12,Square Online,8.8,7,0,80,0,10,1,10,1,10,1,10,1,10,0,10,1,10,2,10
+website-builders-us,Website builders,US,2026-12-10,16,Divi,6.2,5,1,80,0,10,1,10,0,10,1,10,0,10,1,10,1,10,1,10
+website-builders-us,Website builders,US,2026-12-10,17,Adobe Portfolio,5.0,4,0,80,0,10,1,10,1,10,0,10,0,10,1,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,17,Google Sites,5.0,4,0,80,1,10,1,10,1,10,0,10,1,10,0,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,17,IONOS,5.0,4,0,80,1,10,1,10,0,10,0,10,1,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,17,Pixpa,5.0,4,0,80,0,10,1,10,0,10,1,10,0,10,0,10,1,10,1,10
+website-builders-us,Website builders,US,2026-12-10,21,Canva,3.8,3,1,80,1,10,0,10,0,10,0,10,1,10,0,10,0,10,1,10
+website-builders-us,Website builders,US,2026-12-10,22,Durable,2.5,2,0,80,0,10,0,10,0,10,0,10,0,10,0,10,2,10,0,10
+website-builders-us,Website builders,US,2026-12-10,22,Ecwid,2.5,2,0,80,0,10,0,10,0,10,1,10,0,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,22,SITE123,2.5,2,0,80,0,10,2,10,0,10,0,10,0,10,0,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,22,Strikingly,2.5,2,0,80,0,10,1,10,0,10,0,10,0,10,0,10,0,10,1,10
+website-builders-us,Website builders,US,2026-12-10,22,Tilda,2.5,2,0,80,0,10,0,10,0,10,0,10,1,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,22,Webnode,2.5,2,0,80,0,10,0,10,0,10,0,10,1,10,1,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,22,Webstudio,2.5,2,0,80,0,10,0,10,1,10,0,10,0,10,0,10,0,10,1,10
+website-builders-us,Website builders,US,2026-12-10,22,Weebly,2.5,2,0,80,1,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,30,10Web,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,30,Big Cartel,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,30,Bluehost,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,1,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,30,Format,1.2,1,0,80,0,10,0,10,0,10,0,10,0,10,0,10,1,10,0,10
+website-builders-us,Website builders,US,2026-12-10,34,Jimdo,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,34,Readymag,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10
+website-builders-us,Website builders,US,2026-12-10,34,Unbounce,0.0,0,0,80,0,10,0,10,0,10,0,10,0,10,0,10,0,10,0,10

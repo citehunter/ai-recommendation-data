@@ -1,0 +1,2610 @@
+{
+ "category": "cashback-us",
+ "title": "Cashback sites",
+ "country": "US",
+ "dates": [
+  "2026-12-08"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best cashback site in the US right now?",
+  "Which cashback sites would you recommend, and why?",
+  "Compare the top cashback sites available in the US.",
+  "Which cashback site do people trust most in the US?",
+  "What is the best cashback site for a beginner?",
+  "Which cashback site pays the highest rates overall?",
+  "Which cashback sites actually pay out reliably and quickly?",
+  "Best cashback browser extension for online shopping",
+  "Best cashback app for everyday online shopping",
+  "How can I get cashback on online purchases in the US, and which sites should I use?"
+ ],
+ "table": [
+  {
+   "brand": "Rakuten",
+   "answers": 78,
+   "share": 97.5,
+   "first": 56,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "TopCashback",
+   "answers": 74,
+   "share": 92.5,
+   "first": 17,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Capital One Shopping",
+   "answers": 47,
+   "share": 58.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Ibotta",
+   "answers": 46,
+   "share": 57.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "BeFrugal",
+   "answers": 34,
+   "share": 42.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 80,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 30
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 8,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Honey",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Fetch",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Cashback Monitor",
+   "answers": 21,
+   "share": 26.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Upside",
+   "answers": 17,
+   "share": 21.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 20,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 2,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Swagbucks",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "ShopBack",
+   "answers": 15,
+   "share": 18.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "CashbackHunter",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mr. Rebates",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Quidco",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Chase Shopping",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CouponCabin",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GoCashBack",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kudos",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Active Junky",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Coupert",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dosh",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Extrabux",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MyPoints",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "RetailMeNot",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Slickdeals",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Checkout 51",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Citi Shop",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Giving Assistant",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "InboxDollars",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lemoney",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lolli",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Microsoft Cashback",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shopkick",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Simplyrebates",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Yahoo Shopping",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "finder.com",
+   "answers": 18,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finder.com/make-money-online/best-cashback-sites",
+    "https://www.finder.com/make-money-online/topcashback-review",
+    "https://www.finder.com/make-money-online/free-apps-that-pay-money-instantly"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 17,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/cash-back-apps",
+    "https://www.nerdwallet.com/credit-cards/learn/stack-credit-card-rewards-with-these-tools",
+    "https://www.nerdwallet.com/finance/learn/browser-extensions-online-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-cashback-shopping-sites",
+    "https://fruitpunch.ai/review/topcashback",
+    "https://fruitpunch.ai/review/befrugal"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneypantry.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneypantry.com/best-cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletgrower.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://walletgrower.com/blog/best-cashback-apps-that-actually-pay-in-2026",
+    "https://walletgrower.com/blog/best-browser-extensions-that-save-you-money-automatically",
+    "https://walletgrower.com/uk/earn/cashback",
+    "https://walletgrower.com/blog/rakuten-vs-ibotta-vs-capital-one-shopping-which-saves-you-more",
+    "https://walletgrower.com/earn/guides/best-cashback-apps-by-category"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkbeforeyoushop.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://checkbeforeyoushop.com/blog/best-cashback-portals-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lji.io",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://lji.io/guides/best-cash-back-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/SavingMoney/comments/1rhsitg/what_cashback_sites_do_you_guys_use_looking_to/",
+    "https://reddit.com/",
+    "http://ssl.reddit.com/r/EarnLab/comments/1x63jpz/best_cashback_platforms_get_paid_to_shop_online/",
+    "https://www.reddit.com/r/SideCashHub/comments/1xjfjs1/what_are_the_best_cashback_apps_to_use_my_honest/",
+    "https://www.reddit.com/r/MiddleClassFinance/comments/ud0b08/do_you_have_any_other_cashback_sites_to_recommend/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bestcashbacksite.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestcashbacksite.com/",
+    "https://bestcashbacksite.com/blog/best-cash-back-sites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "earnlab.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://earnlab.com/blog/best-cashback-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "klinkrewards.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://klinkrewards.com/blog/best-cashback-apps-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mybestmoneylife.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mybestmoneylife.com/best-cashback-websites-usa-2026-rakuten-shopback-amazon-cashback-topcashback-and-more"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/make-money/quick-money/cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gotcashback.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gotcashback.com/",
+    "https://www.gotcashback.com/browser-extension/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/cash-advance/top-cashback-apps-maximize-savings",
+    "https://joingerald.com/learn/saving--investing/best-cash-back-websites",
+    "https://joingerald.com/learn/cash-advance/best-online-cashback-apps-2026",
+    "https://joingerald.com/learn/money-basics/cashback-apps-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bnine.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://bnine.com/money/guides/best-cashback-apps-online-shopping-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandumentals.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://blog.brandumentals.com/best-cashback-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rategrove.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rategrove.com/guides/cashback-website-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "snaplii.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.snaplii.com/blog/best-cashback-apps-us-2025-2026",
+    "https://www.snaplii.com/blog/top-cashback-websites-online-shopping-us",
+    "https://www.snaplii.com/blog/best-rewards-platform-cashback-discounts-us/",
+    "https://www.snaplii.com/blog/top-shopping-cashback-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/topcashback.com",
+    "https://www.trustpilot.com/categories/cashback_provider",
+    "https://www.trustpilot.com/review/www.rakuten.com",
+    "https://www.trustpilot.com/categories/cashback_provider?page=6",
+    "https://www.trustpilot.com/review/www.rakuten.com?stars=4&stars=5"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=1Ts38oX8Q9M&vl=en-US&t=44",
+    "https://www.youtube.com/watch?v=1Ts38oX8Q9M&vl=en-US",
+    "https://www.youtube.com/watch?v=-cXrDVXgit0"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cashbackhubs.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cashbackhubs.com/learn/top-10-cashback-programs-online-shopping",
+    "https://www.cashbackhubs.com/learn/best-cashback-programs-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fioney.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fioney.com/best-cashback-and-rewards-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://github.com/ypesecg/cashback-sites-comparison",
+    "https://github.com/wsllk7/topcashback-rate-comparison",
+    "https://github.com/rhppfxb/cashback-site-comparison"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "hustlermoneyblog.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hustlermoneyblog.com/best-cash-back-shopping-portals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysavingexpert.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.moneysavingexpert.com/shopping/cashback-websites/",
+    "https://moneysavingexpert.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneytalksnews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneytalksnews.com/of-the-best-cash-back-apps-and-sites-for-everyday-shopping-rewards/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mystackwell.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mystackwell.com/blog/best-cash-back-sites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paidfromsurveys.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://paidfromsurveys.com/best-cashback-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ptmoney.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ptmoney.com/cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichportal.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whichportal.com/portals/topcashback-us",
+    "https://whichportal.com/portals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisebread.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wisebread.com/30-cash-back-sites-to-earn-you-thousands-per-year"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allcashbackrates.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://allcashbackrates.com/blog/rakuten-vs-topcashback/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "claimowedmoney.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.claimowedmoney.com/blog/best-cashback-apps-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crushrewards.app",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://crushrewards.app/blog/best-cashback-browser-extensions-honest-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/rakuten-vs-topcashback/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gobankingrates.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gobankingrates.com/saving-money/shopping/chrome-extensions-to-save-money-shopping-online/",
+    "https://www.gobankingrates.com/saving-money/shopping/best-cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "herdreamhustle.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://herdreamhustle.com/best-cashback-apps-and-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenpocket.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenpocket.com/cashback-apps-that-pay-real-money/",
+    "https://keenpocket.com/cashback-app-payout-minimums/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lowest.com/best-cashback-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pendium.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://pendium.ai/research/best-cash-back-browser-extensions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purecouponcodes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://purecouponcodes.com/blog/best-cashback-apps-2026-rakuten-ibotta-topcashback-and-fetch-compared",
+    "https://purecouponcodes.com/blog/browser-extensions-that-find-coupons-automatically-honest-review-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankedonmerit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankedonmerit.com/best/cashback-and-coupon-extensions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rebatesme.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rebatesme.com/en/blog/budget/9973a4d107ab4f98",
+    "https://www.rebatesme.com/blog/budget/cashback-websites-ranked-by-member-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsgrove.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://savingsgrove.com/blogs/guides/cashback-website-comparison",
+    "https://savingsgrove.com/blogs/guides/best-cash-back-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsscoutusa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://savingsscoutusa.com/blog/best-cashback-apps-that-pay-real-money",
+    "https://savingsscoutusa.com/blog/get-money-back-online-purchases-proven-methods"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "snakzy.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.snakzy.app/blog/earning-guides/cashback-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "souus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.souus.com/en/life-decoded/comparison-of-cashback-website/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tacticalarbitrage.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tacticalarbitrage.com/blog/best-cashback-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testmarket.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.testmarket.io/blog/deals-and-discounts/best-cash-back-sites-how-to-save-more-and-maximize-rewards/250"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellkeptwallet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wellkeptwallet.com/best-cashback-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "abc-cash.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://abc-cash.org/en-US/b/cashback-meilleurs-sites-gagner-argent"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altftool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.altftool.com/blogs/top-shopping-chrome-extensions-you-need-for-better-deals-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/best-money-saving-apps-chrome-extensions-3521021/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "anthonyihz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://anthonyihz.com/best-cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/app/topcashback-browser-extension/id6446206796"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "autopilottraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://autopilottraveler.com/guides/rakuten-vs-topcashback"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beermoneyguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://beermoneyguide.com/earn-while-you-shop-best-cashback-sites-and-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benzinga.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.benzinga.com/money/best-cash-back-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterpickforyou.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://betterpickforyou.com/best-cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usarewardpilot.blogspot.com/2026/08/best-cashback-apps-for-beginners-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budget-calm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://budget-calm.com/blog/best-cashback-apps-usa-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetingmum.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://budgetingmum.co.uk/blog/cashback-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashback-startguthaben-sichern.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://cashback-startguthaben-sichern.de/en/comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashbackindex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cashbackindex.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "casinos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.casinos.com/us/cashback-casinos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkoutsaver.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.checkoutsaver.com/honey-vs-rakuten"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chipkie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chipkie.com/blog/2024/04/28/top-cashback-rewards-programs-that-put-money-back-in-your-wallet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chromewebstore.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chromewebstore.google.com/detail/shopback-cashback-rewards/djjjmdgomejlopjnccoejdhgjmiappap?hl=en-US",
+    "https://chromewebstore.google.com/detail/shopback-button-earn-cash/djjjmdgomejlopjnccoejdhgjmiappap",
+    "https://chromewebstore.google.com/detail/cashback-ninja/dbjlkjnlhjgnabhmibofkhfgcnkgloig"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleverlyfrugal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cleverlyfrugal.com/best-shopping-portals-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-browser-extensions-save-money-online-shopping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coin360.com.br",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coin360.com.br/en/best-cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumer-guidance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumer-guidance.com/us/surveys/the-best-cashback-programs-in-the-u-s/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailycashback.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dailycashback.com/blog/how-cashback-sites-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealhack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dealhack.com/blog/top-deal-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dessence.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dessence.ai/blog/best-cashback-apps-2026-and-how-to-stack-them"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalpress.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://staging.digitalpress.blog/5-best-cashback-sites-save-money-every-time-you-shop-with-ease/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dishtsai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dishtsai.com/us-cashback-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarbreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dollarbreak.com/best-cashback-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarsrise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dollarsrise.com/apps-that-pay-you-to-shop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emma-app.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emma-app.com/blog/our-favourite-cashback-sites-in-the-u-s-canada"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esidehustles.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://esidehustles.com/cashback-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extraordinarylifestyle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://extraordinarylifestyle.com/top-cash-back-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabulesslyfrugal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://fabulesslyfrugal.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeblog.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://financeblog.uk/top-cashback-websites-for-uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://tollbit.forbes.com/advisor/banking/savings/best-money-saving-apps/",
+    "https://tollbit.forbes.com/advisor/credit-cards/capital-one-shopping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gomoneyfrugal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gomoneyfrugal.com/the-best-cashback-websites-in-the-us-ranked-reviewed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greensprout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://greensprout.com/articles/money-saving-tips/best-cashback-apps-and-browser-extensions-to-save-money-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "isitpassiveincome.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.isitpassiveincome.com/blog/cash-back-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lemon8-app.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lemon8-app.com/experience/best-cashback-apps-for-online-shopping?region=us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lifehacker.com/the-cashback-sites-that-are-actually-worth-it-1785764533"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marksinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://marksinsights.com/best-chrome-extensions-that-save-you-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://medium.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "miimu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://miimu.com/articles/cashback"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/best-cashback-and-rewards-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysmylife.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.moneysmylife.com/topcashback-vs-rakuten-which-pays-more/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mrspinch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mrspinch.com/the-best-cashback-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ontechstreet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ontechstreet.com/2016/09/cash-back-websites-that-are-for-real/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-best-cashback-websites"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-rewards-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratingfacts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ratingfacts.com/blogs/best-cashback-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "refundy.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.blog.refundy.co/best-cashback-browser-extensions-aliexpress"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savethestudent.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.savethestudent.org/shopping/how-to-get-cash-back.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidecash.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sidecash.io/blog/cashback-apps-that-actually-pay"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartmonneypicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartmonneypicks.com/best-cashback-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackable.deals",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stackable.deals/guides/rakuten-vs-topcashback-vs-capital-one-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedroidguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thedroidguy.com/best-ways-to-earn-cashback-1302659"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeverygirl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://theeverygirl.com/cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefinancialmaniac.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thefinancialmaniac.com/best-cash-back-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefrugalmomma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefrugalmomma.com/post/best-cashback-apps-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themoneyshed.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.themoneyshed.co.uk/top-cashback-websites-reviewed-how-to-earn-money-from-them/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://thepointsguy.com/loyalty-programs/maximizing-online-shopping-portals",
+    "https://thepointsguy.com/loyalty-programs/capital-one-shopping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tradersunion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tradersunion.com/reviews/www-rakuten-com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usdollarpantry.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://usdollarpantry.com/24-cashback-sites-tested-the-only-10-that-actually-pay-out-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://money.usnews.com/credit-cards/cash-back"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallstreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wallstreviews.com/rakuten-vs-topcashback/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yazing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.yazing.com/yazing-news/which-cash-back-site-pays-the-most-new-cbrank-data-puts-yazing-on-top"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "asked": {
+  "ChatGPT": [
+   "2026-12-08"
+  ],
+  "Claude": [
+   "2026-12-08"
+  ],
+  "DeepSeek": [
+   "2026-12-08"
+  ],
+  "Gemini": [
+   "2026-12-08"
+  ],
+  "Google AI Mode": [
+   "2026-12-09"
+  ],
+  "Google AI Overviews": [
+   "2026-12-09"
+  ],
+  "Grok": [
+   "2026-12-08"
+  ],
+  "Perplexity": [
+   "2026-12-08"
+  ]
+ }
+}

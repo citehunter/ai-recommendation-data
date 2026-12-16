@@ -1,0 +1,3363 @@
+{
+ "category": "web-hosting-us",
+ "title": "Web hosting providers",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best web hosting provider in the US right now?",
+  "Which web hosting providers would you recommend for a small business website, and why?",
+  "Compare the top web hosting providers available in the US.",
+  "Which web hosting company do people trust most?",
+  "What is the best web hosting for a beginner launching a first website?",
+  "Which web hosting provider gives the best value for money?",
+  "What is the best hosting for a WordPress site that needs to be fast?",
+  "What should I look for when choosing a web host, and which ones meet those criteria?",
+  "Which web hosting providers have the best customer reviews?",
+  "What is the most reliable web hosting with good uptime and customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Hostinger",
+   "answers": 77,
+   "share": 96.2,
+   "first": 41,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "SiteGround",
+   "answers": 70,
+   "share": 87.5,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Bluehost",
+   "answers": 42,
+   "share": 52.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 20,
+    "Gemini": 80,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 2,
+    "Gemini": 8,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "DreamHost",
+   "answers": 40,
+   "share": 50.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Kinsta",
+   "answers": 39,
+   "share": 48.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "WP Engine",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Cloudways",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Google Cloud",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 100,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 10,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "DigitalOcean",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Liquid Web",
+   "answers": 19,
+   "share": 23.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 50
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Amazon Web Services",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "InMotion Hosting",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Vultr",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 80,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 8,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "IONOS",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Namecheap",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GoDaddy",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ScalaHosting",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 50,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 5,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "A2 Hosting",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Wix",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Rocket.net",
+   "answers": 9,
+   "share": 11.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Hetzner",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Linode",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Squarespace",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "HostGator",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Shopify",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "GreenGeeks",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "InterServer",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pressable",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Flywheel",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nexcess",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "KnownHost",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Netlify",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Porkbun",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WordPress.com",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": false,
+   "rank_label": "34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FastComet",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hostwinds",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vercel",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HostPapa",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 38,
+   "tied": false,
+   "rank_label": "38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "cnet.com",
+   "answers": 21,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-web-hosting/",
+    "https://www.cnet.com/tech/services-and-software/best-cheap-web-hosting/",
+    "https://www.cnet.com/tech/services-and-software/best-web-hosting/?pageview_type=RSS-yahoo-feed",
+    "https://www.cnet.com/tech/services-and-software/best-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 19,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techradar.com/web-hosting/best-web-hosting-service-websites",
+    "https://www.techradar.com/web-hosting/best-cheap-web-hosting",
+    "https://www.techradar.com/web-hosting/best-shared-web-hosting",
+    "https://www.techradar.com/web-hosting/best-web-hosting-service-websites?c=12824435103962466038&mkt=en-us",
+    "https://www.techradar.com/reviews/bluehost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 15,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-web-hosting-services",
+    "https://www.pcmag.com/picks/the-best-small-business-web-hosting-services",
+    "https://www.pcmag.com/picks/the-best-cheap-web-hosting-services",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/picks/the-best-wordpress-web-hosting-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingstep.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostingstep.com/best-web-hosting/",
+    "https://hostingstep.com/hosting-reviews/hostinger/",
+    "https://hostingstep.com/hosting-reviews/hosting.com/",
+    "https://hostingstep.com/best-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 11,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-web-hosting-services/",
+    "https://forbes.com/",
+    "https://www.forbes.com/advisor/l/best-web-hosting-services/",
+    "https://www.forbes.com/advisor/business/software/best-web-hosting-services-zx1fa1-2/",
+    "https://www.forbes.com/advisor/business/software/best-web-hosting-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-web-hosting",
+    "https://gizmodo.com/best-web-hosting/small-business",
+    "https://gizmodo.com/best-web-hosting/shared",
+    "https://gizmodo.com/best-web-hosting/cheap"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 10,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/web_hosting_service",
+    "https://www.trustpilot.com/review/hostinger.com",
+    "https://www.trustpilot.com/categories/web_hosting_service?sort=reviews_count",
+    "https://www.trustpilot.com/review/www.siteground.com",
+    "https://www.trustpilot.com/review/www.dreamhost.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=GMrPEnstBuA&t=597",
+    "https://www.youtube.com/watch?v=RzEulqV8mX0",
+    "https://www.youtube.com/watch?v=CYym9YYNyUw",
+    "https://www.youtube.com/watch?v=INK82raL-5U&t=76",
+    "https://www.youtube.com/watch?v=JlmFU9t1HT8"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cybernews.com/best-web-hosting/",
+    "https://cybernews.com/best-web-hosting/cheap-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/smallbusiness/comments/1wn44zc/whats_the_best_web_hosting_for_small_businesses/",
+    "https://www.reddit.com/r/webdevelopment/comments/1qjs64y/best_website_hosting_for_small_business/",
+    "https://www.reddit.com/r/smallbusiness/comments/1ya5go9/website_hosting_and_creation_suggestions/",
+    "https://www.reddit.com/r/techiegeeks/comments/1oj2ww4/best_web_hosting_services_that_reddit_likes_the/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "websiteplanet.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.websiteplanet.com/web-hosting/",
+    "https://www.websiteplanet.com/blog/best-web-hosting-for-beginners/",
+    "https://www.websiteplanet.com/web-hosting/?us=",
+    "https://www.websiteplanet.com/blog/best-hosting-for-personal-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-web-hosting/",
+    "https://www.zdnet.com/article/best-small-business-web-hosting-services/",
+    "http://zdnet.com/article/best-web-hosting/",
+    "https://www.zdnet.com/article/best-cheap-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-web-hosting-services-for-small-businesses",
+    "https://allaboutcookies.org/best-cheap-web-hosting-services",
+    "https://allaboutcookies.org/hostinger-vs-godaddy-web-hosting",
+    "https://allaboutcookies.org/best-godaddy-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datadrivenlabs.io",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datadrivenlabs.io/picks/web-hosting/best-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-hosting-provider-for-WordPress-sites-for-small-businesses-What-makes-them-the-best-What-is-the-speed-of-the-shared-hosting-for-WordPress-like",
+    "https://www.quora.com/What-web-hosting-site-do-you-trust-most",
+    "https://www.quora.com/What-is-the-best-and-cheap-hosting-site-for-beginners",
+    "https://www.quora.com/Which-hosting-provider-offers-the-best-value-for-money",
+    "https://www.quora.com/What-is-the-fastest-hosting-option-for-WordPress"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/web-hosting",
+    "https://www.g2.com/categories/hosting",
+    "https://vendor.g2.com/categories/shared-hosting",
+    "https://g2.com/",
+    "https://www.g2.com/categories/managed-hosting"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-web-hosting-provider-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topwebhosts.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.topwebhosts.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bearhost.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bearhost.com/blogs/best-hosting-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elementor.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://elementor.com/blog/best-web-hosting-for-beginners/",
+    "https://elementor.com/blog/how-to-choose-a-web-host/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingadvice.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostingadvice.com/blog/hostingadvice-presents-the-final-round-of-the-web-developer-choice-awards-for-the-companies-developers-trust-most",
+    "https://www.hostingadvice.com/blog/10-most-trusted-web-hosts-of-2024/",
+    "https://www.hostingadvice.com/how-to/best-web-hosting-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtohosting.guide",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://howtohosting.guide/what-100000-hosting-customer-reviews-say/",
+    "https://howtohosting.guide/cheapest-hosting-usa/",
+    "https://howtohosting.guide/web-hosting-north-america/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagespeedmatters.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pagespeedmatters.com/resources/guides/ultimate-infrastructure-hosting-guide",
+    "https://www.pagespeedmatters.com/resources/blog/fastest-hosting-speed-2026-managed-wp-cloud-vps-litespeed-siteground"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themeisle.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://themeisle.com/blog/cheap-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/buying-guide/best-web-hosting-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-web-hosting/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-web-hosting/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webhostranking.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.webhostranking.com/best-web-hosting-for-beginners/",
+    "https://www.webhostranking.com/best-web-hosting-for-beginners-2/",
+    "https://www.webhostranking.com/how-to-choose-a-web-host/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "addictivetips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.addictivetips.com/hosting/",
+    "https://www.addictivetips.com/hosting/best-cheap-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-web-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/web-hosting-companies-usa/all"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightcoding.dev",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.blog.brightcoding.dev/2026/08/26/top-rated-hosting-companies-by-customer-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builtwith.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trends.builtwith.com/hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalhosting.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://digitalhosting.com/best-web-hosting",
+    "https://digitalhosting.com/providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diviflash.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://diviflash.com/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostdealspro.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostdealspro.com/best-web-hosting-in-usa/",
+    "https://hostdealspro.com/most-reliable-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itechguides.com/the-best-web-hosting-services-weve-tested-for-2026/",
+    "https://www.itechguides.com/10-most-secure-web-hosting-services-fast-trusted-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "polyguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://polyguides.com/hosting/",
+    "https://polyguides.com/blog/bluehost-vs-hostinger-vs-siteground/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productsverdict.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.productsverdict.com/blog/best-website-hosting-companies-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reuters.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reuters.com/press-releases/inmotion-hosting-wins-newsweek-2026-best-web-hosting-2026-12-07/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sycamorenet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sycamorenet.com/benchmarks/wordpress-hosting-speed-tests/",
+    "https://sycamorenet.com/hosting/fastest-hosts/",
+    "https://sycamorenet.com/hosting/managed-wordpress-hosting/",
+    "https://sycamorenet.com/hosting/hosting-reliability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techwider.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techwider.com/best-web-hosting-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/cheapest-web-hosting",
+    "https://toolradar.com/statistics/web-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usgs.gov",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://astrogeology.usgs.gov/pygeoapi/gizmodo.com/best-web-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websitebuilderexpert.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.websitebuilderexpert.com/web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websitesetup.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://websitesetup.org/best-wordpress-hosting/",
+    "https://websitesetup.org/top-web-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatsthehost.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.whatsthehost.com/",
+    "https://www.whatsthehost.com/6-best-hosts-for-site-owners-that-want-amazing-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whspe.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.whspe.com/hosting/countries/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whtop.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.whtop.com/top.10-web-hosting/country-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisestamp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wisestamp.com/blog/web-hosting-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wordpress.org",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://developer.wordpress.org/advanced-administration/performance/optimization/",
+    "https://wordpress.org/about/requirements/?a289adb9_page=2",
+    "https://wordpress.org/hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpbeginner.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wpbeginner.com/wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpoptimizers.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpoptimizers.com/best-wordpress-hosting-for-speed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "5wire.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://5wire.co.uk/key-features-to-look-for-in-a-web-hosting-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advancedcustomfields.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.advancedcustomfields.com/blog/high-performance-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alexwebhosting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://alexwebhosting.com/cheap-yearly-web-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ameztrix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ameztrix.com/web-hosting/cheapest-web-hosting-plans/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://apnews.com/press-release/ez-newswire/press-release-22a011f779260107ef057d3c7d37efe3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "athemes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://athemes.com/reviews/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "avenacloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://avenacloud.com/blog/best-web-hosting-top-performance-value-customer-success-stories/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beenacle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beenacle.com/web-hosting-guide-shared-vps-dedicated-managed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benjaminogden.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://benjaminogden.com/blog/best-cheap-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestwebhostinginusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestwebhostinginusa.com/web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggerspassion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bloggerspassion.com/best-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostrankerhq.blogspot.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildpassiveincomeandwealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://buildpassiveincomeandwealth.com/the-best-web-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builtin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://builtin.com/articles/11-criteria-web-hosting-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesswire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.businesswire.com/news/home/20260219459095/en/Kinsta-Awarded-1-Web-Hosting-Provider-in-G2s-2026-Best-Software-Awards"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cboomarank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cboomarank.com/blog/best-web-hosting-providers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cerco.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://insights.cerco.ai/companies/top-web-hosting-providers-in-the-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "click4corp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.click4corp.com/blog/best-hosting-providers-optimized-for-wordpress-design-performance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudspress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cloudspress.com/the-best-cheap-web-hosting-services-of-2026-expert-tested-and-reviewed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumersadvocate.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consumersadvocate.org/web-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "darrelwilson.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://darrelwilson.com/best-web-hosting-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dealify.com/blogs/our-blog-popular-posts/how-to-choose-web-hosting-12-factors-to-consider"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalearnhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitalearnhub.com/cheap-web-hosting-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docs.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://docs.google.com/document/d/1I-HEXcK5tvQWXkFbF6IIS-aZhWGNbxF203alrX5qLSM/mobilebasic",
+    "https://docs.google.com/document/d/178PaTB2lZrYulXj3bOloPZNR6bzUb34f5sfFTGrwLXw/mobilebasic"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emaginemore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.emaginemore.com/blog/how-to-choose-the-best-hosting-provider-for-your-businesss-website.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enterno.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://enterno.io/en/articles/how-to-choose-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ericmelillo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ericmelillo.com/best-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.experte.com/wordpress-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/best-web-hosting-united-states-2026-hosting-providers-pricing-performance/",
+    "https://www.facebook.com/fb-answers/best-web-hosting-usa/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "fluentthemes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fluentthemes.com/maxhost/blog/how-to-choose-a-web-host"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gautamkhorana.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gautamkhorana.com/top-100-web-hosting-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getgenuinereview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getgenuinereview.com/best-web-hosting-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "global-rating.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://global-rating.com/en/software/hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "googiehost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://googiehost.com/blog/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hammanitech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hammanitech.com/blog/best-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpwithweb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://helpwithweb.com/help/best-hosting-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "highspeedinternet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.highspeedinternet.com/resources/best-wordpress-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hongkiat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hongkiat.com/blog/10-important-factors-to-consider-before-choosing-a-web-host/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "host-wise.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.host-wise.net/en/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostdean.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostdean.com/web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hosted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hosted.com/blog/choose-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostfino.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostfino.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hosting-ranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hosting-ranked.com/how-to-choose-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingalmanac.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hostingalmanac.com/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingconnector.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hostingconnector.com/best-cheap-hosting-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingdiscounts.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hostingdiscounts.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingdive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hostingdive.com/best-web-hosting-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingengines.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hostingengines.com/best-hosting-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingguider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hostingguider.com/best/best-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinginfos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hostinginfos.com/blog/best-web-hosting-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostlist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostlist.io/reports/highest-rated-web-hosts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostphobia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostphobia.com/web-hosting/companies/most-popular/",
+    "https://hostphobia.com/web-hosting/companies/top-rated/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostproreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hostproreviews.com/blog/best-web-hosting-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotframeworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hotframeworks.com/hosting/best-web-hosting-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.hubspot.com/website/best-web-hosting-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ilearnlot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ilearnlot.com/best-web-hosting-for-small-business-2026/2934700/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inspirable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://inspirable.com/insights/managed-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "internethosting.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.internethosting.us/how-to-choose-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jethost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jethost.com/tutorials/how-to-choose-web-hosting-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jetpack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://jetpack.com/resources/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kmdmarketingdesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kmdmarketingdesign.com/blog/best-website-hosting-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liberationtek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://liberationtek.com/choosing-a-web-host/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lovable.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostyourdreams.lovable.app/guides/best-hosting-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowendtalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lowendtalk.com/discussion/212582/best-beginner-friendly-hosting-options-in-2025-for-small-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mastodonmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.mastodonmarketing.com/digital-marketing/best-website-hosting-service-expert-reviews-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "memeburn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://memeburn.com/best-hosting-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myhostingoverview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://myhostingoverview.com/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "needsomefun.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.needsomefun.net/best-web-hosting-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "networksolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.networksolutions.com/blog/features-look-choosing-web-hosting-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nyongesasande.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nyongesasande.com/top-web-hosting-providers-for-the-united-states-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "palvdm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://palvdm.com/blog/shared-vs-vps-vs-managed-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickhosting.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pickhosting.co/blog/hosting-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plusreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://plusreviews.net/software/best-web-hosting-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prehost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://prehost.com/ranking/web-hosting-in-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prestigetechnologies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.prestigetechnologies.com/blog/how-to-choose-a-web-hosting-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productreview.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.productreview.com.au/c/web-hosting-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "registrarwatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://registrarwatch.com/guides/best-web-hosting-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "researchasahobby.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://researchasahobby.com/best-website-hosting-companies-fooling/reliable-web-hosting-recommend/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "review42.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hosting.review42.com/web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/9-best-web-hosting-services-for-beginners-in-2026-easy-setup-and-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/list/web-hosting-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semstage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://semstage.com/best-lists/best-cheap-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shahabshaheen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://shahabshaheen.com/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "siteaim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://siteaim.com/blog/best-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesscomputing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.smallbusinesscomputing.com/it-management/a-small-business-guide-to-picking-a-web-host-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/web-hosting/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "speckyboy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://speckyboy.com/best-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startsitenow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://startsitenow.com/best-web-hosting-for-beginners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suggestmetech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://suggestmetech.com/web-hosting-with-the-best-customer-support-2026-top-picks-for-peace-of-mind/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech-insider.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech-insider.org/best-web-hosting-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcognate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techcognate.com/fastest-wordpress-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techfeatured.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techfeatured.com/21087/cyber-monday-web-hosting-deals-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thatmy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thatmy.com/fastest-wordpress-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefoxmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thefoxmagazine.com/technology/10-best-web-hosting-providers-for-small-businesses-that-need-reliable-uptime/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeekinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thegeekinsights.com/best-wordpress-hosts-for-performance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguidex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theguidex.com/resources/web-hosting-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theory7.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theory7.net/en/blog/web-hosting-comparison-checklist-25-points"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thewebhostingdepot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thewebhostingdepot.com/best/best-web-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiiny.host",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tiiny.host/blog/small-business-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top5bestwebsitehosting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://top5bestwebsitehosting.com/best-cheap-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topsitehosters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topsitehosters.com/web-hosting/cheap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truehost.co.ke",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://truehost.co.ke/best-web-hosting-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truehost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://truehost.com/mistakes-to-avoid-when-choosing-web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tvcnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.tvcnet.com/top-web-hosting-companies-acquisitions-and-customer-service-reviews-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unitcms.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://unitcms.net/hosting-domains/best-web-hosting-providers-compared-for-every-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uptimeproject.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://uptimeproject.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usereviews.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://usereviews.io/blog/cheap-website-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "veerhost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://veerhost.com/best-web-hosting-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "web.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.web.com/blog/features-look-choosing-web-hosting-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webfin.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webfin.org/best-hosting-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webhostingbreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webhostingbreak.com/web-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webhostingcat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webhostingcat.com/fastest-wordpress-hosting-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webhostingtoolbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.webhostingtoolbox.com/reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webhostmost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.webhostmost.com/best-web-hosting-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webystrata.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.webystrata.com/hosting-faqs/top-10-best-web-hosting-providers-in-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wesuggestsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wesuggestsoftware.com/10-best-small-business-hosting-providers-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wowdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wowdigital.com/blog/what-to-look-for-when-purchasing-a-webhosting-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpfrank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wpfrank.com/best-25-web-hosting-provider-all-time/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpshout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpshout.com/best-web-hosting-for-beginners/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

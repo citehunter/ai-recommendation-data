@@ -1,0 +1,49 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+online-banks-us,Online banks and neobanks,US,2026-12-10,1,Ally,82.5,66,25,80,40,80,100,100,100,60,100,80
+online-banks-us,Online banks and neobanks,US,2026-12-10,2,Capital One,80.0,64,8,80,60,70,80,90,100,80,80,80
+online-banks-us,Online banks and neobanks,US,2026-12-10,3,SoFi,73.8,59,13,80,30,80,60,90,90,80,100,60
+online-banks-us,Online banks and neobanks,US,2026-12-10,4,Chime,45.0,36,1,80,40,60,40,30,70,30,50,40
+online-banks-us,Online banks and neobanks,US,2026-12-10,5,Marcus,36.2,29,1,80,10,30,70,40,20,20,80,20
+online-banks-us,Online banks and neobanks,US,2026-12-10,=6,Charles Schwab,32.5,26,11,80,10,30,50,40,50,30,30,20
+online-banks-us,Online banks and neobanks,US,2026-12-10,=6,Axos,32.5,26,3,80,30,40,0,20,30,30,60,50
+online-banks-us,Online banks and neobanks,US,2026-12-10,8,Varo,25.0,20,1,80,30,40,30,0,20,20,50,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,9,Discover,21.2,17,1,80,10,0,70,50,10,20,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,10,Synchrony,16.2,13,0,80,10,10,20,0,10,10,60,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,11,American Express,15.0,12,0,80,0,20,10,0,20,20,20,30
+online-banks-us,Online banks and neobanks,US,2026-12-10,=12,Chase,13.8,11,3,80,10,30,10,10,10,10,30,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=12,Alliant Credit Union,13.8,11,0,80,10,10,10,0,20,20,20,20
+online-banks-us,Online banks and neobanks,US,2026-12-10,=14,Monzo,12.5,10,1,80,0,0,30,40,0,20,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=14,Starling Bank,12.5,10,0,80,0,0,40,40,0,10,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=16,Vio Bank,11.2,9,4,80,10,10,0,10,20,10,30,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=16,Revolut,11.2,9,0,80,0,10,10,30,0,10,30,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=18,EverBank,10.0,8,0,80,10,0,10,0,10,10,20,20
+online-banks-us,Online banks and neobanks,US,2026-12-10,=18,Fidelity,10.0,8,0,80,0,0,40,10,20,0,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,20,CIT Bank,8.8,7,0,80,10,10,10,0,10,0,30,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=21,Happen Bank,7.5,6,1,80,20,0,0,0,0,0,40,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=21,N26,7.5,6,1,80,0,0,10,40,0,0,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=21,Bask Bank,7.5,6,0,80,20,10,10,0,0,0,20,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,24,Wells Fargo,6.2,5,4,80,10,10,0,0,0,0,20,10
+online-banks-us,Online banks and neobanks,US,2026-12-10,=25,Live Oak Bank,5.0,4,0,80,20,0,0,0,0,10,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=25,Pibank,5.0,4,0,80,0,0,0,0,0,0,10,30
+online-banks-us,Online banks and neobanks,US,2026-12-10,=25,Wise,5.0,4,0,80,0,0,10,10,0,10,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=28,Mercury,3.8,3,0,80,0,0,10,0,0,10,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=28,UFB Direct,3.8,3,0,80,10,0,10,0,0,0,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,Bluevine,2.5,2,0,80,0,10,10,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,C24 Bank,2.5,2,0,80,0,0,0,20,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,LendingClub,2.5,2,0,80,0,0,0,0,0,0,20,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,Novo,2.5,2,0,80,0,10,10,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,PayPal,2.5,2,0,80,0,10,0,0,10,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,Robinhood,2.5,2,0,80,0,20,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=30,Wealthfront,2.5,2,0,80,0,0,0,10,0,0,10,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=37,Betterment,1.2,1,0,80,0,10,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=37,Cash App,1.2,1,0,80,0,0,0,0,10,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Albert,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Aspiration,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Barclays,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Dave,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Lili,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,One Finance,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Quontic,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Upgrade,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Venmo,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-banks-us,Online banks and neobanks,US,2026-12-10,=39,Western Union,0.0,0,0,80,0,0,0,0,0,0,0,0

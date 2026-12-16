@@ -1,0 +1,2972 @@
+{
+ "category": "language-apps-us",
+ "title": "Language learning apps",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best language learning app right now?",
+  "Which language learning apps would you recommend, and why?",
+  "Compare the top language learning apps available in the US.",
+  "Which language learning app do teachers and learners trust most?",
+  "What is the best language learning app for a complete beginner?",
+  "Which language learning app gives the best value for money?",
+  "Are there good alternatives to the most popular language learning apps?",
+  "What is the best app to become conversational in Spanish quickly?",
+  "Which language learning apps have the best reviews?",
+  "What is the best way to practice speaking a new language online with a tutor?"
+ ],
+ "table": [
+  {
+   "brand": "Duolingo",
+   "answers": 67,
+   "share": 83.8,
+   "first": 40,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Babbel",
+   "answers": 66,
+   "share": 82.5,
+   "first": 24,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Pimsleur",
+   "answers": 61,
+   "share": 76.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "italki",
+   "answers": 47,
+   "share": 58.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Busuu",
+   "answers": 39,
+   "share": 48.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Preply",
+   "answers": 32,
+   "share": 40.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Anki",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Memrise",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Speak",
+   "answers": 25,
+   "share": 31.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Rosetta Stone",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "LingQ",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Tandem",
+   "answers": 15,
+   "share": 18.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "HelloTalk",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Language Transfer",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Mango Languages",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Mondly",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Drops",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "LingoDeer",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Langua",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lingoda",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Clozemaster",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dreaming Spanish",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HelloChinese",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Language Reactor",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Praktika",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Cambly",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rocket Languages",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kwiziq",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Readlang",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Verbling",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Assimil",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Coffee Break Languages",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lingopie",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lingvist",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Michel Thomas",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Promova",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Duocards",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FluentU",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Glossika",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Speechling",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "nytimes.com",
+   "answers": 24,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-language-learning-apps/",
+    "https://www.nytimes.com/wirecutter/reviews/best-language-learning-apps",
+    "https://www.nytimes.com/wirecutter/reviews/best-language-learning-apps/?eafs_enabled=",
+    "https://www.nytimes.com/wirecutter/reviews/language-learning-tools/",
+    "https://www.nytimes.com/wirecutter/reviews/wirecutter-show-podcast-20260515-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/languagelearning/comments/1hyh9u6/what_is_the_best_app_for_learning_a_language/",
+    "https://www.reddit.com/r/languagelearning/comments/14tj4yg/best_app_to_learn_languages_from_your_personal/",
+    "https://www.reddit.com/r/languagelearning/comments/16tw00a/studies_on_which_language_learning_apps_are_most/",
+    "https://www.reddit.com/r/languagelearning/comments/1861mch/best_languagelearning_appswebsites/",
+    "https://www.reddit.com/r/duolingo/comments/102ov6d/alternative_language_learning_apps/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 14,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-language-learning-software",
+    "https://uk.pcmag.com/language-learning/8711/the-best-language-learning-software",
+    "https://uk.pcmag.com/language-learning/116058/the-best-free-language-learning-apps",
+    "https://www.pcmag.com/picks/the-best-free-language-learning-apps",
+    "https://au.pcmag.com/language-learning/9711/the-best-language-learning-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 14,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=_w7sK2GYw54&vl=en",
+    "https://www.youtube.com/watch?v=8eE3wIYy2fw&vl=en",
+    "https://www.youtube.com/watch?v=tb-2AWzyKCI",
+    "https://www.youtube.com/watch?v=tb-2AWzyKCI&t=10",
+    "https://www.youtube.com/watch?v=2VeDxrVIi8k"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-language-learning-apps",
+    "https://fruitpunch.ai/review/busuu"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/61592799295900/posts/best-language-learning-apps-learningapps-languageapp-languagelearning-wordy1/122099567829426643/",
+    "https://www.facebook.com/61592799295900/posts/i-tested-the-most-popular-language-learning-apps-so-you-dont-have-to-learnlangua/122110843509426643/",
+    "https://www.facebook.com/fb-answers/what-is-the-best-language-learning-app-that-is-free/",
+    "https://www.facebook.com/groups/sp4n1sh/posts/27658907443742298/",
+    "https://www.facebook.com/fb-answers/language-learning-apps-besides-duolingo/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "copycatcafe.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://copycatcafe.com/blog/babbel-vs-duolingo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lingostar.ai",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lingostar.ai/blog/best-language-learning-apps/",
+    "https://lingostar.ai/blog/duolingo-vs-babbel-vs-rosetta-stone/",
+    "https://lingostar.ai/blog/duolingo-alternatives/",
+    "https://lingostar.ai/duolingo-alternatives/",
+    "https://lingostar.ai/blog/best-app-to-learn-spanish/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livelingo.io",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.livelingo.io/guides/speak-spanish-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinecourseing.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onlinecourseing.com/best-language-learning-apps/",
+    "https://onlinecourseing.com/duolingo-vs-rosetta-stone/",
+    "https://onlinecourseing.com/duolingo-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testprepinsight.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://testprepinsight.com/best/best-language-learning-apps-for-beginners/",
+    "https://testprepinsight.com/best/best-language-learning-apps-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/education/best/best-language-learning-apps.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/language-learning-apps/",
+    "https://www.itechguides.com/compare/duolingo-vs-babbel/",
+    "https://www.itechguides.com/products/duolingo/alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "indilingo.ai",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.indilingo.ai/blog/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lingtuitive.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lingtuitive.com/blog/best-spanish-ai-apps",
+    "https://lingtuitive.com/blog/5-best-beginner-spanish-apps-and-courses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techpresso.co/reviews/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "360-reader.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://360-reader.com/best-language-learning-apps-iphone-android/",
+    "https://360-reader.com/language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazonaws.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://duolingo-papers.s3.amazonaws.com/reports/Duolingo_whitepaper_language_educator_perception_2024.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DQc1MhyEU1a/",
+    "https://www.instagram.com/reel/DMxN8qIqJWz/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "kilolingo.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kilolingo.com/compare/spanish-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krioda.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.krioda.com/language-learning-apps-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lingrow.io",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lingrow.io/blog/best-apps-to-learn-spanish",
+    "https://lingrow.io/blog/best-apps-to-practice-spanish-speaking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/language-lab/5-cool-tools-features-on-language-learning-apps-that-deserve-your-attention-57ddd4aacaf9",
+    "https://medium.com/illumination/i-tried-15-language-learning-apps-these-are-the-best-ones-7e5e9f5737fb",
+    "https://oh-yeah-sarah.medium.com/apps-for-advanced-spanish-learners-ie-what-to-do-if-duolingo-is-too-easy-01698f555cc8"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "quickonlinetips.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.quickonlinetips.com/archives/2026/11/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/Which-language-learning-app-apps-are-you-using-Do-you-find-it-them-effective-Why-did-you-choose-it-they-exactly",
+    "https://www.quora.com/What-are-the-best-apps-for-learning-a-language?no_redirect=1",
+    "https://www.quora.com/What-is-the-easiest-way-to-get-foreign-language-practice-online"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reelang.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reelang.com/simple-english/compare/best-language-learning-apps",
+    "https://reelang.com/compare/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tanyamozias.substack.com/p/best-language-learning-apps-youve-never-heard-of",
+    "https://cityrebel.substack.com/p/app-solutely-fluent-i-tested-a-bunch"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairanking.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theairanking.com/top-tools/language-learning/apps/best-ai-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-language-learning-apps",
+    "https://toolradar.com/best/language-learning"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "actualfluency.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://actualfluency.com/blog/language-apps-vs-tutors-speaking",
+    "https://actualfluency.com/blog/how-to-teach-languages-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidauthority.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/favorite-language-learning-app-poll-results-3676641/",
+    "https://www.androidauthority.com/duolingo-alternatives-3608570/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apprundown.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://apprundown.com/best/language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autolingual.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://autolingual.com/duolingo-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gauravtiwari.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gauravtiwari.org/best-apps-to-learn-a-language/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "intersub.cc",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://intersub.cc/en/blog/duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kvistly.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kvistly.com/blog/whats-the-best-language-learning-app-for-school"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learnenglish.life",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://learnenglish.life/resources/best-language-learning-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lucalampariello.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lucalampariello.com/bestlanguagelearningapp/",
+    "https://www.lucalampariello.com/online-language-tutoring-session/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "miamiherald.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.miamiherald.com/careers-education/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindomax.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mindomax.com/best-language-learning-apps",
+    "https://www.mindomax.com/duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdbible.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nerdbible.com/language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-language-learning-apps-for-spanish",
+    "https://rankite.com/blog/best-language-learning-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewed.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.reviewed.com/lifestyle/best-right-now/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "urls": [
+    "https://techradar.com/best/best-language-learning-apps",
+    "https://www.techradar.com/best/best-language-learning-apps",
+    "https://www.techradar.com/computing/websites-apps/promova"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vocabuo.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vocabuo.com/blog/top-10-best-language-learning-apps-for-complete-beginners-a1-a2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallandfifth.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wallandfifth.com/ai-visibility/language-learning-apps-global"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whizi.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whizi.io/resources/best-ai-for-language-learning/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yahoo.com/lifestyle/articles/best-language-learning-apps-2025-152406372.html",
+    "https://www.yahoo.com/lifestyle/best-language-learning-apps-download-130102724.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yakyacker.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://yakyacker.com/reviews/best-online-language-tutors/",
+    "https://yakyacker.com/how-to-learn-a-language/how-to-work-with-an-online-tutor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourteacher.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yourteacher.ai/best-apps-to-practice-speaking/spanish/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "10minlanguages.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://10minlanguages.com/blog/best-online-language-tutoring-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aikits.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aikits.org/en/blog/duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appbrain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appbrain.com/topics/language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apptierlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://apptierlist.com/best/language-learning/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appvulture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://appvulture.com/apps-like/duolingo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atlasruna.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://atlasruna.com/comparison/best-apps-for-spanish-speaking-practice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "banthebots.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.banthebots.org/explainers/duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bcorner.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bcorner.net/best-free-language-learning-apps-for-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "best-app.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.best-app.io/articles/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestlanguageapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestlanguageapp.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestreviews.net/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2149603/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudspress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.cloudspress.com/the-best-language-learning-apps-weve-tested-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "commonsensemedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.commonsensemedia.org/website-reviews/duolingo",
+    "https://www.commonsensemedia.org/kids-action/articles/four-back-to-school-trends-on-teachers-minds"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyvanguard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dailyvanguard.com/best-language-learning-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devopsschool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://story.devopsschool.com/posts/top-10-language-learning-apps-features-pros-cons-comparison-learning-a"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "duoguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://duoguides.com/best-duolingo-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "duome.eu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://forum.duome.eu/viewtopic.php?t=3914"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fluentech.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fluentech.org/en/spanish/best-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fluentpick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fluentpick.com/duolingo-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/l/language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fractuslearning.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fractuslearning.com/best-language-learning-software-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/articles/best-free-language-learning-apps"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getlectura.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getlectura.com/blog/duolingo-vs-babbel-vs-rosetta-stone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hinative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hinative.com/questions/17665363"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ilovelanguages.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ilovelanguages.com/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iphonelife.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.iphonelife.com/content/7-best-language-learning-apps-casual-serious-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "issen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.issen.com/blog/top-duolingo-alternatives-speaking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itqlick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itqlick.com/duolingo/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kadensy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kadensy.com/blog/english-speaking-practice-online-9-ways"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lairner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lairner.com/best-language-learning-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "langx.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://langx.io/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "levitinlanguageschool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://levitinlanguageschool.com/online-language-learning/5-effective-techniques-to-improve-your-speaking-skills-with-an-online-tutor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lingden.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lingden.app/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lingualive.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lingualive.ai/blog/best-app-to-learn-spanish"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macmyths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macmyths.com/best/language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "matadornetwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://matadornetwork.com/read/language-learning-apps-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "melolingua.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://melolingua.com/blog/best-duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microenglish.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://microenglish.com/micro-listenings/online-english-tutoring-prepare-questions-and-use-feedback-well-listening-practice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naarayan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://naarayan.com/blog/best-language-learning-apps-for-adults"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-language-learning-app-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nllb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nllb.com/best-online-language-tutors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noun.town",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://noun.town/blog/best-language-learning-app-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ogimalearn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ogimalearn.com/guides/best-apps-to-practice-speaking-spanish/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "open.ac.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://oro.open.ac.uk/54354/3/54354.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oreateai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://learn.oreateai.com/learn/how-much-does-rosetta-stone-cost-and-is-the-lifetime-deal-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oxfordenglishglobal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://oxfordenglishglobal.com/blog/top-5-language-learning-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "palteca.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://palteca.com/babbel-vs-rosetta-stone-vs-duolingo-how-they-compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parlai.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.parlai.app/blog/spanish-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parrotapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.parrotapp.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "playagrandecostaricarealestate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://playagrandecostaricarealestate.com/the-5-best-apps-for-learning-and-improving-your-spanish/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "polychatapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.polychatapp.com/blog/good-apps-to-learn-languages"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "readfirsthand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.readfirsthand.com/education/best/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reverbico.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reverbico.com/blog/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ricksteves.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://community.ricksteves.com/travel-forum/general-europe/best-language-learning-app-program"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roamrated.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.roamrated.com/language-learning/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scribd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.scribd.com/document/943002786/Duolingo-Whitepaper-Language-Educator-Perception-2024"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplyfluent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.simplyfluent.com/blog/does-duolingo-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.slashgear.com/1849773/best-duolingo-language-app-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spanish-fluency-club.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.spanish-fluency-club.com/blog/learning-spanish-with-chatgpt"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spanishtutoring.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spanishtutoring.com/articles/best-apps-to-learn-spanish/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spliiit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.spliiit.com/en/blog/duolingo-vs-babbel-vs-rosetta-stone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "studymonkey.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://studymonkey.ai/blog/the-best-spanish-apps-for-conversation-for-when-you-understand-more-than-you-can-say"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/alternatives/duolingo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taalmeet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://taalmeet.com/blog/spanish-language-exchange-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkhabit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://talkhabit.com/blog/best-apps-to-learn-spanish"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkparty.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.talkparty.app/en/blog/ai-chats-vs-live-tutors-fluency"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "telefon.co.ke",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.telefon.co.ke/blog/learning-a-new-language-best-language-learning-apps-for-beginners.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testedintelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://testedintelligence.com/8-best-duolingo-alternatives-in-2026-free-paid/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebetterwebmovement.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thebetterwebmovement.com/duolingo-vs-babbel-vs-rosetta-stone-features-pricing-and-which-app-delivers-the-best-results-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thekingdomofenglish.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thekingdomofenglish.com/articles/webhook/best-language-learning-software.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechbasket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thetechbasket.com/duolingo-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thewanderclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thewanderclub.com/blogs/blog/best-language-learning-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@claralearnslanguages/video/7502001568267472150"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ugurucar.work",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appreview.ugurucar.work/best-language-learning-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unbuiltit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://unbuiltit.com/duolingo-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unstar.app/blog/language-learning-app-reviews-duolingo-babbel-rosetta-stone-2026",
+    "https://unstar.app/blog/duolingo-babbel-rosetta-stone-busuu-memrise-language-learning-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ustop8.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ustop8.com/best-language-learning-apps-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vidalingua.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vidalingua.com/best-apps-learning-spanish"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatistheeasiestlanguagetolearn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whatistheeasiestlanguagetolearn.com/blog/best-online-language-tutors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "widejournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://widejournal.com/education/languages/best-language-learning-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisetom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wisetom.com/blog/best-language-learning-apps/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

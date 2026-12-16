@@ -1,0 +1,2564 @@
+{
+ "category": "antivirus-us",
+ "title": "Antivirus software",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best antivirus software in the US right now?",
+  "Which antivirus programs would you recommend for a Windows PC, and why?",
+  "Compare the top antivirus suites available in the US.",
+  "Which antivirus do security experts trust most?",
+  "What is the best antivirus for someone setting up protection for the first time?",
+  "Which antivirus gives the best value for money for a family?",
+  "Is the built-in protection enough, or which paid antivirus is worth it?",
+  "What should I look for when choosing antivirus software, and which products meet those criteria?",
+  "Which antivirus products have the best customer reviews?",
+  "What is the best antivirus for a Mac and an iPhone?"
+ ],
+ "table": [
+  {
+   "brand": "Bitdefender",
+   "answers": 78,
+   "share": 97.5,
+   "first": 43,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Norton",
+   "answers": 74,
+   "share": 92.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 90,
+    "DeepSeek": 70,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 9,
+    "DeepSeek": 7,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Microsoft Defender",
+   "answers": 62,
+   "share": 77.5,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "ESET",
+   "answers": 39,
+   "share": 48.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Malwarebytes",
+   "answers": 39,
+   "share": 48.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "McAfee",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Avast",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Kaspersky",
+   "answers": 23,
+   "share": 28.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "AVG",
+   "answers": 20,
+   "share": 25.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Intego",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TotalAV",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avira",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trend Micro",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Aura",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CrowdStrike",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "F-Secure",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sophos",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SentinelOne",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Surfshark",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webroot",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Clario",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Comodo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Emsisoft",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "G Data",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Panda Dome",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 33,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-antivirus-protection",
+    "https://www.pcmag.com/articles/readers-choice-2026-security-privacy-software",
+    "https://www.pcmag.com/explainers/your-pcs-built-in-security-isnt-enough-how-to-pick-the-real-antivirus-you",
+    "https://uk.pcmag.com/topic-3/168609/readers-choice-2026-security-privacy-software",
+    "https://www.pcmag.com/picks/the-best-security-suites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-antivirus",
+    "https://gizmodo.com/best-antivirus/free",
+    "https://gizmodo.com/best-antivirus/windows",
+    "https://gizmodo.com/best-antivirus/windows-defender-vs-nordvpn-next-gen-antivirus",
+    "https://gizmodo.com/best-antivirus/free/windows"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 19,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-antivirus/",
+    "https://www.cnet.com/tech/services-and-software/best-antivirus-for-mac/",
+    "https://www.cnet.com/tech/services-and-software/best-antivirus-for-windows/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "security.org",
+   "answers": 17,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.security.org/antivirus/best/",
+    "https://www.security.org/antivirus/best/cloud-based/",
+    "https://www.security.org/antivirus/best/multiple-devices/",
+    "https://www.security.org/antivirus/do-you-need-antivirus/",
+    "https://www.security.org/antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 16,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/computing/antivirus/best-antivirus-software",
+    "https://www.tomsguide.com/computing/antivirus/weve-tested-the-best-antivirus-software-to-protect-your-computer-and-these-are-the-6-recommended-options",
+    "https://www.tomsguide.com/computing/internet/online-security/antivirus",
+    "https://www.tomsguide.com/computing/antivirus/weve-tested-the-best-antivirus-software-to-protect-your-computer-and-these-are-the-6-we-recommend",
+    "https://www.tomsguide.com/best-picks/best-mac-antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-antivirus-software",
+    "https://allaboutcookies.org/best-antivirus-for-iphone",
+    "https://allaboutcookies.org/best-antivirus-for-windows",
+    "https://allaboutcookies.org/is-antivirus-software-necessary",
+    "https://allaboutcookies.org/norton-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-antivirus",
+    "https://www.techradar.com/pro/security/massive-global-data-breach-sees-over-a-billion-records-exposed-heres-what-we-know-so-far?rand=141",
+    "https://www.techradar.com/best/best-antivirus&c=16661027276909156589&mkt=en-us&rut=5c8cbe8068fad85ed8cc55083529579d8bfa8fd6830ded328516f0266444e903",
+    "https://www.techradar.com/best/best-antivirus&c=16661027276909156589&mkt=en-us",
+    "https://www.techradar.com/best/best-mac-antivirus-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=23qV5P5pw5M",
+    "https://www.youtube.com/watch?v=oToSzkxS3as",
+    "https://www.youtube.com/watch?v=TSdUWxzz0vI",
+    "https://www.youtube.com/watch?v=RNAC0vEZEy8",
+    "https://www.youtube.com/watch?v=_6blM8mFk60"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-antivirus-2026/",
+    "https://www.zdnet.com/article/best-malware-removal-software/",
+    "https://www.zdnet.com/article/best-antivirus-software-for-windows/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "secureguides.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.secureguides.com/antivirus-lab-results-tracker/",
+    "https://www.secureguides.com/best-free-antivirus-2026/",
+    "https://www.secureguides.com/bitdefender-vs-mcafee/",
+    "https://www.secureguides.com/windows-defender-vs-third-party-antivirus/",
+    "https://www.secureguides.com/is-microsoft-defender-enough/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/antivirus/comments/1vwdzss/can_someone_recommend_the_best_antivirus_software/",
+    "https://www.reddit.com/r/antivirus/comments/16kj3h7/best_antivirus_for_the_price_for_my_family/",
+    "https://www.reddit.com/r/antivirus/comments/1e10llz/is_it_worth_paying_for_antivirus_or_is_windows/",
+    "https://www.reddit.com/r/techsupport/comments/1iakcfo/is_microsoft_defender_enough_for_basic_virus_and/",
+    "https://www.reddit.com/r/MacOS/comments/1s32thd/best_antivirus_software_for_2026_looking_for/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "av-test.org",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.av-test.org/en/antivirus/home-windows/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://cybernews.com/best-antivirus-software/",
+    "https://cybernews.com/best-antivirus-software/antivirus-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "av-comparatives.org",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://av-comparatives.org/consumer-malware-protection-test-september-2026/",
+    "https://av-comparatives.org/consumer-real-world-protection-test-july-october-2026/",
+    "https://av-comparatives.org/tests/real-world-protection-test-july-october-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macworld.com",
+   "answers": 5,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.macworld.com/article/668850/best-mac-antivirus-software.html",
+    "https://www.macworld.com/article/3108120/intego-one-review.html",
+    "https://www.macworld.com/security",
+    "https://www.macworld.com/article/670537/do-macs-need-antivirus.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/resources/best-antivirus-software",
+    "https://findstack.com/software/antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-antivirus-program-or-suite-do-cybersecurity-professionals-use-for-personal-home-use",
+    "https://www.quora.com/What-is-the-best-most-economical-antivirus",
+    "https://www.quora.com/Is-Windows-Defender-alone-adequate-for-protection-on-Windows-10-devices-If-not-would-AVG-Free-Antivirus-help-to-give-it-additional-support",
+    "https://www.quora.com/What-should-I-keep-in-mind-when-deciding-what-is-the-best-antivirus-for-my-computer"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "safetydetectives.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.safetydetectives.com/best-antivirus/families/",
+    "https://www.safetydetectives.com/best-antivirus/ios/",
+    "https://www.safetydetectives.com/best-antivirus/mac/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.amazon.com/Norton-Antivirus-software-Devices-Auto-Renewal/dp/B07Q33SJDW",
+    "https://us.amazon.com/Best-Sellers-Antivirus-Security/zgbs/software/229677"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "antivirus-review.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://antivirus-review.com/",
+    "https://antivirus-review.com/best-antivirus-for-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://support.apple.com/en-lamr/guide/security/-sec469d47bd8/web",
+    "https://support.apple.com/en-ie/guide/security/sec35dd877d0/web",
+    "https://discussions.apple.com/thread/256305975",
+    "https://support.apple.com/guide/security/protecting-against-malware-sec469d47bd8/web"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "askleo.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://askleo.com/security-software-recommend/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/electronics-computers/antivirus-software/",
+    "https://www.consumerreports.org/antivirus-software/best-antivirus-software-for-windows-and-mac-computers/",
+    "https://www.consumerreports.org/electronics-computers/antivirus-software/antivirus-for-mac/c200127/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberpresso.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberpresso.com/blog/is-windows-defender-enough",
+    "https://cyberpresso.com/reviews/best-antivirus-for-windows"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.experte.com/antivirus/virus-protection",
+    "https://www.experte.com/antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/antivirus",
+    "https://g2.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "guerrillaconsumer.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.guerrillaconsumer.com/windows/antivirus-windows-cross-lab-ranking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/407277/best-antivirus-for-windows-pc.html",
+    "https://www.pcworld.com/article/2318580/whats-in-antivirus-software-all-the-pieces-you-may-need-or-not.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcityng.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techcityng.com/the-best-antivirus-software-of-2026-do-you-even-need-it/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-free-antivirus-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/totalav.com",
+    "https://www.trustpilot.com/review/www.norton.com",
+    "https://www.trustpilot.com/review/malwarebytes.com",
+    "https://www.trustpilot.com/review/www.bitdefender.com",
+    "https://www.trustpilot.com/review/www.eset.com/us?store_id=5527"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "windowsforum.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://windowsforum.com/news/windows-defender-vs-third-party-antivirus-is-windows-security-enough-for-windows-10-and-11.449594/",
+    "https://windowsforum.com/news/windows-11-antivirus-in-2026-when-microsoft-defender-is-enough-or-a-paid-suite-makes-sense.446252/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "antivirusfirewall.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://antivirusfirewall.com/review/is-windows-defender-enough"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "antivirusinsights.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://antivirusinsights.com/best-mobile-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybercalmhome.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://cybercalmhome.com/best-antivirus-software-for-families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "droidcrunch.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://droidcrunch.com/bitdefender-vs-norton/",
+    "https://droidcrunch.com/is-windows-defender-enough/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "etemora.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://etemora.com/best-antivirus-software-2026/",
+    "https://etemora.com/is-windows-defender-enough/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expresssupport.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://expresssupport.com/the-best-antivirus-software-in-2025-comprehensive-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gridinsoft.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.gridinsoft.com/reasons-why-an-antivirus-is-important-advantages-of-using/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hardenedreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hardenedreview.com/antivirus/is-windows-defender-enough",
+    "https://hardenedreview.com/antivirus/antivirus-for-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "impulsec.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://impulsec.com/antivirus-software/best-antivirus-for-families/",
+    "https://impulsec.com/antivirus-software/how-to-read-antivirus-test-results/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best-antivirus-2026-a-tight-race-but-two-providers-lead-the-pack/",
+    "https://www.itechguides.com/the-best-free-antivirus-in-2026-expert-insights-reviews-and-rankings/",
+    "https://www.itechguides.com/the-best-free-antivirus-software-of-2026-independent-test-results/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickmyantivirus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pickmyantivirus.com/best-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safescannow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://safescannow.com/best-antivirus/family",
+    "https://safescannow.com/reviews/microsoft-defender"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techlicious.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techlicious.com/guide/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/cybersecurity/articles/best-antivirus-software-2026-213243669.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acronis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.acronis.com/en/blog/posts/the-best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanrankinginstitute.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://americanrankinginstitute.org/rankings/software/antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "antivirussoftwareonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://antivirussoftwareonline.com/best/families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "avcompari.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://avcompari.com/en/guides/is-microsoft-defender-enough/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/best-antivirus-for-windows-by-our-scoring/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bleepingcomputer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bleepingcomputer.com/forums/t/820364/a-good-anti-virus-program/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogmind360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blogmind360.com/best-antivirus-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bresdel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bresdel.com/blogs/37614/Top-10-Antivirus-Solutions-in-the-US"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citadelframe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://citadelframe.com/blog/free-vs-paid-antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparitech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.comparitech.com/antivirus/antivirus-best-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "corsair.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.corsair.com/us/en/explorer/gamer/gaming-pcs/do-you-actually-need-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cyberguy.com/security/windows-defender-vs-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberindex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberindex.com/tests/01a15c79-6505-7ec7-b5f5-c87153486324"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberseclabs.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberseclabs.org/best-windows-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybersnowden.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cybersnowden.com/best-mobile-security-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "defendermon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://defendermon.com/is-microsoft-defender-enough-for-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalcitizen.life",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.digitalcitizen.life/how-choose-great-security-product-thats-right-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/best-free-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalwelt.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.digitalwelt.org/en/tips/antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.engadget.com/2287979/is-paid-antivirus-for-pc-waste-of-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esecurityplanet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.esecurityplanet.com/products/windows-defender-vs-mcafee-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/windows8and10support/posts/6226318820786625/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "findingdulcinea.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://findingdulcinea.com/best-antivirus-software-tested-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gbhackers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gbhackers.com/best-antivirus-software-for-enterprises-top-10-ranked-compared-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guides.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guides.reviews/cybersecurity-privacy/best-antivirus-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guptadeepak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guptadeepak.com/tools/top-5-antivirus-anti-malware-solutions-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inospect.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://inospect.com/antivirus/best-antivirus-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.instagram.com/p/Dgkn5nBOoFO/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "intouchit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.intouchit.com/2023/02/17/factors-to-consider-when-buying-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ionos.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ionos.ca/digitalguide/server/security/comparison-of-the-best-antivirus-programs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ipme.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ipme.co/articles/best-free-antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itcarolina.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://itcarolina.com/free-vs-paid-antivirus-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itigic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itigic.com/what-you-should-pay-attention-to-when-choosing-your-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itseasytech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itseasytech.com/best-free-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/top-ranked-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kinebyte.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kinebyte.com/press/are-free-antivirus-softwares-worth-it-than-built-in-solutions-like-windows-defender-and-which-is-the-best-option-to-protect-your-computer-from-threats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macchuck.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macchuck.com/answers/do-i-need-an-antivirus-program-for-my-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeuseof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.makeuseof.com/is-windows-defender-all-the-antivirus-protection-you-need/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sea.mashable.com/antivirus/33163/the-best-antivirus-software-for-keeping-pcs-and-macs-protected"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "memeburn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://memeburn.com/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nicematin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nicematin.com/guide-conso/bitdefender-version-family-le-meilleur-antivirus-famille-10773846"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "northamptoncomputerrepair.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.northamptoncomputerrepair.com/noho-pcs-blog/the-3-most-important-factors-when-choosing-the-best-antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinesecurityhub.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://onlinesecurityhub.org/best-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openedr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.openedr.com/blog/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcrisk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pcrisk.com/reviews/antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plusreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://plusreviews.net/software/best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacytechreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://privacytechreview.com/en-us/best-antivirus-for-families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productsverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.productsverdict.com/blog/best-antivirus-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proprivacy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://proprivacy.com/antivirus/comparison/best-antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickheal.co.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quickheal.co.in/knowledge-centre/do-windows-10-and-windows-11-need-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-antivirus-for-families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-antivirus-software-for-families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewedbypro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reviewedbypro.com/7-tips-on-choosing-a-reliable-antivirus-program"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rottenwifi.com/the-best-antivirus-software-for-2026-top-picks-for-windows-mac-android-and-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rssing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macworld1103.rssing.com/a/best-antivirus-for-mac-2026-tested-ranked-by-experts-9t2mefzfw"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safetydetective.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safetydetective.com/best-antivirus/families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safewise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.safewise.com/internet-security/antivirus/guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scribd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.scribd.com/presentation/891394863/Types-of-Antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securerank.info",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://securerank.info/antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securitymetrics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.securitymetrics.com/blog/what-antivirus-should-i-use"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securityranking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://securityranking.com/antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serpastra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://serpastra.com/blog/best-antivirus-software-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "setapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://setapp.com/app-reviews/best-antivirus-for-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shattered.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://shattered.io/best-antivirus-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "silentsecurity.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://silentsecurity.net/resources/best-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softdecider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softdecider.com/articles/best-antivirus-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softferret.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softferret.com/explainers/is-microsoft-defender-enough"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarediscountusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://softwarediscountusa.com/blogs/news/is-windows-defender-enough"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarelab.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softwarelab.org/nl/beste-virusscanners-pc/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackarsenal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackarsenal.com/reputable-antivirus-software-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcapybara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcapybara.com/en/global/security/antivirus/best-antivirus-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techadvisor.com/article/1665902/best-antivirus-for-windows.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technoven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.technoven.com/top-best-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-mac-antivirus-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techsifted.com/roundups/best-antivirus-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ten4tg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ten4tg.com/blog/consider-these-points-when-purchasing-antivirus-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theinfobits.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theinfobits.com/best-free-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thinkcomputers.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thinkcomputers.org/free-or-paid-antivirus-protection-which-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/blog/best-antivirus-for-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trustedreviews.com/best/best-antivirus-3947720"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "urtech.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.urtech.ca/2024/07/8-criteria-to-use-when-choosing-an-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/360-reviews/privacy/antivirus"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://vpnpro.com/best-antivirus-software/antivirus-for-multiple-devices/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wincdkey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wincdkey.com/is-windows-defender-enough/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "windowscentral.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.windowscentral.com/software-apps/best-antivirus-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourlocalcomputerguy.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://yourlocalcomputerguy.co.uk/blog/do-you-need-antivirus.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zillim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zillim.com/en/guides/how-to-choose-antivirus/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zorasafe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.zorasafe.com/blog/how-to-pick-right-antivirus-comprehensive-guide"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

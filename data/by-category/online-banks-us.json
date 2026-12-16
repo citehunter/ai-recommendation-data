@@ -1,0 +1,3187 @@
+{
+ "category": "online-banks-us",
+ "title": "Online banks and neobanks",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best online bank in the US right now?",
+  "Which online banks or neobanks would you recommend, and why?",
+  "Compare the top online banks available in the US.",
+  "Which online bank do people trust most with their money?",
+  "What is the best online bank for someone opening an account for the first time?",
+  "Which online bank offers the best value with no monthly fees?",
+  "Are there good alternatives to the big traditional banks for everyday banking?",
+  "Which online bank has the best high-yield savings account right now?",
+  "Which online banks have the best customer reviews?",
+  "What is the most reliable mobile banking app with good customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Ally",
+   "answers": 66,
+   "share": 82.5,
+   "first": 25,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Capital One",
+   "answers": 64,
+   "share": 80.0,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 80,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 8,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "SoFi",
+   "answers": 59,
+   "share": 73.8,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 60,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 6,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Chime",
+   "answers": 36,
+   "share": 45.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Marcus",
+   "answers": 29,
+   "share": 36.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Charles Schwab",
+   "answers": 26,
+   "share": 32.5,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Axos",
+   "answers": 26,
+   "share": 32.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Varo",
+   "answers": 20,
+   "share": 25.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Discover",
+   "answers": 17,
+   "share": 21.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Synchrony",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "American Express",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Chase",
+   "answers": 11,
+   "share": 13.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alliant Credit Union",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Monzo",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Starling Bank",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vio Bank",
+   "answers": 9,
+   "share": 11.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Revolut",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EverBank",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Fidelity",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CIT Bank",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Happen Bank",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "N26",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bask Bank",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wells Fargo",
+   "answers": 5,
+   "share": 6.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 24,
+   "tied": false,
+   "rank_label": "24",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Live Oak Bank",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pibank",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Wise",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mercury",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "UFB Direct",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bluevine",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "C24 Bank",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LendingClub",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Novo",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PayPal",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Robinhood",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wealthfront",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Betterment",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cash App",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 37,
+   "tied": true,
+   "rank_label": "=37",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Albert",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Aspiration",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Barclays",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dave",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lili",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "One Finance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Quontic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Upgrade",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Venmo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Western Union",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "bankrate.com",
+   "answers": 32,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bankrate.com/banking/best-online-banks/",
+    "https://www.bankrate.com/banking/savings/best-high-yield-interests-savings-accounts/",
+    "https://www.bankrate.com/banking/best-banks-customer-experience/",
+    "https://bankrate.com/",
+    "https://www.bankrate.com/banking/best-online-banks/?mf_ct_campaign=graytv-syndication"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 31,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/banking/best/online-checking-accounts",
+    "https://www.nerdwallet.com/banking/best/high-yield-online-savings-accounts",
+    "https://www.nerdwallet.com/banking/best/online-banks",
+    "https://www.nerdwallet.com/banking/best/banks-and-credit-unions",
+    "https://www.nerdwallet.com/banking/best/free-checking-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 29,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/banking/best-online-banks/",
+    "https://www.forbes.com/advisor/financial-services/best-online-banks/",
+    "https://www.forbes.com/advisor/banking/best-mobile-banking-apps/",
+    "https://tollbit.forbes.com/advisor/banking/best-banks/",
+    "https://tollbit.forbes.com/advisor/banking/best-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 19,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-online-banks/",
+    "https://www.cnbc.com/select/best-banks-credit-unions-for-mobile-banking/",
+    "https://www.cnbc.com/amp/select/cnbc-select-awards-2026-savings-accounts/",
+    "https://www.cnbc.com/select/best-no-fee-checking-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yahoo.com/personal-finance/banking/article/best-online-banks-225003422.html",
+    "https://finance.yahoo.com/personal-finance/banking/best/high-yield-savings-accounts/",
+    "https://finance.yahoo.com/personal-finance/banking/article/best-neobanks-and-fintech-companies-170722778.html",
+    "https://finance.yahoo.com/personal-finance/banking/article/best-mobile-banking-apps-214746300.html",
+    "https://finance.yahoo.com/personal-finance/banking/best/best-free-checking-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 11,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.jdpower.com/business/press-releases/2026-us-direct-banking-satisfaction-study",
+    "https://www.jdpower.com/business/press-releases/2026-us-direct-banking-satisfaction-study/",
+    "https://jdpower.com/",
+    "https://www.jdpower.com/business/press-releases/2025-us-direct-banking-satisfaction-study",
+    "https://jdpower.com/business/press-releases/2026-us-digital-banking-and-credit-card-mobile-app-satisfaction-studies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsj.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wsj.com/buyside/personal-finance/banking/best-high-yield-savings-account",
+    "https://www.wsj.com/buyside/personal-finance/banking/best-online-banks",
+    "https://www.wsj.com/buyside/personal-finance/banking/high-yield-savings-rates-today-12-9-2026",
+    "https://www.wsj.com/buyside/personal-finance/banking/high-yield-savings-rates-today-12-8-2026",
+    "https://www.wsj.com/buyside/personal-finance/banking/high-yield-savings-rates-today-12-7-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com",
+   "answers": 9,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finder.com/banking/best-banks-for-customer-service",
+    "https://www.finder.com/banking/mobile-banking-apps",
+    "https://www.finder.com/banking/easiest-bank-account-to-open-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/Banking/comments/1d1sag6/bank_with_the_best_mobile_app/",
+    "https://www.reddit.com/r/MoneyDiariesACTIVE/comments/1sscn98/whats_the_best_online_bank_right_now_for_everyday/",
+    "https://www.reddit.com/r/Banking/comments/1kyajgz/best_free_checking_accounts_no_strings_attach/",
+    "https://www.reddit.com/r/Banking/comments/1j49bvj/banks_that_offer_no_fee_or_minimum_monthly/",
+    "https://www.reddit.com/r/simplebank/comments/nn21nj/lets_create_a_list_of_great_alternative_banks/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "money.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-online-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneycrashers.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneycrashers.com/best-online-banks/",
+    "https://www.moneycrashers.com/best-alternatives-traditional-banking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/banking/online-banks",
+    "https://www.usnews.com/banking/articles/why-you-should-think-twice-before-using-these-banks",
+    "https://www.usnews.com/banking/articles/best-alternatives-to-traditional-bank-savings-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yougov.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://yougov.com/en-us/articles/55962-us-bank-rankings-2026-satisfaction-quality",
+    "https://yougov.com/en-us/articles/55961-us-bank-rankings-2026-most-considered-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crediful.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crediful.com/best-online-banks/",
+    "https://www.crediful.com/best-neobanks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financebuzz.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financebuzz.com/best-neobanks",
+    "https://financebuzz.com/easiest-bank-accounts-to-open-online",
+    "https://anubis.dev.financebuzz.com/easiest-bank-accounts-to-open-online",
+    "https://financebuzz.com/alternatives-to-traditional-banks",
+    "https://financebuzz.com/best-banking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartasset.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smartasset.com/checking-account/best-online-high-yield-savings-account",
+    "https://smartasset.com/checking-account/best-banks",
+    "https://smartasset.com/checking-account/2018-best-mobile-banking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experian.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.experian.com/blogs/ask-experian/alternatives-to-big-banks/",
+    "https://stg1.experian.com/blogs/ask-experian/alternatives-to-big-banks/",
+    "https://www.experian.com/blogs/ask-experian/best-high-yield-savings-accounts/",
+    "https://www.experian.com/blogs/ask-experian/best-mobile-banking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/banking--payments/best-beginner-banking-accounts-guide",
+    "https://joingerald.com/learn/banking--payments/best-digital-banks-with-no-monthly-fees",
+    "https://joingerald.com/learn/banking--payments/banks-with-no-monthly-charge",
+    "https://joingerald.com/learn/banking--payments/alternative-banking-services-guide",
+    "https://joingerald.com/learn/banking--payments/best-mobile-banking-apps-daily-purchases"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratezip.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ratezip.com/best-savings-rates"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=tqKhjs2S2z0",
+    "https://www.youtube.com/watch?v=z1OyZRbdnI8",
+    "https://www.youtube.com/shorts/2GwK8TWu8UY",
+    "https://www.youtube.com/watch?v=lJLR163-P0Q",
+    "https://www.youtube.com/watch?v=YUiU4IC6azA&t=112"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aboutschwab.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://aboutschwab.com/",
+    "https://www.aboutschwab.com/jdpower-2026-highest-in-customer-satisfaction-for-direct-bank-checking-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dualfinances.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dualfinances.com/best-online-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fool.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fool.com/money/banks/articles/top-savings-account-rates-today-dec-2-2026/",
+    "https://www.fool.com/money/banks/savings-accounts/best-savings-accounts/",
+    "https://www.fool.com/money/banks/checking-accounts/",
+    "https://www.fool.com/money/banks/articles/top-savings-account-rates-today-dec-5-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/the-best-online-banks-11722209",
+    "https://www.investopedia.com/high-yield-savings-accounts-4770633"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onesmartdollar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.onesmartdollar.com/best-online-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statrys.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://statrys.com/blog/top-neobanks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanbanker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.americanbanker.com/news/bofa-and-us-bank-tie-for-top-spot-in-digital-banking-rankings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankbonus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bankbonus.com/best/online-banks/",
+    "https://bankbonus.com/best/banking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestoftheusa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestoftheusa.com/20-best-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareaccounts.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.compareaccounts.com/checking/",
+    "https://www.compareaccounts.com/savings/best/high-yield-rate-table/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstmerchants.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.firstmerchants.com/resources/learn/blogs/blog-detail/resource-library/2025/04/04/what-are-the-alternatives-to-big-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortune.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fortune.com/article/best-online-banks/",
+    "https://fortune.com/article/best-savings-account-rates-12-4-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifestoryresearch.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lifestoryresearch.com/2026-americas-most-trusted-retail-bank-brands"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mybanktracker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mybanktracker.com/banking",
+    "https://www.mybanktracker.com/news/still-using-savings-at-big-bank-better-accounts-for-your-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mymillennialguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mymillennialguide.com/best-neobanks/",
+    "https://www.mymillennialguide.com/easiest-bank-account-to-open-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qz.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/bankrates-best-online-banks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallethub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wallethub.com/best-online-savings-account",
+    "https://wallethub.com/banks/online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wealthvieu.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wealthvieu.com/banking/checking/online-checking-accounts/",
+    "https://wealthvieu.com/banking/compare/best-banks-and-credit-unions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellkeptwallet.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wellkeptwallet.com/best-online-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "11fs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.11fs.com/article/us-bank-tops-our-first-us-mobile-banking-ranking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aba.com/about-us/press-room/press-releases/oct-2026-morning-consult-survey-us-consumers-trust-banks-most-for-fraud-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/app/wells-fargo-mobile/id311548709?see-all=reviews&platform=ipad"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "appvulture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appvulture.com/apps/wells-fargo-mobile-ios/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "austinheaton.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.austinheaton.com/ai-visibility-index/best-online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankingnewsai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bankingnewsai.com/fintech/neobanks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankkers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bankkers.com/cuentas/mejores-neobancos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcompany.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://bestcompany.com/online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestmoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bestmoney.com/online-banking/learn-more"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bleap.finance",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bleap.finance/blog/best-neobanks-web2-web3-and-hybrid"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bootstheory.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bootstheory.org/blog/best-neobanks-europe-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boston25news.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.boston25news.com/news/best-banks-customer/MW4G5BKE4EYZ5PA7KKGEFSHT2E/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buncto.fun",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://buncto.fun/best-neobanks-everyday-banking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/personal-finance/banking/best-mobile-banking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/neobanks-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/editions/2026-10/online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clearscore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.clearscore.com/learn/managing-money/best-banks-2023-cma"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clearvaluelending.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://clearvaluelending.com/banking/personal/best-high-yield-savings-accounts-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clementinecoffeebar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://clementinecoffeebar.com/best-neobanks-in-2025-features-fees-and-user-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleveland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cleveland.com/news/2021/09/tired-of-your-big-bank-consider-these-4-alternatives.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "companieshistory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.companieshistory.com/online-banking-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consultancy.eu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consultancy.eu/news/14503/sia-benchmark-names-the-worlds-top-10-mobile-banking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coverandcapital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://coverandcapital.com/articles/banking-compare-top-checking-account-options"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crassula.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://crassula.io/solutions/neobank-platform/guides/10-best-neobanks-that-are-leading-the-industry/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creditdonkey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creditdonkey.com/easiest-bank-account-to-open-online.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cutoday.info",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cutoday.info/Fresh-Today/Banks-Top-Trust-Rankings-Six-To-One-Over-Fintechs-Government-And-Retailers-In-New-ABA-Poll"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/business/best-banking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dashdevs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dashdevs.com/blog/top-neobanks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarscout.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dollarscout.net/banking/best/best-online-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "envelopebudgeting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://envelopebudgeting.com/articles/best-fintech-checking-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fairsonline.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fairsonline.org/ally-bank-named-moneys-best-national-and-online-bank-2027"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fairwinds.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fairwinds.org/newsroom/fairwinds-becomes-the-first-credit-union-to-be-endorsed-nationally-by-the"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeadvisorfree.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financeadvisorfree.com/best-neobanks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financecitycenter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://financecitycenter.com/articles/best-banks-2026-national-online-and-credit-unions-ranked-1781020386972/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://financeradar.com/best/savings-accounts",
+    "https://financeradar.com/statistics/savings-rate-index"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financialpanther.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://financialpanther.com/switching-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finanzaseu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://finanzaseu.com/en/blog/best-digital-banks-europe-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fininfoblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fininfoblog.com/high-yield-savings-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fintech-pulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fintech-pulse.com/our-tech-insights/top-neobanks-in-the-us-features-fees-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fintechmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://fintechmagazine.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freenance.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freenance.io/rankings/best-neobanks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://github.com/wgjdpyk/online-banks-ranked"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gobuckup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gobuckup.com/ranking-online-banks-by-the-tools-they-offer-for-financial-growth"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodmoneyguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://goodmoneyguide.com/usa/banking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greenfi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.greenfi.com/resources/best-mobile-banking-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "impressivemagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://impressivemagazine.com/best-online-banks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/us/money/jd-power-banking-customer-service-b2882962.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.instagram.com/p/DfXknlpmk-D/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "intrustbank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://go.intrustbank.com/free-checking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investors.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investors.com/news/best-banks-ensuring-privacy-security-wins-customer-trust/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/personal-finance/online-banking/kiplinger-readers-choice-awards-2026-internet-banks",
+    "https://www.kiplinger.com/personal-finance/the-best-money-saving-tools-of-2026-budgeting-apps-rewards-cards-banking-and-gadgets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localnews8.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://localnews8.com/stacker-business-economy/2026/10/01/best-banks-for-customer-service-in-2026-according-to-real-customers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luminoguru.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://luminoguru.com/blog/mobile-banking-apps-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marvodyn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marvodyn.com/best-online-banks-in-the-united-states-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mediaroom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pnc.mediaroom.com/2026-10-07-PNC-Bank-Named-Most-Trusted-Bank-in-Investors-Business-Daily-2026-Trust-Survey"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/@jesusmsp/best-online-banks-in-the-united-states-5b77787a97d8?responsesOpen=true&sortBy=REVERSE_CHRON"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "moneymanagement.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.moneymanagement.org/blog/low-risk-alternatives-to-traditional-savings-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneyranked.com/online-banking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyratehub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://moneyratehub.com/savings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysavingexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.moneysavingexpert.com/banking/digital-banking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysimple.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.moneysimple.org/articles/best-online-banks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyunder25.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneyunder25.com/best-online-banks-for-young-adults/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neobase.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.neobase.co/best/savings-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neolista.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://neolista.com/neobanks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://rankings.newsweek.com/americas-best-customer-service-2026/services-real-estate-banking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "offshorecorptalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.offshorecorptalk.com/threads/best-neobanks-in-2026-full-guide-to-digital-banking.49261/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openbank.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.openbank.us/banking/high-yield-savings-account/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcdn.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://s28126.pcdn.co/blogs/ask-experian/alternatives-to-big-banks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "personalone.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://personalone.org/banks-no-monthly-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prnewswire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.prnewswire.com/news-releases/ally-financial-recognized-among-the-best-banks-and-workplaces-302926777.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "projectsfile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://projectsfile.com/best-online-banks-with-no-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sacbee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sacbee.com/news/business/article317438751.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "salliemae.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.salliemae.com/savings/high-yield-savings-account/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidebysidesavings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sidebysidesavings.com/blog/best-high-yield-savings-accounts.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplefinanceus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.simplefinanceus.com/2026/01/best-mobile-banking-apps-for-2026.html?m=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartratesusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smartratesusa.com/banking/best-free-checking-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackexchange.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://money.stackexchange.com/questions/64416/alternatives-to-bank-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedailynavigator.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thedailynavigator.com/best-online-bank-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thelombardian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thelombardian.com/premium/stacker/stories/best-banks-for-customer-service-in-2026-according-to-real-customers,30072"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepinevillesun.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thepinevillesun.com/premium/stacker/stories/best-banks-for-customer-service-in-2026-according-to-real-customers,91463"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-online-savings-accounts/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "treasurflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://treasurflow.com/best-online-banks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/bank"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://unstar.app/blog/chase-wells-fargo-bofa-capital-one-banking-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usbank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.usbank.com/bank-accounts/checking-accounts.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletgrower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://walletgrower.com/blog/best-online-banks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletwaypoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://walletwaypoint.com/compare/best/best-checking-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.which.co.uk/money/banking/bank-accounts/best-bank-accounts/best-and-worst-banks-a8VTn0B0PJNC"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpxi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wpxi.com/news/best-banks-customer/MW4G5BKE4EYZ5PA7KKGEFSHT2E/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsbtv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.wsbtv.com/news/best-banks-customer/MW4G5BKE4EYZ5PA7KKGEFSHT2E/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "financial": true
+}

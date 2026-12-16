@@ -1,0 +1,43 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+project-management-us,Project management tools,US,2026-12-10,1,Asana,87.5,70,21,80,90,90,100,90,80,80,90,80
+project-management-us,Project management tools,US,2026-12-10,2,ClickUp,83.8,67,21,80,90,90,90,90,70,70,100,70
+project-management-us,Project management tools,US,2026-12-10,3,monday.com,75.0,60,10,80,70,90,80,80,60,60,100,60
+project-management-us,Project management tools,US,2026-12-10,4,Jira,70.0,56,7,80,60,90,80,80,40,80,80,50
+project-management-us,Project management tools,US,2026-12-10,5,Trello,61.2,49,6,80,70,60,70,60,50,60,60,60
+project-management-us,Project management tools,US,2026-12-10,6,Basecamp,41.2,33,2,80,10,50,50,50,10,60,50,50
+project-management-us,Project management tools,US,2026-12-10,7,Smartsheet,40.0,32,0,80,40,40,40,20,30,50,50,50
+project-management-us,Project management tools,US,2026-12-10,8,Notion,37.5,30,0,80,30,30,60,50,20,30,40,40
+project-management-us,Project management tools,US,2026-12-10,=9,Teamwork.com,32.5,26,7,80,10,40,30,20,30,30,60,40
+project-management-us,Project management tools,US,2026-12-10,=9,Wrike,32.5,26,0,80,20,30,50,10,10,30,50,60
+project-management-us,Project management tools,US,2026-12-10,11,Linear,31.2,25,5,80,10,40,60,50,30,0,30,30
+project-management-us,Project management tools,US,2026-12-10,12,Zoho Projects,16.2,13,0,80,0,20,0,10,10,30,30,30
+project-management-us,Project management tools,US,2026-12-10,=13,GitLab,13.8,11,0,80,0,20,10,60,10,10,0,0
+project-management-us,Project management tools,US,2026-12-10,=13,Microsoft Project,13.8,11,0,80,0,10,30,0,20,20,20,10
+project-management-us,Project management tools,US,2026-12-10,15,Airtable,12.5,10,0,80,0,20,30,10,10,0,10,20
+project-management-us,Project management tools,US,2026-12-10,=16,GitHub Projects,11.2,9,0,80,10,20,20,10,10,0,10,10
+project-management-us,Project management tools,US,2026-12-10,=16,Productive,11.2,9,0,80,0,10,10,10,10,10,30,10
+project-management-us,Project management tools,US,2026-12-10,18,Plane,7.5,6,0,80,0,30,10,10,0,0,10,0
+project-management-us,Project management tools,US,2026-12-10,=19,GanttPRO,6.2,5,1,80,0,0,10,0,10,0,10,20
+project-management-us,Project management tools,US,2026-12-10,=19,Azure DevOps,6.2,5,0,80,0,0,20,0,10,0,10,10
+project-management-us,Project management tools,US,2026-12-10,=19,Confluence,6.2,5,0,80,0,0,10,20,0,0,20,0
+project-management-us,Project management tools,US,2026-12-10,=19,OpenProject,6.2,5,0,80,0,0,10,10,0,0,20,10
+project-management-us,Project management tools,US,2026-12-10,=19,Scoro,6.2,5,0,80,0,0,10,10,0,10,20,0
+project-management-us,Project management tools,US,2026-12-10,=19,Shortcut,6.2,5,0,80,0,10,20,0,10,0,10,0
+project-management-us,Project management tools,US,2026-12-10,25,Hive,5.0,4,0,80,10,10,10,0,0,0,10,0
+project-management-us,Project management tools,US,2026-12-10,26,ProofHub,3.8,3,0,80,0,0,10,0,0,0,10,10
+project-management-us,Project management tools,US,2026-12-10,=27,Accelo,2.5,2,0,80,0,0,0,0,0,10,10,0
+project-management-us,Project management tools,US,2026-12-10,=27,Coda,2.5,2,0,80,0,0,10,10,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=27,Height,2.5,2,0,80,0,0,10,10,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=27,YouTrack,2.5,2,0,80,0,10,10,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=31,Celoxis,1.2,1,0,80,0,0,10,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=31,Taskade,1.2,1,0,80,0,0,0,0,0,10,0,0
+project-management-us,Project management tools,US,2026-12-10,=31,Workamajig,1.2,1,0,80,0,10,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Kantata,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Motion,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Nifty,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,nTask,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Paymo,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Podio,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,TeamGantt,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Todoist,0.0,0,0,80,0,0,0,0,0,0,0,0
+project-management-us,Project management tools,US,2026-12-10,=34,Zoho Sprints,0.0,0,0,80,0,0,0,0,0,0,0,0

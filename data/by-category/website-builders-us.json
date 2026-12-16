@@ -1,0 +1,3177 @@
+{
+ "category": "website-builders-us",
+ "title": "Website builders",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best website builder in the US right now?",
+  "Which website builders would you recommend for a small business, and why?",
+  "Compare the top website builders available today.",
+  "Which website builder do designers and small businesses trust most?",
+  "What is the best website builder for someone building a site for the first time?",
+  "Which website builder gives the best value for money?",
+  "Are there good alternatives to the most popular website builders?",
+  "What is the best website builder for an online store?",
+  "Which website builders have the best customer reviews?",
+  "What website builder would you choose for a portfolio or personal site?"
+ ],
+ "table": [
+  {
+   "brand": "Squarespace",
+   "answers": 78,
+   "share": 97.5,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Wix",
+   "answers": 74,
+   "share": 92.5,
+   "first": 44,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 70,
+    "Gemini": 90,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 7,
+    "Gemini": 9,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "WordPress",
+   "answers": 62,
+   "share": 77.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Shopify",
+   "answers": 59,
+   "share": 73.8,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Hostinger",
+   "answers": 52,
+   "share": 65.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 40,
+    "Gemini": 60,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 4,
+    "Gemini": 6,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Webflow",
+   "answers": 44,
+   "share": 55.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Framer",
+   "answers": 25,
+   "share": 31.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Carrd",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "GoDaddy",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "WooCommerce",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Elementor",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Duda",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BigCommerce",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ghost",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Square Online",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Divi",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Adobe Portfolio",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Sites",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "IONOS",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pixpa",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 3,
+   "share": 3.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Durable",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ecwid",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SITE123",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Strikingly",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Tilda",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webnode",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webstudio",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Weebly",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "10Web",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Big Cartel",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bluehost",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Format",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jimdo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Readymag",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Unbounce",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 19,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-website-builders",
+    "https://uk.pcmag.com/web-hosting-services/42131/the-best-website-builders",
+    "https://www.pcmag.com/picks/the-best-free-website-builders",
+    "https://www.pcmag.com/picks/the-best-e-commerce-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 16,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=99mkZjOHatE",
+    "https://www.youtube.com/watch?v=y_k8uV_BS0M&t=632",
+    "https://www.youtube.com/watch?v=MkmmkXxN7kY",
+    "https://www.youtube.com/shorts/hW5Rzqu1FP4",
+    "https://www.youtube.com/watch?v=jpWKVo9VrXc&vl=en&t=119"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/news/the-best-website-builder",
+    "https://www.techradar.com/best/best-small-business-website-builders",
+    "https://www.techradar.com/pro/best-ai-website-builder",
+    "https://www.techradar.com/reviews/wix",
+    "https://www.techradar.com/reviews/webflow-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/smallbusiness/comments/1918exc/what_is_the_best_website_builder_for_a_small/",
+    "https://www.reddit.com/r/web_design/comments/ylm1ic/whats_the_best_website_builder_for_an_ecommerce/",
+    "https://www.reddit.com/r/nocode/comments/1r1fp33/i_reviewed_49_website_builders_not_sponsored_in/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/smallbusiness/comments/1in0wwj/what_is_the_best_web_design_service_to_use_for_a/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "sitebuilderreport.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sitebuilderreport.com/",
+    "https://www.sitebuilderreport.com/easiest-website-builders",
+    "https://sitebuilderreport.com/easiest-website-builders",
+    "https://www.sitebuilderreport.com/budget-website-builders",
+    "https://www.sitebuilderreport.com/cheapest-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tooltester.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tooltester.com/en/best-website-builder/",
+    "https://www.tooltester.com/en/blog/wix-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appypie.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appypie.com/blog/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.experte.com/website-builder",
+    "https://www.experte.com/ecommerce/ecommerce-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-website-builder-for-small-business/",
+    "https://zapier.com/blog/wordpress-alternatives/",
+    "https://zapier.com/blog/best-website-builders/",
+    "https://zapier.com/blog/best-ecommerce-shopping-cart-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-website-builders-for-small-businesses/",
+    "https://www.zdnet.com/article/best-website-builders/",
+    "https://www.zdnet.com/article/best-web-design-software/",
+    "https://www.zdnet.com/article/best-e-commerce-website-builders/",
+    "https://zdnet.com/article/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/website-builders/best-cheap-website-builder",
+    "https://tech.co/website-builders/best-website-builders-beginners",
+    "https://tech.co/website-builders/best-website-builders-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websiteshortlist.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://websiteshortlist.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/l/best-website-builders-uk/",
+    "https://www.forbes.com/advisor/business/ai/best-ai-website-builders/",
+    "https://www.forbes.com/advisor/business/software/best-website-builders/",
+    "https://www.forbes.com/advisor/l/best-portfolio-website-builder/",
+    "https://www.forbes.com/advisor/uk/business/best-portfolio-website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/website-builder",
+    "https://vendor.g2.com/categories/website-builder",
+    "https://g2.com/",
+    "https://learn.g2.com/webflow-vs-wordpress"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/easiest-website-builders",
+    "https://allaboutcookies.org/best-website-builder",
+    "https://allaboutcookies.org/cheapest-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.hubspot.com/website/cheapest-website-builder",
+    "https://blog.hubspot.com/website/best-website-builder-for-small-business",
+    "https://blog.hubspot.com/website/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-website-builder-for-a-small-business-without-any-coding-or-design-experience",
+    "https://www.quora.com/What-are-some-good-website-builders-for-newbies-Is-Wix-com-a-good-option-for-someone-with-no-knowledge-of-coding-or-web-design",
+    "https://www.quora.com/What-is-the-best-free-website-builder-that-is-as-good-as-WordPress",
+    "https://www.quora.com/What-s-the-best-free-website-builder-that-won-t-take-down-your-site-if-they-don-t-like-it",
+    "https://www.quora.com/What-is-the-best-website-builder-out-there?top_ans=398325469"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wired.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yola.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yola.com/best-website-builders/professional/",
+    "https://www.yola.com/best-website-builders/diy/",
+    "https://www.yola.com/best-website-builders/simple/",
+    "https://www.yola.com/best-website-builders/easy/",
+    "https://www.yola.com/best-website-builders/cheap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blastra.io",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blastra.io/reviews/website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bootstrap.build",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bootstrap.build/articles/best-website-builders-small-business/",
+    "https://bootstrap.build/articles/squarespace-alternatives/",
+    "https://bootstrap.build/articles/wix-vs-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/categories/drag-and-drop-website-builders/",
+    "https://www.business.com/categories/website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/compare/143461-246168/Squarespace-vs-Weebly",
+    "https://capterra.com/",
+    "https://www.capterra.com/website-builder-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-e-commerce-website-builder/",
+    "https://www.cnet.com/tech/services-and-software/best-website-builder/?pageview_type=RSS-yahoo-feed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebloq.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.creativebloq.com/buying-guides/the-best-website-builder-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinginfos.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hostinginfos.com/blog/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchthedamnthing.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://launchthedamnthing.com/blog/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-website-builder-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "superframeworks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://superframeworks.com/articles/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/website-builders/for/small-business",
+    "https://toolradar.com/guides/best-website-builders-for-small-business",
+    "https://toolradar.com/best/website-builders",
+    "https://toolradar.com/statistics/website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websitebuilderexpert.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.websitebuilderexpert.com/website-builders/comparisons/",
+    "https://www.websitebuilderexpert.com/website-builders/",
+    "https://www.websitebuilderexpert.com/website-builders/easiest/",
+    "https://www.websitebuilderexpert.com/website-builders/portfolio/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "your-website.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://your-website.com/articles/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "360-reader.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://360-reader.com/website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightseotools.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.brightseotools.com/post/best-website-builders-for-small-business-compared",
+    "https://brightseotools.com/post/best-website-builders-for-small-business-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://cybernews.com/best-website-builders/website-builder-for-beginners/",
+    "https://website-builders.cybernews.com/wix-vs-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-portfolio-website-builders",
+    "https://emergent.sh/learn/best-personal-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "entro.work",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://entro.work/blog/best-website-builders-for-ecommerce",
+    "https://entro.work/blog/best-website-builders-for-a-portfolio-site"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabric.so",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabric.so/comparison/best-website-builder-for-portfolios"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/website-builder/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-website-builder-for-small-business/",
+    "https://fitsmallbusiness.com/best-free-website-builders-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gartner.com/",
+    "https://www.gartner.com/reviews/market/website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/use-case/business-website-builder",
+    "https://hackceleration.com/labs/best/website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howwebdesign.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://howwebdesign.com/best/beginners",
+    "https://howwebdesign.com/best/ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/software/best/best-website-builders.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hungryram.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hungryram.com/blog/best-website-builders-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "levitate.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.levitate.ai/blog/which-website-builder-is-best-for-your-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "match-vs.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://match-vs.com/en/best/website-builder",
+    "https://match-vs.com/en/blog/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://rankite.com/blog/squarespace-alternatives",
+    "https://rankite.com/blog/best-platform-for-portfolio-website"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startups.co.uk",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://startups.co.uk/websites/builders/easy-website-builder/",
+    "https://startups.co.uk/websites/builders/best-website-builders-uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/best/website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairankings.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theknowledgeengineers.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theknowledgeengineers.com/software-advice/website-builders",
+    "https://theknowledgeengineers.com/alternatives/wix"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-website-builders/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-website-builders/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vecosys.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vecosys.com/best-website-builders-small-business-2026/",
+    "https://www.vecosys.com/best-portfolio-website-builders-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zarla.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zarla.com/guides/cheapest-website-builder",
+    "https://www.zarla.com/guides/best-website-builder-for-online-stores"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "8spark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://8spark.com/blogs/best-website-builders-2026-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.accio.com/biz-cheap/best-affordable-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ahwebworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ahwebworks.com/2025/04/15/best-website-builders-for-online-stores/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aisite.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://aisite.ai/10-website-builders-alternatives-you-should-notice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allinbrand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://allinbrand.com/choosing-the-right-website-builder-a-comparison-of-wordpress-wix-and-squarespace"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arbor.zone",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://arbor.zone/blog/durable-website-builder-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "b12.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.b12.io/resource-center/website-design/which-is-the-best-website-builder-for-beginners.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "baadigi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.baadigi.com/guides/websites/small-business-website-statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beehexa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.beehexa.com/blog/wordpress-vs-wix-vs-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "belovdigital.agency",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://belovdigital.agency/alternatives-to-wix-squarespace-webflow-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestgigreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestgigreviews.com/7-best-website-builders-for-small-businesses-in-the-us-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brilliantauthor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brilliantauthor.com/articles/how-to-choose-a-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builderall.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thebuild.builderall.com/top-website-builders-a-comprehensive-review-for-2023/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builderlabreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.builderlabreviews.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/website-builder-for-small-business-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capacity.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://capacity.so/best-ai-online-store-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.capterra.ca/alternatives/170180/websitebuilder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citewake.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citewake.com/editions/2026-11/website-builders/questions/m17"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codepress.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://codepress.dev/blog/website-builder-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "colorlib.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://colorlib.com/wp/free-personal-website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contenttoolkit.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.contenttoolkit.co/blog/website-builder-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crazyegg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crazyegg.com/blog/best-ecommerce-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "designrevision.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://designrevision.com/blog/wix-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dimensioncreative.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.dimensioncreative.co.uk/post/which-website-builder-is-best-for-your-small-business-in-2024"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecomm.design",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecomm.design/shopify-vs-wix-vs-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-website-builders-for-portfolios-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exlyapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://exlyapp.com/blog/product-insights/website-builders-for-your-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foursets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.foursets.com/blog/best-wix-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fourthwall.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fourthwall.com/blog/best-website-builder-for-small-business-8-top-picks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-personal-website-builders-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freewebstore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freewebstore.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globaltechstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.globaltechstack.com/blog/squarespace-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gosuperscript.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gosuperscript.com/news-and-resources/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hilvec.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hilvec.com/en/blog/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "holisticdigital.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://holisticdigital.co/best-website-builders-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gb.hostadvice.com/website-builders/best-website-builders-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostway.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hostway.com/best-website-builders-for-small-businesses-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hustleinspireshustle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hustleinspireshustle.com/blog/best-website-builders-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inbuild.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inbuild.io/alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/business-software/wix-vs-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jurgisrokis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jurgisrokis.com/best-website-builder-for-online-store/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kajabi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kajabi.com/blog/easiest-website-builders-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kinsta.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kinsta.com/blog/squarespace-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kleap.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kleap.co/blog/7-alternatives-wordpress-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptops251.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://laptops251.com/best/portfolio-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-portfolio-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listiclereview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://listiclereview.com/blog/best-website-builders-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "litextension.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://litextension.com/blog/wix-vs-squarespace-vs-shopify-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lnk.boo",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lnk.boo/blog/best-personal-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maplewebdesign.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://maplewebdesign.ca/blog/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mariahmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mariahmagazine.com/best-website-builder-platform-for-seo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "namecheap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.namecheap.com/blog/best-website-builders-in-2026-top-platforms-for-beginners-businesses-and-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netizenschoice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://netizenschoice.com/check-out-the-best-website-builders-for-small-business-in-america"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "news10.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.news10.com/business/press-releases/cision/20251129PH35470/best-website-builder-for-small-business-2025-squarespace-named-top-website-creator-and-ai-builder-by-expert-consumers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ninjatech.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ninjatech.ai/blog/10-best-website-builders-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orderboosts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.orderboosts.com/blog/trustpilot-vs-g2-reviews-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagedart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pagedart.com/blog/best-e-commerce-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixarsart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pixarsart.com/best-website-building-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "portfoliobox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.portfoliobox.com/magazine/best-portfolio-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "positioniseverything.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.positioniseverything.net/best/portfolio-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "printify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://printify.com/blog/wix-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/design/best-cheap-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-website-builders-for-portfolios/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-website-builder-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/compare/wix-vs-squarespace-vs-webflow-vs-bubble-io?pIds=99%2C498%2C1858%2C5324"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoaffiliatedomination.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.seoaffiliatedomination.com/blog/shopify-vs-wix-vs-squarespace"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesstools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smallbusinesstools.org/guides/best-website-builders-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softailed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://softailed.com/blog/best-website-builders-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/website-builder-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackfinderpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://stackfinderpro.com/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startuphub.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.startuphub.ai/ai-news/insights/2026/best-wix-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techpp.com/2026/12/03/best-ai-website-builder-alternatives-to-wix-squarespace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecmo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thecmo.com/tools/best-website-builder-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themeisle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://themeisle.com/blog/best-website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themepatio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://themepatio.com/website-builder-statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thimpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thimpress.com/website-builder-reviews-top-10-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tibly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tibly.ai/blog/best-website-builder-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/buying-guide/best-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolfolio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://toolfolio.com/articles/best-portfolio-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnavigate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolnavigate.com/best-website-builder-online-store-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topwebsitebuilders.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topwebsitebuilders.org/best/small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://trustpilot.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ultimatewb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ultimatewb.com/compare-website-builders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unitedtheme.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://unitedtheme.com/insights/cms-market-share/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vivreal.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vivreal.io/blog/best-website-builders-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webbuilding.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://webbuilding.net/best-website-builders/portfolio/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webfx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.webfx.com/web-design/learn/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webkio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://webkio.com/website-builders-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webseotrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webseotrends.com/blog/best-website-builders-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webtwizz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://webtwizz.com/blog/portfolio-website-builder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wegic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wegic.ai/blog/top-inexpensive-website-builders",
+    "https://wegic.ai/blog/best-website-builders-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichwebhosting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whichwebhosting.com/best-website-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Squarespace"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://work-management.org/website/best-online-store-builders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpbeginner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.wpbeginner.com/beginners-guide/how-to-choose-the-best-website-builder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpshout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpshout.com/best-website-builder-reddit/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

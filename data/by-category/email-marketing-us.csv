@@ -1,0 +1,37 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+email-marketing-us,Email marketing platforms,US,2026-12-10,1,Brevo,76.2,61,11,80,60,90,70,80,70,80,80,80
+email-marketing-us,Email marketing platforms,US,2026-12-10,2,MailerLite,75.0,60,20,80,50,70,90,60,60,100,90,80
+email-marketing-us,Email marketing platforms,US,2026-12-10,3,Mailchimp,72.5,58,12,80,90,80,90,80,40,50,90,60
+email-marketing-us,Email marketing platforms,US,2026-12-10,=4,Klaviyo,66.2,53,15,80,40,80,80,80,50,50,80,70
+email-marketing-us,Email marketing platforms,US,2026-12-10,=4,ActiveCampaign,66.2,53,6,80,60,70,70,80,50,60,70,70
+email-marketing-us,Email marketing platforms,US,2026-12-10,6,Kit,57.5,46,4,80,30,70,80,80,40,50,70,40
+email-marketing-us,Email marketing platforms,US,2026-12-10,7,Omnisend,48.8,39,0,80,30,70,70,40,50,30,60,40
+email-marketing-us,Email marketing platforms,US,2026-12-10,8,beehiiv,41.2,33,6,80,20,50,50,50,30,50,50,30
+email-marketing-us,Email marketing platforms,US,2026-12-10,9,HubSpot,40.0,32,0,80,30,30,50,40,30,40,40,60
+email-marketing-us,Email marketing platforms,US,2026-12-10,10,Constant Contact,32.5,26,0,80,40,40,50,20,30,20,30,30
+email-marketing-us,Email marketing platforms,US,2026-12-10,11,EmailOctopus,17.5,14,2,80,0,10,30,0,20,0,70,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,12,Substack,16.2,13,1,80,20,10,40,20,10,0,20,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,13,Flodesk,15.0,12,0,80,10,20,0,0,30,20,10,30
+email-marketing-us,Email marketing platforms,US,2026-12-10,14,GetResponse,10.0,8,0,80,10,30,0,10,0,0,10,20
+email-marketing-us,Email marketing platforms,US,2026-12-10,15,Sender,8.8,7,1,80,0,10,0,10,10,0,40,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=16,Moosend,7.5,6,0,80,10,10,0,0,10,0,20,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,=16,SendGrid,7.5,6,0,80,0,0,20,0,0,0,10,30
+email-marketing-us,Email marketing platforms,US,2026-12-10,18,Postmark,6.2,5,0,80,0,10,20,10,0,0,10,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=19,Campaign Monitor,5.0,4,0,80,0,10,10,0,10,10,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=19,Ghost,5.0,4,0,80,0,0,10,10,0,0,10,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,=19,Sendy,5.0,4,0,80,0,10,10,20,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=19,Shopify Email,5.0,4,0,80,0,10,10,10,0,0,10,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=23,Instantly,3.8,3,1,80,10,0,0,0,0,10,0,10
+email-marketing-us,Email marketing platforms,US,2026-12-10,=23,Customer.io,3.8,3,0,80,0,0,30,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=23,systeme.io,3.8,3,0,80,10,0,0,0,0,10,10,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,26,AWeber,2.5,2,0,80,10,0,0,0,0,10,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=27,Attentive,1.2,1,1,80,0,0,0,0,10,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=27,Drip,1.2,1,0,80,0,0,0,10,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=27,Iterable,1.2,1,0,80,0,0,10,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=27,Zoho Campaigns,1.2,1,0,80,0,0,0,0,0,0,10,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Benchmark Email,0.0,0,0,80,0,0,0,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Encharge,0.0,0,0,80,0,0,0,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Keap,0.0,0,0,80,0,0,0,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Mailjet,0.0,0,0,80,0,0,0,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Mailmodo,0.0,0,0,80,0,0,0,0,0,0,0,0
+email-marketing-us,Email marketing platforms,US,2026-12-10,=31,Postscript,0.0,0,0,80,0,0,0,0,0,0,0,0

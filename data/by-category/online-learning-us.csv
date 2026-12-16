@@ -1,0 +1,41 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+online-learning-us,Online learning platforms,US,2026-12-10,1,Coursera,98.8,79,44,80,90,100,100,100,100,100,100,100
+online-learning-us,Online learning platforms,US,2026-12-10,=2,Udemy,81.2,65,7,80,90,70,70,100,70,90,90,70
+online-learning-us,Online learning platforms,US,2026-12-10,=2,edX,81.2,65,1,80,60,70,100,80,40,100,100,100
+online-learning-us,Online learning platforms,US,2026-12-10,4,LinkedIn Learning,62.5,50,1,80,50,40,70,60,70,70,80,60
+online-learning-us,Online learning platforms,US,2026-12-10,5,Khan Academy,50.0,40,8,80,10,60,50,50,40,50,70,70
+online-learning-us,Online learning platforms,US,2026-12-10,6,Skillshare,48.8,39,0,80,30,50,50,60,40,40,60,60
+online-learning-us,Online learning platforms,US,2026-12-10,7,DataCamp,47.5,38,5,80,20,70,70,60,20,20,80,40
+online-learning-us,Online learning platforms,US,2026-12-10,8,Codecademy,43.8,35,0,80,10,70,70,50,20,10,70,50
+online-learning-us,Online learning platforms,US,2026-12-10,9,Pluralsight,30.0,24,0,80,20,30,70,20,20,0,40,40
+online-learning-us,Online learning platforms,US,2026-12-10,10,freeCodeCamp,27.5,22,6,80,10,30,40,30,10,30,40,30
+online-learning-us,Online learning platforms,US,2026-12-10,11,MasterClass,20.0,16,0,80,10,20,50,0,10,0,50,20
+online-learning-us,Online learning platforms,US,2026-12-10,12,Google Career Certificates,17.5,14,5,80,10,30,20,10,10,20,30,10
+online-learning-us,Online learning platforms,US,2026-12-10,13,Udacity,15.0,12,0,80,0,20,30,20,10,0,20,20
+online-learning-us,Online learning platforms,US,2026-12-10,14,The Odin Project,11.2,9,0,80,0,10,20,20,10,10,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=15,MIT OpenCourseWare,10.0,8,0,80,0,20,20,20,0,0,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=15,Thinkific,10.0,8,0,80,10,0,10,0,40,10,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,=17,Teachable,8.8,7,2,80,10,0,10,10,10,10,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=17,Domestika,8.8,7,0,80,0,20,10,10,10,0,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=19,HubSpot Academy,7.5,6,0,80,0,10,10,10,10,10,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=19,Kajabi,7.5,6,0,80,10,0,10,0,30,0,0,10
+online-learning-us,Online learning platforms,US,2026-12-10,=21,FutureLearn,6.2,5,0,80,0,0,10,10,0,10,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=21,Kaggle,6.2,5,0,80,0,10,10,10,0,0,10,10
+online-learning-us,Online learning platforms,US,2026-12-10,=23,Class Central,5.0,4,1,80,0,0,10,10,0,0,20,0
+online-learning-us,Online learning platforms,US,2026-12-10,=23,Brilliant,5.0,4,0,80,0,0,10,30,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=23,OpenLearn,5.0,4,0,80,0,10,10,10,0,0,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=23,Podia,5.0,4,0,80,10,0,10,0,10,0,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=23,Scrimba,5.0,4,0,80,0,10,0,20,0,0,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=28,Alison,3.8,3,0,80,0,10,0,0,0,0,20,0
+online-learning-us,Online learning platforms,US,2026-12-10,=28,CreativeLive,3.8,3,0,80,0,0,10,10,0,0,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=28,LearnWorlds,3.8,3,0,80,10,0,10,0,10,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=28,Maven,3.8,3,0,80,0,0,10,10,10,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=28,Skool,3.8,3,0,80,10,0,0,0,20,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=33,Great Learning,1.2,1,0,80,0,0,0,0,0,0,10,0
+online-learning-us,Online learning platforms,US,2026-12-10,=33,Simplilearn,1.2,1,0,80,0,0,0,0,0,10,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=33,Springboard,1.2,1,0,80,0,0,10,0,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=33,Wondrium,1.2,1,0,80,0,0,10,0,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=37,Harvard Online,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=37,Outschool,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=37,Study.com,0.0,0,0,80,0,0,0,0,0,0,0,0
+online-learning-us,Online learning platforms,US,2026-12-10,=37,Treehouse,0.0,0,0,80,0,0,0,0,0,0,0,0

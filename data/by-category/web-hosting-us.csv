@@ -1,0 +1,39 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+web-hosting-us,Web hosting providers,US,2026-12-10,1,Hostinger,96.2,77,41,80,90,90,100,100,90,100,100,100
+web-hosting-us,Web hosting providers,US,2026-12-10,2,SiteGround,87.5,70,22,80,70,90,90,90,80,90,100,90
+web-hosting-us,Web hosting providers,US,2026-12-10,3,Bluehost,52.5,42,5,80,60,70,20,80,10,50,80,50
+web-hosting-us,Web hosting providers,US,2026-12-10,4,DreamHost,50.0,40,0,80,40,50,70,60,10,40,80,50
+web-hosting-us,Web hosting providers,US,2026-12-10,5,Kinsta,48.8,39,4,80,20,60,90,70,20,40,60,30
+web-hosting-us,Web hosting providers,US,2026-12-10,6,WP Engine,42.5,34,0,80,20,40,90,70,0,30,50,40
+web-hosting-us,Web hosting providers,US,2026-12-10,7,Cloudways,40.0,32,0,80,10,40,80,70,30,10,60,20
+web-hosting-us,Web hosting providers,US,2026-12-10,8,Google Cloud,35.0,28,0,80,0,10,50,100,40,10,50,20
+web-hosting-us,Web hosting providers,US,2026-12-10,9,DigitalOcean,30.0,24,0,80,0,20,90,90,30,10,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,10,Liquid Web,23.8,19,2,80,10,30,50,0,30,0,20,50
+web-hosting-us,Web hosting providers,US,2026-12-10,11,Amazon Web Services,22.5,18,0,80,0,0,50,80,30,10,10,0
+web-hosting-us,Web hosting providers,US,2026-12-10,12,InMotion Hosting,21.2,17,0,80,10,50,10,0,0,0,40,60
+web-hosting-us,Web hosting providers,US,2026-12-10,13,Vultr,20.0,16,0,80,0,20,80,40,0,10,10,0
+web-hosting-us,Web hosting providers,US,2026-12-10,14,IONOS,18.8,15,0,80,10,20,0,0,30,0,60,30
+web-hosting-us,Web hosting providers,US,2026-12-10,15,Namecheap,17.5,14,0,80,30,10,20,20,20,20,10,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=16,GoDaddy,16.2,13,0,80,20,10,10,20,20,20,20,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=16,ScalaHosting,16.2,13,0,80,10,10,0,0,10,50,30,20
+web-hosting-us,Web hosting providers,US,2026-12-10,18,A2 Hosting,15.0,12,0,80,10,30,30,10,0,0,20,20
+web-hosting-us,Web hosting providers,US,2026-12-10,19,Wix,12.5,10,0,80,0,10,20,10,10,10,20,20
+web-hosting-us,Web hosting providers,US,2026-12-10,20,Rocket.net,11.2,9,4,80,0,10,20,10,10,10,20,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=21,Hetzner,10.0,8,0,80,10,10,20,40,0,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=21,Linode,10.0,8,0,80,0,10,50,10,0,10,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=21,Squarespace,10.0,8,0,80,0,0,20,20,0,10,20,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=24,HostGator,8.8,7,1,80,0,0,0,20,0,0,20,30
+web-hosting-us,Web hosting providers,US,2026-12-10,=24,Shopify,8.8,7,0,80,0,10,10,10,10,10,0,20
+web-hosting-us,Web hosting providers,US,2026-12-10,26,GreenGeeks,7.5,6,0,80,0,0,30,0,0,10,10,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=27,InterServer,6.2,5,0,80,0,20,10,0,0,0,20,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=27,Pressable,6.2,5,0,80,0,10,10,10,0,0,10,10
+web-hosting-us,Web hosting providers,US,2026-12-10,=29,Flywheel,5.0,4,0,80,0,0,30,0,0,10,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=29,Nexcess,5.0,4,0,80,0,0,20,0,20,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=31,KnownHost,3.8,3,0,80,0,0,20,10,0,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=31,Netlify,3.8,3,0,80,0,0,20,0,10,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=31,Porkbun,3.8,3,0,80,0,0,0,10,0,0,10,10
+web-hosting-us,Web hosting providers,US,2026-12-10,34,WordPress.com,2.5,2,0,80,0,0,0,10,0,10,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=35,FastComet,1.2,1,0,80,0,0,0,0,0,10,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=35,Hostwinds,1.2,1,0,80,0,10,0,0,0,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,=35,Vercel,1.2,1,0,80,0,0,10,0,0,0,0,0
+web-hosting-us,Web hosting providers,US,2026-12-10,38,HostPapa,0.0,0,0,80,0,0,0,0,0,0,0,0

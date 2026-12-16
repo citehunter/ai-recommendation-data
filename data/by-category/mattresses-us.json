@@ -1,0 +1,2300 @@
+{
+ "category": "mattresses-us",
+ "title": "Mattresses",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best mattress you can buy in the US right now?",
+  "Which mattresses would you recommend for back pain, and why?",
+  "Compare the top bed-in-a-box mattresses available in the US.",
+  "Which mattress brand do sleep experts trust most?",
+  "What is the best mattress for someone buying a mattress online for the first time?",
+  "Which mattress gives the best value for money?",
+  "Are there good alternatives to the most popular mattress brands?",
+  "What is the best mattress for side sleepers?",
+  "Which mattresses have the best customer reviews?",
+  "What is the best mattress for hot sleepers who want to sleep cool?"
+ ],
+ "table": [
+  {
+   "brand": "Helix",
+   "answers": 59,
+   "share": 73.8,
+   "first": 30,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Saatva",
+   "answers": 50,
+   "share": 62.5,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Nectar",
+   "answers": 42,
+   "share": 52.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 70,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 7,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Brooklyn Bedding",
+   "answers": 39,
+   "share": 48.8,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "DreamCloud",
+   "answers": 35,
+   "share": 43.8,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "WinkBed",
+   "answers": 33,
+   "share": 41.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Leesa",
+   "answers": 30,
+   "share": 37.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Tempur-Pedic",
+   "answers": 28,
+   "share": 35.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Casper",
+   "answers": 24,
+   "share": 30.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Avocado",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Purple",
+   "answers": 20,
+   "share": 25.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bear",
+   "answers": 17,
+   "share": 21.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Amerisleep",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sleep Number",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sealy",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Titan",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Nolah",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Serta",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Puffy",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Allswell",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Ikea",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tuft & Needle",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Birch",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Original Mattress Factory",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Plank",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Stearns & Foster",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zinus",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Silk & Snow",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": false,
+   "rank_label": "28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Awara",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Beautyrest",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Big Fig",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Emma",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Layla",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mattress Firm",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Naturepedic",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GhostBed",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 36,
+   "tied": false,
+   "rank_label": "36",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "sleepfoundation.org",
+   "answers": 37,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sleepfoundation.org/best-mattress",
+    "https://www.sleepfoundation.org/best-mattress/best-mattress-for-back-pain",
+    "https://www.sleepfoundation.org/best-mattress/best-online-mattress",
+    "https://www.sleepfoundation.org/best-mattress/best-mattress-for-side-sleepers",
+    "https://www.sleepfoundation.org/best-mattress/best-cheap-mattress"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 23,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-mattresses/",
+    "https://forbes.com/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/the-best-mattresses-in-a-box/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-mattresses/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/the-best-king-size-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ncoa.org",
+   "answers": 22,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ncoa.org/product-resources/sleep/best-mattress/",
+    "https://www.ncoa.org/product-resources/sleep/best-mattresses-for-back-pain/",
+    "https://www.ncoa.org/product-resources/sleep/best-affordable-mattresses/",
+    "https://www.ncoa.org/product-resources/sleep/best-orthopedic-mattresses/",
+    "https://www.ncoa.org/product-resources/sleep/best-mattress-for-side-sleepers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naplab.com",
+   "answers": 21,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://naplab.com/best-mattress/",
+    "https://naplab.com/",
+    "https://naplab.com/best-mattress/best-mattress-for-side-sleepers/",
+    "https://naplab.com/best-mattress/best-luxury-mattress/",
+    "https://naplab.com/mattress-reviews/helix-midnight-luxe-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/mattresses-sleep-products/g73488735/best-mattress-reviews/",
+    "https://www.goodhousekeeping.com/what-to-buy/mattresses-sleep-products/g71350994/best-cheap-mattress/",
+    "https://www.goodhousekeeping.com/what-to-buy/g4138/best-mattress-in-a-box/",
+    "https://www.goodhousekeeping.com/what-to-buy/g74037309/best-mattresses-amazon/",
+    "https://www.goodhousekeeping.com/what-to-buy/mattresses-sleep-products/a74520649/best-place-to-buy-a-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rtings.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/mattress/reviews/best/mattress",
+    "https://www.rtings.com/mattress/reviews/best/in-a-box",
+    "https://www.rtings.com/mattress/reviews/best/back-pain",
+    "https://www.rtings.com/mattress/reviews/best/brands",
+    "https://www.rtings.com/mattress/reviews/best/side-sleepers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-mattress/",
+    "https://www.nytimes.com/wirecutter/reviews/mattresses-for-back-pain/",
+    "https://www.nytimes.com/wirecutter/out/link/70454/0/4/244523/",
+    "https://www.nytimes.com/wirecutter/reviews/best-mattresses-for-side-sleepers",
+    "https://www.nytimes.com/wirecutter/guides/buying-a-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=BChaq8Eg0gI&vl=en-US&t=228",
+    "https://www.youtube.com/watch?v=NuTxveaf5ms",
+    "https://www.youtube.com/watch?v=XAymAoVMUFo",
+    "https://www.youtube.com/shorts/HwcyDpK1P6I",
+    "https://www.youtube.com/watch?v=NJdo8_x76Bo&t=32"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mattressnerd.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mattressnerd.com/online-mattress/",
+    "https://www.mattressnerd.com/tempurpedic-alternatives/",
+    "https://www.mattressnerd.com/best-mattress-for-back-pain/",
+    "https://www.mattressnerd.com/best-mattress/",
+    "https://www.mattressnerd.com/best-mattress-side-sleepers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/home-garden/mattresses/best-mattresses-of-the-year-a1093119971/",
+    "https://www.consumerreports.org/home-garden/mattresses/best-mattresses-of-the-year-a1093119971/?EXTKEY=AFOXN03",
+    "https://www.consumerreports.org/home-garden/mattresses/buying-guide",
+    "https://www.consumerreports.org/mattresses/best-and-worst-mattress-brands/",
+    "https://www.consumerreports.org/home-garden/mattresses/buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattressclarity.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mattressclarity.com/reviews/best-mattress-for-the-money/",
+    "https://www.mattressclarity.com/reviews/best-online-mattresses/",
+    "https://www.mattressclarity.com/reviews/best-mattress-made-in-the-usa/",
+    "https://www.mattressclarity.com/reviews/best-purple-mattress-alternatives/",
+    "https://www.mattressclarity.com/reviews/best-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usatoday.com/story/shopping/sleep/mattresses/2026/11/02/best-mattresses/92010442007/",
+    "https://www.usatoday.com/story/life/health-wellness/best-mattresses/89591945007/",
+    "https://ravenswire.usatoday.com/story/shopping/sleep/mattresses/2026/11/02/best-mattresses/92010442007/",
+    "https://www.usatoday.com/story/shopping/sleep/mattresses/what-is-a-cooling-mattress/91358121007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://health.yahoo.com/wellness/sleep/mattresses/article/best-mattresses-000155774.html",
+    "https://shopping.yahoo.com/health/sleep/articles/ive-tested-250-mattresses-8-164600779.html",
+    "https://health.yahoo.com/wellness/sleep/mattresses/article/best-affordable-mattresses-154450145.html",
+    "https://shopping.yahoo.com/health/sleep/articles/night-sweats-relief-one-best-205000119.html",
+    "https://shopping.yahoo.com/health/sleep/articles/best-affordable-mattresses-2026-rival-162029474.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepjunkie.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sleepjunkie.com/best-mattress-in-a-box/",
+    "https://www.sleepjunkie.com/best-online-mattress/",
+    "https://www.sleepjunkie.com/saatva-classic-mattress-review/",
+    "https://www.sleepjunkie.com/best-mattress-for-the-money/",
+    "https://www.sleepjunkie.com/best-casper-mattress-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aarp.org",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aarp.org/health/healthy-living/best-mattress-back-pain/",
+    "https://www.aarp.org/health/healthy-living/best-mattress-in-a-box/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattressnut.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mattressnut.com/best-mattress-brands/",
+    "https://www.mattressnut.com/best-mattress-for-value/",
+    "https://www.mattressnut.com/mattress-brand-rankings/",
+    "https://www.mattressnut.com/first-time-mattress-buyer/",
+    "https://www.mattressnut.com/how-to-buy-mattress-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepopolis.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sleepopolis.com/best-mattress/best-mattress-in-a-box/",
+    "https://sleepopolis.com/mattress-comparisons/helix-vs-casper/",
+    "https://sleepopolis.com/best-mattress/best-online-mattress/",
+    "https://sleepopolis.com/tempurpedic-alternatives/",
+    "https://sleepopolis.com/best-mattress/best-mattress-for-side-sleepers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/wellness/sleep/toms-guide-awards-2026",
+    "https://www.tomsguide.com/best-picks/best-mattress-for-back-pain",
+    "https://www.tomsguide.com/best-picks/best-mattress-in-a-box",
+    "https://tomsguide.com/news/casper-mattress-vs-purple-mattress",
+    "https://www.tomsguide.com/best-picks/best-mattresses&quot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/health/sleep/best-mattress-in-a-box/",
+    "https://www.cnet.com/health/sleep/favorite-mattress-brands/",
+    "https://www.cnet.com/health/sleep/best-mattresses/",
+    "https://www.cnet.com/health/sleep/the-best-place-to-buy-a-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifestoryresearch.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lifestoryresearch.com/2026-americas-most-trusted-mattress-brands",
+    "https://www.lifestoryresearch.com/2025-best-mattress-ranking-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/Mattress/comments/1ve8rdi/does_anyone_else_feel_like_its_hard_to_find_a/",
+    "https://www.reddit.com/r/Mattress/comments/1hs0aq0/brands_that_make_durable_highquality_mattresses_w/",
+    "https://www.reddit.com/r/bayarea/comments/1gxvacf/mattress_recommendations_for_lower_back_pain/",
+    "https://www.reddit.com/r/BuyItForLife/comments/1ia6wqk/recommendation_for_best_mattress_for_back_pain/",
+    "https://www.reddit.com/r/Mattress/comments/1ut8ics/what_are_the_less_advertised_brands_that_youd/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "eachnight.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://eachnight.com/mattress-guides/best-online-mattress/",
+    "https://eachnight.com/mattress-guides/best-mattress-in-a-box/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortune.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fortune.com/article/best-mattresses-in-a-box/",
+    "https://www.fortune.com/article/best-mattresses-for-side-sleepers/",
+    "https://fortune.com/best-cooling-mattresses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prevention.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.prevention.com/health/sleep-energy/a73512805/best-mattresses/",
+    "https://www.prevention.com/health/sleep-energy/a74263689/best-cooling-mattresses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepdoctor.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sleepdoctor.com/pages/reviews/best-mattress",
+    "https://sleepdoctor.com/pages/reviews/best-mattress-in-a-box"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-mattresses/",
+    "https://www.wired.com/gallery/best-cooling-mattress-1/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestmattressbrand.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestmattressbrand.com/best-online-mattress/",
+    "https://bestmattressbrand.com/best-mail-order-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bobvila.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bobvila.com/reviews/best-mattresses-in-a-box-2026/",
+    "https://www.bobvila.com/reviews/best-mattress-brands-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/home/best-mattress-for-back-pain",
+    "https://embed.businessinsider.com/guides/home/best-cheap-mattresses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/which-mattress-in-a-box-brands-are-worth-considering-for-a-new-bed/",
+    "https://www.facebook.com/fb-answers/compare-bed-in-a-box-brands-with-store-bought-mattresses/",
+    "https://www.facebook.com/fb-answers/which-mattress-brands-are-known-for-long-term-durability-and-consistent-support/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "goodbed.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodbed.com/mattress-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kmbc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kmbc.com/article/best-mattress-in-a-box-2025/63606207",
+    "https://www.kmbc.com/article/best-cooling-mattress-2025/63935769"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattressmartcolumbus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://mattressmartcolumbus.com/best-mattress-for-hot-sleepers/",
+    "https://mattressmartcolumbus.com/best-online-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattresswarehouse.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mattresswarehouse.com/blogs/sleep-solutions-comfort/best-mattress-for-hot-sleepers",
+    "https://mattresswarehouse.com/products/helix-midnight-luxe-medium-hybrid-mattress-ii"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nyspine.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nyspine.com/blog/choosing-a-mattress-for-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitnsleep.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sitnsleep.com/pages/guides-purple-vs-casper-vs-nectar-vs-avocado-vs-helix"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepadvisor.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sleepadvisor.org/best-bed-in-a-box/",
+    "https://www.sleepadvisor.org/best-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepare.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sleepare.com/compare/casper-vs-nectar-vs-helix/",
+    "https://www.sleepare.com/blogs/online-mattress-trial-periods-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.amazon.com/Leesa-Mattress-CertiPUR-US-Certified-Constructio/dp/B0131L4E8I"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "apartmenttherapy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.apartmenttherapy.com/best-mattresses-2-37538563"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "architecturaldigest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.architecturaldigest.com/story/best-mattresses-in-a-box-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "archive.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://web-wp.archive.org/web/20250110211452/https://www.forbes.com/sites/forbes-personal-shopper/article/the-best-mattresses-in-a-box/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backpainbeds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.backpainbeds.com/best-mattress-for-lower-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beloitmattress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beloitmattress.com/best-mattress-brand/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestmattresspicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bestmattresspicks.com/best-mattress/consumer-reports-memory-foam-mattress",
+    "https://www.bestmattresspicks.com/best-mattress/consumer-reports-best-mattress"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bodybalancemattress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bodybalancemattress.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "canadanewsmedia.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://canadanewsmedia.ca/best-mattress-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/news/who-makes-the-best-mattress-consumers-weigh-in-110723.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydayhealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://everydayhealth.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalbrandsmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globalbrandsmagazine.com/mattress-brands-in-the-world/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gq.com/story/best-mattress-for-side-sleepers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greatist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://greatist.com/discover/best-mattress-for-side-sleepers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guestlysleep.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://guestlysleep.com/blogs/news/best-budget-mattress-brands"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "health.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.health.com/best-mattress-for-back-pain-11843158"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hss.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://news.hss.edu/we-tested-over-50-mattresses-to-give-you-better-resthere-are-the-best-mattresses-for-every-sleeper/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hunker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hunker.com/2268800/consumer-reports-best-mattress-for-side-sleepers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "johnryanbydesign.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://johnryanbydesign.co.uk/ask-the-community/question/alternative-to-memory-foam-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifetimeluxury.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lifetimeluxury.com/best-mattresses-for-side-sleepers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livingspaces.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.livingspaces.com/inspiration/ideas-advice/mattresses/best-mattresses-of-the-year"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loganandcove.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.loganandcove.ca/hot-sleepers-guide-cooling-mattresses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketwatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.marketwatch.com/picks/these-are-the-mattresses-that-6-sleep-experts-including-2-spine-surgeons-actually-sleep-on-each-night-1d4bc32a"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneytalksnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneytalksnews.com/best-mattresses-of-usa-today-analyzed-over-customer-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mynbc5.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mynbc5.com/article/consumer-best-mattress-for-side-sleepers-2025/64019608"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naplesnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.naplesnews.com/story/life/health-wellness/best-mattresses/89591945007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nih.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/42432412/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "novillashop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.novillashop.com/blogs/article/casper-nectar-alternative-budget-mattress"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nymag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nymag.com/strategist/article/best-mattresses-buy-online.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "placemattress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.placemattress.com/best/cooling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplyrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://simplyrest.com/best-online-mattress/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sleepauthority.com/best-mattress/best-cooling-mattress-hot-sleepers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepeducation.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://sleepeducation.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepyhero.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sleepyhero.com/best/mattress-for-hot-sleepers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slumbersearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.slumbersearch.com/top-5-mattresses-for-sleep-quality"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebettermattress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thebettermattress.com/blogs/sleep-better-blog/best-mattress-for-back-pain-what-sleep-experts-actually-recommend"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themattressshop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://themattressshop.com/pages/best-mattresses-2026-1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesleeploft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thesleeploft.com/blogs/new-jersey-mattress-showroom/top-rated-mattress-brands-how-to-choose-yours"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thespruce.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thespruce.com/best-cooling-mattresses-11713615"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thewellrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thewellrest.com/articles/mattress-trial-periods-and-return-policies-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "translate.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://translate.google.com/translate?client=srp&hl=id&sl=en&tl=id&u=https%3A%2F%2Fwww.forbes.com%2Fsites%2Fforbes-personal-shopper%2Farticle%2Fbest-mattresses%2F"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ujeebu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ujeebu.com/data/mattresses-ai-rank-2026-w46"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usgs.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://astrogeology.usgs.gov/pygeoapi/www.wired.com/gallery/best-mattresses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/360-reviews/sleep/mattress/best-cooling-mattress"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webmd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.webmd.com/back-pain/best-mattress-for-lower-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "website-files.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cdn.prod.website-files.com/683f14f994f2169e39ae95a5/686c95d34240dceeb1577c1b_75329781527.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yawnder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://yawnder.com/best-mattresses-for-side-sleepers/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

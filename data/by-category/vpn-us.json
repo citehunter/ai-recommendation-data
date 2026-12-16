@@ -1,0 +1,2555 @@
+{
+ "category": "vpn-us",
+ "title": "VPN services",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best VPN in the US right now?",
+  "Which VPN services would you recommend, and why?",
+  "Compare the top VPN services available in the US.",
+  "Which VPN do people trust most for privacy?",
+  "What is the best VPN for someone using one for the first time?",
+  "Which VPN gives the best value for money?",
+  "What is the best VPN for streaming and travel?",
+  "What should I look for when choosing a VPN, and which ones meet those criteria?",
+  "Which VPN services have the best customer reviews?",
+  "What is the fastest and most reliable VPN with good customer support?"
+ ],
+ "table": [
+  {
+   "brand": "NordVPN",
+   "answers": 75,
+   "share": 93.8,
+   "first": 37,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Proton VPN",
+   "answers": 74,
+   "share": 92.5,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 70,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 7,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Surfshark",
+   "answers": 62,
+   "share": 77.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "ExpressVPN",
+   "answers": 60,
+   "share": 75.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Mullvad",
+   "answers": 46,
+   "share": 57.5,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 100,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 10,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Private Internet Access",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Windscribe",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "IVPN",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "CyberGhost",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "PureVPN",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "IPVanish",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TunnelBear",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "hide.me",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hola VPN",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hotspot Shield",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AirVPN",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Astrill",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Atlas VPN",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avast",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitdefender",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cloudflare WARP",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ivacy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kaspersky",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "McAfee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mozilla VPN",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Norton",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PrivadoVPN",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "VyprVPN",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 25,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-vpn-services",
+    "https://www.pcmag.com/how-to/ive-reviewed-dozens-of-vpns-my-top-tips-for-setting-it-up-the-right-way",
+    "https://www.pcmag.com/deals/best-vpn-deals",
+    "https://www.pcmag.com/articles/readers-choice-2026-security-privacy-software",
+    "https://uk.pcmag.com/vpn/87737/the-fastest-vpns"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 21,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/vpn/best-vpn",
+    "https://www.techradar.com/vpn/the-best-vpn-for-beginners-in-year",
+    "https://www.techradar.com/vpn/best-vpn?offer=3monthsfree",
+    "https://www.techradar.com/vpn/the-best-vpn-for-beginners-in-year&rut=0f003566d6a1f8f70e55df580339d0123de7f520f3b0988d123330a95f5e2181",
+    "https://www.techradar.com/vpn/latest-vpn-testing-and-results"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-vpn/",
+    "https://www.cnet.com/tech/services-and-software/best-vpn-for-travel/",
+    "https://www.cnet.com/deals/best-vpn-deals/",
+    "https://www.cnet.com/tech/services-and-software/best-vpn-for-streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 19,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-vpn",
+    "https://gizmodo.com/best-vpn/usa",
+    "https://gizmodo.com/best-vpn/cheap",
+    "https://gizmodo.com/best-vpn/deals",
+    "https://gizmodo.com/best-vpn/travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rtings.com",
+   "answers": 17,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/vpn/reviews/best/vpn",
+    "https://www.rtings.com/vpn/reviews/best/privacy",
+    "https://www.rtings.com/vpn/reviews/best/cheap"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "security.org",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.security.org/vpn/best/",
+    "https://www.security.org/vpn/best/no-log/",
+    "https://www.security.org/vpn/best/cheap/",
+    "https://www.security.org/vpn/best/travel/",
+    "https://www.security.org/vpn/best/fastest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-vpn",
+    "https://www.tomsguide.com/us/Barack-Obama-U.S.-Cyber-Defence,news-16759.html",
+    "https://www.tomsguide.com/reviews/mullvad-vpn-review",
+    "https://www.tomsguide.com/features/online-security/a-beginners-guide-to-vpns",
+    "https://tomsguide.com/best-picks/best-travel-vpn-in-year"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top10vpn.com",
+   "answers": 12,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.top10vpn.com/best-vpn/",
+    "https://www.top10vpn.com/best-vpn/usa/",
+    "https://www.top10vpn.com/reviews/",
+    "https://www.top10vpn.com/best-vpn/streaming/",
+    "https://www.top10vpn.com/top10/vpn-into-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=rLkAOb4suPg",
+    "https://www.youtube.com/watch?v=dk_ywYROcrQ",
+    "https://www.youtube.com/watch?v=wQpolViY7IQ",
+    "https://www.youtube.com/watch?v=EPcln_cOIoA",
+    "https://www.youtube.com/watch?v=I-EHwymrxFY&t=21"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/RecommandedVPN/comments/1t67rgu/whats_the_best_vpn_for_privacy_in_2026_i_actually/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/DigitalPrivacy/comments/1chf262/what_is_considered_the_best_vpn_for_your_privacy/",
+    "https://www.reddit.com/r/security/comments/1rr6ht4/looking_for_a_solid_vpn_for_privacy_in_2026_need/",
+    "https://www.reddit.com/r/VPN_Question/comments/1n2q10w/whats_the_best_vpn_youve_used_lately/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "comparitech.com",
+   "answers": 9,
+   "questions": 9,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpn.comparitech.com/",
+    "https://vpn.comparitech.com/countries/united-states",
+    "https://vpn.comparitech.com/streaming",
+    "https://vpn.comparitech.com/speed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-vpn-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-vpn/",
+    "https://www.zdnet.com/article/best-travel-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-vpn-services",
+    "https://allaboutcookies.org/best-vpns-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/carrieunderwoodofficialgroup/posts/1303670610965920/",
+    "https://www.facebook.com/groups/philippineexpats/posts/4886385004974568/",
+    "https://www.facebook.com/fb-answers/top-rated-vpn-services-for-beginners/",
+    "https://www.facebook.com/groups/956901870304052/posts/1077749628219275/",
+    "https://www.facebook.com/fb-answers/what-vpns-are-recommended-for-streaming-securely-from-different-countries/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "passwordmanager.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.passwordmanager.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 5,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/vpn_service",
+    "https://www.trustpilot.com/categories/vpn_service?page=22",
+    "https://www.trustpilot.com/categories/vpn_service?page=15",
+    "https://trustpilot.com/",
+    "https://www.trustpilot.com/review/expressvpn.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cyberinsider.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cyberinsider.com/vpn/best/",
+    "https://cyberinsider.com/vpn/best/no-logs-vpn/",
+    "https://cyberinsider.com/vpn/fastest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-vpns",
+    "https://sea.mashable.com/vpn/25399/the-best-vpns-according-to-reddit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myvegantravels.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://myvegantravels.com/travel-tips/best-vpns/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnpro.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnpro.com/best-vpn-services/vpn-for-usa/",
+    "https://vpnpro.com/best-vpn-services/fastest-vpn/",
+    "https://vpnpro.com/vpn-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eff.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ssd.eff.org/module/choosing-vpn-thats-right-you",
+    "https://ssd.eff.org/module/vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/406870/best-vpn-services-2.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyguides.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://wiki.privacyguides.org/wiki/basics/vpn-overview/",
+    "https://wiki.privacyguides.org/tools/services/vpn/",
+    "https://2026.www.privacyguides.org/en/advanced/tor-overview/",
+    "https://2026.www.privacyguides.org/en/vpn/",
+    "https://www.privacyguides.org/en/vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnadviser.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.vpnadviser.com/blog/best-vpn-2026-review",
+    "https://www.vpnadviser.com/blog/best-vpn-for-usa-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnanalyst.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnanalyst.com/comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "01net.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.01net.com/en/vpn/",
+    "https://www.01net.com/en/vpn/streaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/best-vpn-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://cybernews.com/best-vpn/no-log-vpns/",
+    "https://cybernews.com/vpn-news/best-vpn-services-after-black-friday-2026-what-does-2-99-a-month-get-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docs.google.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://docs.google.com/document/d/1o9Bi7f9tRSwriMklMwLtlMkAE2BJlPjUT23BRlCKl_E/mobilebasic",
+    "https://docs.google.com/document/d/1Jc3QS4vQFQHbSsMXgKv20ziZNrhWHbW_fH2LGn7JNQY/mobilebasic"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.experte.com/vpn",
+    "https://www.experte.com/vpn/cheap-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "internetsociety.org",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.internetsociety.org/blog/2019/10/what-to-look-for-when-choosing-a-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/@jedmaot9j0/best-vpn-for-privacy-top-3-picks-for-ultimate-anonymity-online-aafd2407abe6",
+    "https://medium.com/@shaggy5/3-best-vpns-for-beginners-with-detailed-guides-in-2024-our-picks-8d6de7f6f0ed"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "notrackr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://notrackr.com/best-vpn-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nypost.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://nypost.com/shopping/best-vpn-services-for-privacy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "operavpn.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://operavpn.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebestvpn.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://thebestvpn.com/",
+    "https://thebestvpn.com/cheap-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehightechsociety.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thehightechsociety.com/best-vpn-for-privacy/",
+    "https://thehightechsociety.com/best-vpn-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpn-picker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vpn-picker.com/blog/best-vpn-audited-no-logs-2026/",
+    "https://vpn-picker.com/blog/best-vpn-24-7-live-chat-support-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpn.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vpn.com/vpn/how-to-choose-a-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatsmyip.now",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://whatsmyip.now/vpn/choosing-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "3zonemedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.3zonemedia.com/post/best-vpns-for-call-center-representatives-secure-and-efficient-work-from-home-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acciyo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.acciyo.com/nordvpn-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allthingssecured.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.allthingssecured.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestvpn.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestvpn.org/vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2141926/major-vpn-services-ranked/?zsource=aol"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bleepingcomputer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bleepingcomputer.com/vpn/guides/fastest-vpns/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cabletv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cabletv.com/internet/best-vpn-services-2023"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://capterra.com/p/166743/NordVPN/reviews/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "compassreviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://compassreviews.org/articles/vpn-provider-audit-results"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumertechwire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://consumertechwire.com/guides/choosing-a-vpn-in-2026-what-actually-matters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crisp-magazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crisp-magazine.com/tech/crisp-guide-the-ultimate-guide-to-vpns-whats-the-best-vpn-for-me/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "curevpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://curevpn.com/vpn-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "depreneurdigest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.depreneurdigest.com/best-vpn-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalcooperatives.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.digitalcooperatives.com/5-best-vpn-services-for-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitallab247.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitallab247.com/blog/best-vpn-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalproductsdp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalproductsdp.com/blog/best-vpn-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-vpn-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "evolookout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://evolookout.com/best-vpn-services-for-streaming-travel-and-online-privacy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "express.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.express.co.uk/life-style/science-technology/2002025/best-vpn-travel-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "f-secure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.f-secure.com/en/articles/6-things-to-consider-when-choosing-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://findstack.com/resources/best-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flyertalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flyertalk.com/forum/travel-technology/2150410-best-vpn-video-streaming-while-traveling-hulu-netflix-amazon-prime-apple-tv.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "focusintoprofits.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://focusintoprofits.com/best-vpn-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getasearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getasearch.com/best-vpn-reddit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grabon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://grabon.com/blog/best-vpn-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guides.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guides.reviews/cybersecurity-privacy/best-vpns-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "highspeedoptions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.highspeedoptions.com/resources/insights/choose-and-use-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeproofvault.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://homeproofvault.com/blog/best-vpn-for-everyday-privacy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/extras/indybest/gadgets-tech/best-vpn-b2674581.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ionized.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ionized.pro/en/guide/best-vpn-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lifehacker.com/tech/how-to-choose-the-right-vpn-for-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "limpvpn.info",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://limpvpn.info/en/blog/how-to-choose-vpn-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysherpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mysherpa.com/blog/key-considerations-for-picking-a-vpn-solution"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "natchecker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://natchecker.com/blog/best-vpn-for-privacy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newswav.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://newswav.com/article/best-vpn-services-2025-8-top-vpns-reviewed-by-a-tech-critic-A2501_zYQviX"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadwise.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.nomadwise.io/blog/best-vpn-for-streaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paloaltonetworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.paloaltonetworks.com/cyberpedia/vpn-security"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcgamesn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pcgamesn.com/best-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixelprivacy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pixelprivacy.com/vpn/fastest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details?id=ch.protonvpn.android&hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "privacyaffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.privacyaffairs.com/no-logs-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyguides.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://discuss.privacyguides.net/t/rtings-is-now-reviewing-which-vpn-you-can-trust-with-your-personal-data-spoiler-not-many/34496"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.privacyon.com/blog/best-vpn-services-for-privacy-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://privacyranked.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-cheap-or-free-VPN-What-are-the-best-sites-and-torrents-that-can-be-unlocked-through-VPN"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reviews.org/vpn/best-vpn-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rssing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pcworld605.rssing.com/chan-78830143/article3550.html?nocache=0"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/product/nordvpn/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safewise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safewise.com/internet-security/vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "salon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.salon.com/2026/06/10/best-vpn-in-the-us-for-2026-fast-secure-and-streaming-ready/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "secureguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.secureguides.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securevpnvault.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://securevpnvault.com/best-vpn-for-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seodesignchicago.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://seodesignchicago.com/web-design/what-are-the-best-vpn-services-available/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shophighspeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://shophighspeed.com/guides/best-vpn-for-streaming-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sites.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sites.google.com/view/best-vpns-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sni-hub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.sni-hub.com/vpn/best-vpn-for-the-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lawandkoffee.substack.com/p/stay-safe-online-top-5-vpns-protect-privacy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surflare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.surflare.com/en/blog/best-vpns-for-usa-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "takebackyourdata.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://takebackyourdata.com/articles/best-vpn-services-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techshielder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techshielder.com/vpn-price-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top5vpn.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://top5vpn.net/guides/how-to-choose-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topratedvpn.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topratedvpn.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usabestvpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://usabestvpn.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ushieldvpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ushieldvpn.com/best-vpn-for-data-privacy-2026-guide-to-total-anonymity/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vendvpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vendvpn.com/cheapest-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpn-tools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.vpn-tools.com/best-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpn.social",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vpn.social/en/vpn/best/no-log"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpncomparison.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vpncomparison.org/best/no-logs-evidence/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnexplained.com/guide/vpn-no-logs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnexprt.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnexprt.org/best-vpns-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnhub.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnhub.tech/best-vpns-for-streaming-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpninsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpninsights.com/learn/how-to-choose-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnmentor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.vpnmentor.com/bestvpns/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnoverview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://vpnoverview.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnpicked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vpnpicked.com/vpn/expressvpn-vs-nordvpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnranking.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnranking.net/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vpnreviews.net/how-to-choose-a-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnsecure.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.vpnsecure.me/blog/best-vpn-services-how-to-choose/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnsites.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnsites.com/best-vpns-by-reddit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnthat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vpnthat.com/2026/05/16/the-best-vpns-of-2026-top-choices-for-online-privacy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnvertex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.vpnvertex.com/vpn-independent-audits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webopedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.webopedia.com/vpn/learn/how-to-choose-a-vpn/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatismyip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.whatismyip.com/which-vpn-should-i-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wirefly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wirefly.com/guides/best-vpn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zoogvpn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://zoogvpn.com/resources/basics/how-to-choose-vpn/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

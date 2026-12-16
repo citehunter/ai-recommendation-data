@@ -1,0 +1,3282 @@
+{
+ "category": "email-marketing-us",
+ "title": "Email marketing platforms",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best email marketing platform for a small business right now?",
+  "Which email marketing platforms would you recommend, and why?",
+  "Compare the top email marketing platforms available in the US.",
+  "Which email marketing service do marketers trust most for deliverability?",
+  "What is the best email marketing tool for someone sending a first newsletter?",
+  "Which email marketing platform gives the best value as the list grows?",
+  "Are there good alternatives to the most popular email marketing platforms?",
+  "What is the best email marketing platform for an online store?",
+  "Which email marketing tools have the best customer reviews?",
+  "What email marketing platform would you choose for a creator or newsletter business?"
+ ],
+ "table": [
+  {
+   "brand": "Brevo",
+   "answers": 61,
+   "share": 76.2,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "MailerLite",
+   "answers": 60,
+   "share": 75.0,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 100,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 10,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Mailchimp",
+   "answers": 58,
+   "share": 72.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Klaviyo",
+   "answers": 53,
+   "share": 66.2,
+   "first": 15,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "ActiveCampaign",
+   "answers": 53,
+   "share": 66.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Kit",
+   "answers": 46,
+   "share": 57.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Omnisend",
+   "answers": 39,
+   "share": 48.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "beehiiv",
+   "answers": 33,
+   "share": 41.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "HubSpot",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Constant Contact",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "EmailOctopus",
+   "answers": 14,
+   "share": 17.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Substack",
+   "answers": 13,
+   "share": 16.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Flodesk",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "GetResponse",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Sender",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Moosend",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "SendGrid",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Postmark",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Campaign Monitor",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ghost",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sendy",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shopify Email",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Instantly",
+   "answers": 3,
+   "share": 3.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Customer.io",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "systeme.io",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AWeber",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Attentive",
+   "answers": 1,
+   "share": 1.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Drip",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Iterable",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoho Campaigns",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Benchmark Email",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Encharge",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Keap",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mailjet",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mailmodo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Postscript",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "emailvendorselection.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emailvendorselection.com/best-email-marketing-platforms/",
+    "https://www.emailvendorselection.com/mailchimp-alternatives/",
+    "https://www.emailvendorselection.com/ecommerce-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-email-marketing-software",
+    "https://au.pcmag.com/email-marketing/3735/the-best-email-marketing-software",
+    "https://uk.pcmag.com/email-marketing/3708/the-best-email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=EYia33AqZoo",
+    "https://www.youtube.com/watch?v=w7cgv43mEF0",
+    "https://www.youtube.com/watch?v=7cM3jG-UKWo&t=27",
+    "https://www.youtube.com/watch?v=EYia33AqZoo&t=48",
+    "https://www.youtube.com/watch?v=NKhkRZSmcDE&t=16"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pagedart.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pagedart.com/blog/best-email-marketing-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/DigitalMarketing/comments/1qauudt/whats_the_best_email_marketing_platform_to/",
+    "https://www.reddit.com/r/Emailmarketing/comments/1b5pauk/there_are_way_too_many_newsletter_platforms_which/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/AskMarketing/comments/1qt6a1q/best_email_marketing_platforms/",
+    "https://www.reddit.com/r/Emailmarketing/comments/1hrd1hw/which_email_marketing_platform_offers_the_best/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/email-marketing",
+    "https://learn.g2.com/best-email-deliverability-tools",
+    "https://www.g2.com/categories/email-marketing?hsLang=en",
+    "https://g2.com/",
+    "https://learn.g2.com/best-email-marketing-software"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "salesforce.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.salesforce.com/marketing/email/best-email-marketing-platform/small-business/",
+    "https://www.salesforce.com/marketing/email/best-email-marketing-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ventureharbour.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ventureharbour.com/email-marketing-software-tools-one-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailtooltester.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emailtooltester.com/en/blog/email-deliverability-statistics/",
+    "https://www.emailtooltester.com/en/blog/email-deliverability-statistics/?provider=MakeWebBetter",
+    "https://www.emailtooltester.com/wp-content/uploads/2024/04/EmailTooltester-Deliverability-Agents-of-Change.pdf#page=23",
+    "https://www.emailtooltester.com/en/blog/best-transactional-email-service/",
+    "https://www.emailtooltester.com/en/blog/new-email-deliverability-test/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/free-email-marketing-software/",
+    "https://zapier.com/blog/mailchimp-alternatives/",
+    "https://zapier.com/blog/best-email-newsletter-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audienceful.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.audienceful.com/blog/best-email-marketing-platform-for-small-business",
+    "https://www.audienceful.com/blog/email-marketing-software-best-deliverability",
+    "https://www.audienceful.com/blog/email-marketing-software-cost",
+    "https://www.audienceful.com/blog/best-email-marketing-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usereviews.io",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://usereviews.io/best/email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestsends.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestsends.com/best-email-marketing",
+    "https://bestsends.com/best-email-marketing/creators",
+    "https://bestsends.com/blog/top-email-tools-creators",
+    "https://bestsends.com/best-email-marketing/beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/email-marketing-software/",
+    "https://www.capterra.com/email-marketing-software/shortlist/",
+    "https://capterra.com/email-marketing-software/",
+    "https://www.capterra.com/resources/best-email-marketing-software-small-business-reviews/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "quillforms.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quillforms.com/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sequenzy.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sequenzy.com/blog/best-email-marketing-platforms-ecommerce",
+    "https://www.sequenzy.com/blog/best-email-marketing-platforms-small-business",
+    "https://www.sequenzy.com/blog/best-pay-per-email-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/email-marketing/for/small-business",
+    "https://toolradar.com/blog/best-email-marketing-platforms",
+    "https://toolradar.com/statistics/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-email-marketing-software-for-beginners/",
+    "https://appterly.com/blog/best-newsletter-platforms-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "braze.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.braze.com/resources/articles/best-email-marketing-platforms",
+    "https://www.braze.com/resources/articles/forrester-email-wave-q1-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailservicebusiness.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.emailservicebusiness.com/blog/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getomnichannel.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getomnichannel.com/email-marketing/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/email-marketing-software/",
+    "https://www.itechguides.com/which-email-marketing-platform-is-best-for-creators-a-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lagrowthmachine.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lagrowthmachine.com/best-email-marketing-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailerflow.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mailerflow.ai/best-email-marketing-platforms-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-email-marketing-platform-that-is-good-for-global-outreach-and-offers-high-volume-and-decent-analytics",
+    "https://www.quora.com/Which-email-marketing-tool-has-the-best-deliverability-rate",
+    "https://www.quora.com/What-are-the-best-tools-for-email-marketing-as-a-beginner"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-email-marketing/",
+    "https://saascrmreview.com/best-email-marketing-for-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasscored.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saasscored.com/email-marketing/best-for/deliverability",
+    "https://saasscored.com/blog/email-marketing-benchmarks-by-platform",
+    "https://saasscored.com/email-marketing/best-for/beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestackreviewer.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thestackreviewer.com/posts/email-marketing-software-guide/",
+    "https://thestackreviewer.com/posts/best-email-marketing-software-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolrankers.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolrankers.com/best/email-marketing-platforms/",
+    "https://toolrankers.com/best/email-marketing-platforms-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "twilio.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.twilio.com/en-us/blog/insights/best-email-software-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "albato.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://albato.com/blog/publications/best-email-marketing-software-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.business.com/categories/best-email-marketing-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choosemystack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://choosemystack.com/blog/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cufinder.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cufinder.io/blog/email-marketing-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalnomadkit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://digitalnomadkit.com/best-email-marketing-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/email-marketing-platforms",
+    "https://external.pi.gpi.aws.gartner.com/reviews/market/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lyfemarketing.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lyfemarketing.com/blog/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailbluster.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mailbluster.com/blog/mailchimp-alternatives",
+    "https://mailbluster.com/blog/best-email-marketing-platforms-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-email-marketing-platforms-for-creators",
+    "https://rankite.com/blog/best-email-marketing-platforms-for-newsletters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-email-marketing-services-for-large-lists/",
+    "https://saascritique.com/best/email-marketing-software-for-ecommerce-stores/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "titan.email",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://titan.email/best-email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unlimitedverifier.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.unlimitedverifier.com/best-email-marketing-platforms-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zeeg.me",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zeeg.me/en/blog/post/best-email-marketing-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airanklab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.airanklab.com/blog/best-email-marketing-software-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alium.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.alium.io/research/what-esp-buyers-wish-they-knew"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amiinmarketer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://amiinmarketer.com/best-email-marketing-tools-for-small-businesses-2"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aurorasendcloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aurorasendcloud.com/blog/top-email-delivery-platforms-for-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/best-email-marketing-for-e-commerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestnewsletterplatforms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestnewsletterplatforms.com/compare/",
+    "https://www.bestnewsletterplatforms.com/blog/beehiiv-vs-kit-vs-substack-vs-ghost-2026/",
+    "https://www.bestnewsletterplatforms.com/creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "billionverify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://billionverify.com/blog/must-have-email-marketing-tools-better-deliverability"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bipaustin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bipaustin.com/the-best-email-marketing-software-in-2026-expert-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bmomedia.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bmomedia.co/blog/klaviyo-vs-mailchimp"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.capterra.co.uk/alternatives/1036747/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clevertap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clevertap.com/blog/best-email-marketing-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clue.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.clue.com.au/blog/email-marketing-agency-platform-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coalitiontechnologies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://coalitiontechnologies.com/blog/best-ecommerce-email-marketing-platforms-and-best-practices"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparebiztech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.comparebiztech.com/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-email-marketing-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cotera.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cotera.co/articles/best-mailchimp-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebloq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creativebloq.com/buying-guides/10-top-email-newsletter-tools-to-build-your-subscriber-list"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatoremailhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://creatoremailhq.com/best-email-marketing-tools-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cuttingedgepr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cuttingedgepr.com/articles/best-email-marketing-platform-why-deliverability-determines-real-roi/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/themoneyplaybooks/best-email-marketing-tools-for-beginners-2026-8-platforms-compared-242g"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dgtldepot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dgtldepot.com/blog/best-email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalmarketingsupermarket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://digitalmarketingsupermarket.com/blog/best-mailchimp-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalmethodary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.digitalmethodary.com/best-email-marketing-software-for-beginners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltech360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitaltech360.com/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dudproof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dudproof.com/tech/email/best-email-marketing-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elink.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.elink.io/best-email-marketing-automation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emaildeliverabilityreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://emaildeliverabilityreport.com/en/ranking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailsequenceai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://emailsequenceai.com/comparisons/best-email-marketing-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailsoftwareinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.emailsoftwareinsights.com/reviews/category/best-for-automation/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailstackguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://emailstackguide.com/email-marketing-software-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enflowdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://enflowdigital.com/klaviyo-vs-mailchimp/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enrichlabs.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.enrichlabs.ai/blog/best-email-marketing-platforms-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esalesdata.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.esalesdata.com/email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "etropo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.etropo.com/marketing-tool-prices/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.experte.com/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/email-marketing/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flatlineagency.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flatlineagency.com/blog/2025-guide-email-marketing-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-email-marketing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fouzanadil.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fouzanadil.com/blog/mailchimp-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpricepulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.getpricepulse.com/blog/email-marketing-tools-pricing-guide-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://marketingamp.github.io/content/email-marketing/best-email-marketing-platforms.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "groupmail.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.groupmail.io/best-free-email-marketing-platforms-compared-2025-edition/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostinger.com/tutorials/mailchimp-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxaly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.inboxaly.com/blog/best-email-marketing-platforms-2026-15-tools-reviewed-for-pricing-automation-and-deliverability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxarmy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://staging.inboxarmy.com/blog/email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxcodes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://inboxcodes.com/beehiiv-vs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxconnect.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://inboxconnect.co/blog/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxratio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://inboxratio.com/rankings/user-rating"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inc.com/diana-kelly-levey/we-tested-the-top-email-marketing-platforms-these-7-are-worth-your-money-in-2026/91375652"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inkl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.inkl.com/news/5-best-email-marketing-tools-for-your-first-newsletter-in-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-email-marketing-platforms-for-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "khaby.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://khaby.ai/rankings/best-newsletter-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kickbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kickbox.com/comparisons/kickbox-vs-zerobounce",
+    "https://kickbox.com/resource-center/top-12-bulk-email-verification-validation-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learningrevolution.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.learningrevolution.net/email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lemlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.lemlist.com/blog/email-mailing-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "letterbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://letterbench.com/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/whats-best-email-marketing-platform-small-business-chris-donnelly-nvwoe"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "linkpanda.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linkpanda.com/best-email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loops.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://loops.so/resources/best-email-deliverability-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maestra.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://maestra.io/blog/comparisons/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mail-tester.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mail-tester.com/email-deliverability-essentials"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailercloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mailercloud.com/blog/flodesk-vs-mailchimp"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailtrap.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mailtrap.io/blog/email-deliverability-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingstarterhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.marketingstarterhub.com/blog/best-email-marketing-tools-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketsplash.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketsplash.com/email-deliverability-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "match-vs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://match-vs.com/en/blog/best-email-marketing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/@maildrip.io/4-best-email-marketing-platforms-for-creators-d85b62f41073"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "meettie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://meettie.com/blog/best-email-deliverability-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mountainise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mountainise.com/blog/best-email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nenody.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nenody.com/best-email-marketing-software-for-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netcodesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://netcodesign.com/best-email-marketing-platforms-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newslettertown.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://newslettertown.com/best/email-marketing-platforms-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noketa.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://noketa.io/blog/best-email-marketing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oberlo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.oberlo.com/blog/email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onetwothreesend.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://onetwothreesend.com/convertkit-beehiiv-substack-comparison-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paragraph.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://paragraph.com/articles/substack-competitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podvector.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://podvector.ai/articles/email-sms-and-organic-marketing/campaigns-list-growth-deliverability-and-sms/best-email-marketing-platforms-for-ecommerce-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pvstory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pvstory.com/blog/substack-vs-beehiiv-vs-convertkit-newsletter-platform-creators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-email-marketing-software-for-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realcostlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://realcostlabs.com/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rewardio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rewardio.com/activecampaign-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rivalize.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rivalize.ai/industry/email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runsonwhat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.runsonwhat.com/blog/best-email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "s-sols.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.s-sols.com/best-email-deliverability-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sasanova.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sasanova.com/guides/state-of-email-pricing-q1-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seedprod.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.seedprod.com/best-email-newsletter-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sekihudson.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sekihudson.com/best-email-marketing-tools-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sendbroadcast.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sendbroadcast.net/cheapest-email-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sendfox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sendfox.com/guides/best-email-marketing-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sendx.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sendx.io/blog/email-marketing-software-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sensorpro.eu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sensorpro.eu/blog/best-email-marketing-platforms-for-deeper-customer-relationships/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serpastra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://serpastra.com/blog/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortlistsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shortlistsoftware.com/best-email-marketing-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidehustlestools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sidehustlestools.org/blog/beehiiv-vs-substack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smbcompare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smbcompare.com/email-marketing/for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smtp2go.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.smtp2go.com/blog/best-transactional-email-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softabase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softabase.com/guides/best-email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softfolioz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softfolioz.com/blog/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwaresift.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softwaresift.com/best-email-marketing-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareverdicts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softwareverdicts.com/email-marketing/email-marketing-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solutionsreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://solutionsreview.com/marketing-automation/best-email-marketing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sortmystack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sortmystack.com/best/email-marketing-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sponge.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://sponge.io/best-email-marketing-platform-for-small-business-simple-scalable/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/best-email-marketing-software-for-small-businesses-2026-7-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackup.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.stackup.co/email-marketing-software/email-support"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "storecensus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.storecensus.com/stats/most-popular-shopify-email-marketing-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strat.es",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://strat.es/en/klaviyo-vs-mailchimp/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suprsend.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.suprsend.com/post/best-transactional-email-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techverdict.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techverdict.io/articles/beehiiv-vs-kit-vs-substack-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techwarewise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techwarewise.com/best-email-marketing-platforms-for-small-business-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-mailchimp-alternatives-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thatmarketingbuddy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thatmarketingbuddy.com/best/email-marketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebrandhopper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thebrandhopper.com/tools/best-newsletter-platforms-for-creators-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theincomestacklab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theincomestacklab.com/best-email-marketing-tool-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thiscom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thiscom.com/blog/marketing/best-email-marketing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolscreener.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolscreener.com/best-mailchimp-alternatives-2026-smarter-tools-for-automation-and-growth/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryforward.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.tryforward.io/blog/top-10-email-marketing-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unitelvoice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://startup.unitelvoice.com/email-marketing-alternatives-to-mailchimp"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viasocket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://viasocket.com/discovery/blog/ab1m15/9-best-email-newsletter-tools-for-e-commerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visualnetmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://visualnetmarketing.com/top-email-marketing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wakato.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wakato.io/blog/the-best-email-marketing-platform-for-a-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "withsignet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://withsignet.com/blog/esp-deliverability-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldmetrics.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://worldmetrics.org/service/email-deliverability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zerobounce.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.zerobounce.net/services/inbox-placement-test"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

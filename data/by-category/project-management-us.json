@@ -1,0 +1,3244 @@
+{
+ "category": "project-management-us",
+ "title": "Project management tools",
+ "country": "US",
+ "dates": [
+  "2026-12-10"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best project management tool for a small team right now?",
+  "Which project management software would you recommend, and why?",
+  "Compare the top project management tools available today.",
+  "Which project management tool do teams trust most?",
+  "What is the best project management tool for a team using one for the first time?",
+  "Which project management tool gives the best value for money?",
+  "Are there good alternatives to the most popular project management tools?",
+  "What is the best project management software for an agency managing client work?",
+  "Which project management tools have the best customer reviews?",
+  "What project management tool would you choose for a software development team?"
+ ],
+ "table": [
+  {
+   "brand": "Asana",
+   "answers": 70,
+   "share": 87.5,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "ClickUp",
+   "answers": 67,
+   "share": 83.8,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "monday.com",
+   "answers": 60,
+   "share": 75.0,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Jira",
+   "answers": 56,
+   "share": 70.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 80,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 8,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Trello",
+   "answers": 49,
+   "share": 61.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Basecamp",
+   "answers": 33,
+   "share": 41.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Smartsheet",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Notion",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Teamwork.com",
+   "answers": 26,
+   "share": 32.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Wrike",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 60
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Linear",
+   "answers": 25,
+   "share": 31.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Zoho Projects",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "GitLab",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Microsoft Project",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Airtable",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "GitHub Projects",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Productive",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Plane",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GanttPRO",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Azure DevOps",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Confluence",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OpenProject",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Scoro",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shortcut",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hive",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": false,
+   "rank_label": "25",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ProofHub",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Accelo",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Coda",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Height",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "YouTrack",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Celoxis",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Taskade",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Workamajig",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kantata",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Motion",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nifty",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "nTask",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Paymo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TeamGantt",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Todoist",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoho Sprints",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 18,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-project-management-software",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/picks/the-best-project-management-software?ved=0CDAQFjAE"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 15,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-project-management-software",
+    "https://www.g2.com/categories/project-management",
+    "https://www.g2.com/categories/project-management/enterprise",
+    "https://g2.com/",
+    "https://ai.g2.com/aeo-leaderboard/project-management"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/projectmanagement/comments/1r7dr5i/project_management_tools_ranked_comparison_table/",
+    "https://www.reddit.com/r/projectmanagement/comments/11zsxqc/best_project_management_tool_for_extremely_small/",
+    "https://www.reddit.com/r/TechImpact/comments/1vx19a8/which_is_the_best_project_management_software/",
+    "https://www.reddit.com/r/projectmanagers/comments/1q4ndn0/best_project_management_software_for_2026/",
+    "https://www.reddit.com/r/projectmanagement/comments/1jwjw9s/what_project_management_tools_do_you_guys/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=4BdBLVYL8LA",
+    "https://www.youtube.com/watch?v=VbE1YZCM2ko&t=539",
+    "https://www.youtube.com/watch?v=ztJwFfWDko0&t=152",
+    "https://www.youtube.com/watch?v=EVUyosjMOqk",
+    "https://www.youtube.com/watch?v=gNmlAIw94ew&t=415"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ones.com",
+   "answers": 8,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ones.com/blog/solution-guide/best-project-management-software-2026-29/",
+    "https://ones.com/blog/most-popular-project-management-tools-2026-shortlist/",
+    "https://ones.com/blog/8-easy-to-use-project-management-software-platforms-for-small-teams/",
+    "https://ones.com/blog/easiest-project-management-software-to-use-9-beginner-friendly-tools/",
+    "https://ones.com/blog/best-project-management-tools-for-teams-a-head-to-head-shortlist/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-project-management-software-small-business/",
+    "https://zapier.com/blog/free-project-management-software/",
+    "https://zapier.com/blog/task-management-software/",
+    "https://zapier.com/blog/asana-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.capterra.com/project-management-software/?sort=most_reviews",
+    "https://www.capterra.com/resources/project-management-software-for-construction/",
+    "https://www.capterra.com/p/184581/Asana-PM/alternatives/",
+    "https://www.capterra.com/p/158833/ClickUp/alternatives/",
+    "https://www.capterra.com/project-management-software/?sort=most_reviews&trk=article-ssr-frontend-pulse_little-text-block"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/project-management-software/",
+    "https://www.itechguides.com/best/agency-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/project-management-software/",
+    "https://www.techrepublic.com/article/project-management-software/?id=r00520011204aue01.htm",
+    "https://www.techrepublic.com/de/article/news-best-laptops-remote-hybrid-work-2026/",
+    "https://www.techrepublic.com/article/project-management-software-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/tools/best-project-management-software/",
+    "https://thedigitalprojectmanager.com/",
+    "https://thedigitalprojectmanager.com/tools/best-project-management-software-that-integrates-with-microsoft-teams/",
+    "https://thedigitalprojectmanager.com/tools/microsoft-planner-vs-jira/",
+    "https://thedigitalprojectmanager.com/tools/easiest-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-project-management-software/",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "project-management.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://project-management.com/top-10-project-management-software/",
+    "https://project-management.com/best-project-management-software-for-small-teams/",
+    "https://project-management.com/free-project-management-software-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/project-management-software/best-simple-project-management-software",
+    "https://tech.co/project-management-software/best-jira-alternatives",
+    "https://tech.co/project-management-software/monday-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/project-management",
+    "https://toolradar.com/statistics/project-management",
+    "https://toolradar.com/compare/asana-vs-trello"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/software/explainer/project-management-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/project-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zenpilot.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zenpilot.com/blog/agency-project-management-software/",
+    "https://www.zenpilot.com/blog/best-pm-tool/",
+    "https://www.zenpilot.com/blog/clickup-vs-asana/",
+    "https://www.zenpilot.com/blog/clickup-vs-trello/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursera.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.coursera.org/articles/project-management-tools",
+    "https://www.coursera.org/articles/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cybernews.com/ai-tools/best-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "larksuite.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.larksuite.com/en_us/blog/project-management-tool",
+    "https://www.larksuite.com/en_us/blog/microsoft-project-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-project-management-tools-for-small-teams-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "projectmanager.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.projectmanager.com/blog/jira-project-management",
+    "https://www.projectmanager.com/blog/microsoft-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-project-management/",
+    "https://www.ravereviews.org/software/best-project-management-software-for-agencies/",
+    "https://www.ravereviews.org/software/best-project-management-software-for-software-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rock.so",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rock.so/blog/project-management-software-small-teams",
+    "https://www.rock.so/blog/jira-alternatives",
+    "https://www.rock.so/blog/notion-pricing",
+    "https://www.rock.so/blog/monday-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-project-management-tools/",
+    "https://aicomparison.ai/trello-vs-asana/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "breeze.pm",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.breeze.pm/blog/simple-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/blog/project-software-comparisons",
+    "https://dupple.com/learn/best-project-management-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstreviewers.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://software.firstreviewers.com/best-pm-agencies/",
+    "https://software.firstreviewers.com/best-pm-software-development/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpricepulse.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getpricepulse.com/blog/cheapest-project-management-tools-2026.html",
+    "https://www.getpricepulse.com/blog/trello-vs-asana-vs-clickup-pricing-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "icagile.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.icagile.com/resources/honest-review-of-6-personal-project-management-tools-with-kanban-view"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.inc.com/natashaetzel/we-tested-the-best-project-management-tools-heres-how-monday-asana-jira-and-more-compare/91344694"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "planyway.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://planyway.com/blog/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasfourm.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasfourm.com/top-10-project-management-tools-for-software-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasmaste.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saasmaste.com/project-management-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shrilearning.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shrilearning.com/best-project-management-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/best-project-management-software-small-business",
+    "https://www.spotsaas.com/blog/best-asana-alternatives",
+    "https://www.spotsaas.com/blog/monday-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technovapartners.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://technovapartners.com/en/insights/best-project-management-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaireport.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theaireport.ai/best-tools/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackingtime.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trackingtime.co/project-management-software/asana-vs-monday-vs-clickup.html",
+    "https://trackingtime.co/project-management-software/best-project-management-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://trustradius.com/",
+    "https://www.trustradius.com/project-management?o=reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acquaintsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://acquaintsoft.com/blog/15-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agencybuilders.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://agencybuilders.com/resources/articles/best-project-management-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agencypro.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://agencypro.app/best/project-management-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agiled.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://agiled.app/blog/best-project-management-software-for-software-developers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aibusinessweekly.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aibusinessweekly.net/p/clickup-vs-notion-vs-asana"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "baserow.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://baserow.io/blog/top-10-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benchtested.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://benchtested.app/best/project-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benjaminpreston.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://benjaminpreston.com/asana-vs-monday-vs-clickup-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestprojectsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestprojectsoftware.com/compare/project-software-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizz.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bizz.ai/blog/asana-vs-monday-vs-clickup-vs-jira-vs-smartsheet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pmtoolspro.blogspot.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blurstudio.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.blurstudio.ai/knowledge/best-agency-project-management-software-9-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightinstudio.agency",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brightinstudio.agency/blog/software-development-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/agile-project-management-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cherryinbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cherryinbox.com/blogs/emails/top-project-management-software-in-2026-the-best-tools-for-modern-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/project-management-software-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coavon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coavon.com/blog/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computerworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.computerworld.com/article/1616874/how-to-choose-the-right-project-collaboration-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costloop.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://costloop.app/blog/project-management-software-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebits.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://creativebits.us/blog/monday-com-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/business/best-project-management-tools-small-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/kawsarlog/asana-vs-linear-vs-notion-best-project-management-for-small-teams-in-2026-57po"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digijaws.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digijaws.com/best-project-management-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitallab247.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitallab247.com/blog/best-project-management-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "doitify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://doitify.com/planning/pm-software-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "efficient.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://efficient.app/compare/linear-vs-asana"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emarketer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emarketer.com/content/ai-visibility-index-b2b-software-platform-leaders-movers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-project-management-software-for-small-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filestage.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://filestage.io/blog/project-management-software-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financialcontent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://markets.financialcontent.com/gafri/article/bizwire-2026-8-6-wrike-named-as-a-visionary-in-2026-gartner-magic-quadrant-for-adaptive-project-management-and-reporting-for-the-fourth-consecutive-year"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/project-management/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "float.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.float.com/resources/agency-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gaxonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gaxonline.com/reviews/2026-project-management-stack-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getvaglio.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getvaglio.co/posts/best-project-management-software-small-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodday.work",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodday.work/blog/best-clickup-alternatives/",
+    "https://www.goodday.work/blog/best-trello-alternatives/",
+    "https://www.goodday.work/blog/best-asana-alternatives/",
+    "https://www.goodday.work/blog/best-jira-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodfirms.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.goodfirms.co/product-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/value-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/business-software/project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inventivehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://inventivehq.com/blog/best-project-management-tools-jira-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ionized.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ionized.pro/en/guide/asana-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jiraalternatives.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jiraalternatives.com/guides/best-jira-alternatives-for-project-management-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jirapricing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://jirapricing.com/guides/best-asana-vs-monday-com-vs-jira-vs-clickup-vs-trello-2026-in-2026-practical-com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kickidler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kickidler.com/info/best-project-management-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kinja.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kinja.com/software/best-project-management-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liquidweb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.liquidweb.com/blog/best-project-management-software-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicaldoc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.logicaldoc.com/best-project-management-software-worth-trying/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicballs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://logicballs.com/blog/best-project-management-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeautomation.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://makeautomation.co/agency-project-management-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makesuccessonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://makesuccessonline.com/best-tools/project-management-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "match-vs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://match-vs.com/en/blog/best-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/the-innovation/project-management-tools-best-suited-for-software-development-dce1e5157075"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "meteorops.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://meteorops.com/blog/azure-devops-vs-jira"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "morningmate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://morningmate.com/m/blog/project-management-software-compared-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orangescrum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.orangescrum.com/open-source-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oursnetwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.oursnetwork.com/best-project-management-software-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plaky.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://plaky.com/blog/best-project-management-tools-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "planisware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://planisware.com/resources/selecting-tool/top-project-management-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pmworld360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.pmworld360.com/best-project-management-software-2026-top-tools-compared-for-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productplan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.productplan.com/learn/project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickbase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.quickbase.com/blog/best-agile-project-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-all-in-one-project-management-software-that-is-free-or-up-to-5"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravetree.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ravetree.com/blog/the-top-5-project-management-tools-for-agencies-and-why-ravetree-made-the-cut"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rocketdevs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rocketdevs.com/blog/best-project-management-tools-developer-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-project-management-tools-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasprobe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saasprobe.com/best/project-management-tools-small-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasswitcher.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saasswitcher.com/blog/best-project-management-software-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serplark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.serplark.com/blog/best-project-management-software-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simpliteam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://simpliteam.com/blog/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slateindex.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://slateindex.ai/prompt/alternatives-to-the-most-popular-project-management-tool-2djdhdrwgd"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartsuite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.smartsuite.com/blog/project-management-software-for-professional-service-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smashingapps.com/best-project-management-tools-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarefinds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwarefinds.com/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarerundown.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwarerundown.com/best-project-management-software-2026-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwaresift.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwaresift.com/best-project-management-tools-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spiceworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://community.spiceworks.com/t/what-do-your-teams-use-to-manage-project-and-teams/823147"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackfyi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stackfyi.com/guides/best-pm-software-agencies-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/best-project-management-software-for-small-businesses-2026-7-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackoverflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://stackoverflow.com/questions/79816280/what-project-management-software-works-best-for-dev-teams-handling-multiple-proj"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stork.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stork.ai/blog/monday-com-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tadabase.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tadabase.io/blog/monday-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teamhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://teamhub.com/blog/affordable-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://productivityhub.tech.blog/2026/10/19/10-best-project-management-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbarcelona.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techbarcelona.com/posting/the-top-6-tools-every-software-development-project-manager-needs-to-succeed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techbloat.com/how-much-does-project-management-software-cost-for-small-teams-pricing-compared.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcognate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techcognate.com/best-project-management-software-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techforskill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techforskill.com/project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techloghub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techloghub.com/category/open-source-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://technologyadvice.com/project-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techpresso.co/blog/project-management-software-pricing-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techstackdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techstackdaily.com/listicle/best-project-management-tools-for-agencies-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebusinessdive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thebusinessdive.com/best-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecollaborativeorganization.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.thecollaborativeorganization.com/blog/how-to-choose-project-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theprogrammanager.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theprogrammanager.com/blog/agency-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesaaspicker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thesaaspicker.com/best-project-management-software-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toggl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toggl.com/blog/project-management-software-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolselects.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.toolselects.com/best-project-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolworthy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.toolworthy.ai/blog/trello-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.toptal.com/external-blogs/youteam/project-management-tools-for-remote-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "umich.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://its.umich.edu/computing/computers-software/software-services/software-information/project-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usecarly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.usecarly.com/blog/clickup-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usevelo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usevelo.ai/blog/project-management-software-best-tools-for-teams-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/project-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wordpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://softwareprojectmanagement530511384.wordpress.com/2022/09/19/best-project-tracking-software-reviews-for-2022/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worklenz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://worklenz.com/blog/best-project-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.zite.com/blog/asana-alternatives"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}
