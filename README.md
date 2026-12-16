@@ -76,6 +76,7 @@ also list the cited page addresses. Their fields are described at https://citehu
 ## License and citation
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use and republish it with attribution and a link to https://citehunter.com/open-data/.
+Copyright © 2026 People PRO Inc. (CiteHunter). Full license text: `LICENSE`.
 
 > CiteHunter. CiteHunter AI Recommendation Data: brands named by AI assistants. Data collected 2026-12-08 to 2026-12-10. https://citehunter.com/open-data/
 
