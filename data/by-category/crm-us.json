@@ -85,31 +85,31 @@
   },
   {
    "brand": "Zoho CRM",
-   "answers": 77,
-   "share": 96.2,
+   "answers": 73,
+   "share": 91.2,
    "first": 8,
    "by_engine": {
-    "ChatGPT": 90,
+    "ChatGPT": 70,
     "Claude": 100,
     "DeepSeek": 100,
     "Gemini": 90,
-    "Google AI Mode": 100,
+    "Google AI Mode": 90,
     "Google AI Overviews": 100,
     "Grok": 100,
-    "Perplexity": 90
+    "Perplexity": 80
    },
    "rank": 2,
    "tied": false,
    "rank_label": "2",
    "by_engine_n": {
-    "ChatGPT": 9,
+    "ChatGPT": 7,
     "Claude": 10,
     "DeepSeek": 10,
     "Gemini": 9,
-    "Google AI Mode": 10,
+    "Google AI Mode": 9,
     "Google AI Overviews": 10,
     "Grok": 10,
-    "Perplexity": 9
+    "Perplexity": 8
    }
   },
   {

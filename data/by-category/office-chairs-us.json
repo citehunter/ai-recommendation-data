@@ -1,0 +1,3958 @@
+{
+ "category": "office-chairs-us",
+ "title": "Office chairs",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best office chairs in the US right now?",
+  "Which office chair would you recommend for working from home eight hours a day, and why?",
+  "Compare the top office chairs available in the US.",
+  "What is the best budget office chair?",
+  "Which office chair is best for lower back pain?",
+  "Which office chairs give the best value for money?",
+  "What is the best office chair for tall or heavy people?",
+  "What should I look for when choosing an office chair, and which ones meet those criteria?",
+  "Which office chairs have the best customer reviews?",
+  "Which office chair is the most durable and has the best warranty?"
+ ],
+ "table": [
+  {
+   "brand": "Steelcase",
+   "answers": 70,
+   "share": 87.5,
+   "first": 36,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Herman Miller",
+   "answers": 67,
+   "share": 83.8,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Branch",
+   "answers": 48,
+   "share": 60.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 0,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "HON",
+   "answers": 32,
+   "share": 40.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Staples",
+   "answers": 26,
+   "share": 32.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 10,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 1,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Haworth",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Sihoo",
+   "answers": 23,
+   "share": 28.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "FlexiSpot",
+   "answers": 21,
+   "share": 26.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 80,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 8,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "IKEA",
+   "answers": 14,
+   "share": 17.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ticova",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 80,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 8,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Secretlab",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Crandall",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Colamy",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gabrylly",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Autonomous",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Amazon Basics",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Humanscale",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Clatina",
+   "answers": 3,
+   "share": 3.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BodyBilt",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eurotech",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flash Furniture",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hbada",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Knoll",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Office Depot",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Madison Seating",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mimoglad",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BestOffice",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LiberNovo",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Neutral Posture",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ProtoArc",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Serta",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Anthros",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ergohuman",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hag",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "La-Z-Boy",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sweetcrispy",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tralt",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Uplift Desk",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vari",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Wayfair",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 32,
+   "tied": true,
+   "rank_label": "=32",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alera",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Allsteel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AndaSeat",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Boss Office Products",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cabtivist",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cooler Master",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Corsair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Costco",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Duramont",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DXRacer",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ErgoTune",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eureka Ergonomic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GTRacing",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hinomi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mavix",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Modway",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NEO Chair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Newtral",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nightingale",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "noblechairs",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nouhaus",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Odinlake",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Office Star",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Okamura",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Oline",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Razer",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Respawn",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sidiz",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SitOnIt",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tempur-Pedic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Varier",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Via Seating",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vitra",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "X-Chair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zinus",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "forbes.com",
+   "answers": 17,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-office-chairs/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-big-and-tall-office-chair/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-office-chairs/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-office-chair-for-back-pain/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-office-chair-for-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-office-chair/",
+    "https://www.nytimes.com/wirecutter/office/furniture-office/",
+    "https://nytimes.com/wirecutter/reviews/best-office-chair/",
+    "https://www.nytimes.com/wirecutter/reviews/best-office-chair",
+    "https://www.nytimes.com/wirecutter/out/link/25877/136787/4/208590?dp=eyJyZWYiOiJ3d3cueWFob28uY29tLyJ9"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-office-chairs",
+    "https://www.techradar.com/pro/best-office-chair-we-tested-94-to-find-the-most-comfortable-ones-worth-buying",
+    "https://www.techradar.com/how-to/how-to-choose-an-office-chair",
+    "https://www.techradar.com/best/best-office-chairs?post_id=noID",
+    "https://www.techradar.com/pro/ive-used-the-secretlab-atlas-for-two-months-heres-why-the-office-chairs-firm-support-beats-the-titan-evo-on-sale-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "btod.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.btod.com/blog/best-office-chair-reviews/",
+    "https://www.btod.com/blog/amazon-office-chairs-now/",
+    "https://www.btod.com/blog/aeron-vs-leap-3-years-later/",
+    "https://www.btod.com/blog/best-office-chair-warranties/",
+    "https://www.btod.com/blog/best-big-tall-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-office-chairs/",
+    "https://www.wired.com/gallery/best-office-chairs-button-1/",
+    "https://www.wired.com/story/how-to-choose-the-right-office-chair/",
+    "https://www.wired.com/gallery/best-office-chairs-no-button-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/home/home-office/best-office-chairs",
+    "https://www.tomsguide.com/home-office/steelcase-gesture-review",
+    "https://www.tomsguide.com/best-picks/best-budget-office-chairs",
+    "https://www.tomsguide.com/home/home-office/libernovo-omni-vs-omni-se-vs-omni-pro",
+    "https://www.tomsguide.com/home/home-office/sihoo-doro-c300-pro-v2-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=45PSpUVi_wg",
+    "https://www.youtube.com/watch?v=qnfDraWUTPg",
+    "https://www.youtube.com/watch?v=PI1zaCLRUdk&t=228",
+    "https://www.youtube.com/watch?v=i7Pu2UG7u78&t=33",
+    "https://www.youtube.com/watch?v=y0MIBe0LTUg"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "buymeonce.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://buymeonce.com/blogs/articles-tips/best-office-chair-that-lasts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/JustForHome/comments/1wdjplo/best_office_chairs_reddit_users_recommend_for_2026/",
+    "https://www.reddit.com/r/OfficeChairs/comments/1c5xnb2/best_mesh_back_cushion_bottom_chair/",
+    "https://www.reddit.com/r/remotework/comments/1jdz9k9/whats_the_best_office_chair_for_long_hours_of_wfh/",
+    "https://www.reddit.com/r/OfficeChairs/comments/1w8qxxw/deciding_between_these_budget_friendly_office/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/home/kitchen-and-household/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seatedlab.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://seatedlab.com/best-office-chairs/",
+    "https://seatedlab.com/best-office-chairs-for-back-pain/",
+    "https://seatedlab.com/how-long-do-office-chairs-last/",
+    "https://seatedlab.com/office-chair-buying-guide/",
+    "https://www.seatedlab.com/how-long-do-office-chairs-last/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/home-garden/furniture/best-budget-office-chairs-a3150836368/",
+    "https://www.consumerreports.org/office-chairs/best-office-chairs-a1524389651/",
+    "https://www.consumerreports.org/home-garden/furniture/best-budget-office-chairs-a3150836368",
+    "https://www.consumerreports.org/home-garden/furniture/best-office-chairs-a1524389651",
+    "https://www.consumerreports.org/home-garden/furniture/office-chairs/c200684/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontdeskreview.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://frontdeskreview.com/gear/office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wfhworld.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wfhworld.com/best-ergonomic-chairs-under-500/",
+    "https://wfhworld.com/most-comfortable-office-chair-for-long-hours/",
+    "https://wfhworld.com/best-office-chairs-under-300/",
+    "https://wfhworld.com/best-office-chair-for-lower-back-pain/",
+    "https://wfhworld.com/ergonomic-chair-for-tall-person/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shopping.yahoo.com/home-garden/home-decor/article/best-office-chairs-151644367.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestonamz.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestonamz.com/best-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairandcable.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chairandcable.com/chairs/best-office-chairs-tall-people",
+    "https://chairandcable.com/chairs/how-long-office-chairs-last"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/reviews/best-office-chair",
+    "https://us.cnn.com/cnn-underscored/home/best-office-chairs-back-pain",
+    "https://www.cnn.com/cnn-underscored/home/best-office-chairs-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskhacker.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://deskhacker.com/guides/best-ergonomic-office-chairs-remote-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "furnitureguide.net",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://furnitureguide.net/best-office-chairs-under-300/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "painfreeworking.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.painfreeworking.com/ergonomic-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ranktherest.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ranktherest.com/best/best-ergonomic-office-chairs.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairnerd.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://chairnerd.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergoprise.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ergoprise.com/blog/in-search-for-the-best-ergonomic-office-chair",
+    "https://www.ergoprise.com/blog/best-office-chair-for-long-hours",
+    "https://www.ergoprise.com/blog/are-ergonomic-office-chairs-worth-it",
+    "https://www.ergoprise.com/blog/how-to-choose-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knowledgelib.io/home/furniture/office-chairs-for-long-hours/2026",
+    "https://knowledgelib.io/home/furniture/ergonomic-office-chairs-under-300/2026",
+    "https://knowledgelib.io/home/furniture/office-chairs-for-heavy-people/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydeskdoctor.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mydeskdoctor.com/blogs/desk-pain/top-chairs-for-low-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officechairsusa.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.officechairsusa.com/more-than-just-chairs/the-best-highquality-ergonomic-office-chairs-for-overall-wellness/",
+    "https://www.officechairsusa.com/more-than-just-chairs/explore-the-best-heavyduty-office-chairs-for-big-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "positioniseverything.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.positioniseverything.net/15-best-office-chairs-of-2026-ive-tested-65-to-pick-them/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spineandseat.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spineandseat.com/back-pain/best-office-chair-for-degenerative-disc-disease",
+    "https://spineandseat.com/body-fit/best-office-chair-long-hours-big-and-tall",
+    "https://spineandseat.com/guides/how-long-do-office-chairs-last"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "standdesklab.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://standdesklab.com/compare/steelcase-leap-vs-herman-miller-aeron/",
+    "https://standdesklab.com/chairs/office-chair-for-back-pain/",
+    "https://standdesklab.com/chairs/best-office-chair-for-heavy-person/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ranks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.the-ranks.com/rankings/best-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedeskriser.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thedeskriser.com/blog/herman-miller-vs-steelcase-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2042091/best-ergonomic-desk-chairs-according-users/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "createscape.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.createscape.co/posts/ergonomic-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskdna.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.deskdna.com/gear/chairs/best-chair-for-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergola.co",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://ergola.co/blog/how-to-choose-ergonomic-chair-complete-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gavler.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gavler.com/lists/best-office-chairs",
+    "https://gavler.com/brief/best-office-chairs-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ntd.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ntd.com/the-best-office-chair-reviews_1069248.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quantitativerhetoric.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://quantitativerhetoric.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redrecs.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.redrecs.com/best-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplythebest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://simplythebest.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spinemd.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spinemd.com/resources/blog/office-chairs-to-prevent-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techgearlab.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techgearlab.com/topics/small-and-home-office/best-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "womenshealthmag.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.womenshealthmag.com/life/g69021260/best-home-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "x.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://x.com/wirecutter/status/2120003533831274805",
+    "https://x.com/WirecutterDeals/status/2125721593473081397"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aboutdarwin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aboutdarwin.com/best-office-chairs-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanrankinginstitute.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://americanrankinginstitute.org/rankings/home-office/office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appliedergonomics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appliedergonomics.com/how-to-buy-an-office-chair-a-primer-from-applied-ergonomics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beatcopgame.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beatcopgame.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover-learn/what-to-look-for-in-an-ergonomic-office-chair/pcmcat1638802849831/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bhg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bhg.com/rooms/home-office/best-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bodyfitpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bodyfitpicks.com/tall-people/home-office/chairs-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildyoursetup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://buildyoursetup.com/chairs/best-big-and-tall"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buyrskip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://buyrskip.com/best/office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cameraegg.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cameraegg.org/test/best-office-chair-for-lower-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ccohs.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ccohs.ca/oshanswers/ergonomics/office/chair.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cdc.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.cdc.gov/niosh/bulletin/2020/working-from-home.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairadviser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.chairadviser.com/guide/best-office-chair-for-tall-people"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairandposture.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://chairandposture.co.uk/blog/herman-miller-vs-haworth"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairpedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.chairpedia.com/blog/office-chair-return-policies-and-warranties-compared-herman-miller-steelcase-amazon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chairsfx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://chairsfx.com/office-chairs-compared/best-ergonomic-task-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-ergonomic-office-chairs-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparemydesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://comparemydesk.com/budget-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "conklinoffice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.conklinoffice.com/steelcase-leap-vs-herman-miller-aeron/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebloq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.creativebloq.com/buying-guides/best-office-chair-for-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cswo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cswo.com/p/office-chair-ergonomics-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyhealthybody.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dailyhealthybody.com/remedies/office-chair-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desksetuplab.site",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://desksetuplab.site/blog/best-ergonomic-office-chairs-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskwellnesslab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://deskwellnesslab.com/posts/herman-miller-aeron-vs-steelcase-leap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drrosedc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://drrosedc.com/articles/desk-ergonomic-chair-assessment-options/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dudproof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dudproof.com/best-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergonomicconsultants.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ergonomicconsultants.com/blog/ergonomic-chair/how-to-choose-ergonomic-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergonomicshq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ergonomicshq.com/desk-setup/best-big-and-tall-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertreviews.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.expertreviews.co.uk/beauty-wellness/ergonomic-furniture/best-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findofficefurniture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.findofficefurniture.com/guides/ergonomic-chairs.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekfill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.geekfill.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gzhookay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gzhookay.com/work-smarter-sit-better-best-office-chairs-for-8-hour-use.html",
+    "https://www.gzhookay.com/top-5-work-from-home-chairs-ergonomic-office-chair-comparison-guide.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthcentral.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthcentral.com/condition/axial-spondyloarthritis/best-office-chairs-for-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ideal.house",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ideal.house/community/news/10-best-office-chairs-for-long-workdays-at-your-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kazsushibistro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.kazsushibistro.com/best-premium-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kopplen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kopplen.com/blogs/the-kopplen-column/how-to-choose-an-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kwesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kwesk.com/en/blog/ergonomics/ergonomic-office-chair-criteria"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leisuremod.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.leisuremod.com/blogs/our-blog/how-to-choose-an-ergonomic-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loftyfurniture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://loftyfurniture.com/blog/best-big-and-tall-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logix4u.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.logix4u.net/best-office-chairs-for-very-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luxurylifestyle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://luxurylifestyle.com/headlines/share/how-to-choose-an-ergonomic-office-chair-for-810-hour-workdays.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mgahv.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mgahv.in/blog/s7xc-the-4-best-office-chairs-for-2024-reviews-by-wirecutter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "misec.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://misec.net/best-office-chairs-for-big-and-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "modelrec.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://modelrec.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mubboo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mubboo.com/shopping/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "my-best.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://us.my-best.com/22101"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newegg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.newegg.com/Office-Chairs/SubCategory/ID-642/Page-29"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nih.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://ors.od.nih.gov/sr/ds/HealthAndWellness/Ergonomics/Pages/ergonomic_chair.aspx"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officeanything.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.officeanything.com/blog/best-ergonomic-office-chairs-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officechairauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://officechairauthority.com/best/office-chairs-under-1000/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officechairsunlimited.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.officechairsunlimited.com/12-considerations-choosing-an-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omnux.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech.omnux.com/2026/04/11/best-ergonomic-chairs-for-home-office-in-2026-i-tested-20-models-so-you-dont-waste-your-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "osha.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.osha.gov/etools/computer-workstations/components/chairs/",
+    "https://www.osha.gov/etools/computer-workstations/checklists/purchasing-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovrclock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ovrclock.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ownersreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ownersreview.com/office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "physiomed.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.physiomed.co.uk/uploads/guide/file/15/Physiomed_Sitting_Guide_-_Buying_a_Chair_Digital.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pitt.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.safety.pitt.edu/ehs/ergonomics/how-choose-ergonomic-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-big-and-tall-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posturepeople.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://posturepeople.co.uk/office-chair-conundrum-how-to-choose-the-perfect-one/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postureranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.postureranked.com/reviews/best-office-chairs-for-all-day-sitting-8-hours-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "povforbook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://povforbook.com/uncategorized/office-chairs-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "povimo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://povimo.com/blogs/about-office-chair/how-to-choose-the-most-comfortable-office-chair-for-8-hour-workdays"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "powersof10.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://powersof10.com/best-office-chair-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "product-review.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://product-review.co/office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productbible.com/blog/office-chair-warranties"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remoteworkauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://remoteworkauthority.com/home-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "roomsandrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.roomsandrest.com/p/office-chair-ergonomics-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rosenberryrooms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.rosenberryrooms.com/best-big-and-tall-office-chair-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sabertoothgames.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sabertoothgames.com/best-budget-friendly-office-chairs",
+    "https://sabertoothgames.com/best-budget-home-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "screened.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.screened.com/blog/best-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sfgate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sfgate.com/shopping/article/how-to-shop-for-an-office-chair-21122752.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softpickr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softpickr.com/best-office-chair-for-tall-person/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spine-health.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.spine-health.com/wellness/ergonomics/office-chair-choosing-right-ergonomic-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sturdy.business",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sturdy.business/office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tallchairadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tallchairadvisor.com/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testedharbor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://testedharbor.com/reviews/best-ergonomic-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedeskgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thedeskgear.com/best-budget-office-chair/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theproductchecker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theproductchecker.com/best-office-chair-for-long-hours/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverdictlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theverdictlab.com/reviews/best-ergonomic-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topsfive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.topsfive.com/home-office/office-chairs/office-chairs-for-lower-back-pain"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tpcn.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tpcn.net/best-office-chairs-for-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "truepicked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://truepicked.com/home/best-budget-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustedreviews.com/shopping/uk/top10/ergonomic-office-chair"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vasukai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.vasukai.com/picks/us/best-office-chairs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verdictfox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://verdictfox.com/blog/best-office-chairs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vergo.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vergo.online/blogs/news/office-chair-buying-checklist-15-things-to-check-before-you-buy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verywellhealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.verywellhealth.com/best-office-chairs-for-back-pain-5207831"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

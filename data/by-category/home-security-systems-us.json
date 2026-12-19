@@ -1,0 +1,2348 @@
+{
+ "category": "home-security-systems-us",
+ "title": "Home security systems",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best home security systems in the US right now?",
+  "Which home security system would you recommend for a family home, and why?",
+  "Compare the top home security systems available in the US.",
+  "What is the best DIY home security system?",
+  "What is the best home security system for apartments and renters?",
+  "Which home security systems gives the best value for money?",
+  "Which home security system has the best professional monitoring and no long contract?",
+  "What should I look for when choosing home security systems, and which ones meet those criteria?",
+  "Which home security systems have the best customer reviews?",
+  "Which home security system has the best cameras and smart home integration?"
+ ],
+ "table": [
+  {
+   "brand": "Ring Alarm",
+   "answers": 76,
+   "share": 95.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "SimpliSafe",
+   "answers": 70,
+   "share": 87.5,
+   "first": 57,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "ADT",
+   "answers": 57,
+   "share": 71.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Abode",
+   "answers": 52,
+   "share": 65.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 30,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 3,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Vivint",
+   "answers": 48,
+   "share": 60.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 80
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Eufy Security",
+   "answers": 41,
+   "share": 51.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Cove",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Google Nest Secure",
+   "answers": 18,
+   "share": 22.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Wyze Home Monitoring",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Arlo",
+   "answers": 13,
+   "share": 16.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Frontpoint",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Brinks Home",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Reolink",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lorex",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alder Security",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Guardian Protection",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Honeywell Home",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kangaroo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Link Interactive",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ooma",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Resideo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Scout Alarm",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xfinity Home",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "security.org",
+   "answers": 26,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.security.org/home-security-systems/best/",
+    "https://www.security.org/home-security-systems/best/affordable/",
+    "https://www.security.org/home-security-systems/compare/",
+    "https://www.security.org/home-security-systems/best/diy/",
+    "https://www.security.org/home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safehome.org",
+   "answers": 19,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safehome.org/security-systems/best/",
+    "https://www.safehome.org/security-systems/best/apartments/",
+    "https://www.safehome.org/security-systems/best/no-contract/",
+    "https://www.safehome.org/security-systems/best/diy-install/",
+    "https://www.safehome.org/security-systems/best/no-monthly-fee/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 18,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/home/security/best-home-security-system/",
+    "https://www.cnet.com/home/security/best-diy-home-security-systems/",
+    "https://www.cnet.com/home/security/best-home-security-systems/",
+    "https://www.cnet.com/home/security/best-home-security-systems-for-renters/",
+    "https://www.cnet.com/home/security/best-cheap-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-smart-home-security-systems",
+    "https://www.pcmag.com/articles/readers-choice-2026-home-security",
+    "https://www.pcmag.com/deals/smart-home-security-deals",
+    "https://www.pcmag.com/picks/the-best-smart-home-security-systems?test_uuid=06r4MYCu5PZzCkufjQSV3po&test_variant=b",
+    "https://www.pcmag.com/deals/amazon-deals-of-the-day-45-off-simplisafe-deal-dec-17"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://realestate.usnews.com/home-services/home-security-systems/best-home-security-systems",
+    "https://realestate.usnews.com/home-services/home-security-systems/best-wireless-home-security-systems",
+    "https://realestate.usnews.com/home-services/home-security-systems/best-diy-systems",
+    "https://realestate.usnews.com/home-services/home-security-systems/best-home-security-systems-for-renters",
+    "https://realestate.usnews.com/home-services/home-security-systems/best-self-monitored-home-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safewise.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safewise.com/home-security-systems/best/",
+    "https://www.safewise.com/best-home-security-systems/lp/",
+    "https://www.safewise.com/home-security-systems/best/renters/",
+    "https://www.safewise.com/best-home-security-system/lp-2/",
+    "https://www.safewise.com/best-home-security-plans/lp/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/home-ownership/home-security/best/home-security-systems",
+    "https://www.nerdwallet.com/p/best/home-security-systems",
+    "https://www.nerdwallet.com/home-ownership/home-security/best/diy-home-security-system",
+    "https://www.nerdwallet.com/home-ownership/home-security/learn/ring-vs-simplisafe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 11,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/the-best-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/home/best-home-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviews.org",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reviews.org/home-security/best-home-security-systems/",
+    "https://www.reviews.org/home-security/best-security-system-renters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareyoursecurity.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://compareyoursecurity.com/comparisons/best-home-security-systems.html",
+    "https://compareyoursecurity.com/blog/new-home-security-systems.html",
+    "https://compareyoursecurity.com/blog/best-apartment-security-systems-for-renters.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qz.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/home-security-systems-ranked-consumer-reports"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alarm-reviews.net",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://alarm-reviews.net/",
+    "https://alarm-reviews.net/best-home-security-for-renters/",
+    "https://alarm-reviews.net/cops-monitoring/",
+    "https://alarm-reviews.net/best-home-security-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/homeowners/aaa_alarm_systems.html",
+    "https://www.consumeraffairs.com/homeowners/apx_alarm.html",
+    "https://www.consumeraffairs.com/homeowners/monitronics.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/home-garden/home-security-systems/best-home-security-systems-of-the-year-a6038279606/",
+    "https://www.consumerreports.org/cro/home-security-systems/buying-guide/index.htm",
+    "https://www.consumerreports.org/home-garden/smart-home/best-smart-home-deals-a3525616797/",
+    "https://www.consumerreports.org/home-garden/home-security-cameras/best-home-security-cameras-without-a-subscription-a1077107880",
+    "https://inventory.consumerreports.org/home-garden/home-security-systems/buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homegearlab.org",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://homegearlab.org/home-security-systems",
+    "https://homegearlab.org/best-home-security-system-for-apartments"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safehomecost.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.safehomecost.com/brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technobezz.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technobezz.com/best/best-home-security-systems-lmo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homesecurityradar.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://homesecurityradar.com/guides/home-security-cost-per-month",
+    "https://homesecurityradar.com/guides/best-no-contract-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "misec.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://misec.net/best-home-security-systems-for-apartments",
+    "https://misec.net/best-home-security-systems-for-the-price/",
+    "https://misec.net/best-security-systems-for-house/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myutilitysearch.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://myutilitysearch.com/best-home-security-systems/",
+    "https://myutilitysearch.com/home-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "novnyx.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://novnyx.com/blog/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securitysystemsreview.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://securitysystemsreview.com/",
+    "https://www.securitysystemsreview.com/consumer-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/news-best-smart-home-security-cameras-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisoldhouse.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thisoldhouse.com/home-safety/best-home-security-systems",
+    "https://www.thisoldhouse.com/home-safety/best-home-security-systems-for-renters",
+    "https://www.thisoldhouse.com/home-safety/how-to-choose-a-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/us/best-diy-security-system%2Creview-5591.html",
+    "https://www.tomsguide.com/us/abode-essentials-kit%2Creview-5557.html",
+    "https://www.tomsguide.com/home/home-security/arlo-home-security-kit-review",
+    "https://www.tomsguide.com/us/best-diy-security-system,review-5591.html",
+    "https://www.tomsguide.com/home/home-security/aqara-camera-hub-g5-pro-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top-home-security.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://top-home-security.com/best-home-security-without-contract/",
+    "https://top-home-security.com/how-much-does-home-security-cost/",
+    "https://top-home-security.com/best-security-systems-with-professional-monitoring/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=sKr4KHpXvgk",
+    "https://www.youtube.com/watch?v=j-TTs7HiL5s",
+    "https://www.youtube.com/watch?v=JULV07-TYms&t=52"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aicompanions.us",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aicompanions.us/home-security/",
+    "https://aicompanions.us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costprism.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://costprism.com/home-security-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/home-improvement/home-security/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gadgetsentinel.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://gadgetsentinel.com/best-home-security-systems-2026/",
+    "https://gadgetsentinel.com/best-ring-alarm-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "home-security-reviews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://home-security-reviews.com/smart-home-security-systems/",
+    "https://home-security-reviews.com/best-home-security-systems-homekit-alexa-google-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://jdpower.com/",
+    "https://www.jdpower.com/business/press-releases/2024-us-home-security-satisfaction-study/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "move.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.move.org/best-security-system-renters/",
+    "https://www.move.org/security-equipment-ultimate-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "utilitybenefits.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.utilitybenefits.com/security/systems/",
+    "https://utilitybenefits.com/security/systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "abstractenterprisessecuritysystems.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.abstractenterprisessecuritysystems.com/resources/15-things-to-consider-before-buying-a-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acfc.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://acfc.org/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allhomesecurity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://allhomesecurity.com/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanalarm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.americanalarm.com/blog/what-is-the-best-home-security-system-for-you-023866"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americanspd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.americanspd.com/security-systems-for-apartments/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amica.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.amica.com/resources/home/shop-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "angi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.angi.com/articles/how-to-choose-home-security-system.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "battleofsoho.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://battleofsoho.com/best-home-security-systems-for-houses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bbb.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.bbb.org/us/ok/tulsa/profile/security-system-monitors/alert-360-home-security-0995-18213336/customer-reviews?page=1",
+    "https://www.bbb.org/us/mo/earth-city/profile/security-system-monitors/secure-24-alarm-systems-0734-310359208/customer-reviews?page=1",
+    "https://www.bbb.org/us/ma/boston/profile/burglar-alarm-systems/simplisafe-inc-0021-129235"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover-learn/how-to-choose-a-home-security-system/pcmcat1638976912002"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcompany.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://bestcompany.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgs.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bgs.us/resources/how-to-choose-a-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogmind360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blogmind360.com/best-home-security-system-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bougiedad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bougiedad.com/best-home-security-systems-for-families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/deals/simplisafes-cyber-finale-sale-deals-2026-12-10"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "certifiedsecuritysystems.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://certifiedsecuritysystems.org/how-to-choose-home-security-cameras/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cybernews.com/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.engadget.com/best-home-security-system-163000563.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "featurebuddies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://featurebuddies.com/best-smart-home-security-camera/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://homewarranty.firstam.com/blog/home-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortresshomeguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fortresshomeguide.com/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fpmontserratroig.cat",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "http://fpmontserratroig.cat/blog/fqzg-the-4-best-home-security-system-of-2023-reviews-by-wirecutter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heimantech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.heimantech.com/blog/home-security-system-guide-2026-how-to-choose-design-and-build-smart-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hi-network.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hi-network.com/the-best-home-security-systems-in-indianapolis.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hightechsecurityinc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hightechsecurityinc.com/best-smart-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeautocentral.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homeautocentral.com/home-security-system-for-renters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homecostlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://homecostlab.com/guides/best-home-security-systems-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeguardpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homeguardpicks.com/best-diy-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homesecuritycomparison.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://homesecuritycomparison.net/comparison.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homesecuritylife.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.homesecuritylife.com/blog/best-home-security-systems-for-renters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homesecurityreviewer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.homesecurityreviewer.com/best-home-security-systems.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeservicesconsensusindex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homeservicesconsensusindex.com/home-security-and-smart-home-systems/renter-friendly-apartment-security"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometechtested.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hometechtested.com/blog/ring-alarm-vs-simplisafe-vs-adt-vs-vivint-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "housedigest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.housedigest.com/2160425/consumer-reports-best-home-security-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hpccloudconsulting.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hpccloudconsulting.us/home-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/extras/indybest/house-garden/best-home-security-cameras-b2733788.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best-diy-home-security-systems-of-2026-installed-and-tested/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiddofspeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.kiddofspeed.com/best-home-security-systems-for-apartments/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knowledgelib.io/home/security/home-security-systems/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "latchandhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://latchandhub.com/home-security-systems/best-diy-home-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "latchaudit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://latchaudit.com/diy-no-fee/abode-home-security-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lumoid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lumoid.com/buying-guides/indoor-smart-home-security-cameras/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/ad/life/pro-install-or-diy-home-security-heres-how-to-pick-the-adt-setup-that-actually"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "miraudiovideo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://miraudiovideo.com/best-home-automation-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileplustech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobileplustech.com/tech/best-smart-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "modernize.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://modernize.com/home-security/best-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myhometricks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://myhometricks.com/home-alarm-systems-for-family-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nashvillesmls.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nashvillesmls.com/blog/4-popular-home-security-systems-to-keep-families-and-property-safe.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nealfun.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nealfun.us/home-security/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netsecure360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://netsecure360.com/blog/how-to-choose-a-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newson6.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.newson6.com/story/5e6fc80bf86011d4820c3782/how-to-choose-a-home-security-system:-everything-you-need-to-know"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ngscinc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ngscinc.com/how-to-choose-the-best-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oldsclub.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.oldsclub.org/best-diy-home-security-systems-for-homeowners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovrclock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ovrclock.com/best-diy-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parse.gl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://parse.gl/topics/professionally-monitored-home-security-system-without-long-term-contracts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/2405534/best-diy-home-security-systems.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peppereyes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://peppereyes.com/vetted/best-security-camera-system-with-smart-home-integration/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "portlandrealestate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.portlandrealestate.com/blog/choosing-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/Whats-the-most-important-factor-to-consider-when-purchasing-a-home-security-system",
+    "https://www.quora.com/How-do-you-choose-a-home-security-system-thats-right-for-you"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ranknyx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ranknyx.com/blog/best-diy-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://reddit.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "retirementliving.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.retirementliving.com/home-security-systems/cost-of-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://reviews.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safenow.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://safenow.cc/blog/ring-adt-simplisafe-home-security-costs-are-soaring/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securitymaninc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://securitymaninc.com/blogs/security/home-security-system-buying-guide-what-to-look-for"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securitysales.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://securitysales.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smart.homes",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smart.homes/best/how-to-choose-home-security"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomeexplorer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.smarthomeexplorer.com/guides/simplisafe-vs-abode-vs-cove-no-contract-security-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomeforrent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smarthomeforrent.com/best-home-security-systems-for-renters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomematrix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smarthomematrix.com/best-diy-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartzenhome.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://smartzenhome.com/smart-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stlalarmco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://stlalarmco.com/what-to-look-for-in-a-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "systeme.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://home-security-guide.systeme.io/best-home-security-systems-for-renters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tacticalgearguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tacticalgearguy.com/best-smart-home-monitoring-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techradar.com/how-to/how-to-choose-the-best-home-security-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehomesecurityadvisors.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thehomesecurityadvisors.com/best-home-security-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theprivnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theprivnet.com/affordable-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thevivint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thevivint.com/guides/best-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-home-security-systems/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://trustpilot.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tucsonhomesecuritysystem.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tucsonhomesecuritysystem.com/which-home-security-systems-are-best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tweedot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tweedot.com/vetted/15-best-smart-home-security-cameras-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "videoraiq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://videoraiq.com/blog/how-to-choose-a-home-security-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wearesalt.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.wearesalt.org/best-home-security-systems-for-apartments/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Vivint"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/simplisafe-rave-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "woootech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://woootech.com/best-diy-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wordpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://awchwales.wordpress.com/2019/11/23/the-best-cheap-home-security-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yoursavingschecklist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://yoursavingschecklist.com/housing/home-services/best-home-security-systems-that-are-affordable-and-easy-to-install/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

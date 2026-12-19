@@ -1,0 +1,2883 @@
+{
+ "category": "cloud-storage-us",
+ "title": "Cloud storage services",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best cloud storage service in the US right now?",
+  "Which cloud storage services would you recommend, and why?",
+  "Compare the top cloud storage services available in the US.",
+  "Which cloud storage is the most secure and private?",
+  "What is the best cloud storage for someone using it for the first time?",
+  "Which cloud storage service gives the best value for money?",
+  "What is the best cloud storage for backing up photos and files?",
+  "What should I look for when choosing cloud storage, and which services meet those criteria?",
+  "Which cloud storage services have the best customer reviews?",
+  "What is the best cloud storage for teams and small businesses?"
+ ],
+ "table": [
+  {
+   "brand": "Google Drive",
+   "answers": 73,
+   "share": 91.2,
+   "first": 44,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Dropbox",
+   "answers": 65,
+   "share": 81.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 50,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 5,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "OneDrive",
+   "answers": 63,
+   "share": 78.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "pCloud",
+   "answers": 56,
+   "share": 70.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 50,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 5,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "iCloud",
+   "answers": 54,
+   "share": 67.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Sync.com",
+   "answers": 50,
+   "share": 62.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Proton Drive",
+   "answers": 48,
+   "share": 60.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 80
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "IDrive",
+   "answers": 38,
+   "share": 47.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 80
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Backblaze",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Box",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 30,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 3,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "MEGA",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Internxt",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Tresorit",
+   "answers": 14,
+   "share": 17.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nextcloud",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Wasabi",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Amazon Photos",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Egnyte",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Amazon S3",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Filen",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Amazon Drive",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Icedrive",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OpenDrive",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SpiderOak",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Carbonite",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CloudMounter",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Koofr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Livedrive",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoolz",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "01net.com",
+   "answers": 17,
+   "questions": 10,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.01net.com/en/cloud/",
+    "https://www.01net.com/en/cloud/pricing/",
+    "https://www.01net.com/en/cloud/cheap/",
+    "https://www.01net.com/en/cloud/fastest/",
+    "https://www.01net.com/en/cloud/secure/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-cloud-storage",
+    "https://gizmodo.com/best-cloud-storage/pcloud-vs-dropbox",
+    "https://gizmodo.com/best-cloud-storage/fastest",
+    "https://gizmodo.com/best-cloud-storage/most-secure",
+    "https://gizmodo.com/best-cloud-storage/mega-vs-pcloud"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backupshortlist.com",
+   "answers": 10,
+   "questions": 9,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://backupshortlist.com/",
+    "https://backupshortlist.com/data/price-per-tb",
+    "https://backupshortlist.com/compare/proton-drive-vs-dropbox"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-cloud-storage-and-file-sharing-services",
+    "https://uk.pcmag.com/onlinecloud-backup-services/3682/the-best-cloud-storage-and-file-sharing-services",
+    "https://www.pcmag.com/picks/the-best-business-cloud-storage-and-file-sharing-providers",
+    "https://www.pcmag.com/reviews/idrive-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/which-cloud-storage-has-the-best-security/",
+    "https://www.cloudwards.net/best-cloud-storage/?_sm_nck=1",
+    "https://www.cloudwards.net/comparison/",
+    "https://www.cloudwards.net/best-online-storage-for-photos/",
+    "https://www.cloudwards.net/best-cloud-storage/?department=sales"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-cloud-storage-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-cloud-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-cloud-storage",
+    "https://www.techradar.com/best/best-cloud-storage-for-photos",
+    "https://www.techradar.com/best/best-cloud-backup"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apptierlist.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apptierlist.com/best/cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/cloudstorage/comments/1rco7fv/whats_the_best_private_cloud_storage_option/",
+    "https://www.reddit.com/r/storage/comments/64cmab/looking_for_recommendations_on_high_capacity/",
+    "https://www.reddit.com/r/TechNook/comments/1yn41w3/which_cloud_service_do_you_trust_the_most/",
+    "https://www.reddit.com/r/pcloud/comments/1majqby/horrible_pcloud_experience_going_back_to_dropbox/",
+    "https://www.reddit.com/r/SaaS/comments/1axfwul/for_capturing_saas_reviews_trustpilot_vs_capterra/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-cloud-storage/",
+    "https://www.zdnet.com/article/which-cloud-storage-service-should-you-buy-in-2025-i-compared-the-best-options-and-heres-my-pick",
+    "https://www.zdnet.com/article/best-business-cloud-storage-and-file-sharing-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allcloudhub.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allcloudhub.com/best-cloud-storage-comparison/",
+    "https://allcloudhub.com/affordable-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudstorageexplorer.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudstorageexplorer.com/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experte.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.experte.com/cloud-storage",
+    "https://www.experte.com/cloud-storage/most-secure-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best-cloud-storage-of-2026-our-expert-rankings/",
+    "https://www.itechguides.com/best/cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-cloud-storage-for-photos",
+    "https://toolradar.com/guides/best-cloud-storage",
+    "https://toolradar.com/best/cloud-storage/for/small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.apple.com/icloud/",
+    "https://help.apple.com/pdf/personal-safety/en_US/personal-safety-user-guide.pdf#page=145",
+    "https://help.apple.com/pdf/security/en_US/apple-platform-security-guide.pdf?trk=public_post_comment-text#page=131"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "brault.app",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://brault.app/blog/creative-asset-management/best-cloud-storage-for-small-business",
+    "https://brault.app/blog/creative-asset-management/best-cloud-storage-for-photographers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/cloud-storage-software/",
+    "https://www.capterra.com/p/161425/Drive/",
+    "https://www.capterra.com/cloud-storage-software/?pStoreID=newegg%2F1000%27%5B0%5D0%5D"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cloudplans.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cloudplans.com/cloud-storage-plans/",
+    "https://cloudplans.com/dropbox-vs-google-drive-vs-onedrive/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabric.so",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabric.so/comparison/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/sellers/pcloud",
+    "https://www.g2.com/categories/object-storage-solutions",
+    "https://www.g2.com/categories/cloud-file-storage"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "quora.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-cloud-storage-for-life",
+    "https://www.quora.com/What-should-we-see-before-choosing-the-right-cloud-storage",
+    "https://www.quora.com/Is-pCloud-better-than-Dropbox"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/buying-guide/best-cloud-storage",
+    "https://www.tomsguide.com/reviews/icloud-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=wuM4qkVM0Bo",
+    "https://www.youtube.com/watch?v=VIGwgkg4hXM&t=1287",
+    "https://www.youtube.com/watch?v=T4voWS8PKHY&t=121"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "3ptechies.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.3ptechies.com/best-cloud-data-storage-services.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backlynkflow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://backlynkflow.com/blog/best-cloud-storage-services-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choosebettertech.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://choosebettertech.com/best-cloud-storage-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailysmarttips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dailysmarttips.com/best-cloud-storage-services/",
+    "https://dailysmarttips.com/best-cloud-storage-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datafume.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datafume.com/?p=43879"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dragbin.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dragbin.com/tools/cloud-storage-price-calculator/",
+    "https://www.dragbin.com/blog/best-encrypted-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freetring.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://freetring.com/cloud-storage/best-cloud-storage/",
+    "https://freetring.com/cloud-storage/small-business-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekchamp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://geekchamp.com/which-cloud-storage-service-should-you-buy-in-2025-i-compared-the-best-options-and-heres-my-pick/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gotechtor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gotechtor.com/best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "haznos.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://haznos.org/2026/best-cloud-storage-services-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helixstax.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://helixstax.com/resources/top-cloud-storage-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hivenet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hivenet.com/post/best-cloud-storage-providers-privacy-security-and-value"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.microsoft.com/en-us/microsoft-365/onedrive/onedrive-plans-and-pricing?ocid=oo_support_mix_marvel_ups_support_smconedrive_inline",
+    "https://www.microsoft.com/en-us/microsoft-365/onedrive/free-online-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mycomputerworks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mycomputerworks.com/cloud-storage-service-right/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/407149/online-cloud-backup-services-carbonite-idrive-backblaze-livedrive.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyguides.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.privacyguides.org/en/cloud/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promapranker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://promapranker.com/blog/best-cloud-storage-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rated.ly",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rated.ly/cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technary.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technary.com/software/best-cloud-storage-for-beginners-which-service-is-easiest-to-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaireport.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theaireport.ai/best-tools/cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/cloud_storage_service",
+    "https://www.trustpilot.com/review/pcloud.com?page=3"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "applescoop.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://applescoop.org/story/cloud-storage-prices-2026-icloud-google-one-onedrive-dropbox"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apps.deals",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.apps.deals/dropbox-vs-google-drive-onedrive-icloud-drive-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arealnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arealnews.com/best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ba-bamail.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ba-bamail.com/computers-and-internet/the-ultimate-cloud-storage-guide-for-all-your-needs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/11/19/dropbox-vs-google-drive-vs-onedrive-cloud-storage-small-business-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2264196/which-cloud-service-has-best-value/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcritiq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bitcritiq.com/cloud-storage-price-per-tb/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizbot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bizbot.com/blog/key-criteria-for-choosing-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloginsiders.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bloginsiders.com/which-cloud-storage-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandx.best",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brandx.best/business/best-cloud-storage-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bravotech.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bravotech.org/best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.business.com/articles/top-10-cloud-storage-services-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/cloud-storage-for-business-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cdnlogo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cdnlogo.com/blog/best-cloud-storage.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/icloud/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleanor.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cleanor.app/papers/cloud-storage-price-index-2026.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudslinker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cloudslinker.com/projects/cloud-storage-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/saaspriced/cloud-storage-pricing-in-2026-what-a-terabyte-actually-costs-3hf5"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalcitizen.life",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.digitalcitizen.life/google-drive-vs-onedrive-vs-dropbox-which-cloud-storage-is-right-for-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easytopspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://easytopspot.com/best-cloud-storage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "economize.cloud",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.economize.cloud/blog/cloud-storage-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ensun.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ensun.io/search/cloud-storage/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "envzone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://envzone.com/top-14-cloud-storage-providers-with-high-security-for-smbs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esecurityplanet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.esecurityplanet.com/cloud/most-secure-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eshare.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blogs.eshare.ai/cheapest-cloud-storage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europeanpurpose.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://europeanpurpose.com/best/end-to-end-encrypted-cloud-storage-europe",
+    "https://europeanpurpose.com/category/cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/beginnersphotographygroup/posts/8981758978538621/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-cloud-storage-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finchannel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://finchannel.com/cloud-storage-prices-in-2026-google-drive-onedrive-dropbox-icloud-idrive-and-more-compared/135857/tech-2/2026/09/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeconvert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.freeconvert.com/blog/cloud-storage-for-small-business-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fstoppers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fstoppers.com/guide/best-cloud-storage-and-backup-photographers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futuretweets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://futuretweets.com/aws-s3-vs-azure-blob-storage-vs-google-cloud-storage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "galaxy99.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.galaxy99.net/best-cloud-storage-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearpatrol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gearpatrol.com/tech/a127679/cloud-drive-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.google.com/intl/en_uk/photos/about/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "hotbot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hotbot.com/articles/how-to-choose-the-right-cloud-storage-for-personal-or-business-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ico.org.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://ico.org.uk/media2/bv1hbcra/encryption-all-2-0-4.pdf#page=37"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ifeeltech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ifeeltech.com/blog/best-cloud-storage-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/extras/indybest/gadgets-tech/proton-drive-review-b2822126.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/business-software/best-cloud-storage-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ispgenie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ispgenie.com/compare-software/private-and-encrypted-cloud-storage-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechfever.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.itechfever.com/best-cloud-storage-service-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.itpro.com/cloud/cloud-storage/368596/best-cloud-storage-for-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joeapps.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.joeapps.ca/6-best-cloud-storage-providers-to-save-device-space/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-cloud-storage-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "latenode.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://community.latenode.com/t/looking-for-alternatives-to-icloud-for-photo-video-storage-is-google-drive-a-good-option/19387"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leverageitc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.leverageitc.com/blog/moving-to-the-cloud-how-to-determine-which-solution-is-right-for-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-cloud-storage-services-in-united-states/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeuseof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.makeuseof.com/factors-buying-cloud-storage/",
+    "https://www.makeuseof.com/cloud-storage-must-have-features/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "match-vs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://match-vs.com/en/blog/how-to-choose-cloud-storage-for-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mintflow.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://articles.mintflow.dev/articles/best-cloud-storage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "navicci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://navicci.com/best-digital-storage-medium-for-valuable-family-photos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netmedals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://netmedals.com/categories/cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nira.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nira.com/best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noizz.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://noizz.io/best/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/lists/back-up-and-secure-your-digital-life/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "obscureiq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.obscureiq.com/best-encrypted-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "one.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://one.google.com/about/plans?gl=US&hl=en-US"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oneclicktechnologies.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://oneclicktechnologies.us/blog/cloud-storage-solutions-which-one-is-right-for-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onworks.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.onworks.net/blog/top-5-best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "picvario.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://picvario.com/the-best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-cloud-storage-for-photos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "primetechinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://primetechinsights.com/best-cloud-storage-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "primetelecommunications.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://primetelecommunications.com/blog/choosing-the-right-cloud-storage-provider-essential-steps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyintact.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://privacyintact.com/best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.privacyon.com/blog/best-privacy-focused-cloud-storage-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacystronghold.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://privacystronghold.com/best-encrypted-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "priviy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.priviy.com/en/blog/best-encrypted-cloud-storage-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "propelrc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.propelrc.com/best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickstart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quickstart.com/blog/cloud-computing/which-cloud-storage-has-the-best-security-in-2020/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-cloud-storage-and-file-sharing-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasnewspaper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saasnewspaper.com/blog/best-cloud-storage-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/product/idrive-online/reviews",
+    "https://www.saasworthy.com/product/pcloud/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://savedelete.com/article/cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securecloudstorage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://securecloudstorage.com/data/cloud-storage-prices/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semavatansever.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://semavatansever.com/en/guides/technology/choosing-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareverified.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softwareverified.com/best-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solutionhow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.solutionhow.com/en-us/iphone/best-photo-backup-iphone-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/cloud-storage/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackfyi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stackfyi.com/guides/dropbox-vs-google-drive-vs-onedrive-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swissobserver.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://swissobserver.com/swiss-cloud-storage-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tandytech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tandytech.com/cloud/6-best-cloud-storage-providers-to-save-device-space/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techandtrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techandtrends.com/best-cloud-storage-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techbloat.com/best-cloud-storage-of-2026-our-expert-rankings.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techimply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techimply.com/blog/top-cloud-storage-software-for-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtarget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techtarget.com/searchstorage/photostory/2240214196/Cloud-survey-uncovers-seven-storage-services-trends/8/Most-cloud-storage-applications-users-give-satisfied-ratings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaverageguy.tv",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theaverageguy.tv/2020/08/30/5-personal-cloud-storage-options-compared-for-2020/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecloudfuture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thecloudfuture.com/cloud-storage-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thectoclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thectoclub.com/tools/best-cloud-storage-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedailytechnology.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thedailytechnology.com/google-drive-vs-dropbox-vs-onedrive"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themframes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://themframes.com/features/best-cloud-storage-for-photographers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechhacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechhacker.com/2026/11/08/best-cloud-storage-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.theverge.com/2018/8/31/17796884/cloud-storage-service-google-drive-apple-icloud-microsoft-onedrive-dropbox-box-amazon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisvsthat.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thisvsthat.org/5-best-cloud-data-storage-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolzono.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolzono.com/best-cloud-storage-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "totalsync.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.totalsync.com/cloud-storage-comparison-how-to-choose-the-best-cloud-storage-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uleval.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rayoonline.uleval.com/the-4-most-secure-cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "updatestar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://news.updatestar.com/post/top-9-cloud-storage-apps-our-users-prefer-in-december-2026-microsoft-onedrive-and-its-best-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usgs.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://astrogeology.usgs.gov/pygeoapi/gizmodo.com/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/360-reviews/technology/best-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "valebyte.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://valebyte.com/en/blog/best-cloud-storage-services-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vboxx.eu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vboxx.eu/blog/online-storage-encrypted/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallstreetmojo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wallstreetmojo.com/top-cloud-storage-providers-for-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whatarethebest.com/cloud-storage-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.which.co.uk/reviews/antivirus-software-packages/article/how-to-choose-the-best-cloud-storage-service-axxCf2X0KTc3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/cloud-storages/country/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpexplainer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wpexplainer.com/proton-tutorials/pcloud-vs-proton-drive-swiss-cloud-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "znetlive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.znetlive.com/blog/top-4-considerations-to-choose-the-best-cloud-storage-solution/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

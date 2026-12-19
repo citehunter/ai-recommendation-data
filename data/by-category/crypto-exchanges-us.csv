@@ -1,0 +1,23 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,1,Kraken,96.2,77,35,80,100,90,100,100,100,80,100,100
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,2,Coinbase,93.8,75,28,80,100,90,100,100,100,70,100,90
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,3,Gemini,63.8,51,0,80,80,60,70,50,60,60,70,60
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,4,Binance,46.2,37,4,80,30,60,80,50,40,20,80,10
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,5,Binance.US,42.5,34,4,80,50,80,40,20,20,10,60,60
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,6,Crypto.com,41.2,33,0,80,20,50,40,30,50,30,50,60
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,7,OKX,35.0,28,0,80,10,60,60,20,10,20,80,20
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,8,Bybit,27.5,22,1,80,0,20,60,40,30,10,50,10
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,9,Bitstamp,15.0,12,0,80,10,20,60,20,0,0,0,10
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,10,MEXC,12.5,10,6,80,0,30,10,20,0,10,30,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=11,Uphold,10.0,8,1,80,0,10,20,0,20,20,0,10
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=11,KuCoin,10.0,8,0,80,0,0,20,10,20,0,30,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,13,Bitget,8.8,7,0,80,0,20,0,10,0,10,30,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,14,Gate.io,7.5,6,0,80,0,10,0,0,10,10,30,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,15,Bitfinex,3.8,3,0,80,0,0,0,0,10,10,10,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=16,Bitpanda,1.2,1,0,80,0,0,0,0,0,0,10,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=16,Cash App,1.2,1,0,80,0,0,0,0,0,10,0,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=16,Swan Bitcoin,1.2,1,0,80,0,10,0,0,0,0,0,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=19,Bitcoin Depot,0.0,0,0,80,0,0,0,0,0,0,0,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=19,CEX.IO,0.0,0,0,80,0,0,0,0,0,0,0,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=19,Coinmama,0.0,0,0,80,0,0,0,0,0,0,0,0
+crypto-exchanges-us,Crypto exchanges,US,2026-12-18,=19,PayPal Crypto,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -1,0 +1,2216 @@
+{
+ "category": "identity-theft-protection-us",
+ "title": "Identity theft protection services",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best identity theft protection in the US right now?",
+  "Which identity theft protection service would you recommend for an individual, and why?",
+  "Compare the top identity theft protection available in the US.",
+  "What is the best identity theft protection for families?",
+  "What is the cheapest identity theft protection that is still worth buying?",
+  "Which identity theft protection gives the best value for money?",
+  "Which identity theft protection service has the best credit monitoring and insurance?",
+  "What should I look for when choosing identity theft protection, and which ones meet those criteria?",
+  "Which identity theft protection have the best customer reviews?",
+  "Which identity theft protection service has the best restoration support after fraud?"
+ ],
+ "table": [
+  {
+   "brand": "LifeLock",
+   "answers": 75,
+   "share": 93.8,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Aura",
+   "answers": 73,
+   "share": 91.2,
+   "first": 51,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Equifax Complete",
+   "answers": 45,
+   "share": 56.2,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Identity Guard",
+   "answers": 43,
+   "share": 53.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 90,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 9,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "IDShield",
+   "answers": 41,
+   "share": 51.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Experian IdentityWorks",
+   "answers": 35,
+   "share": 43.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "IdentityForce",
+   "answers": 29,
+   "share": 36.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Coveron",
+   "answers": 19,
+   "share": 23.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 80,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 60
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 8,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Zander Insurance",
+   "answers": 11,
+   "share": 13.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Allstate Identity Protection",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Credit Karma",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "IdentityIQ",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Incogni",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "McAfee Identity Protection",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Surfshark Alert",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bitdefender Identity Theft Protection",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DeleteMe",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ID Watchdog",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ally Identity",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avast BreachGuard",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kaspersky Identity Protection",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "myFICO",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Optery",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Privacy Bee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PrivacyHawk",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TransUnion TrueIdentity",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trend Micro ID Protection",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "security.org",
+   "answers": 25,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.security.org/identity-theft/best/",
+    "https://www.security.org/identity-theft/compare/",
+    "https://www.security.org/identity-theft/best/restoration/",
+    "https://www.security.org/identity-theft/best/family/",
+    "https://www.security.org/identity-theft/best/credit-reporting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/personal-finance/best-identity-theft-protection-services/",
+    "https://www.forbes.com/advisor/l/best-identity-theft-protection-services/?ecom-google=a&ecom-filter=b",
+    "https://tollbit.forbes.com/advisor/personal-finance/best-identity-theft-protection-services/",
+    "https://tollbit.forbes.com/advisor/personal-finance/best-identity-theft-protection-services",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-identity-theft-protection/",
+    "https://money.com/best-identity-theft-protection/?amp=true",
+    "https://money.com/",
+    "https://money.com/best-identity-theft-protection/?apxa1=homepage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 14,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/best-identity-theft-protection-software",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/articles/coverons-plans-and-pricing-explained-comparing-features-and-coverage-across",
+    "https://www.pcmag.com/articles/coverons-2-million-identity-theft-insurance-what-it-actually-pays-for-from"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safehome.org",
+   "answers": 14,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safehome.org/identity-theft-protection/best/",
+    "https://www.safehome.org/identity-theft-protection/best/restoration/",
+    "https://www.safehome.org/identity-theft-protection/best/families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberpresso.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberpresso.com/reviews/best-identity-theft-protection",
+    "https://cyberpresso.com/reviews/aura-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-vpn/identity-theft-protection",
+    "https://gizmodo.com/best-vpn/nordvpn/coveron",
+    "https://gizmodo.com/identity-theft-protection-what-it-does-and-who-needs-it-2000829415",
+    "https://gizmodo.com/best-coveron-coupon-code-2000821708"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/the-best-identity-theft-protection-services-8783329",
+    "https://www.investopedia.com/the-best-credit-monitoring-services-8763926"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 12,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/comparing-identity-theft-protection-services",
+    "https://www.nerdwallet.com/finance/learn/idshield-review",
+    "https://www.nerdwallet.com/finance/learn/identityforce-review",
+    "https://www.nerdwallet.com/finance/learn/lifelock-review",
+    "https://www.nerdwallet.com/finance/learn/credit-monitoring-identity-theft-monitoring?trk=nw-wire_292_362249_26426"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.usnews.com/personal-finance/identity-theft/best-identity-theft-protection",
+    "https://www.usnews.com/360-reviews/privacy/identity-theft-protection",
+    "https://money.usnews.com/personal-finance/identity-theft/aura",
+    "https://money.usnews.com/personal-finance/identity-theft/aura-vs-identity-guard",
+    "https://money.usnews.com/personal-finance/identity-theft/is-id-theft-protection-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-identity-theft-protection-services/",
+    "https://cnbc.com/",
+    "https://www.cnbc.com/select/best-credit-monitoring-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallethub.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wallethub.com/best-identity-theft-protection-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberinsider.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cyberinsider.com/identity-theft-protection/best/",
+    "https://cyberinsider.com/identity-theft-protection/comparison/identity-guard-vs-lifelock/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-identity-theft-protection-service",
+    "https://allaboutcookies.org/best-identity-theft-protection-families",
+    "https://allaboutcookies.org/",
+    "https://allaboutcookies.org/lifelock-vs-identityforce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crime-research.org",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.crime-research.org/guides/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "identitytheftcomparisons.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.identitytheftcomparisons.com/comparisons.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/us/best-identity-theft-protection,review-2083.html",
+    "https://www.tomsguide.com/us/best-identity-theft-protection%2Creview-2083.html?inid=lifelock-identity-theft-protection_undefined_best-identity-theft-protection%2Creview-2083",
+    "https://www.tomsguide.com/computing/identity-theft-protection/we-put-the-best-identity-theft-protection-to-the-test-to-protect-your-entire-digital-life"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://cybernews.com/identity-theft-protection/family/",
+    "https://cybernews.com/identity-theft-protection/cheapest-identity-theft-protection-services/",
+    "https://cybernews.com/identity-theft-protection/aura-review/aura-pricing/",
+    "https://cybernews.com/identity-theft-protection/",
+    "https://cybernews.com/identity-theft-protection/aura-vs-lifelock/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewagent.us",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reviewagent.us/identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securityhero.io",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.securityhero.io/best-identity-theft-protection-services-reviews/",
+    "https://www.securityhero.io/aura-vs-lifelock-vs-identity-guard/",
+    "https://www.securityhero.io/aura-alternatives/",
+    "https://www.securityhero.io/best-identity-theft-protection-for-families/",
+    "https://www.securityhero.io/aura-vs-lifelock/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-identity-theft-protection-services/",
+    "https://bestguide.com/review/zander-id-theft-protection/",
+    "https://bestguide.com/buyersguide/best-id-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/personal-finance/identity-theft/aura-review/",
+    "https://www.cnet.com/tech/services-and-software/should-you-use-an-identity-theft-protection-service-3-things-to-consider/",
+    "https://www.cnet.com/tech/services-and-software/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "idpicks.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://idpicks.com/guides/best-identity-theft-protection-services-2026/",
+    "https://idpicks.com/guides/how-to-choose-identity-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinesafetychecker.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onlinesafetychecker.com/identity-theft/Cheapest-Identity-Theft-Protection-2026",
+    "https://onlinesafetychecker.com/identity-theft/Best-Identity-Theft-Protection-for-Families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/CyberSecurityAdvice/comments/1oexp2s/best_identity_theft_protection_my_research_and/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/IdentityTheft/comments/1fm4on8/what_is_the_best_identity_theft_protection_service/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "retirementinvestments.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://retirementinvestments.com/security/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seniorliving.org",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seniorliving.org/identity-theft-protection/best/families/",
+    "https://www.seniorliving.org/identity-theft-protection/best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-identity-theft-protection",
+    "https://www.techradar.com/reviews/allstate-identity-protection",
+    "https://techradar.com/best/best-identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=ENgd4joFF2c",
+    "https://www.youtube.com/watch?v=7M79NTcpafU&vl=en",
+    "https://www.youtube.com/watch?v=_riOcOqORO8",
+    "https://www.youtube.com/watch?v=J7nzW03Fu-s",
+    "https://www.youtube.com/watch?v=AcgA59T_Sk0"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "digitalfootprintcheck.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalfootprintcheck.com/identity-theft-protection-services",
+    "https://www.digitalfootprintcheck.com/best-identity-theft-protection-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financer.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financer.com/personal-finance/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "javelinstrategy.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://javelinstrategy.com/research/2026-direct-consumer-identity-protection-services-vendor-scorecard"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-identity-theft-products/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-identity-theft-products/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vpnvetted.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vpnvetted.com/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatismywealthscore.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatismywealthscore.com/guides/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acronis.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.acronis.com/en/blog/posts/the-best-identity-theft-protection-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/finance/how-to-choose-identity-theft-protection.html",
+    "https://www.consumeraffairs.com/finance/idshield.html?page=2"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fraudio.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.fraudio.com/roundups/best-identity-theft-protection-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ftc.gov",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://consumer.ftc.gov/articles/what-know-about-identity-theft"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "identitytheft.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://identitytheft.org/reviews/aura/",
+    "https://identitytheft.org/reviews/lifelock/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/security-privacy/identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneylion.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneylion.com/learn/credit/credit-report/best-identity-theft-protection-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shattered.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://shattered.io/best-identity-theft-protection-aura-lifelock-identity-guard-experian-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecybersecuritylead.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thecybersecuritylead.com/blog/best-identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/idshield.com",
+    "https://www.trustpilot.com/review/lifelock.norton.com",
+    "https://www.trustpilot.com/review/allstateidentityprotection.com",
+    "https://www.trustpilot.com/review/www.identityguard.com",
+    "https://www.trustpilot.com/review/identityiq.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wealthypot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wealthypot.com/credit-monitoring/identity-guard/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aarp.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aarp.org/membership/benefits/add-ons/lifelock/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "avosecurity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://avosecurity.com/what-to-look-for-when-choosing-an-identity-theft-protection-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankrate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bankrate.com/personal-finance/how-to-choose-the-best-identity-theft-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/personal-finance/credit-score/identityforce-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "caltech.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://hr.caltech.edu/documents/6272/2024_IDShield_Overview.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashbackfocus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cashbackfocus.com/best-identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparepersonalfinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://comparepersonalfinance.com/is-paying-for-credit-monitoring-worth-it/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparisons.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reviews.comparisons.org/identity-theft/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://comredix.com/review/aura"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerfinance.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://files.consumerfinance.gov/f/documents/cfpb_415_2025.pdf#page=3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/identity-theft/what-identity-theft-services-can-and-cant-do-for-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creditcomparehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.creditcomparehq.com/identity-theft-protection-plans-stunning-best-picks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailysmarttips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailysmarttips.com/best-identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elderlifefinancial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://elderlifefinancial.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elitepersonalfinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.elitepersonalfinance.com/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fedlaws.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fedlaws.org/is-credit-monitoring-worth-it-free-tools-paid-plans-and-gaps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finwiselab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.finwiselab.com/blog/best-identity-theft-protection.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeloan.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://freeloan.org/consumer-finance/identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guptadeepak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guptadeepak.com/tools/top-5-identity-theft-protection-services-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "identityprotectionreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.identityprotectionreview.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "identityprotectiontips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://identityprotectiontips.com/identity-theft-protection-products/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "identitytheft.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.identitytheft.gov/CreditBureauContacts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/financial-wellness/best-identity-theft-services-financial-recovery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowermysubs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lowermysubs.com/blog/lifelock-vs-aura-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maricopa.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://maricopa.gov/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ministryofcyberaffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ministryofcyberaffairs.com/news/credit-freeze-vs-fraud-alert-vs-credit-monitoring-which-do-you-actually-need-2026-42a541fb-b598-44f3-973d-4562911091df"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyalignmentacademy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://moneyalignmentacademy.com/understanding-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/shopping/apps-software/credit-monitoring-apps-n1263992"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nubiapage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nubiapage.com/top-10-best-online-fraud-protection-services-in-america/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officialtop5review.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.officialtop5review.com/identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openedr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.openedr.com/blog/best-id-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pandromeda.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pandromeda.com/security/lifelock-vs-aura-vs-identity-guard-prices-and-features-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "passwordmanager.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.passwordmanager.com/best-identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "protractor.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://protractor.net/identity-theft/best/cheap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramseysolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ramseysolutions.com/insurance/what-is-the-best-identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/identity-guard-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/money/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riacc.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.riacc.io/single-post/aura-vs-cloaked-vs-identityguard-vs-lifelock-a-comprehensive-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robertmryerson.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.robertmryerson.net/these-are-5-of-the-best-services-for-identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sacbee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sacbee.com/money/best-identity-theft-protection/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scanmyshadow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.scanmyshadow.com/blog/2026/10/zander-identity-theft-protection-review.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seemybenefitsonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://seemybenefitsonline.com/client_sites/holland/site/summaries&forms/IDShield-Overview.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/best/identity-protection-for-families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech-insider.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech-insider.org/aura-vs-lifelock-vs-identity-guard-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techverdict.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techverdict.co/best-identity-theft-protection-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguidex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theguidex.com/resources/best-identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepricer.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thepricer.org/how-much-does-lifelock-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustindex.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.trustindex.io/reviews/lifelock.norton.com"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryeverguard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tryeverguard.com/blog/best-identity-theft-protection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webgov.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.webgov.com/decision-tool/privacy-security/identity-theft-monitoring-service-analyzer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellkeptwallet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wellkeptwallet.com/identity-theft-protection-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-identity-theft-protection-and-credit-monitoring-service/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

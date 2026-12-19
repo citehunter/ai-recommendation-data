@@ -1,0 +1,3117 @@
+{
+ "category": "portable-monitors-us",
+ "title": "Portable monitors",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best portable monitors in the US right now?",
+  "Which portable monitor would you recommend for working on a laptop while traveling, and why?",
+  "Compare the top portable monitors available in the US.",
+  "What is the best budget portable monitor?",
+  "Which portable monitor is best for gaming on the go?",
+  "Which portable monitors give the best value for money?",
+  "What is the best portable monitor for a MacBook with a single USB-C cable?",
+  "What should I look for when choosing a portable monitor, and which ones meet those criteria?",
+  "Which portable monitors have the best customer reviews?",
+  "Which portable monitor has the best picture quality and is the lightest to carry?"
+ ],
+ "table": [
+  {
+   "brand": "ASUS",
+   "answers": 62,
+   "share": 77.5,
+   "first": 27,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "ViewSonic",
+   "answers": 50,
+   "share": 62.5,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Arzopa",
+   "answers": 47,
+   "share": 58.8,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 40,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 4,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Lenovo",
+   "answers": 34,
+   "share": 42.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Dell",
+   "answers": 28,
+   "share": 35.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "espresso Displays",
+   "answers": 23,
+   "share": 28.8,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "MSI",
+   "answers": 17,
+   "share": 21.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "KYY",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "UPERFECT",
+   "answers": 14,
+   "share": 17.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "AOC",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HP",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "LG",
+   "answers": 9,
+   "share": 11.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MNN",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "InnoView",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mobile Pixels",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Cocopar",
+   "answers": 4,
+   "share": 5.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Acer",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "SideTrak",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "INNOCN",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Plugable",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "JSAUX",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lepow",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EVICIV",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ingnok",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xebec",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BenQ",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "C-Force",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Corsair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Desklab",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dopesplay",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Elecrow",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FOPO",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "G-STORY",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "GeChic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gigabyte",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Intehill",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kwumsy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Limink",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Magedok",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Monoprice",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NexDock",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Philips",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pixio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Razer",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ricoh",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Samsung",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sceptre",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sotsu",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sunfounder",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Teamgee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Verbatim",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Viotek",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vissles",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wacom",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wimaxit",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ZSCMALLS",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 33,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-portable-monitors",
+    "https://pcmag.com/",
+    "https://uk.pcmag.com/monitors/124687/the-best-portable-monitors",
+    "https://www.pcmag.com/lists/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rtings.com",
+   "answers": 32,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/monitor/reviews/best/by-size/portable",
+    "https://www.rtings.com/monitor/reviews/lg/gram-view-16",
+    "https://www.rtings.com/monitor/reviews/dell/p1425",
+    "https://www.rtings.com/monitor/reviews/espresso/pro-15",
+    "https://www.rtings.com/monitor/reviews/asus/rog-strix-xg16ahpe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 17,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=FC-N_NWgClo",
+    "https://www.youtube.com/watch?v=KaBxknjx5oI",
+    "https://www.youtube.com/watch?v=EUa9jO6Uqm8",
+    "https://www.youtube.com/watch?v=Osqu6hmvplU",
+    "https://www.youtube.com/watch?v=0JXKv4uuqIQ"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/computing/best-portable-monitor-for-2026/",
+    "https://www.cnet.com/tech/computing/i-tested-23-portable-monitors-my-results-prove-you-shouldnt-shop-by-specs-alone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomshardware.com",
+   "answers": 14,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://www.tomshardware.com/monitors/portable-monitors/vaio-releases-the-worlds-lightest-portable-monitor",
+    "https://www.tomshardware.com/monitors/portable-monitors/viewsonic-vx1655-4k-oled-portable-monitor-review-4k-oled-goodness-in-a-slim-package"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-portable-monitor/",
+    "https://www.nytimes.com/wirecutter/reviews/best-portable-monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 13,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/news-best-portable-monitors-laptops-2026/",
+    "https://techrepublic.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-portable-monitors/",
+    "https://www.wired.com/story/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmochina.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gizmochina.com/2026/12/01/best-portable-monitors-travel-oled-4k-lightweight/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "monitormaven.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://monitormaven.com/best/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/1787210/best-portable-monitors.html",
+    "https://www.pcworld.com/article/1377172/best-usb-c-monitors.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/news/best-portable-monitor",
+    "https://www.techradar.com/pro/the-best-portable-monitor-deals-an-extra-screen-you-can-carry-around-with-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "displayninja.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.displayninja.com/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcombact.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techcombact.com/best-portable-monitor-for-laptop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usgs.gov",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://astrogeology.usgs.gov/pygeoapi/www.tomshardware.com/best-picks/best-portable-monitors",
+    "https://astrogeology.usgs.gov/pygeoapi/www.gamesradar.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.yahoo.com/computing/article/best-portable-monitor-132539410.html",
+    "https://www.yahoo.com/tech/best-portable-monitor-132539410.html",
+    "https://tech.yahoo.com/article/best-portable-monitor-120050851.html",
+    "https://tech.yahoo.com/articles/10-best-budget-expensive-portable-200200397.html",
+    "https://tech.yahoo.com/computing/articles/best-portable-monitors-2025-163014964.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/reviews/best-portable-monitors",
+    "https://edition.cnn.com/cnn-underscored/reviews/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sfgate.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sfgate.com/shopping/article/best-portable-monitors-21351812.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-gadgeteer.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://the-gadgeteer.com/2026/11/18/the-best-portable-monitors-for-a-second-screen-anywhere/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegreatreviewer.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thegreatreviewer.com/tech-accessories-reviews/best-portable-monitors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theoryroad.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theoryroad.com/insights/best-portable-monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "applescoop.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://applescoop.org/story/best-portable-monitors-macbook-ipad-2026-usb-c-one-cable"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asumetech.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://asumetech.com/2026/10/14/best-portable-monitors-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover/best-selling/best-selling-portable-monitors/pcmcat1750348739782",
+    "https://www.bestbuy.com/site/shop/black-friday-deals-on-portable-monitor",
+    "https://www.bestbuy.com/site/shop/best-portable-monitor",
+    "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat1750348739782&id=pcat17071&qp=parent_monitormaximumresolution_facet%3DParent+Monitor+Maximum+Resolution~Full+HD&st=categoryid%24pcmcat1750348739782"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestpcmonitor.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestpcmonitor.com/?p=6377"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newegg.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newegg.com/insider/portable-monitor-buying-guide",
+    "https://www.newegg.com/insider/best-portable-monitors-holiday-travel",
+    "https://www.newegg.com/p/pl?d=oled+portable+monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ranks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.the-ranks.com/rankings/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/portable-monitors-11686125"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adorama.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.adorama.com/lists/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-portable-monitors-for-travel/",
+    "https://chgr.org/best-portable-monitors-for-laptops/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dognotebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dognotebook.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/blog/best-portable-monitor-for-laptop-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gamepadtest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gamepadtest.com/best-portable-gaming-monitors/",
+    "https://gamepadtest.com/choose-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "izreview.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.izreview.com/best-monitor-for-mac/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadstoolslab.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nomadstoolslab.com/best-portable-monitors-for-digital-nomads-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productbible.com/blog/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/digitalnomad/comments/1yenf95/portable_monitor_suggestions_under_200/",
+    "https://www.reddit.com/r/sffpc/comments/17uvere/best_portable_monitor_for_gaming/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rigworthy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://rigworthy.com/guides/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technobezz.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technobezz.com/best/best-portable-monitors-24n",
+    "https://www.technobezz.com/best/innocn-cb32u1-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyelevation.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technologyelevation.com/2026/11/best-portable-monitor-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acfc.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://acfc.org/best-portable-monitors-for-macbook-users/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amazon.com/clp/B0DT44HPT3",
+    "https://www.amazon.com/ARZOPA-Portable-Monitor-15-6-1080P/dp/B0CH9XW8RK",
+    "https://www.amazon.com/s?mltAsin=B07ZLY26FW",
+    "https://www.amazon.com/s?k=portable+monitor&i=electronics&rh=p_85%3A2470955011&s=review-rank"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "beatcopgame.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beatcopgame.com/best-portable-monitors-for-macbook/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benchmarksetups.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://benchmarksetups.com/best-portable-monitors-what-to-check-first/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestreviews.com/computer/monitors/best-portable-computer-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterbuybase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://betterbuybase.com/usb-c-monitor-buying-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2119644/best-budget-expensive-portable-monitors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/electronics-computers/computer-monitors/best-portable-monitors-for-your-laptop-a7760268965/",
+    "https://www.consumerreports.org/cro/computer-monitors/buying-guide.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cripsywire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cripsywire.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdrecap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://crowdrecap.com/portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailytut.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dailytut.com/product-reviews/best-4k-portable-usb-c-monitors.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealectric.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dealectric.com/best-portable-monitor-for-macbook-pro-16"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "droid4x.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://droid4x.com/best-portable-monitors-for-console-gaming-on-the-go/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eneba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.eneba.com/hub/gaming-gear/best-portable-gaming-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extendmydisplay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://extendmydisplay.com/choosing-the-best-portable-monitor-for-your-macbook-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fccj.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.fccj.org/best-portable-monitors-for-gaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flapen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://flapen.com/research/us/electronics/portable-monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "followin.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://followin.io/feed/24589669"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fone.tips",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fone.tips/best-portable-monitor-for-macbook-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontdeskreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://frontdeskreview.com/gear/portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "galido.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://galido.net/blog/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gamesradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gamesradar.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gearexplained.com/guides/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gurugamer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gurugamer.com/pc-console/best-portable-monitors-for-gamers-in-2026-tested-with-consoles-pcs-26757"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hardwareschotte.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.hardwareschotte.de/tests/Portable-Monitore"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "harvardapparatusregen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.harvardapparatusregen.com/best-portable-monitors-for-laptops/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hchsonline.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hchsonline.org/best-portable-monitors-for-travel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heldgames.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://heldgames.com/guides/best-portable-monitors-handheld-gaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "huntgamingpc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://huntgamingpc.com/best-budget-portable-monitor-for-gaming/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ign.com/articles/best-portable-monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiddofspeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.kiddofspeed.com/best-portable-monitors-for-laptops/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knowledgelib.io/consumer-electronics/monitors/portable-monitors/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krgv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.krgv.com/news/consumer-reports-portable-laptop-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loiterpoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://loiterpoint.com/articles/best-portable-monitors.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://medium.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "misec.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://misec.net/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neverendingfieldtrip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://neverendingfieldtrip.com/portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ngxptech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ngxptech.com/best-portable-monitor-buying-guide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "note.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://note.com/mocchan/n/n33da5da6eea6?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "overeview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://overeview.com/best-portable-gaming-monitor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovrclock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ovrclock.com/best-portable-monitors-for-macbooks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcbuildhelper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pcbuildhelper.com/article/best-portable-monitor-for-gaming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcwelt.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.pcwelt.de/article/3074972/beste-portable-monitor-test.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peppereyes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://peppereyes.com/vetted/15-best-portable-external-monitors-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popularmechanics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popularmechanics.com/technology/g38006381/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "portablemonitorgearhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://portablemonitorgearhq.com/blog/best-small-slim-lightweight-portable-monitors-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "price.review",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://price.review/articles/best-portable-monitors-under-300"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pwice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pwice.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/15-best-portable-monitors-for-gaming-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sabertoothgames.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sabertoothgames.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slopsheets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://slopsheets.com/comparisons/portable-monitors-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sortedgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sortedgear.com/gear/setup/display-compute/best-portable-monitors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssa-digital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ssa-digital.com/faq/the-ultimate-guide-to-choosing-the-best-portable-monitor-for-mobile-office.html",
+    "https://www.ssa-digital.com/faq/ideal-screen-size-recommendation-for-portable-monitors.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackandvalue.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stackandvalue.com/best-portable-monitors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbarrista.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techbarrista.com/best-portable-monitor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbytehaven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techbytehaven.com/best-portable-monitor-for-laptop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techengage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techengage.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techmoca.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techmoca.com/best-portable-monitor-macbook-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "testbeforeyoubuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://testbeforeyoubuy.com/guides/monitors/best-portable-monitor.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thirstybear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thirstybear.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisusb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thisusb.com/guides/best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tonyreviewsthings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.tonyreviewsthings.com/best-portable-monitors-under-150-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "virtual-pc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.virtual-pc.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webflow.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://webflow.io/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wemustbegeeks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.wemustbegeeks.com/best-portable-monitors-for-remote-work-and-travel-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whoismcafee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whoismcafee.com/best-portable-monitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://2.zoppoz.workers.dev/https/www.pcmag.com/picks/the-best-portable-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workorbithq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://workorbithq.com/portable-monitor-for-remote-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldisround.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.worldisround.com/best-portable-monitors-for-laptops/",
+    "https://www.worldisround.com/best-portable-monitors-for-travel/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

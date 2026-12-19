@@ -1,0 +1,2647 @@
+{
+ "category": "crypto-exchanges-us",
+ "title": "Crypto exchanges",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best crypto exchanges in the US right now?",
+  "Which crypto exchange would you recommend for beginners in the US, and why?",
+  "Compare the top crypto exchanges available in the US.",
+  "What is the crypto exchange with the lowest fees?",
+  "Which crypto exchange is the most secure and trusted?",
+  "Which crypto exchanges gives the best value for money?",
+  "What is the best crypto exchange for advanced traders in the US?",
+  "What should I look for when choosing crypto exchanges, and which ones meet those criteria?",
+  "Which crypto exchanges have the best customer reviews?",
+  "Which crypto exchange has the widest selection of coins available to US customers?"
+ ],
+ "table": [
+  {
+   "brand": "Kraken",
+   "answers": 77,
+   "share": 96.2,
+   "first": 35,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Coinbase",
+   "answers": 75,
+   "share": 93.8,
+   "first": 28,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Gemini",
+   "answers": 51,
+   "share": 63.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Binance",
+   "answers": 37,
+   "share": 46.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 10
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Binance.US",
+   "answers": 34,
+   "share": 42.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Crypto.com",
+   "answers": 33,
+   "share": 41.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "OKX",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Bybit",
+   "answers": 22,
+   "share": 27.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bitstamp",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "MEXC",
+   "answers": 10,
+   "share": 12.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Uphold",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "KuCoin",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitget",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gate.io",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitfinex",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitpanda",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cash App",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Swan Bitcoin",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitcoin Depot",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CEX.IO",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Coinmama",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PayPal Crypto",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "nerdwallet.com",
+   "answers": 23,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/investing/best/crypto-exchanges-platforms",
+    "https://www.nerdwallet.com/investing/reviews/robinhood"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 16,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/best-crypto-exchanges-5071855",
+    "https://www.investopedia.com/the-best-online-brokers-for-crypto-trading-8765274",
+    "https://www.investopedia.com/coinbase-vs-robinhood-5176293"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinbureau.com",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coinbureau.com/review/best-crypto-exchanges",
+    "https://coinbureau.com/analysis/best-crypto-exchange-with-lowest-fees",
+    "https://coinbureau.com/analysis/best-crypto-exchanges-usa",
+    "https://coinbureau.com/analysis/safest-crypto-exchanges",
+    "https://coinbureau.com/analysis/best-crypto-exchanges-for-active-traders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 14,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/investing/cryptocurrency/best-crypto-exchanges/",
+    "https://forbes.com/",
+    "https://www.forbes.com/advisor/investing/cryptocurrency/best-crypto-exchanges-zx1fa1-2",
+    "https://www.forbes.com/advisor/investing/cryptocurrency/best-crypto-exchanges-zx1fa1-2/",
+    "https://www.forbes.com/advisor/investing/cryptocurrency/crypto-exchange-account-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptoslate.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cryptoslate.com/crypto-exchanges/usa/",
+    "https://cryptoslate.com/crypto-exchanges/",
+    "https://cryptoslate.com/",
+    "https://cryptoslate.com/crypto-exchanges/safest/",
+    "https://cryptoslate.com/crypto-exchanges/kraken-vs-coinbase/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-crypto-exchanges/",
+    "https://money.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinledger.io",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coinledger.io/tools/lowest-fee-crypto-exchanges",
+    "https://coinledger.io/tools/best-crypto-exchanges-for-beginners",
+    "https://coinledger.io/tools/best-us-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinperps.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.coinperps.com/learn/best-crypto-exchanges-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blockchainreporter.net",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blockchainreporter.net/best-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinlaw.io",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coinlaw.io/best-cryptocurrency-exchanges-in-the-us/",
+    "https://coinlaw.io/how-to-choose-a-crypto-exchange/",
+    "https://coinlaw.io/crypto-exchange-with-lowest-fees/",
+    "https://coinlaw.io/coinbase-vs-kraken-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinmarketcap.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coinmarketcap.com/rankings/exchanges/",
+    "https://coinmarketcap.com/community/articles/6a21ceb5ff9b4a7bd4c22c98/",
+    "https://coinmarketcap.com/exchanges/kraken/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datawallet.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.datawallet.com/crypto/best-crypto-exchanges-usa",
+    "https://www.datawallet.com/crypto/kraken-vs-binance",
+    "https://www.datawallet.com/crypto/best-low-fee-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investingoal.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://investingoal.com/crypto/exchange/safe/",
+    "https://investingoal.com/crypto/exchange/beginner/",
+    "https://investingoal.com/crypto/exchange/regulated/",
+    "https://investingoal.com/crypto/exchange/altcoin/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spark.money",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.spark.money/tools/crypto-exchange-fee-comparison",
+    "https://www.spark.money/tools/crypto-exchange-security-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/personal-finance/investing/article/best-crypto-exchanges-154453640.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coingecko.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.coingecko.com/en/exchanges/country/united-states",
+    "https://www.coingecko.com/en/exchanges",
+    "https://coingecko.com/en/exchanges",
+    "https://coingecko.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finder.com/cryptocurrency/exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finpresso.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://finpresso.com/reviews/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowcountryledger.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lowcountryledger.com/p/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/CryptoExchange/comments/1qcls4h/which_crypto_exchange_has_the_best_reputation/",
+    "https://www.reddit.com/r/CryptoCurrency/comments/1kr3aln/which_exchange_has_the_lowest_fees_when_selling/",
+    "https://www.reddit.com/r/BitcoinUK/comments/1al4dno/which_crypto_exchange_is_the_safest_to_keep_my/",
+    "https://www.reddit.com/r/CryptoCurrency/comments/sirj6z/exchange_with_best_customer_service/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=OCFp9xxDkgQ",
+    "https://www.youtube.com/watch?v=7AqZJGMHzvI",
+    "https://www.youtube.com/watch?v=-r5TM86SQ3w",
+    "https://www.youtube.com/watch?v=gR-P2HUxX6Y&vl=en",
+    "https://www.youtube.com/shorts/0DFc0hl-LPg"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bitbo.io",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bitbo.io/buy/low-fees/",
+    "https://bitbo.io/buy/kraken-vs-gemini/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forexbrokers.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forexbrokers.com/guides/crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lakebtc.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lakebtc.com/best-crypto-exchanges/",
+    "https://lakebtc.com/crypto-exchange-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rebellionresearch.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rebellionresearch.com/lowest-crypto-exchange-fees-in-2026-binance-okx-blofin-bybit-kraken-and-bitget-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tokentax.co",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tokentax.co/blog/best-crypto-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trillions-club.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://trillions-club.com/best/crypto-exchanges-low-fees/",
+    "https://trillions-club.com/best/secure-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trivelope.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trivelope.com/the-most-effective-crypto-exchanges-for-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/kraken.com",
+    "https://www.trustpilot.com/review/binance.us",
+    "https://www.trustpilot.com/review/coinbase.com",
+    "https://www.trustpilot.com/review/crypto.com",
+    "https://www.trustpilot.com/review/binance.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "alphafinance.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://alphafinance.io/crypto-exchanges/united-states/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altfins.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://altfins.com/best/crypto-trading-and-investing/best-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/crypto-exchange-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestguide.com/blog/how-to-choose-crypto-exchange/",
+    "https://bestguide.com/blog/how-to-choose-a-crypto-exchange/",
+    "https://bestguide.com/buyersguide/best-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcoinfoundation.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://bitcoinfoundation.org/news/uncategorised/top-6-platforms-to-buy-bitcoin-in-the-us-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blocklr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blocklr.com/guides/best-crypto-exchanges-2026/",
+    "https://blocklr.com/exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coindesk.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://downloads.coindesk.com/cd3/CDI/CoinDesk-Eligible-Exchange-List.pdf#page=1",
+    "https://www.coindesk.com/research/exchange-benchmark"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinpaprika.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coinpaprika.com/exchanges",
+    "https://coinpaprika.com/exchanges/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinscipher.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coinscipher.com/crypto-exchanges/best-crypto-exchanges-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinsutra.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://coinsutra.com/usa-digital-assets-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinvetted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coinvetted.com/",
+    "https://coinvetted.com/studies/exchange-fees-and-security"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crypto-master.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.crypto-master.io/blog/crypto-exchange-comparison-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dappatlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dappatlas.com/best/crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fxranking.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.fxranking.com/en-us/best-brokers/by-markets-and-instruments/crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/cryptocurrency-exchanges",
+    "https://www.g2.com/categories/cryptocurrency-exchanges?open_modal_url=%2Fproducts%2Face-adenasoft-crypto-exchange-solution%2Fwishlists%3Fhost_path%3D%252Fcategories%252Fcryptocurrency-exchanges&order=g2_score"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "koinly.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://koinly.io/blog/crypto-exchange-with-lowest-fees/",
+    "https://koinly.io/blog/best-crypto-exchange-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneywise.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneywise.com/investing/reviews/kraken-vs-binance",
+    "https://moneywise.com/investing/cryptocurrency/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plisio.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://plisio.net/crypto/best-crypto-exchanges-in-the-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robinhood.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://cdn.robinhood.com/assets/robinhood/legal/rhc-fee-schedule.pdf#page=1",
+    "https://robinhood.com/us/en/support/articles/360001284423/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidebysidecrypto.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sidebysidecrypto.com/blog/blog-post-1-lowest-fees.html",
+    "https://sidebysidecrypto.com/blog/07-safest-crypto-exchange.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skrumble.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://skrumble.com/crypto-exchanges/best-in/united-states/",
+    "https://skrumble.com/tools/fee-calculator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tradersunion.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tradersunion.com/best-crypto-exchanges/in-the-us/",
+    "https://tradersunion.com/brokers/crypto/view/coinbase/is-it-safe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usethebitcoin.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://usethebitcoin.com/trading/top-12-crypto-trading-platforms-with-low-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airdropalert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://airdropalert.com/blogs/best-crypto-exchange-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alphapoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://alphapoint.com/blog/how-much-are-crypto-exchange-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analyticsinsight.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/the-most-trusted-and-secure-crypto-exchanges-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asktraders.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.asktraders.com/broker/crypto-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aurexintel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aurexintel.com/insights/best-crypto-exchanges-us-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "banksforcrypto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://banksforcrypto.com/how-to-choose-a-crypto-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benzinga.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.benzinga.com/money/safest-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestinfocrypto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestinfocrypto.com/guides/coinbase-vs-kraken-vs-gemini-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcoin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bitcoin.com/exchanges/safest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcoin.tax",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bitcoin.tax/blog/the-five-best-us-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcointalk.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bitcointalk.org/index.php?topic=5371164.0"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitdegree.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bitdegree.org/crypto/tutorials/how-to-choose-a-crypto-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitorgs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bitorgs.com/journal/how-to-choose-a-crypto-exchange-2026-checklist"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blockadvisor.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.blockadvisor.ai/blog/best-crypto-exchange-for-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brokersandexchanges.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brokersandexchanges.com/fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brokervy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brokervy.com/blog/best-crypto-exchanges-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "btcgt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.btcgt.com/en/best/best-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/personal-finance/best-crypto-trading-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesspara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://businesspara.com/how-to-choose-cryptocurrency-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ccn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ccn.com/is-it-safe-what-ai-tells-buyers-about-30-crypto-exchanges-and-wallets/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cex101.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cex101.com/en/articles/best-exchange-low-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cftc.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cftc.gov/sites/default/files/2022-10/DigitalAssetRedFlags.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chainup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.chainup.com/blog/choose-crypto-exchange-fees-security-liquidity-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coincentral.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coincentral.com/the-most-trusted-and-secure-crypto-exchanges-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coincheckup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://coincheckup.com/blog/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinchoose.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coinchoose.com/exchanges/best-crypto-exchanges-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinclarity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coinclarity.com/most-secure-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coincodecap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://coincodecap.com/trusted-crypto-exchange-reviews-by-users-which-apps-have-the-highest-real-ratings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coincompass.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coincompass.co/best/active-traders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coingape.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coingape.com/crypto-exchanges/low-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coinmarketfees.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coinmarketfees.com/how-to-buy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cointracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cointracker.com/blog/best-crypto-exchanges-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cointribune.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cointribune.com/en/top-10-most-trusted-crypto-exchanges-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/money/cryptocurrency-exchange-apps/crypto-exchange-evaluations-a1975714381/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptantia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cryptantia.com/reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crypto.news",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://crypto.news/crypto-com-leads-crypto-exchange-licensing-rankings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptocurrencyhaus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cryptocurrencyhaus.com/best-crypto-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptofindr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cryptofindr.com/best/safest-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptopotato.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cryptopotato.com/best-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptoresearch.news",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cryptoresearch.news/guides/coinbase-advanced-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptoryancy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cryptoryancy.com/coinbase-alternatives-low-fees-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cryptowinrate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cryptowinrate.com/best-crypto-exchanges/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cultofmoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cultofmoney.com/best-cryptocurrency-exchanges/",
+    "https://www.cultofmoney.com/data/cost-to-buy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailycoin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailycoin.com/crypto-exchange-fees-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "defillama.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://defillama.com/exchanges/country/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dwcdn.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datawrapper.dwcdn.net/JVeZH/9/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financer.com/crypto/best-cryptocurrency-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fintelegram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fintelegram.com/trustpilots-verdict-on-crypto-exchanges-a-sector-wide-customer-experience-failure/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fool.com/research/largest-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forexrev.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://forexrev.com/cryptocurrency-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fundingview.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fundingview.app/blog/cheapest-crypto-futures-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gainium.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gainium.io/exchange-trading-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heraldonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.heraldonline.com/money/5-best-crypto-trading-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hodlchecker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hodlchecker.com/learn/how-to-choose-crypto-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homebusinessmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://homebusinessmag.com/money/cryptocurrency/crypto-exchange-lowest-fees-reviewing-top-5-cost-effective-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "icoholder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://icoholder.com/blog/best-cryptocurrency-exchange-platform-for-secure-trading/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "incrypted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://incrypted.com/en/top-exchanges-low-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investing.com/brokers/crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investingwithai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://investingwithai.com/crypto-exchange-lowest-fees-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iplocation.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.iplocation.net/blog/10-cheapest-crypto-exchanges-for-small-investments-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krgv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.krgv.com/videos/consumer-reports-crypto-exchanges-explained/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kryptokraken.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kryptokraken.com/blog/best-crypto-exchange.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lassocrypto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lassocrypto.com/guides/which-crypto-exchange-has-the-most-coins"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blockforce.medium.com/picking-the-right-cryptocurrency-exchange-240644e35db4"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mytokencap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mytokencap.com/news/602489.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nftcalendar.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nftcalendar.io/blog/best-crypto-exchanges-for-advanced-traders-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nownodes.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nownodes.io/blog/top-10-crypto-exchanges-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paybis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://paybis.com/blog/crypto-exchanges-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peiko.space",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://peiko.space/blog/article/best-crypto-exchanges-in-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "perpfinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://perpfinder.com/cheapest-perp-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pipeflare.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pipeflare.io/compare/best-crypto-exchanges-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productreview.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.productreview.com.au/c/cryptocurrency-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://quora.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "qz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/best-crypto-exchanges-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankfi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankfi.com/crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sacbee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sacbee.com/money/5-best-crypto-trading-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securities.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.securities.io/best-cryptocurrency-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shattered.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shattered.io/five-bitcoin-exchanges-cex-io-binance-kraken-crypto-com-okx-zero-fee-figures-dec-16/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sqmagazine.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://sqmagazine.co.uk/coinbase-users-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "steemit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://steemit.com/cryptocurrency/@crypto-exchanges/best-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "switchere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://switchere.com/trading/safest-crypto-exchange"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techfundingnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://techfundingnews.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tenmostsecure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tenmostsecure.com/top-10-most-secure-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecryptofacts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thecryptofacts.com/lowest-fee-crypto-exchange/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehypemagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thehypemagazine.com/2026/07/21/crypto-exchanges-for-advanced-traders/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themoonshow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://themoonshow.com/learn-crypto/how-to-choose-a-crypto-exchange-in-2026-fees-security-regulation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top100cex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.top100cex.com/country/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-crypto-exchanges/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trade500.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trade500.com/best/crypto-exchanges-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tradeblock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tradeblock.com/exchanges/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traderssecondbrain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://traderssecondbrain.com/guides/best-crypto-exchange-for-active-traders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tradesavings.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tradesavings.io/tips/crypto-exchange-fees-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletreviewer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://walletreviewer.com/most-liquid-crypto-exchanges/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "weex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.weex.com/learn/articles/beginner-friendly-crypto-exchanges-with-simple-interfaces-ranked-a6qraphqt3s0lty29va80uri"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichcryptoexchange.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whichcryptoexchange.com/reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsls.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wsls.com/news/local/2026/11/16/choosing-a-crypto-exchange-consumer-reports-says-to-ask-these-four-questions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wush.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wush.co/insights/best-crypto-exchanges"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zoomex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.zoomex.com/en/news/e935ea96"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "financial": true
+}

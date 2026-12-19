@@ -1,0 +1,2481 @@
+{
+ "category": "fitness-trackers-us",
+ "title": "Fitness trackers",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 79,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 9,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best fitness trackers in the US right now?",
+  "Which fitness tracker would you recommend for everyday use, and why?",
+  "Compare the top fitness trackers available in the US.",
+  "What is the best budget fitness tracker?",
+  "Which fitness tracker is best for sleep tracking and heart rate monitoring?",
+  "Which fitness trackers gives the best value for money?",
+  "What is the best fitness tracker for runners and serious athletes?",
+  "What should I look for when choosing fitness trackers, and which ones meet those criteria?",
+  "Which fitness trackers have the best customer reviews?",
+  "Which fitness tracker has the best battery life and the most accurate tracking?"
+ ],
+ "table": [
+  {
+   "brand": "Fitbit",
+   "answers": 70,
+   "share": 88.6,
+   "first": 29,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 89,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": true,
+   "rank_label": "=1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Garmin",
+   "answers": 70,
+   "share": 88.6,
+   "first": 29,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 78,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": true,
+   "rank_label": "=1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Apple Watch",
+   "answers": 48,
+   "share": 60.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 60,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 44,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 6,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Oura Ring",
+   "answers": 40,
+   "share": 50.6,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 56,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Whoop",
+   "answers": 39,
+   "share": 49.4,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 56,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Amazfit",
+   "answers": 34,
+   "share": 43.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 78,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Xiaomi Smart Band",
+   "answers": 23,
+   "share": 29.1,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 22,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Samsung Galaxy Fit",
+   "answers": 18,
+   "share": 22.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Google Pixel Watch",
+   "answers": 13,
+   "share": 16.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Polar",
+   "answers": 11,
+   "share": 13.9,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Coros",
+   "answers": 7,
+   "share": 8.9,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Zepp",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 22,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Huawei Band",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Suunto",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Withings",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Biostrap",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Casio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Circular Ring",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fossil",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Movano",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OnePlus Watch",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ringconn",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ultrahuman",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wahoo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 23,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-fitness-trackers",
+    "https://www.pcmag.com/lists/best-fitness-trackers",
+    "https://www.pcmag.com/categories/fitness-trackers",
+    "https://au.pcmag.com/fitness-trackers/44834/the-best-fitness-trackers",
+    "https://www.pcmag.com/reviews/fitbit-inspire-3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techgearlab.com",
+   "answers": 18,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techgearlab.com/topics/health-fitness/best-fitness-tracker",
+    "https://www.techgearlab.com/reviews/health-fitness/fitness-tracker/google-fitbit-air"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-cheap-fitness-trackers",
+    "https://www.techradar.com/best/best-fitness-trackers",
+    "https://www.techradar.com/best/the-best-fitbit",
+    "https://www.techradar.com/health-fitness/fitness-trackers/looking-for-your-first-running-watch-these-are-the-budget-fitness-bands-and-watches-wed-recommend-to-get-you-on-the-right-track",
+    "https://www.techradar.com/tech/techradar-product-of-the-year-awards-2026-winners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wareable.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wareable.com/fitness-trackers/the-best-fitness-tracker",
+    "https://www.wareable.com/fitness-trackers/best-cheap-fitness-trackers",
+    "https://wareable.com/",
+    "https://www.wareable.com/health-and-wellbeing/best-sleep-trackers-and-monitors",
+    "https://www.wareable.com/fitness-trackers/the-best-gps-running-watches"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 13,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/the-best-fitness-trackers",
+    "https://www.nytimes.com/wirecutter/reviews/the-best-fitness-trackers/",
+    "https://www.nytimes.com/wirecutter/reviews/best-fitness-tracker/",
+    "https://www.nytimes.com/wirecutter/reviews/best-running-watch"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-fitness-trackers",
+    "https://www.tomsguide.com/best-picks/best-cheap-fitness-trackers",
+    "https://www.tomsguide.com/au/us/best-fitness-trackers,review-2066.html",
+    "https://www.tomsguide.com/sales-events/best-fitness-tracker-deals",
+    "https://www.tomsguide.com/wellness/smart-rings/the-oura-ring-5-is-my-favorite-health-gadget-of-2026-but-this-is-the-one-thing-theyre-still-getting-wrong"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://embed.businessinsider.com/guides/tech/best-fitness-trackers",
+    "https://www.businessinsider.com/guides/tech/best-fitness-trackers",
+    "https://www.businessinsider.com/guides/tech/best-fitbit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-fitness-trackers/",
+    "https://www.wired.com/story/best-fitbit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/health/fitness/best-fitness-tracker/",
+    "https://www.cnet.com/tech/mobile/i-ran-30-miles-testing-5-smartwatches-to-find-out-which-ones-you-can-actually-trust/",
+    "https://www.cnet.com/health/sleep/best-sleep-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/select/shopping/best-fitness-tracker-rcna353372",
+    "https://www.nbcnews.com/select/shopping/best-running-watches-rcna344267"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearjunkie.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://gearjunkie.com/health-fitness/best-fitness-watch",
+    "https://gearjunkie.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacker.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lifehacker.com/health/i-tested-10-smart-bands-and-ranked-them",
+    "https://lifehacker.com/health/best-fitness-trackers",
+    "https://lifehacker.com/health/best-fitness-tech-gifts-under-200-dollars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=x-0U1GbL14Q",
+    "https://www.youtube.com/watch?v=Uv9EuZW_CCo",
+    "https://www.youtube.com/watch?v=4E0MPl0JSKM",
+    "https://www.youtube.com/watch?v=uQeNQ5obNCM",
+    "https://www.youtube.com/watch?v=biESqcqukvQ"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-fitness-trackers/",
+    "https://forbes.com/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "garagegymreviews.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.garagegymreviews.com/best-budget-fitness-tracker",
+    "https://www.garagegymreviews.com/best-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidauthority.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.androidauthority.com/best-fitness-tracker-2026-3629589/",
+    "https://www.androidauthority.com/best-sleep-tracker-3573659/",
+    "https://www.androidauthority.com/garmin-vivoactive-6-deal-amazon-3735139/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/reviews/best-fitness-trackers",
+    "https://edition.cnn.com/cnn-underscored/reviews/best-fitness-trackers",
+    "https://www.cnn.com/cnn-underscored/reviews/best-sleep-trackers",
+    "https://us.cnn.com/cnn-underscored/reviews/best-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/products/fitness-tracker/ratings-overview/",
+    "https://www.consumerreports.org/electronics-computers/smartwatches-fitness-trackers/buying-guide/",
+    "https://www.consumerreports.org/electronics-computers/smartwatches-fitness-trackers/fitbit-charge-6/m412095",
+    "https://www.consumerreports.org/electronics-computers/smartwatches-fitness-trackers/which-fitbit-fitness-tracker-or-smartwatch-is-the-right-fit-for-you-a8504243192/",
+    "https://www.consumerreports.org/electronics-computers/fitness-trackers/buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitnesswarriornation.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.fitnesswarriornation.com/best-fitness-trackers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fittnews.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fittnews.com/gear/most-accurate-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifewire.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lifewire.com/best-fitness-trackers-11880609"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.slashgear.com/2340902/best-fitness-trackers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techadvisor.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techadvisor.com/article/3313437/tech-advisor-awards-2026-2027-best-new-budget-wearable.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wearablegearreviews.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wearablegearreviews.com/health-wearables/fitness-tracker-2026-5-wearable-gear/",
+    "https://wearablegearreviews.com/fitness-trackers/best-fitness-tracker/",
+    "https://wearablegearreviews.com/medical-grade-comparison/fitness-trackers-2026-expert-tested-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/tech/zdnet-best-of-2026-wearables/",
+    "https://www.zdnet.com/tech/zdnet-best-of-2026-wearables"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amazon.com/-/es/GA09509/dp/B0GTMTZF3V",
+    "https://www.amazon.com/OURA-Ring-Smart-Brushed-Fitness/dp/B0GRK562TP",
+    "https://www.amazon.com/Amazfit-Fitness-Tracker-Monitoring-Resistant/dp/B09Z6CRHJ6",
+    "https://www.amazon.com/Xiaomi-Version-Display-Battery-Resistant/dp/B0D8WQ94W5",
+    "https://www.amazon.com/clp/B09VY63659"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gadgetsandwearables.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gadgetsandwearables.com/2026/11/21/wearable-brands-accuracy-ranking/",
+    "https://gadgetsandwearables.com/wearable-accuracy/active-heart-rate/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthline.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthline.com/nutrition/best-fitness-tracker",
+    "https://www.healthline.com/nutrition/best-heart-rate-monitoring-watch"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kygo.app",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.kygo.app/post/most-accurate-sleep-tracker-oura-vs-apple-vs-fitbit-2026",
+    "https://www.kygo.app/post/what-s-the-most-accurate-wearable-data-a-2024-2025-study-breakdown-by-device",
+    "https://www.kygo.app/post/are-fitness-trackers-accurate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/QuantifiedSelf/comments/1xzq3ds/summary_of_research_on_the_most_accurate_health/",
+    "https://www.reddit.com/r/amazfit/comments/1mjtg2d/amazfit_users_right_now/",
+    "https://www.reddit.com/r/fitbit/comments/1jlbjse/is_the_inspire_3_any_good/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techfitnesslab.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techfitnesslab.com/what-to-look-for-in-fitness-tracker/",
+    "https://techfitnesslab.com/best-budget-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verywellfit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.verywellfit.com/best-fitness-trackers-4156538"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover/best-selling/best-selling-fitness-trackers/pcmcat210000050008",
+    "https://www.bestbuy.com/site/top-rated-products/top-rated-activity-trackers/pcmcat748302046951.c?id=pcmcat748302046951"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudspress.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cloudspress.com/best-fitness-tracker-2026-top-picks-from-apple-fitbit-garmin-and-more/",
+    "https://www.cloudspress.com/how-to-choose-a-fitness-tracker-for-heart-rate-gps-and-sleep/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daystofitness.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://daystofitness.com/the-best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dymesty.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://dymesty.com/blogs/articles/best-fitness-trackers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydayhealth.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.everydayhealth.com/fitness/best-smartwatches/",
+    "https://www.everydayhealth.com/fitness-trends-tech/best-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "irunfar.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.irunfar.com/best-gps-running-watch"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livescience.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.livescience.com/best-budget-fitness-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nypost.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nypost.com/health/best-fitness-trackers-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plusreviews.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://plusreviews.net/fitness/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pocket-lint.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pocket-lint.com/best-budget-fitness-tracker/",
+    "https://www.pocket-lint.com/7-features-to-look-for-when-buying-a-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redrecs.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.redrecs.com/best-fitness-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rei.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rei.com/learn/expert-advice/fitness-monitors.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartwatch.me",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartwatch.me/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartwatchinsight.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smartwatchinsight.com/best-fitness-trackers-under-100/",
+    "https://smartwatchinsight.com/best-smartwatch-for-sleep-tracking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkofthehouse.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.talkofthehouse.com/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-independent.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.the-independent.com/extras/indybest/us/best-fitness-tracker-b2922740.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theruntesters.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://theruntesters.com/running-watches/the-best-running-watches/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "watchranker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://watchranker.com/the-best-fitness-trackers-for-2026/",
+    "https://watchranker.com/the-best-sports-watches-of-2026-expert-tested-and-reviewed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "womanandhome.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.womanandhome.com/health-wellbeing/fitness/low-cost-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.yahoo.com/lifestyle/best-fitness-tracker-230953499.html",
+    "https://www.yahoo.com/lifestyle/best-budget-fitness-trackers-2025-092233160.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "42cal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.42cal.com/blog/garmin-vs-polar-vs-coros-which-running-watch"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activastic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://activastic.com/blogs/the-activastic-blog/the-3-best-wearables-for-runners-everyday-athletes-and-anyone-starting-their-fitness-journey"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidpolice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.androidpolice.com/things-to-look-for-when-buying-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aol.com/articles/tested-more-dozen-popular-fitness-035800000.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "argos.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.argos.co.uk/features/fitness-tracker-buying-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "askvora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://askvora.com/wearables/best-for-running"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "athletechnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://athletechnews.com/best-fitness-trackers-smart-watches-rings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfitpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestfitpicks.com/fitness-trackers.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestreviews.com/electronics/fitness-trackers/best-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestwalkingfeet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestwalkingfeet.com/best-fitness-trackers-for-walking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buymeacoffee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://buymeacoffee.com/shiftclubroom/how-to-choose-a-fitness-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citymattress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.citymattress.com/blogs/news/9-best-sleep-trackers-start-understanding-your-sleeping-patterns"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clevelandclinic.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://health.clevelandclinic.org/fitness-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clubdexa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://clubdexa.com/research/fitbit-vs-apple-watch-vs-whoop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comstock-interactivedata.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.comstock-interactivedata.com/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumertrustedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://consumertrustedreviews.com/product/best-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devicebattle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.devicebattle.com/en/news/10-best-deals-on-fitness-trackers-and-smartwatches"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diethealthexercises.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://diethealthexercises.com/how-to-choose-the-right-fitness-tracker/",
+    "https://diethealthexercises.com/fitness-tracker-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eatfitfuel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://eatfitfuel.com/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.engadget.com/wearables/best-fitness-trackers-133053484.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitcoin.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.fitcoin.co/articles/best-fitness-tracker-under-100"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitnesstowear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://fitnesstowear.com/blog/best-fitness-trackers-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gadgetotter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gadgetotter.com/roundups/best-smartwatches-for-running"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "garagegympro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://garagegympro.com/8-best-cheap-fitness-trackers-on-the-market/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearbrain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gearbrain.com/fitness-trackers-health-wearable-guide-2666063225.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/g73998768/best-fitness-trackers-for-women/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gq.com/story/best-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gymso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gymso.com/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthcareplus24.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://healthcareplus24.com/best-fitness-trackers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthcarter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.healthcarter.com/sleep-health/sleep-tracking-rings-and-wearables/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthwearableguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://healthwearableguide.com/best-sleep-tracker-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthycyborg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://healthycyborg.com/best/fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hi-network.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hi-network.com/these-are-the-7-best-and-most-accurate-sleep-trackers-you-can-buy.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DfmYbBBRwNK/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.itechguides.com/choose-a-fitness-tracker-by-heart-rate-gps-and-sleep-needs/",
+    "https://www.itechguides.com/how-to-choose-a-fitness-tracker-for-your-workouts-and-health-goals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jmir.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mhealth.jmir.org/2020/4/e14707/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://knowledgelib.io/fitness/wearables/fitness-trackers-under-200/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifestack.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lifestack.ai/blog/cheapest-activity-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lockah.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lockah.net/best-fitness-trackers-for-runners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loseit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.loseit.com/articles/things-to-consider-when-choosing-a-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://me.mashable.com/tech/74818/i-tested-the-top-fitness-trackers-for-running-a-marathon-by-running-the-nyc-marathon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mensfitness.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mensfitness.co.uk/review/best-fitness-watches/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/health/general/i-tested-10-smart-bands-and-these-are-the-best/ar-AA2jo5xz"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neerasleep.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://neerasleep.com/blog/wearable-devices-for-sleep-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nih.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7218601/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "offers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.offers.com/blog/post/top-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outdoorgearlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.outdoorgearlab.com/reviews/camping-and-hiking/gps-watch/garmin-vivoactive-6"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ownersreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ownersreview.com/fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "people.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://people.com/best-fitness-trackers-7373257"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-cheap-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "priceandpick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://priceandpick.com/blog/fitness-tracker-buyers-guide-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productreviewcrew.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.productreviewcrew.com/review/best-fitness-trackers-2026-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "referenceplate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://referenceplate.com/reports/sleep-trackers-tested-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reviewed.com/wearables/best-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runmefit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://runmefit.com/blog/7-key-features-to-know-before-you-buy-a-fitness-tracker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sahha.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sahha.ai/blog/most-accurate-wearable-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sleepranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sleepranked.com/sleep-tech/best/best-fitness-tracker-for-sleep-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slopsheets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://slopsheets.com/comparisons/smartwatches-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartbodytouch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartbodytouch.com/best-fitness-trackers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartbuyshop.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartbuyshop.us/blogs/latest-articles-posted-daily/best-budget-fitness-trackers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "studyfinds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://studyfinds.com/best-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techshack.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techshack.io/best-smartwatches-fitness-trackers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-gadgeteer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://the-gadgeteer.com/2026/06/02/best-fitness-trackers-under-100/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefittheory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefittheory.com/fitness-tracker-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguardian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theguardian.com/thefilter-us/2026/nov/22/best-sleep-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepickledger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thepickledger.com/best-budget-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theverge.com/gadgets/924338/best-fitness-trackers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@justinpeterrss/video/7680568290489502989"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trailandkale.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trailandkale.com/apple-watch-ultra-3-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustedreviews.com/type/fitness-trackers-and-smartwatches"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vagusrelief.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vagusrelief.com/tools-and-devices/sleep-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "versus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://versus.com/en/fitbit-charge-6-vs-xiaomi-smart-band-9"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walmart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.walmart.com/reviews/product/1409908132"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wearablewellnessguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wearablewellnessguide.com/how-accurate-are-fitness-trackers/fitness-tracker-buying-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wellnesspulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wellnesspulse.com/research/accuracy-of-fitness-trackers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.which.co.uk/news/article/which-smartwatch-brands-are-most-accurate-for-heart-rate-plus-tips-to-improve-tracking-aeFQv9J1QWE8"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisebuyai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.wisebuyai.com/best/best-fitness-trackers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/picks/the-best-fitness-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xplorely.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://carenfit.xplorely.com/health/best-fitness-trackers-2026-reviews/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {
+  "Which fitness tracker has the best battery life and the most accurate tracking?": [
+   "Google AI Overviews"
+  ]
+ }
+}

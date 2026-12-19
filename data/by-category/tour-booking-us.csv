@@ -1,0 +1,66 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+tour-booking-us,Tour booking sites,US,2026-12-18,1,Viator,87.5,70,26,80,90,90,90,90,90,80,90,80
+tour-booking-us,Tour booking sites,US,2026-12-18,2,GetYourGuide,86.2,69,30,80,90,90,90,90,90,60,90,90
+tour-booking-us,Tour booking sites,US,2026-12-18,3,Klook,56.2,45,1,80,70,70,60,60,40,20,70,60
+tour-booking-us,Tour booking sites,US,2026-12-18,4,Tripadvisor,55.0,44,0,80,40,60,70,70,60,30,90,20
+tour-booking-us,Tour booking sites,US,2026-12-18,5,Intrepid Travel,46.2,37,8,80,40,40,60,60,40,70,40,20
+tour-booking-us,Tour booking sites,US,2026-12-18,6,Tiqets,42.5,34,0,80,10,80,40,20,0,40,80,70
+tour-booking-us,Tour booking sites,US,2026-12-18,7,Airbnb Experiences,37.5,30,0,80,10,30,90,50,30,30,50,10
+tour-booking-us,Tour booking sites,US,2026-12-18,8,TourRadar,35.0,28,0,80,10,30,30,50,30,70,30,30
+tour-booking-us,Tour booking sites,US,2026-12-18,9,G Adventures,33.8,27,0,80,10,30,60,60,30,50,10,20
+tour-booking-us,Tour booking sites,US,2026-12-18,10,ToursByLocals,26.2,21,9,80,20,40,50,30,10,20,10,30
+tour-booking-us,Tour booking sites,US,2026-12-18,11,Civitatis,20.0,16,1,80,10,40,0,10,10,10,60,20
+tour-booking-us,Tour booking sites,US,2026-12-18,12,Expedia,18.8,15,0,80,20,0,40,20,0,0,40,30
+tour-booking-us,Tour booking sites,US,2026-12-18,13,Withlocals,16.2,13,0,80,0,20,40,30,0,20,10,10
+tour-booking-us,Tour booking sites,US,2026-12-18,14,Trafalgar,13.8,11,0,80,10,10,20,20,10,20,10,10
+tour-booking-us,Tour booking sites,US,2026-12-18,15,GuruWalk,12.5,10,2,80,0,10,10,20,20,10,10,20
+tour-booking-us,Tour booking sites,US,2026-12-18,=16,Globus,11.2,9,0,80,0,0,10,10,20,30,10,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=16,Go City,11.2,9,0,80,0,10,10,20,10,10,20,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=16,Headout,11.2,9,0,80,10,20,30,0,0,0,30,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=19,Groupon,10.0,8,2,80,0,10,10,10,10,10,20,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=19,CityPASS,10.0,8,0,80,0,10,10,20,0,0,30,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=19,Tauck,10.0,8,0,80,0,10,20,10,10,10,10,10
+tour-booking-us,Tour booking sites,US,2026-12-18,22,Exodus,8.8,7,0,80,0,10,20,0,0,10,10,20
+tour-booking-us,Tour booking sites,US,2026-12-18,=23,Abercrombie & Kent,7.5,6,0,80,0,0,10,10,10,20,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=23,Booking.com,7.5,6,0,80,0,0,30,20,0,0,0,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=23,Contiki,7.5,6,0,80,0,10,10,30,0,10,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=23,Rick Steves,7.5,6,0,80,0,0,10,10,10,20,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=27,Context Travel,6.2,5,0,80,0,0,30,10,0,0,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=27,Insight Vacations,6.2,5,0,80,0,0,10,10,10,0,10,10
+tour-booking-us,Tour booking sites,US,2026-12-18,29,Road Scholar,5.0,4,0,80,0,10,0,10,10,0,0,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=30,Backroads,3.8,3,0,80,0,0,20,0,0,0,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=30,Collette,3.8,3,0,80,0,0,0,0,0,20,0,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=30,Musement,3.8,3,0,80,0,0,20,10,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=30,National Geographic Expeditions,3.8,3,0,80,0,0,0,10,10,0,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=34,KKday,2.5,2,0,80,0,0,0,0,10,0,10,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=34,Peek,2.5,2,0,80,0,20,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=34,REI Adventures,2.5,2,0,80,0,0,20,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=34,Tours4Fun,2.5,2,0,80,0,20,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=38,EF Go Ahead Tours,1.2,1,0,80,0,0,0,10,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=38,Free Tours by Foot,1.2,1,0,80,0,0,10,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=38,Gate 1 Travel,1.2,1,0,80,0,0,0,0,0,0,0,10
+tour-booking-us,Tour booking sites,US,2026-12-18,=38,Recreation.gov,1.2,1,0,80,0,0,10,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=38,Walks,1.2,1,0,80,0,0,0,10,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Big Bus Tours,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Bookaway,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,City Experiences,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Cosmos,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Costco Travel,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Eatwith,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Evaneos,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Fever,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Gray Line,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Kensington Tours,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Kimkim,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,LivTours,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Manawa,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Much Better Adventures,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Odysseys Unlimited,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Overseas Adventure Travel,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Project Expedition,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Shore Excursions Group,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Sightseeing Pass,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Thrillophilia,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Trip.com,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Trova Trip,0.0,0,0,80,0,0,0,0,0,0,0,0
+tour-booking-us,Tour booking sites,US,2026-12-18,=43,Urban Adventures,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -1,0 +1,3697 @@
+{
+ "category": "file-transfer-us",
+ "title": "File transfer services",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best file transfer services in the US right now?",
+  "Which file transfer service would you recommend for sending large files to clients, and why?",
+  "Compare the top file transfer services available in the US.",
+  "What is the best free service for sending large files?",
+  "Which file transfer service is best for video professionals who send very large files?",
+  "Which file transfer services give the best value for money?",
+  "What is the most secure file transfer service for sending confidential documents?",
+  "What should I look for when choosing a file transfer service, and which ones meet those criteria?",
+  "Which file transfer services have the best customer reviews?",
+  "Which file transfer service is the fastest and the easiest for the recipient to use?"
+ ],
+ "table": [
+  {
+   "brand": "WeTransfer",
+   "answers": 62,
+   "share": 77.5,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Dropbox",
+   "answers": 52,
+   "share": 65.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "MASV",
+   "answers": 42,
+   "share": 52.5,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 70,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 7,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Smash",
+   "answers": 39,
+   "share": 48.8,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 20,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 2,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Google Drive",
+   "answers": 38,
+   "share": 47.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "SwissTransfer",
+   "answers": 34,
+   "share": 42.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Filemail",
+   "answers": 31,
+   "share": 38.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "TransferNow",
+   "answers": 25,
+   "share": 31.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Tresorit",
+   "answers": 24,
+   "share": 30.0,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Proton Drive",
+   "answers": 17,
+   "share": 21.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Send Anywhere",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GoAnywhere",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "OneDrive",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Box",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "pCloud",
+   "answers": 13,
+   "share": 16.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ShareFile",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Kiteworks",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Sync.com",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Wormhole",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Frame.io",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "IBM Aspera",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "MOVEit",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "SendSafely",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Signiant",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Files.com",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": false,
+   "rank_label": "25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AWS Transfer Family",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Egnyte",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": false,
+   "rank_label": "27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PairDrop",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ToffeeShare",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Resilio Sync",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": false,
+   "rank_label": "30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Internxt",
+   "answers": 3,
+   "share": 3.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MEGA",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Virtru",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FileZilla",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": false,
+   "rank_label": "34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FileCatalyst",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Firefox Send",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "iCloud",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LocalSend",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OnionShare",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TransferXL",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AirDrop",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitwarden Send",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Blip",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DropSend",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FileTransfer.io",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hightail",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jumpshare",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MediaFire",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Raysync",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sendspace",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Syncthing",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Telegram",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TeraBox",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "WeSendit",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 41,
+   "tied": true,
+   "rank_label": "=41",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "hackceleration.com",
+   "answers": 14,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/large-file-transfer",
+    "https://hackceleration.com/labs/best/cloud-file-sharing",
+    "https://hackceleration.com/labs/free/large-file-transfer",
+    "https://hackceleration.com/labs/how-to/send-large-files",
+    "https://hackceleration.com/labs/feature/end-to-end-encrypted-cloud-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "transferfiles.net",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://transferfiles.net/compare/",
+    "https://transferfiles.net/free-file-transfer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/file-transfer-services/",
+    "https://www.itechguides.com/best/secure-file-transfer-software/",
+    "https://www.itechguides.com/products/smash/pricing/",
+    "https://www.itechguides.com/which-file-sharing-service-should-you-use-in-six-picks-for-everyday-needs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-file-transfer-services",
+    "https://dbotmaker.io/review/smash"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "360-reader.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://360-reader.com/software/file-transfer-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brault.app",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://brault.app/blog/file-transfer-and-sharing/smash-review",
+    "https://brault.app/blog/file-transfer-and-sharing/wetransfer-pricing",
+    "https://brault.app/blog/file-transfer-and-sharing/best-wetransfer-alternatives",
+    "https://brault.app/blog/file-transfer-and-sharing/wetransfer-review",
+    "https://brault.app/blog/creative-asset-management/dropbox-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-cloud-storage-and-file-sharing-services",
+    "https://www.pcmag.com/how-to/how-to-send-large-files-over-the-internet",
+    "https://pcmag.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparesharp.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparesharp.com/blog/best-10-large-file-transfer-services-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-ways-to-transfer-files-online",
+    "https://www.techradar.com/best/secure-file-transfer-solutions",
+    "https://www.techradar.com/best/best-ways-to-share-big-files",
+    "https://www.techradar.com/best/dropbox-alternatives",
+    "https://www.techradar.com/best/best-cloud-document-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/compare/161425-176600/Drive-vs-WeTransfer",
+    "https://www.capterra.com/p/210250/Send-Anywhere/reviews/",
+    "https://capterra.com/",
+    "https://www.capterra.com/p/10007380/ShareFile/pricing/",
+    "https://www.capterra.com/file-sharing-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/managed-file-transfer-mft",
+    "https://www.g2.com/products/masv/reviews",
+    "https://www.g2.com/categories/file-migration",
+    "https://g2.com/",
+    "https://www.g2.com/categories/file-transfer-protocol-ftp?open_modal_url=%2Fproducts%2Ffileorbis%2Fwishlists%3Fhost_path%3D%252Fcategories%252Ffile-transfer-protocol-ftp&order=g2_score"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=ns2mMsgxa6Y",
+    "https://www.youtube.com/watch?v=xxiCWo6x5rU",
+    "https://www.youtube.com/watch?v=VSMAQgApZ3w&t=77",
+    "https://www.youtube.com/watch?v=U3jG5vFr72w",
+    "https://www.youtube.com/watch?v=8AxYk4XJ7gs"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "dailysmarttips.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dailysmarttips.com/best-file-sharing-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filebolt.net",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://filebolt.net/2026-large-file-transfer-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gizmodo.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gizmodo.com/best-cloud-storage/fastest",
+    "https://gizmodo.com/best-cloud-storage/pcloud",
+    "https://gizmodo.com/best-cloud-storage/videos",
+    "https://gizmodo.com/best-cloud-storage/internxt-vs-pcloud"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ionos.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ionos.com/digitalguide/server/know-how/file-sharing-services/",
+    "https://www.ionos.com/digitalguide/server/tools/wetransfer-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "positioniseverything.net",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.positioniseverything.net/best/file-transfer-services/",
+    "https://www.positioniseverything.net/tools/swisstransfer/pricing/",
+    "https://www.positioniseverything.net/tools/masv/pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/filmmaking/comments/1o43y43/free_websites_besides_wetransfer_to_send_big_files/",
+    "https://www.reddit.com/r/privacy/comments/1btzvzu/what_do_you_currently_use_to_send_large_files/",
+    "https://www.reddit.com/r/Filmmakers/comments/16slwzh/large_file_transfer_saas_recommendations/",
+    "https://www.reddit.com/r/techsupport/comments/rtxs4/what_would_be_the_best_way_to_send_large_video/",
+    "https://www.reddit.com/r/editors/comments/1eg34wt/file_transfer_other_than_google/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techtarget.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techtarget.com/news/Secure-file-transfer-services-Types-tools-and-selection-tips/836272/",
+    "https://www.techtarget.com/cybersecurity/tip/Secure-file-transfer-services-Types-tools-and-selection-tips?vgnextfmt=print"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "01net.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.01net.com/en/cloud/fastest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "anyviewer.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.anyviewer.com/how-to/file-transfer-platform-2996-gc.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/file-transfer-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bishare.app",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bishare.app/best-file-sharing-app",
+    "https://bishare.app/encrypted-file-transfer",
+    "https://bishare.app/send-anywhere-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cysoro.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cysoro.com/blog/best-file-transfer-software/",
+    "https://www.cysoro.com/blog/best-secure-file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabric.so",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabric.so/comparison/best-file-transfer-for-video",
+    "https://fabric.so/comparison/best-client-file-delivery-tools",
+    "https://fabric.so/comparison/best-cloud-storage-for-video-production"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fast.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fast.io/resources/large-file-sharing-platform-comparison/",
+    "https://fast.io/resources/wetransfer-vs-dropbox/",
+    "https://fast.io/resources/video-transfer-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-file-transfer-software/",
+    "https://www.itserva.com/blog/best-file-sharing-software-for-large-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lister.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lister.ai/saas/top-10-file-transfer-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mefmobile.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mefmobile.org/best/file-transfer-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-file-transfer-software",
+    "https://rankite.com/blog/best-free-service-to-send-large-files"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashub.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saashub.com/best-file-transfer-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shade.inc",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shade.inc/blog/share-large-video-files-with-clients",
+    "https://shade.inc/blog/masv-review-video-production",
+    "https://shade.inc/blog/wetransfer-review-video-production"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "transfr.me",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.transfr.me/blog/best-free-file-transfer-services",
+    "https://www.transfr.me/blog/google-drive-vs-file-transfer-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/transfernow.net",
+    "https://www.trustpilot.com/review/www.wetransfer.com",
+    "https://trustpilot.com/",
+    "https://ie.trustpilot.com/review/transfernow.net?page=2"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/file-transfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beebeeb.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://beebeeb.io/blog/best-cloud-storage-large-files-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterfiletransfer.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://betterfiletransfer.com/compare",
+    "https://betterfiletransfer.com/blog/choosing-a-file-transfer-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dropsecure.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dropsecure.com/6-things-to-consider-before-choosing-your-file-transfer-solution/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europeanpurpose.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://europeanpurpose.com/category/file-transfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/what-are-the-best-services-to-share-large-video-files-online-with-external-clients/",
+    "https://www.facebook.com/fb-answers/best-file-transfer-services-comparison/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-wetransfer-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hexatransfer.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hexatransfer.com/en/blog/file-transfer-size-limit-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkinseconds.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkinseconds.com/blog/wetransfer-alternatives-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peerspot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.peerspot.com/categories/managed-file-transfer-mft",
+    "https://www.peerspot.com/products/goanywhere-mft-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "practicalpicks.guide",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://practicalpicks.guide/comparisons/file-transfer-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ratethetool.com/wetransfer-vs-dropbox-transfer-vs-filemail-2026/",
+    "https://ratethetool.com/proton-drive-vs-sync-com-vs-tresorit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "send-atlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://send-atlas.com/best-file-transfer-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sftptogo.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sftptogo.com/blog/most-secure-mft-managed-file-transfer/",
+    "https://sftptogo.com/blog/secure-file-transfer-storage-solutions-compliance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "snap-sum.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://snap-sum.com/best-tools/file-sharing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareworld.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareworld.co/best-file-sharing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "southrivertech.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://southrivertech.com/blog/7-factors-to-evaluate-when-choosing-enterprise-managed-file-transfer-mft"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "support.google.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://support.google.com/drive/answer/7166529?hl=en",
+    "https://support.google.com/drive/answer/37603?hl=en-EN",
+    "https://support.google.com/drive/answer/7166529?co=GENIE.Platform%3Ddesktop&hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techpresso.co/reviews/best-file-sharing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/tools/best-file-sharing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeeksclub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thegeeksclub.com/best/high-speed-file-transfer-software/",
+    "https://www.thegeeksclub.com/best/secure-file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thevisualslab.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thevisualslab.com/blog/best-ways-to-send-large-video-files-to-clients/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tmff.net",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://tmff.net/best-file-transfer-tools-for-filmmakers-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-file-transfer-software/",
+    "https://toolnimba.com/blog/best-free-large-file-transfer-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "transferrocket.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.transferrocket.io/compare-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trunktransfer.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trunktransfer.com/blog/wetransfer-vs-dropbox",
+    "https://trunktransfer.com/blog/wetransfer-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whatarethebest.com/secure-file-transfer-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "air.inc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://air.inc/resources/best-wetransfer-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altaitools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://altaitools.com/top/best-data-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aspect.inc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aspect.inc/blog/technical-solutions/aspera-vs-masv-vs-signiant-vs-cloud-storage-for-large-files"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audome.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.audome.com/file-sharing-methods-for-studios-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axway.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.axway.com/learning-center/managed-file-transfer-mft/seven-key-ingredients-best-mft-solution"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bluefiles.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bluefiles.com/en/blog/article/best-file-transfer-manager"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bulkshare.cloud",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bulkshare.cloud/blog/dropbox-transfer-vs-wetransfer-vs-bulkshare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "byteboundreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://byteboundreport.com/best-secure-file-sharing-software-for-confidential-documents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "caplinked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.caplinked.com/blog/best-enterprise-file-sharing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cellcrypt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cellcrypt.com/secure-file-transfer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/signiant/alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clickup.com/blog/file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clientbrief.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.clientbrief.net/pricing/sharefile"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudbasedbackup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://cloudbasedbackup.com/en/blog/best-file-sharing-services-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudemulator.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cloudemulator.net/blog/best-file-transfer-app.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/send-large-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparitech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.comparitech.com/data-privacy-management/best-secure-file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "corymaki.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://corymaki.com/g2-vs-capterra-vs-trustpilot-ai-search/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couchdrop.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.couchdrop.io/compare/goanywhere-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorforce.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorforce.co/blog/best-app-for-sending-long-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "danian.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://danian.co/articles/post/managed-file-transfer-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "designwithfocus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.designwithfocus.com/blog/best-video-transfer-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "divshare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.divshare.com/best-ways-to-send-large-video-files-online-in-2026-fast-and-free-options/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "draftgo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://draftgo.io/en/blog/wetransfer-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dualmedia.fr",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dualmedia.fr/en/free-solutions-for-sending-large-files-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/google-drive-vs-onedrive-vs-dropbox"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easyfileupload.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://easyfileupload.io/en/blog/best-file-upload-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exavault.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.exavault.com/blog/top-secure-file-transfer-methods"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://expertinsights.com/data-security-and-privacy/top-secure-file-sharing-storage-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "featuredcustomers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.featuredcustomers.com/software/file-transfer-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "file.kiwi",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://file.kiwi/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filemv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://filemv.com/en/blog/wetransfer-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fileshot.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fileshot.io/blog/encrypted-file-transfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/managed-file-transfer-mft-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getapp.com/collaboration-software/cloud-storage/f/file-transfer/",
+    "https://www.getapp.com/collaboration-software/cloud-storage/f/file-sharing/",
+    "https://www.getapp.com/it-management-software/file-sync/f/file-transfer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpulsesignal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getpulsesignal.com/pricing/wetransfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gitnux.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gitnux.org/best/fast-file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalscape.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.globalscape.com/blog/how-evaluate-file-transfer-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heftysend.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://heftysend.com/blog/best-free-large-file-transfer-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hummingdeck.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hummingdeck.com/blog/best-secure-document-sharing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "idealsvdr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.idealsvdr.com/blog/virtual-data-room/sharefile-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledge.workspace.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://knowledge.workspace.google.com/admin/drive/storage-and-upload-limits-for-google-workspace?rd=1&visit_id=639270446552558826-1908247139"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kunstplaza.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.kunstplaza.de/es/consejos-para-artistas/las-mejores-herramientas-para-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lebigdata.fr",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lebigdata.fr/avis-smash-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liftgammagain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.liftgammagain.com/forum/index.php?threads%2Fbest-small-business-file-transfer-services.17003%2F="
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-file-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listopedia.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://listopedia.io/best-file-sharing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "megauploads.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://megauploads.co.uk/wetransfer-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/file-transfer-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moretransfer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.moretransfer.com/blog/best-free-transfer-sites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ntsot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ntsot.com/swisstransfer-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "one.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://one.google.com/about/plans"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinetoolguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://onlinetoolguides.com/wetransfer-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pacgenesis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pacgenesis.com/how-to-choose-the-right-file-transfer-solution-for-your-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/3313917/filemail-professional-power-everyday-simplicity.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peony.ink",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.peony.ink/blog/top-10-file-sharing-solutions-for-enterprises"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "picflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://picflow.com/compare/file-sharing/smash"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details/WeTransfer?id=com.wetransfer.transfer&hl=en_IN"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "privatenote.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://privatenote.ai/blog/wetransfer-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "priviy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.priviy.com/en/blog/e2e-vs-zero-knowledge-cloud-storage-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realtimesender.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://realtimesender.com/blog/encrypted-file-sharing-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rindx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rindx.com/wetransfer-alternatives-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/14-best-wetransfer-alternatives-to-share-large-files-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/google-drive-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/product/progress-moveit/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saison-technology.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saison-technology.com/en-apac/column/file-transfer_03/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sasa-software.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sasa-software.com/learning/choosing-the-right-mft-solution/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://savedelete.com/article/send-large-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sendtransfers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sendtransfers.com/en/blog/article/about-sendtransfers-com?post=best-file-transfer-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoulpoststudio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://seoulpoststudio.com/blog/file-transfer-post-production.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "service.gov.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://assets.publishing.service.gov.uk/media/5a80b299e5274a2e8ab51a79/Archived-information_sharing_how_to_share_information_securely.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shareit.onl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shareit.onl/blog/wetransfer-vs-swisstransfer-vs-smash"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sharetru.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sharetru.com/blog/best-managed-file-transfer-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarescorebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://softwarescorebook.com/best/file-transfer-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/cloud-file-storage-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startupperks.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://startupperks.co/best/free-large-file-transfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-file-sharing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sto.care",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sto.care/blog/how-to-send-large-files-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-secure-file-sharing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strac.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.strac.io/blog/best-way-to-send-files-securely"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strikingly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.strikingly.com/blog/posts/top-7-secure-file-sharing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "studio-pixel.pl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://eng.studio-pixel.pl/knowledge/send-large-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suresend.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://suresend.ca/wetransfer-vs-dropbox/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swiftsend.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://swiftsend.io/en/blog/best-file-transfer-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdows.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techdows.com/free-file-sharing-websites-to-send-large-files.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techimply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techimply.com/software/file-transfer-software/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "titanfile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.titanfile.com/blog/best-ways-to-send-large-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "transfer.zip",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://transfer.zip/comparison/dropbox-transfer-vs-wetransfer"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usecarly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.usecarly.com/blog/google-drive-storage-limit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "videas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://videas.com/en/blog/best-platforms-to-send-large-videos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webbiquity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://webbiquity.com/cool-web-tools/the-seven-best-file-sharing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webiano.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://webiano.digital/wetransfer-and-the-better-ways-to-move-big-files/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websiteradar.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.websiteradar.net/en/best-encrypted-cloud-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wetodrive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://wetodrive.com/wetransfer-vs-google-drive"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wifitalents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wifitalents.com/best/files-transfer-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Tresorit"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "worldmetrics.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://worldmetrics.org/service/large-file-transfer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-cloud-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-business-cloud-storage-and-file-sharing-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zumvu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.zumvu.com/file-sharing-software/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

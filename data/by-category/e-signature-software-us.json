@@ -1,0 +1,2774 @@
+{
+ "category": "e-signature-software-us",
+ "title": "E-signature software",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best e-signature software in the US right now?",
+  "Which e-signature software would you recommend for a small business, and why?",
+  "Compare the top e-signature software available in the US.",
+  "What is the best free e-signature software?",
+  "Which e-signature software is best for real estate agents and contracts?",
+  "Which e-signature software gives the best value for money?",
+  "What is the best e-signature software that integrates with Google Workspace and Microsoft 365?",
+  "What should I look for when choosing e-signature software, and which ones meet those criteria?",
+  "Which e-signature software have the best customer reviews?",
+  "Which e-signature software is the most secure and legally compliant?"
+ ],
+ "table": [
+  {
+   "brand": "DocuSign",
+   "answers": 76,
+   "share": 95.0,
+   "first": 45,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Adobe Acrobat Sign",
+   "answers": 64,
+   "share": 80.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "PandaDoc",
+   "answers": 62,
+   "share": 77.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Dropbox Sign",
+   "answers": 60,
+   "share": 75.0,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "SignNow",
+   "answers": 39,
+   "share": 48.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "SignWell",
+   "answers": 37,
+   "share": 46.2,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 70,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 7,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Zoho Sign",
+   "answers": 33,
+   "share": 41.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "BoldSign",
+   "answers": 24,
+   "share": 30.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Jotform Sign",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "OneSpan Sign",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Xodo Sign",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "DocuSeal",
+   "answers": 9,
+   "share": 11.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "airSlate",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Dotloop",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "SignEasy",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Authentisign",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Documenso",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OpenSign",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Yousign",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nitro Sign",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Foxit eSign",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DocHub",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "eSignatures.io",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Signaturely",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Smallpdf",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Formstack Sign",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Notarize",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Proposify",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "RightSignature",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SignRequest",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "toolradar.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-e-signature-tools",
+    "https://toolradar.com/guides/best-e-signature-software",
+    "https://toolradar.com/best/e-signature/for/small-businesses",
+    "https://toolradar.com/statistics/e-signature",
+    "https://toolradar.com/guides/best-free-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotdraft.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotdraft.com/blog/best-esignature-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-digital-signature-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-esignature-software",
+    "https://g2.com/",
+    "https://vendor.g2.com/categories/e-signature",
+    "https://www.g2.com/categories/e-signature",
+    "https://www.g2.com/discussions/what-s-the-most-reliable-e-signature-software-based-on-implementation-success-and-user-satisfaction-ratings"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techtarget.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techtarget.com/news/Top-8-e-signature-software-providers-for-2026/848385/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "papersign.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://papersign.com/e-signature-software/best-e-signature-software/",
+    "https://papersign.com/e-signature-software/best-e-signature-software-for-real-estate/",
+    "https://papersign.com/blog/best-esignature-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-esign-software-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/e-signature-software/",
+    "https://www.itechguides.com/compare/docusign-esignature-vs-adobe-acrobat-sign/",
+    "https://www.itechguides.com/products/esigns/alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/electronic-signature-software",
+    "https://www.spotsaas.com/category/electronic-signature-software/united-states",
+    "https://www.spotsaas.com/list/electronic-signature-software/for-small-business",
+    "https://www.spotsaas.com/compare/adobe-sign-vs-docusign-vs-foxit-esign"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thanksroger.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thanksroger.com/blog/best-e-signature-software-for-small-business",
+    "https://www.thanksroger.com/blog/best-e-signature-software-for-freelancers",
+    "https://www.thanksroger.com/free-esignature-plans"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/",
+    "https://thedigitalprojectmanager.com/tools/best-e-signature-software/",
+    "https://thedigitalprojectmanager.com/tools/best-free-esignature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blueink.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.blueink.com/blog/top-esignature-platforms-real-estate",
+    "https://www.blueink.com/blog/13-best-e-signature-software-for-small-business-features-and-pricing-included",
+    "https://www.blueink.com/blog/how-to-choose-best-esignature-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blurstudio.ai",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.blurstudio.ai/knowledge/best-e-signature-software-for-small-business-in-2026-10-tools-compared",
+    "https://www.blurstudio.ai/knowledge/best-free-e-signature-software-what-free-really-gets-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/digital-signature-software/s/small-businesses/",
+    "https://capterra.com/",
+    "https://www.capterra.com/digital-signature-software/shortlist/",
+    "https://www.capterra.com/real-estate-transaction-management-software/features/electronic-signature/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "esigncompare.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://esigncompare.com/guides/free-esignature-software/",
+    "https://esigncompare.com/guides/best-esignature-for-real-estate/",
+    "https://esigncompare.com/",
+    "https://esigncompare.com/guides/how-to-choose-esignature-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/sysadmin/comments/1ov2go3/whats_the_best_esignature_software_as_of_the/",
+    "https://www.reddit.com/r/legaltech/comments/1xpa0o0/how_do_you_evaluate_and_choose_an_esignature/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rework.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/guides/choosing-software/how-to-choose-e-signature-software",
+    "https://resources.rework.com/tools/productivity/best-e-signature-software-2026",
+    "https://resources.rework.com/de/tools/productivity/best-e-signature-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docubee.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.docubee.com/blog/top-7-best-electronic-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/electronic-signature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getaccept.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getaccept.com/blog/best-electronic-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noca.ai",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://noca.ai/best-e-signature-software/",
+    "https://noca.ai/free-e-signature-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-e-signature-software",
+    "https://productexplained.com/guides/best-free-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quillforms.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quillforms.com/best-e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/free-e-signature-software/",
+    "https://saascritique.com/best/e-signature-software-for-real-estate/",
+    "https://saascritique.com/best/cheap-e-signature-software-for-small-business/",
+    "https://saascritique.com/best/e-signature-software-for-b2b-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sign.plus",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sign.plus/resources/compare/review/best-e-signature-software-for-legal-documents",
+    "https://www.sign.plus/resources/compare/review/best-e-signature-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarecompare.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwarecompare.net/comparison/best-esignature-software",
+    "https://www.softwarecompare.net/comparison/best-free-esignature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boloforms.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.boloforms.com/esignature/usa/best-2026/",
+    "https://www.boloforms.com/blog/e-sign-platforms-that-integrate-with-google-workspace/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightseotools.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brightseotools.com/post/best-e-signature-software-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/esignature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "documentesign.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://documentesign.com/blog/best-electronic-signature-software-for-real-estate",
+    "https://documentesign.com/best-electronic-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docupilot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.docupilot.com/blog/esignature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eversign.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://eversign.com/blog/esignature-tools-for-real-estate-agents-small-brokerages",
+    "https://eversign.com/blog/choosing-esignature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/free/electronic-signature-software",
+    "https://hackceleration.com/labs/best/esignature-real-estate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ifaxapp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ifaxapp.com/blog/best-electronic-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/solutions-directory/e-signature-software/",
+    "https://kurums.com/best-e-signature-software-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-e-signature-software-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opsily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://opsily.com/sign-pdf/best-free-esignature-software",
+    "https://opsily.com/sign-pdf/google-workspace-esignature-vs-docusign"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pdffiller.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.pdffiller.com/best-esignature-software-for-real-estate/",
+    "https://blog.pdffiller.com/best-electronic-signature-software-for-team-collaboration/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "review-now.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://review-now.com/best/e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securewealthit.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.securewealthit.com/post/docusign-vs-adobe-sign-for-rias-compliance-and-security-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "signquickapp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://signquickapp.com/blog/best-esignature-tools-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcoast.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcoast.com/docusign-vs-adobesign-vs-pandadoc/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebusinessdive.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thebusinessdive.com/esign-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theclose.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theclose.com/best-electronic-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedrive.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedrive.ai/blog/best-esignature-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/buying-guide/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspace.google.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://workspace.google.com/resources/esignature/",
+    "https://workspace.google.com/marketplace/app/docusign_esignature_for_google_workspace/469176070494"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpsigner.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wpsigner.com/blog/free-esignature-tools-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=2_0rEfzXRSM",
+    "https://www.youtube.com/watch?v=Rz62OPwRhCI&vl=en",
+    "https://www.youtube.com/watch?v=8_bhdo_uF8E&vl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aitoolpick.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolpick.org/blog/best-free-esignature-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "albato.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://albato.com/blog/publications/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/10/25/docusign-vs-dropbox-sign-vs-adobe-acrobat-sign-e-signature-compared-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfirms.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestfirms.org/best-e-signature-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brokerdiy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brokerdiy.com/blog/best-esign-software-real-estate-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bulksignature.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bulksignature.com/blog/best-email-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/free/e-signature-software-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "canva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://canva.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clearcontract.dk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.clearcontract.dk/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "closingbird.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://closingbird.com/blogs/best-e-signature-software-for-real-estate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computerworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.computerworld.com/article/1620478/buyers-guide-6-leading-e-signature-software-tools.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://costbench.com/best/free-e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cybernews.com/crm-and-sales-tools/esignature-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybersecuritynews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cybersecuritynews.com/8-best-e-signature-software-for-contract-management-security-focused/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deliberatedirections.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://deliberatedirections.com/docusign-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docflare.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://docflare.app/blog/best-free-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dottisign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.dottisign.com/blog/best-esignature-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easydigitalsignatures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://easydigitalsignatures.com/blog/e-signature-cost-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "effectivelaws.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://effectivelaws.com/how-to-choose-an-e-signature-platform-that-fits-your-workflow/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esignfieldguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://esignfieldguide.com/best/e-signature-software-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esignly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.esignly.com/electronic-signature/the-10-best-free-electronic-signature-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europeanpurpose.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://europeanpurpose.com/category/e-signatures"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fillhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.fillhq.com/blog/free-esign-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findusnames.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findusnames.com/electronic-signature-tools-for-security-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "formfy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://formfy.ai/compliance/legally-binding-e-signature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "formify.eu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://formify.eu/solutions/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "founderpal.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://founderpal.ai/best-marketing-tools/e-signature-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2crowd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.g2crowd.com/blog/technology-research/digital-transformation-e-signature-benefits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekflare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://geekflare.com/guides/best-email-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getapp.com/operations-management-software/digital-signatures/w/google-workspace/",
+    "https://www.getapp.com/operations-management-software/digital-signatures/w/microsoft-365/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gitnux.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gitnux.org/best/secure-digital-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpcompare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://helpcompare.com/e-signature/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helprange.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.helprange.com/e-signature-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "innvesti.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://innvesti.com/reports/best-e-signature-tools-real-estate-agents-landlords-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "juro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://juro.com/learn/is-docusign-safe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledge.workspace.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://knowledge.workspace.google.com/admin/apps/integrations/adobe-acrobat-sign-cloud-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listiclereview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://listiclereview.com/blog/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listopedia.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://listopedia.io/best-e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "magicdoor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://magicdoor.com/blog/docusign-pricing-for-property-managers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "managementers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.managementers.com/en-us/legal/e-signature-tools-with-free-plan/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingforlocalbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marketingforlocalbusiness.com/best-e-signature-software-for-real-estate/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mcleanco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hr.mcleanco.com/software-reviews/categories/electronic-signature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "meetergo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://meetergo.com/en/magazine/e-sign-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://adoption.microsoft.com/en-us/document-processing/esignature/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mlnovia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sign.mlnovia.com/blog/best-esignature-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/best-free-e-signature-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nachonacho.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nachonacho.com/software-comparisons/signeasy-vs-docusign"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nira.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nira.com/best-electronic-signature-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "notasign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.notasign.com/blog/best-e-signature-software-small-business-esign-ueta-eidas"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pensnap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pensnap.com/learn/best-e-signature-for-real-estate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plutio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.plutio.com/freelancer-magazine/best-e-signature-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productcompass.pm",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.productcompass.pm/p/free-electronic-signature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-should-I-look-for-in-an-eSignature-Solution"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "real-estate-ai-tools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://real-estate-ai-tools.com/best-esign-for-real-estate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realestatetoolkit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://realestatetoolkit.ai/categories/e-signature/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realtytechhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://realtytechhub.com/best-e-signature-software-real-estate-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reuters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reuters.com/press-releases/mysignature-launches-digital-business-card-analytics-2026-12-10/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saashub.com/best-realtors-software/c/esignature-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspodium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saaspodium.com/electronic-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "servicebusinessacademy.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://servicebusinessacademy.org/top-10-best-e-signature-software-contractors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "software.fish",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://software.fish/e-signature/best-esignature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/electronic-signature/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarereviewhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwarereviewhq.com/best-e-signature-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareskillhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softwareskillhub.com/best-e-signature-software-real-estate-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-e-signature-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/7-best-e-signature-software-for-small-business-2026-real-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startupik.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://startupik.com/e-signature-software-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "syncsignature.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://syncsignature.com/blog/best-email-signature-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/which-e-signature-software-is-best-for-real-estate-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-e-signature-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theodorehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theodorehq.com/loop/compare/docusign-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/e-signatures",
+    "https://toolgpa.com/categories/e-signatures/guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-electronic-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tools8020.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tools8020.com/best/free-e-signature-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topbestalternatives.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topbestalternatives.com/best-e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://web-v2.prod.trustradius.com/categories/electronic-signature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "turbodocx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.turbodocx.com/resources/best-e-signature-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usesignmaster.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.usesignmaster.app/best/e-signature-app-for-real-estate-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ustechautomations.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ustechautomations.com/resources/blog/automate-best-esignature-software-for-real-estate-agents-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vettedsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vettedsaas.com/best/cheapest-e-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viafirma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.viafirma.com/en/guide-best-electronic-signature-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wesign.com/articles/ways-to-choose-right-electronic-signature.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/esignature-and-digital-document-signing-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisestamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wisestamp.com/guides/best-email-signature-management-software/",
+    "https://www.wisestamp.com/guides/best-office-365-email-signature-software/",
+    "https://www.wisestamp.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://work-management.org/legal/best-electronic-signature-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worksbuddy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://worksbuddy.ai/blogs/what-is-the-best-electronic-signature-software-for-real-estate-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zendikt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zendikt.com/top-10-e-signature-software/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zeroday-ai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zeroday-ai.com/learn/pandadoc-vs-adobe-sign-vs-docusign-freelancers-saves"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zignature.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zignature.io/blog/the-top-10-questions-to-ask-before-choosing-an-e-signature-solution-for-your-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zignt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://zignt.com/blog/best-e-signature-platforms-for-growing-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zipdo.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zipdo.co/best/secure-sign-software/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

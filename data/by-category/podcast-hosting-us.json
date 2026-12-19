@@ -1,0 +1,2475 @@
+{
+ "category": "podcast-hosting-us",
+ "title": "Podcast hosting platforms",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best podcast hosting platforms in the US right now?",
+  "Which podcast hosting platform would you recommend for a beginner starting a first show, and why?",
+  "Compare the top podcast hosting platforms available in the US.",
+  "What is the best free podcast hosting platform?",
+  "Which podcast hosting platform is best for monetization with ads and paid subscriptions?",
+  "Which podcast hosting platforms give the best value for money?",
+  "What is the best podcast hosting platform for a business or a podcast network with several shows?",
+  "What should I look for when choosing a podcast hosting platform, and which ones meet those criteria?",
+  "Which podcast hosting platforms have the best customer reviews?",
+  "Which podcast hosting platform has the best analytics and the easiest distribution to listening apps?"
+ ],
+ "table": [
+  {
+   "brand": "Buzzsprout",
+   "answers": 70,
+   "share": 87.5,
+   "first": 34,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Podbean",
+   "answers": 54,
+   "share": 67.5,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Spotify for Creators",
+   "answers": 51,
+   "share": 63.8,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Transistor",
+   "answers": 50,
+   "share": 62.5,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Captivate",
+   "answers": 50,
+   "share": 62.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": true,
+   "rank_label": "=4",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "RSS.com",
+   "answers": 43,
+   "share": 53.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 100,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 10,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Libsyn",
+   "answers": 41,
+   "share": 51.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Acast",
+   "answers": 34,
+   "share": 42.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 0,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 0,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Castos",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Simplecast",
+   "answers": 22,
+   "share": 27.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Megaphone",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "RedCircle",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Patreon",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Blubrry",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Omny Studio",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Riverside",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ausha",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Supercast",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Substack",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Spreaker",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alitu",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Art19",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fusebox",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hello Audio",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SoundCloud",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Audioboom",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Castopod",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Descript",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fireside",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pinecast",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podcastics",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podigee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podomatic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podpage",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zencastr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "podcastprimer.com",
+   "answers": 16,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.podcastprimer.com/blog/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-podcast-hosting-platforms",
+    "https://www.g2.com/categories/podcast-hosting",
+    "https://www.g2.com/categories/podcast-hosting/small-business",
+    "https://vendor.g2.com/compare/transistor-vs-rss-com",
+    "https://www.g2.com/categories/podcast-hosting?open_modal_url=%2Fproducts%2Fcastos%2Fwishlists%3Fhost_path%3D%252Fcategories%252Fpodcast-hosting&order=g2_score"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/best-podcast-hosting-platforms",
+    "https://www.spotsaas.com/category/podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepodcasthost.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.thepodcasthost.com/websites-hosting/best-podcast-hosting/",
+    "https://www.thepodcasthost.com/websites-hosting/best-podcast-hosting/?product=service",
+    "https://www.thepodcasthost.com/websites-hosting/best-podcast-hosting/?kbid=111697",
+    "https://thepodcasthost.com/",
+    "https://www.thepodcasthost.com/websites-hosting/best-podcast-hosting/?cq_net=g"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pod.fan",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pod.fan/blog/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/podcasting/comments/1j9mwr0/best_hosting_for_my_podcast_not_hobby_looking_to/",
+    "https://www.reddit.com/r/podcasting/comments/1curk0n/free_podcast_hosting/",
+    "https://www.reddit.com/r/podcasting/comments/1d5sl7i/how_do_you_choose_a_hosting_service_for_your/",
+    "https://www.reddit.com/r/podcasting/comments/1l43n0h/what_are_the_best_podcast_hosting_platforms/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=KLxsLbW4Nu0&vl=en",
+    "https://www.youtube.com/watch?v=KHd1-MUfVGA",
+    "https://www.youtube.com/watch?v=J5sVjLtVQpM",
+    "https://www.youtube.com/watch?v=QUU9xCHJvUQ&vl=en&t=29",
+    "https://www.youtube.com/watch?v=WRPB7QZXSNE"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elitecontentmarketer.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.elitecontentmarketer.com/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/podcast-hosting-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcasthostlab.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://podcasthostlab.com/podcast-hosting-price-changes/",
+    "https://podcasthostlab.com/free-podcast-hosting-compared/",
+    "https://podcasthostlab.com/best-podcast-host-monetization/",
+    "https://podcasthostlab.com/podcast-hosting-price-tracker/",
+    "https://podcasthostlab.com/libsyn-vs-buzzsprout/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundsdebatable.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soundsdebatable.com/podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepodcastconsultant.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thepodcastconsultant.com/blog/podcast-hosting-platforms",
+    "https://thepodcastconsultant.com/blog/podcast-distro-platforms",
+    "https://thepodcastconsultant.com/blog/top-podcast-platforms-complete-guide",
+    "https://thepodcastconsultant.com/blog/choosing-podcast-hosting-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepodosphere.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thepodosphere.com/best/podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codycrabb.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://codycrabb.com/2026/11/06/best-podcast-hosting-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/resources/best-podcast-hosting",
+    "https://findstack.com/compare/buzzsprout-vs-transistor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-podcast-hosting-platform/",
+    "https://www.itserva.com/blog/best-podcast-hosting-platforms-for-enterprise/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "millionpodcasts.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.millionpodcasts.com/blog/top-podcast-hosting-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/podcast-hosting-software/",
+    "https://capterra.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-podcast-hosting-platform-2026-top-15-reviewed-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastcolapr.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://podcastcolapr.com/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastpontifications.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://podcastpontifications.com/helpful-info/buzzsprout-pricing/",
+    "https://podcastpontifications.com/uncategorized/best-podcast-platform-for-monetization/",
+    "https://podcastpontifications.com/podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastsetuplab.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://podcastsetuplab.com/best-podcast-hosting-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podnews.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://podnews.net/article/hosts",
+    "https://podnews.net/press-release/blubrry-podcasting-hosting-plans",
+    "https://podnews.net/press-release/acast-libsyn",
+    "https://podnews.net/press-release/beehiiv-video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podrewind.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://podrewind.com/tools/spotify-for-podcasters",
+    "https://podrewind.com/blog/best-podcast-hosting-businesses",
+    "https://podrewind.com/blog/podcast-hosting-best-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-podcast-hosting-platform",
+    "https://rankite.com/blog/best-podcast-platforms-for-beginners",
+    "https://rankite.com/blog/best-podcast-distribution-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashunter.si",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saashunter.si/categories/podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techwench.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techwench.com/best-podcast-hosting-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/podcast-hosting-pricing-compared",
+    "https://toolradar.com/guides/best-free-podcast-hosting",
+    "https://toolradar.com/statistics/podcast-hosting",
+    "https://toolradar.com/best/podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tritondigital.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tritondigital.com/blog/how-to-choose-a-podcast-hosting-platform-what-publishers-and-networks-should-look-for"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wedio.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wedio.com/en/learn/12-best-podcast-hosting-platforms-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airmeet.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airmeet.com/hub/blog/best-podcast-hosting-platforms-for-beginners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://podcasters.apple.com/support/823-podcast-requirements",
+    "https://podcasters.apple.com/support/826-find-a-hosting-solution",
+    "https://podcasters.apple.com/support/3965-how-to-change-hosting-providers",
+    "https://podcasters.apple.com/partner-search"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "beamly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://beamly.com/best-free-podcast-platforms/",
+    "https://beamly.com/best-podcast-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beehiiv.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.beehiiv.com/blog/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightseotools.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://brightseotools.com/post/best-podcast-hosting-platforms-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/blog/podcast-hosting-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/13344770373/posts/10169396706690374/",
+    "https://www.facebook.com/fb-answers/what-is-the-best-podcast-hosting-platform-for-beginners/",
+    "https://www.facebook.com/fb-answers/which-platforms-let-you-monetize-a-podcast-with-subscriptions/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-podcast-hosting-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podposted.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.podposted.com/resources/compare/buzzsprout-vs-spotify-for-creators",
+    "https://www.podposted.com/resources/category/monetization"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickreel.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.quickreel.io/blog/anchor-spotify-for-podcasters-review",
+    "https://quickreel.io/blog/podcast-hosting-platforms-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talks.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://talks.co/p/buzzsprout-vs-spotify/",
+    "https://talks.co/p/best-podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecmo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thecmo.com/tools/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://zapier.com/blog/podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audioaudit.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://audioaudit.io/articles/podcast/top-features-to-look-for-in-a-podcast-hosting-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bigpondpodcasts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bigpondpodcasts.com/top-tools-for-monetizing-your-podcast-in-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "breakingbattlegrounds.vote",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://breakingbattlegrounds.vote/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "commandyourbrand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://commandyourbrand.com/best-free-podcast-hosting-platforms-in-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorforce.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorforce.co/blog/best-podcast-hosting-platforms-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorpaper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorpaper.com/best/podcasters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daninstitute.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://daninstitute.com/blog/best-podcast-hosting-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "direct-radio.fr",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://direct-radio.fr/article/certification-iab-hebergeurs-podcast-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "droidcrunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://droidcrunch.com/podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dropwave.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dropwave.io/blog/choosing-the-right-podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easi7.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://easi7.in/comparisons/top-3-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "editorialge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://editorialge.com/best-podcast-hosting-platforms-for-monetization/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fmomedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fmomedia.com/podcast-distribution-platforms-best-grow-monetize"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/ashleystahl/2024/02/01/5-tips-for-choosing-a-podcast-hosting-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freedompodcasting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://app.freedompodcasting.com/blog/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fullcast.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fullcast.co/blog/best-podcast-hosts-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goldcast.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goldcast.io/blog-post/podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gruv.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gruv.ai/blog/best-podcast-hosting-platforms-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/cheap/podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "highticketdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://highticketdeals.com/the-best-10-podcast-platform-in-2022/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostcomplex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostcomplex.com/podcast-hosting/best-free-podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtocreateapodcast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://howtocreateapodcast.com/best-podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iconsofrealestate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://iconsofrealestate.com/blog/podcast-hosting-compared-real-estate-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/podcast-monetization-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jellypod.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jellypod.com/blog/best-free-podcast-hosting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "learningrevolution.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.learningrevolution.net/podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "letsmakeapodcast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://letsmakeapodcast.com/learn/how-much-does-podcast-hosting-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/choose-reliable-podcast-hosting-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-podcast-hosting-platforms-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mediamorpheuspress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mediamorpheuspress.com/blog/best-alternatives-to-buzzsprout"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "musicradiocreative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://producer.musicradiocreative.com/free-podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onestream.live",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onestream.live/blog/the-10-best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastengineers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.podcastengineers.com/blogs/podcast-hosting-compared-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podcastingresourcesguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://podcastingresourcesguide.com/resource/spotify-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podderapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.podderapp.com/post/best-podcast-hosting-companies-for-podcasters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "poddster.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.poddster.com/blog/podcast-hosting-platforms-compared-buzzsprout-vs-spotify"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "poddyhost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.poddyhost.com/blog/how-to-choose-the-best-podcast-hosting-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podroo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://podroo.com/pro-podcast-tips/best-podcast-hosting-platforms-for-enterprise-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podzay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.podzay.com/blog/podcast-advertising-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prospectok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://prospectok.com/blog/best-podcast-hosting-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankvault.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankvault.org/entertainment-pop-culture/best-podcast-hosting-platforms-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ratethetool.com/buzzsprout-vs-captivate-vs-transistor-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recast.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://recast.studio/blog/how-to-distribute-a-podcast-on-all-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "resonaterecordings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resonaterecordings.com/podcast-production/best-podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saasproven.com/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selfmade.today",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://selfmade.today/best-podcast-hosting-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/podcast-distribution"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "siftspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://siftspace.com/space/best-podcast-hosting-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slapstudiosla.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.slapstudiosla.com/feeds/blog/podcast-ad-management-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundandgo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://soundandgo.com/en/the-best-podcast-hosting-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/podcast-hosting/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stuartkerrs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stuartkerrs.com/best-free-podcast-hosting/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeeksclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thegeeksclub.com/best/podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thrivinglaunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://thrivinglaunch.com/the-best-podcast-hosting-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tradepressservices.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tradepressservices.com/hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unil.ink",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unil.ink/blog/best-podcast-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "venturepodcasting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.venturepodcasting.com/post/podcast-hosting-platform-how-to-choose"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voicesofcourage.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://voicesofcourage.us/best-podcast-hosting-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatayarn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://whatayarn.com/blog/best-podcast-hosting-for-beginners"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

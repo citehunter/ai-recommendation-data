@@ -1,0 +1,3166 @@
+{
+ "category": "newsletter-publishing-us",
+ "title": "Paid newsletter platforms",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best paid newsletter platforms in the US right now?",
+  "Which platform would you recommend to a writer starting a paid subscription newsletter, and why?",
+  "Compare the top paid newsletter platforms available in the US.",
+  "Which paid newsletter platform takes the lowest cut of subscription revenue?",
+  "Which paid newsletter platform is best for growing an audience and getting discovered by new readers?",
+  "Which paid newsletter platforms give the best value for money?",
+  "What is the best paid newsletter platform for an independent journalist who wants to own the subscriber list?",
+  "What should I look for when choosing a paid newsletter platform, and which ones meet those criteria?",
+  "Which paid newsletter platforms have the best customer reviews?",
+  "Which paid newsletter platform has the best monetization features and is the easiest to set up?"
+ ],
+ "table": [
+  {
+   "brand": "Substack",
+   "answers": 79,
+   "share": 98.8,
+   "first": 36,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "beehiiv",
+   "answers": 78,
+   "share": 97.5,
+   "first": 23,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Ghost",
+   "answers": 77,
+   "share": 96.2,
+   "first": 15,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Kit",
+   "answers": 63,
+   "share": 78.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 60,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 6,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Buttondown",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "MailerLite",
+   "answers": 25,
+   "share": 31.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Patreon",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Memberful",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WordPress",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mailchimp",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ActiveCampaign",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Gumroad",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AWeber",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Brevo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Buy Me a Coffee",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EmailOctopus",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Podia",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Squarespace",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Campaign Monitor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Circle",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Curated",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flodesk",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kajabi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ko-fi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lede",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Letterdrop",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Letterhead",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LinkedIn Newsletters",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Memberstack",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mighty Networks",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Moosend",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Outpost",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Paragraph",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rasa.io",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Revue",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sendy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skool",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Steady",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Supercast",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TinyLetter",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "eden.so",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://eden.so/blog/best-paid-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-paid-newsletter-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=FeEOwzmIW3Y",
+    "https://www.youtube.com/watch?v=vTw9VEVIh8M",
+    "https://www.youtube.com/watch?v=FiZJ45vB0mc",
+    "https://www.youtube.com/watch?v=bqrOrIxv104&vl=en-US&t=11",
+    "https://www.youtube.com/watch?v=RaVsgiJeovE&t=113"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ectobuilder.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ectobuilder.com/blog/ghost-vs-substack-vs-beehiiv/",
+    "https://www.ectobuilder.com/blog/best-newsletter-platforms/",
+    "https://www.ectobuilder.com/blog/beehiiv-vs-substack/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ownletter.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://ownletter.com/best",
+    "https://ownletter.com/best/newsletter-platforms-for-writers",
+    "https://ownletter.com/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-newsletter-platforms-for-paid-subscriptions/",
+    "https://appterly.com/newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onelittleweb.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://onelittleweb.com/top-tools/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "30daypivot.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://30daypivot.com/localnewsletter_spoke_platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sasanova.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sasanova.com/guides/best-newsletter-paid-subscribers",
+    "https://www.sasanova.com/guides/state-of-newsletter-platforms-2026",
+    "https://www.sasanova.com/guides/best-email-tool-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thatmarketingbuddy.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thatmarketingbuddy.com/blog/newsletter-platform-fees-compared",
+    "https://thatmarketingbuddy.com/best/newsletter-platforms",
+    "https://thatmarketingbuddy.com/software/beehiiv",
+    "https://thatmarketingbuddy.com/compare/ghost-vs-kit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiergauge.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tiergauge.com/best/newsletter-platforms-for-paid-subscriptions/",
+    "https://tiergauge.com/posts/newsletter-platform-take-rates-2026",
+    "https://tiergauge.com/best/newsletter-platforms-with-built-in-monetization/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "typeshare.co",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://typeshare.co/learn/substack-vs-medium"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/12/01/ghost-vs-substack-vs-beehiiv-newsletter-platform-small-business-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builtbyfoundry.io",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.builtbyfoundry.io/blog/beehiiv-vs-substack-2026-7-costs-compared",
+    "https://www.builtbyfoundry.io/blog/ghost-vs-beehiiv-2026-1056-or-1428-128-dollar-ad-line",
+    "https://www.builtbyfoundry.io/blog/ghost-vs-substack-2026-4800-or-1056-110-subscriber-line"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorpaper.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorpaper.com/best/writers/",
+    "https://creatorpaper.com/guides/how-to-start-a-paid-newsletter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "letterduck.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://letterduck.com/best/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sender.net",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sender.net/blog/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webmenta.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://webmenta.com/paid-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clarityaudience.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://clarityaudience.com/blog/en/newsletter-platform-comparison-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "demilked.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.demilked.com/best/8-best-newsletter-platforms-compared",
+    "https://www.demilked.com/beehiiv-review-the-best-newsletter-platform-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstreviewers.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://software.firstreviewers.com/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getoden.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://getoden.com/blog/beehiiv-vs-substack-vs-ghost-vs-convertkit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysmartmedia.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mysmartmedia.com/marketing/newsletter-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "niusleters.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://niusleters.com/en/blog/best-newsletter-platforms-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/Newsletters/comments/1vi8tc5/which_platform_is_best_for_start_building_a/",
+    "https://www.reddit.com/r/EmailNewsletters/comments/1rp3tk4/beehiiv_vs_substack_vs_ghost_review_after_using/",
+    "https://www.reddit.com/r/Newsletters/comments/1u6gy3t/june_2026_substack_vs_beehiv_or_any_other_tools/",
+    "https://www.reddit.com/r/Newsletters/comments/1rp2zzn/beehiiv_vs_substack_vs_ghost_review_after_using/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "superframeworks.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://superframeworks.com/articles/best-newsletter-platforms-indie-hackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therankmasters.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.therankmasters.com/insights/newsletter-platforms/best-newsletter-platforms",
+    "https://www.therankmasters.com/insights/newsletter-platforms/beehiiv-vs-substack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alejandrorioja.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://alejandrorioja.com/best-paid-newsletter-platforms-for-consultants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altaitools.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://altaitools.com/top/best-paid-newsletter-platforms/",
+    "https://altaitools.com/top/best-paid-newsletter-subscription-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "artha.link",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://artha.link/blog/best-paid-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestnewsletterplatforms.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestnewsletterplatforms.com/blog/beehiiv-vs-kit-vs-substack-vs-ghost-2026/",
+    "https://www.bestnewsletterplatforms.com/compare/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildyourtoolkit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://buildyourtoolkit.com/newsletters/best-paid-newsletters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glamdringresearch.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.glamdringresearch.com/index/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "letterbench.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://letterbench.com/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsletter.co",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://newsletter.co/newsletter-platform-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "painpointmap.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.painpointmap.com/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solopreneurship.eu",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://solopreneurship.eu/reviews/best-newsletter-platforms-solopreneurs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theleap.co",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.theleap.co/blog/best-paid-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tierincome.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tierincome.com/best/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-paid-newsletter-subscription-software/",
+    "https://toolnimba.com/blog/best-newsletter-monetization-software-for-publishers/",
+    "https://toolnimba.com/blog/best-newsletter-platform-for-independent-writers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "writestack.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.writestack.io/blog/is-substack-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-email-newsletter-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bigmailer.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bigmailer.io/newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/email-marketing-software-pricing-2026/",
+    "https://www.capterra.com/p/249823/beehiiv/reviews/",
+    "https://www.capterra.com/p/175000/ConvertKit/pricing/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "carrieloranger.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://carrieloranger.com/blog/substack-vs-beehiiv-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkedstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://checkedstack.com/newsletter-platforms/for-paid-newsletters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everything-pr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://everything-pr.com/substack-the-writer-subscription-economy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/products/get-a-newsletter/reviews",
+    "https://www.g2.com/discussions/ghost-vs-substack-vs-beehiiv-for-creators-building-owned-audiences-which-owned-media-platform-do-people-actually-stick-with-long-term"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getnewsletterfit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getnewsletterfit.com/best-platform-for-paid-newsletters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inkandstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://inkandstack.com/best-newsletter-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-newsletter-monetization-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailjet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mailjet.com/blog/marketing/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketermilk.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.marketermilk.com/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mazkara.studio",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mazkara.studio/en/blog/substack-vs-ghost-vs-beehiiv-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/@arianadeli/substack-vs-beehiiv-vs-ghost-511ac1b1c635",
+    "https://medium.com/@cartelnotion/5-best-platform-to-launch-a-paid-newsletter-9260e96f18ec"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "newsletterpricing.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://newsletterpricing.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pressgazette.co.uk",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pressgazette.co.uk/newsletters/newsletter-platforms-for-publishers-compared-substack-versus-the-rest",
+    "https://pressgazette.co.uk/newsletters/newsletter-platforms-for-publishers-compared-substack-versus-the-rest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ratethetool.com/substack-vs-ghost-vs-beehiiv-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolincomelab.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolincomelab.com/articles/substack-vs-beehiiv-vs-ghost-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryletterhead.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://blog.tryletterhead.com/blog/newsletter-platform-for-publishers",
+    "https://www.tryletterhead.com/blog/newsletter-monetization-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "valueaddvc.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://valueaddvc.com/blog/substack-vs-ghost-vs-beehiiv-which-newsletter-platform-is-best-for-monetization-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichtoolfor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whichtoolfor.com/substack-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "20minutemarketing.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.20minutemarketing.com.au/blog/top-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiquill.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aiquill.app/blog/best-ai-newsletter-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alphasec.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://alphasec.io/ghost-vs-substack-vs-beehiiv-vs-wordpress-vs-medium/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audience.my",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://audience.my/newsletter/us-en/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "behindrankings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://behindrankings.com/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bentonow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bentonow.com/posts/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestcreates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestcreates.com/best/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestemailmarketingtool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestemailmarketingtool.com/best-newsletter-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestsends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestsends.com/guides/best-newsletter-monetization-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blueyemail.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blueyemail.com/best/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brightrs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brightrs.com/beehiiv-vs-substack-vs-ghost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clientstacklab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clientstacklab.com/blog/beehiiv-vs-substack-vs-convertkit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparecrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparecrest.com/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creategears.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.creategears.com/reviews/best-newsletter-platforms-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatoreconomy.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://creatoreconomy.org/playbooks/best-newsletter-platforms-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/compare/kit-convertkit-vs-ghost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealroom.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://app.dealroom.co/news/note/newsletter-boom-cools-substack-growth-slows-beehiiv-sign-ups-fall-22"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drry.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://drry.com/guides/kit-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "editorialge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://editorialge.com/newsletter-platforms-for-paid-subscriptions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailbump.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emailbump.com/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailsoftwareinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.emailsoftwareinsights.com/reviews/kit/pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "empact.partners",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.empact.partners/empact-zone/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enrichlabs.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.enrichlabs.ai/blog/beehiiv-vs-substack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esidehustles.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://esidehustles.com/newsletter-platforms-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/paid-newsletter-platforms-comparison/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "feebite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://feebite.com/platforms/convertkit"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "founderpal.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://founderpal.ai/version-live/best-marketing-tools/newsletter-monetization-tools",
+    "https://founderpal.ai/best-marketing-tools/paid-newsletter-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gdacompany.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gdacompany.com/which-platform-is-best-for-newsletter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gemlist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gemlist.io/blog/best-newsletter-subscription-platform-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getlouderlines.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getlouderlines.com/substack-vs-ghost-vs-beehiiv-vs-buttondown-vs-louderlines-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howfinity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://howfinity.com/build-a-newsletter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxcodes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://inboxcodes.com/beehiiv-vs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "influenceraiagents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://influenceraiagents.com/compare/beehiiv-vs-convertkit-vs-substack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jkdevstudio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jkdevstudio.com/substack-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/newsletter-platforms/us",
+    "https://joplin.ai/leaderboard/email-marketing-platforms/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "justpricing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://justpricing.com/convertkit-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchdir.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://launchdir.com/best/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "letterbid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://letterbid.com/blog/best-newsletter-sponsorship-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listopedia.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://listopedia.io/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localmediahq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://localmediahq.com/articles/beehiiv-vs-substack-vs-ghost-for-local-newsletters"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loriballen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://loriballen.com/best-newsletter-platform-starting-out/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luxethemes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://luxethemes.com/resources/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macmyths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macmyths.com/best/newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mailerstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mailerstack.com/email-newsletter-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketful.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marketful.com/best-paid-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "markrelay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://markrelay.com/research/newsletter-platforms-pricing-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "memobrief.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://memobrief.com/best-newsletter-platform-to-monetize-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "misar.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.misar.io/blogs/paid-newsletter-platform-writers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsletrix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://newsletrix.com/blog/substack-vs-beehiiv-vs-kit-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsletterfeecalc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.newsletterfeecalc.com/best-newsletter-platform.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nocode.mba",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nocode.mba/articles/here-are-3-platforms-where-you-can-monetize-a-paid-newsletter-strategies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinewritingclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.onlinewritingclub.com/p/the-best-newsletter-platform-to-earn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "passivekit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.passivekit.com/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "payglue.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://payglue.io/blog/ghost-vs-substack-vs-beehiiv/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/reviews/mailerlite"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickuma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pickuma.com/for-dev/ghost-vs-beehiiv-vs-substack-newsletter-platform-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riddlespuzzle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://riddlespuzzle.com/email-newsletter-platform-pricing-comparison-you-really-pay/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-email-newsletter-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saastracker.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saastracker.org/products/substack/profile.md"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasversus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.saasversus.com/compare/beehiiv-vs-substack-vs-ghost-vs-buttondown"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savethevideo.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://savethevideo.net/blog/favourite-6-newsletter-platforms-creators-use-to-monetize-without-sponsorships/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sequenzy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sequenzy.com/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortlistsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shortlistsoftware.com/best-email-marketing-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartcreatorhub.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.smartcreatorhub.blog/en/beehiiv-vs-substack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/marketing/convertkit-profile/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-email-newsletter-platforms-for-independent-publishers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/7-best-newsletter-platforms-2026-free-plans-and-real-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackpriced.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stackpriced.com/compare/substack-vs-beehiiv"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "storyflow.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://storyflow.so/blog/best-newsletter-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "systeme.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://systeme.io/blog/best-newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talks.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://talks.co/p/beehiiv-vs-ghost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techverdict.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techverdict.io/articles/beehiiv-vs-kit-vs-substack-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesdrlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thesdrlist.com/best/best-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/927294/substack-tax-ghost-beehiiv"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinyctl.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tinyctl.dev/roundups/best-paid-newsletter-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/newsletter-tools/for/small-businesses",
+    "https://toolradar.com/best/newsletter-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topcreatortools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://topcreatortools.com/best/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/substack.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "usealdus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usealdus.com/blog/newsletter-platform-subscriber-ownership"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "utobo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://utobo.com/blog/best-newsletter-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vibereference.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.vibereference.com/marketing-and-seo/newsletter-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Casey_Newton"
+   ],
+   "platform": true
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

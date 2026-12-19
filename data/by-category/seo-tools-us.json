@@ -58,7 +58,7 @@
    "brand": "Semrush",
    "answers": 80,
    "share": 100.0,
-   "first": 30,
+   "first": 32,
    "by_engine": {
     "ChatGPT": 100,
     "Claude": 100,
@@ -87,7 +87,7 @@
    "brand": "Ahrefs",
    "answers": 79,
    "share": 98.8,
-   "first": 7,
+   "first": 8,
    "by_engine": {
     "ChatGPT": 100,
     "Claude": 100,
@@ -374,35 +374,6 @@
    }
   },
   {
-   "brand": "AIOSEO",
-   "answers": 19,
-   "share": 23.8,
-   "first": 3,
-   "by_engine": {
-    "ChatGPT": 20,
-    "Claude": 20,
-    "DeepSeek": 10,
-    "Gemini": 30,
-    "Google AI Mode": 30,
-    "Google AI Overviews": 30,
-    "Grok": 10,
-    "Perplexity": 40
-   },
-   "rank": 12,
-   "tied": true,
-   "rank_label": "=12",
-   "by_engine_n": {
-    "ChatGPT": 2,
-    "Claude": 2,
-    "DeepSeek": 1,
-    "Gemini": 3,
-    "Google AI Mode": 3,
-    "Google AI Overviews": 3,
-    "Grok": 1,
-    "Perplexity": 4
-   }
-  },
-  {
    "brand": "Google Keyword Planner",
    "answers": 19,
    "share": 23.8,
@@ -418,8 +389,8 @@
     "Perplexity": 10
    },
    "rank": 12,
-   "tied": true,
-   "rank_label": "=12",
+   "tied": false,
+   "rank_label": "12",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 3,
@@ -446,9 +417,9 @@
     "Grok": 20,
     "Perplexity": 30
    },
-   "rank": 14,
+   "rank": 13,
    "tied": false,
-   "rank_label": "14",
+   "rank_label": "13",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -475,9 +446,9 @@
     "Grok": 40,
     "Perplexity": 10
    },
-   "rank": 15,
+   "rank": 14,
    "tied": false,
-   "rank_label": "15",
+   "rank_label": "14",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 2,
@@ -504,9 +475,9 @@
     "Grok": 30,
     "Perplexity": 30
    },
-   "rank": 16,
+   "rank": 15,
    "tied": true,
-   "rank_label": "=16",
+   "rank_label": "=15",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -533,9 +504,9 @@
     "Grok": 20,
     "Perplexity": 10
    },
-   "rank": 16,
+   "rank": 15,
    "tied": true,
-   "rank_label": "=16",
+   "rank_label": "=15",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 4,
@@ -562,9 +533,9 @@
     "Grok": 10,
     "Perplexity": 40
    },
-   "rank": 18,
+   "rank": 17,
    "tied": true,
-   "rank_label": "=18",
+   "rank_label": "=17",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -591,9 +562,9 @@
     "Grok": 20,
     "Perplexity": 0
    },
-   "rank": 18,
+   "rank": 17,
    "tied": true,
-   "rank_label": "=18",
+   "rank_label": "=17",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 4,
@@ -620,9 +591,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 20,
+   "rank": 19,
    "tied": false,
-   "rank_label": "20",
+   "rank_label": "19",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -649,9 +620,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 21,
+   "rank": 20,
    "tied": true,
-   "rank_label": "=21",
+   "rank_label": "=20",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -678,9 +649,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 21,
+   "rank": 20,
    "tied": true,
-   "rank_label": "=21",
+   "rank_label": "=20",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 0,
@@ -707,9 +678,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 21,
+   "rank": 20,
    "tied": true,
-   "rank_label": "=21",
+   "rank_label": "=20",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 2,
@@ -736,9 +707,9 @@
     "Grok": 10,
     "Perplexity": 20
    },
-   "rank": 24,
+   "rank": 23,
    "tied": true,
-   "rank_label": "=24",
+   "rank_label": "=23",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 0,
@@ -765,9 +736,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 24,
+   "rank": 23,
    "tied": true,
-   "rank_label": "=24",
+   "rank_label": "=23",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -794,9 +765,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 0,
@@ -823,9 +794,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 0,
@@ -852,9 +823,9 @@
     "Grok": 10,
     "Perplexity": 20
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -881,9 +852,9 @@
     "Grok": 0,
     "Perplexity": 20
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -910,9 +881,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -939,9 +910,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 26,
+   "rank": 25,
    "tied": true,
-   "rank_label": "=26",
+   "rank_label": "=25",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 0,
@@ -968,9 +939,9 @@
     "Grok": 0,
     "Perplexity": 0
    },
-   "rank": 32,
+   "rank": 31,
    "tied": true,
-   "rank_label": "=32",
+   "rank_label": "=31",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -997,9 +968,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 32,
+   "rank": 31,
    "tied": true,
-   "rank_label": "=32",
+   "rank_label": "=31",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 1,
@@ -1026,9 +997,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 32,
+   "rank": 31,
    "tied": true,
-   "rank_label": "=32",
+   "rank_label": "=31",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 0,
@@ -1055,9 +1026,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 35,
+   "rank": 34,
    "tied": true,
-   "rank_label": "=35",
+   "rank_label": "=34",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 0,
@@ -1084,9 +1055,9 @@
     "Grok": 10,
     "Perplexity": 0
    },
-   "rank": 35,
+   "rank": 34,
    "tied": true,
-   "rank_label": "=35",
+   "rank_label": "=34",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 0,
@@ -1113,9 +1084,9 @@
     "Grok": 10,
     "Perplexity": 10
    },
-   "rank": 35,
+   "rank": 34,
    "tied": true,
-   "rank_label": "=35",
+   "rank_label": "=34",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 0,
@@ -1142,9 +1113,9 @@
     "Grok": 0,
     "Perplexity": 0
    },
-   "rank": 35,
+   "rank": 34,
    "tied": true,
-   "rank_label": "=35",
+   "rank_label": "=34",
    "by_engine_n": {
     "ChatGPT": 1,
     "Claude": 1,
@@ -1154,6 +1125,35 @@
     "Google AI Overviews": 0,
     "Grok": 0,
     "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AIOSEO",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
    }
   },
   {
@@ -1171,9 +1171,9 @@
     "Grok": 0,
     "Perplexity": 0
    },
-   "rank": 39,
-   "tied": false,
-   "rank_label": "39",
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
    "by_engine_n": {
     "ChatGPT": 0,
     "Claude": 0,

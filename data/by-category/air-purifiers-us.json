@@ -1,0 +1,2711 @@
+{
+ "category": "air-purifiers-us",
+ "title": "Air purifiers",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best air purifiers in the US right now?",
+  "Which air purifier would you recommend for a bedroom, and why?",
+  "Compare the top air purifiers available in the US.",
+  "What is the best budget air purifier?",
+  "Which air purifier is best for allergies and asthma?",
+  "Which air purifiers gives the best value for money?",
+  "What is the best air purifier for large rooms and open spaces?",
+  "What should I look for when choosing air purifiers, and which ones meet those criteria?",
+  "Which air purifiers have the best customer reviews?",
+  "Which air purifier is the quietest and has the lowest filter replacement cost?"
+ ],
+ "table": [
+  {
+   "brand": "Levoit",
+   "answers": 69,
+   "share": 86.2,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Coway",
+   "answers": 68,
+   "share": 85.0,
+   "first": 42,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Blueair",
+   "answers": 59,
+   "share": 73.8,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Winix",
+   "answers": 46,
+   "share": 57.5,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "IQAir",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dyson",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Alen",
+   "answers": 12,
+   "share": 15.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rabbit Air",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Austin Air",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dreo",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Shark",
+   "answers": 8,
+   "share": 10.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "AirFanta",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Honeywell",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Medify Air",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Germ Guardian",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mila",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Molekule",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Aeris",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Airthings",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bissell",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BlueDri",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Boneco",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Envion",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hunter",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kenmore",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pure Enrichment",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sharp",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Smartmi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xiaomi Smart Air Purifier",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "rtings.com",
+   "answers": 35,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/air-purifier/reviews/best/air-purifiers",
+    "https://www.rtings.com/air-purifier/reviews/best/budget-cheap",
+    "https://www.rtings.com/air-purifier/reviews/best/bedrooms",
+    "https://www.rtings.com/air-purifier/reviews/best/large-room",
+    "https://www.rtings.com/air-purifier/reviews/best/hepa-filter"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "housefresh.com",
+   "answers": 22,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://housefresh.com/best-air-purifiers-we-tested/",
+    "https://housefresh.com/budget-air-purifiers/",
+    "https://housefresh.com/tag/the-best/",
+    "https://housefresh.com/bedroom-air-purifiers/",
+    "https://housefresh.com/quiet-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 17,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/appliances/air-purifiers/best-air-purifiers-of-the-year-a1197763201/",
+    "https://www.consumerreports.org/appliances/air-purifiers/buying-guide/",
+    "https://www.consumerreports.org/air-purifiers/best-air-purifiers-of-the-year-a1197763201",
+    "https://inventory.consumerreports.org/appliances/air-purifiers/best-air-purifiers-of-the-year-a1197763201/",
+    "https://www.consumerreports.org/appliances/air-purifiers/best-air-purifiers-under-350-a1032280467/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 17,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-air-purifier/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-air-purifier-for-allergies/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-air-purifier/?streamIndex=0",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-air-purifier/",
+    "https://www.nytimes.com/wirecutter/reviews/coway-airmega-mighty-air-purifier-review/",
+    "https://www.nytimes.com/wirecutter/reviews/attractive-high-end-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 10,
+   "questions": 9,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productbible.com/blog/best-air-purifiers",
+    "https://productbible.com/blog/best-air-purifiers-for-large-rooms",
+    "https://productbible.com/blog/quietest-air-purifiers",
+    "https://productbible.com/blog/best-air-purifiers-for-allergies",
+    "https://productbible.com/blog/asthma-and-allergy-friendly-certified-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/home/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleanairguides.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cleanairguides.com/best-air-purifier/",
+    "https://cleanairguides.com/best-air-purifier-for-large-room/",
+    "https://cleanairguides.com/best-air-purifier-for-bedroom/",
+    "https://cleanairguides.com/quietest-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/AirPurifiers/comments/sz2ku8/what_the_best_cheap_air_purifier/",
+    "https://www.reddit.com/r/TechSpecs5/comments/1yhjuxe/the_best_air_purifier_for_every_category_in_2026/",
+    "https://www.reddit.com/r/AirPurifiers/comments/1haw93l/choosing_the_right_air_purifier_key_factors_to/",
+    "https://www.reddit.com/r/AirPurifiers/comments/10o96ub/air_purifier_with_the_least_expensive_replacement/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techgearlab.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techgearlab.com/topics/health-fitness/best-air-purifier"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifierfirst.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airpurifierfirst.com/buying-guides/best-affordable-air-purifiers/",
+    "https://www.airpurifierfirst.com/buying-guides/best-bedroom-air-purifier/",
+    "https://www.airpurifierfirst.com/buying-guides/best-air-purifiers-large-room/",
+    "https://www.airpurifierfirst.com/buying-guides/best-true-hepa-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/home/kitchen-and-household/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dadfficient.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dadfficient.com/best-air-purifiers-of-2026/",
+    "https://dadfficient.com/best-air-purifier-quiet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-smart-air-purifiers",
+    "https://uk.pcmag.com/air-purifiers/133648/the-best-smart-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pureairscout.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pureairscout.com/best/best-quiet-air-purifiers",
+    "https://www.pureairscout.com/best/best-air-purifiers-for-asthma",
+    "https://www.pureairscout.com/guides/how-to-choose-an-air-purifier",
+    "https://www.pureairscout.com/products/replacement-filters/coway-airmega-mighty2-filter"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "readtheasterisk.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://readtheasterisk.com/best-of/air-purifier/best-air-purifiers-2026/",
+    "https://readtheasterisk.com/best-of/air-purifier/budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shopping.yahoo.com/home-garden/home-improvement/articles/tested-60-air-purifiers-only-205900980.html",
+    "https://shopping.yahoo.com/home-garden/home-improvement/articles/yes-best-air-purifiers-difference-161500452.html",
+    "https://health.yahoo.com/wellness/article/best-air-purifiers-114204544.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=kqhxbzr3PuA",
+    "https://www.youtube.com/watch?v=kdFBgaO04ac",
+    "https://www.youtube.com/watch?v=wWetzsd6VSs",
+    "https://www.youtube.com/watch?v=QJby2vYp4dE",
+    "https://www.youtube.com/watch?v=BkOr9KaloQs&vl=en&t=24"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover/top-rated/top-rated-air-purifiers/abcat0908001",
+    "https://www.bestbuy.com/site/heating-cooling-air-quality/air-purifiers/abcat0908001.c?id=abcat0908001&qp=customerreviews_facet%3DCustomer+Rating~Top-Rated",
+    "https://www.bestbuy.com/discover/best-selling/best-selling-air-purifiers/abcat0908001",
+    "https://www.bestbuy.com/site/shop/affordable-air-purifier"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnn.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnn.com/cnn-underscored/reviews/best-air-purifier",
+    "https://edition.cnn.com/cnn-underscored/reviews/best-air-purifier",
+    "https://edition.cnn.com/cnn-underscored/deals/cyber-monday-air-purifier-deals-2026-11-29"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "epa.gov",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home",
+    "https://www.epa.gov/sites/default/files/2018-07/documents/guide_to_air_cleaners_in_the_home_2nd_edition.pdf#page=5",
+    "https://www.epa.gov/system/files/documents/2026-06/indoor-air-filtration-factsheet.pdf#page=2",
+    "https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter?_kx=xPU5w6KXFe3a5rfuvkZlVw.XpfdCw",
+    "https://www.epa.gov/sites/default/files/2018-07/documents/residential_air_cleaners_-_a_technical_summary_3rd_edition.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=10"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purifierbeast.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://purifierbeast.com/learn/noise-levels-guide/",
+    "https://purifierbeast.com/best-picks/best-air-purifier-bedroom/",
+    "https://purifierbeast.com/best-picks/best-air-purifier-asthma/",
+    "https://purifierbeast.com/learn/air-purifier-asthma/",
+    "https://purifierbeast.com/learn/air-purifier-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zproxy.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nytimes-com.zproxy.org/wirecutter/reviews/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifier.guru",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://airpurifier.guru/",
+    "https://airpurifier.guru/best-budget-air-purifier/",
+    "https://airpurifier.guru/best-quiet-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifiers.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airpurifiers.com/why-choose-quiet-air-purifiers-for-better-sleep/",
+    "https://airpurifiers.com/affordable-air-purifying-solutions-best-budget-picks-2026/",
+    "https://airpurifiers.com/guide-for-asthma-friendly-air-at-home-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amazon.com/Best-Sellers-Home-Air-Purifiers/zgbs/home-garden/267554011",
+    "https://www.amazon.com/clp/B08KPFWBGM",
+    "https://www.amazon.com/Purifier-Bedroom-VERIFIDE-Quality-Allergies/dp/B0BGPF71Q6"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "betterairhome.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://betterairhome.com/best-budget-air-purifier/",
+    "https://betterairhome.com/air-purifier-running-cost-per-year/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-air-purifiers-for-bedrooms/",
+    "https://chgr.org/best-air-purifiers-for-large-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/select/shopping/best-air-purifiers-rcna206778?icid=recommended",
+    "https://www.nbcnews.com/select/shopping/best-air-purifiers-rcna206778",
+    "https://www.nbcnews.com/select/amp/rcna206778"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "today.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.today.com/shop/best-air-purifiers-rcna588000"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aafa.org",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aafa.org/programs/certified-asthma-allergy-friendly/?trk=public_profile__posts-text",
+    "https://aafa.org/alen-breathesmart-35i-45i-and-75i-air-purifiers-earn-asthma-allergy-friendly-certification/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ahamverifide.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ahamverifide.org/directory-of-air-cleaners/",
+    "https://ahamverifide.org/ahams-air-filtration-standards/",
+    "https://ahamverifide.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifierfaqs.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://airpurifierfaqs.com/guides/best-air-purifier-for-bedroom/",
+    "https://airpurifierfaqs.com/guides/most-recommended-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifiersguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://airpurifiersguide.com/cheap-air-purifier/",
+    "https://airpurifiersguide.com/best-air-purifiers-for-allergies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeranalysis.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://consumeranalysis.com/",
+    "https://www.consumeranalysis.com/guides/air-purifiers/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "draxe.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://draxe.com/healthy-home/best-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "energystar.gov",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.energystar.gov/products/air_cleaners",
+    "https://www.energystar.gov/products/ask-the-experts/how-choose-room-air-cleaner"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freshairpicks.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://freshairpicks.com/best-affordable-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "home-things.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://home-things.com/air-purifier-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "product-review.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.product-review.co/air-purifiers/best-for-bedrooms/",
+    "https://www.product-review.co/air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seatacnoise.info",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://seatacnoise.info/",
+    "https://seatacnoise.info/bookmark/wirecutter-the-best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/the-best-air-purifier-year-for-cleaner-healthier-air-in-the-home"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairpurifierhq.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://theairpurifierhq.com/blog/air-purifier-filter-replacement-cost",
+    "https://theairpurifierhq.com/blog/consumer-reports-wirecutter-reddit-picks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theexaminernews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theexaminernews.com/buying-guides/best-air-purifiers-for-allergies",
+    "https://www.theexaminernews.com/buying-guides/best-air-purifiers-for-large-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-air-purifiers/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-air-purifiers/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theeagleswire.usatoday.com/story/shopping/deals/home/appliances/best-air-purifiers/89242492007/",
+    "https://volswire.usatoday.com/story/shopping/deals/home/appliances/best-air-purifiers/89242492007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aircleanersguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aircleanersguide.com/air-purifier-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airfiltergeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airfiltergeek.com/blog/air-purifier-filter-replacement-cost-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifiercalculators.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.airpurifiercalculators.com/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifierissues.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airpurifierissues.com/can-air-purifiers-prevent-asthma-attacks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifierranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://airpurifierranked.com/best-air-purifiers-for-large-rooms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifierreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airpurifierreport.com/air-purifier-filter-replacement"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airpurifiers-home.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.airpurifiers-home.com/large-room-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazonaws.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://scplva-media.s3.amazonaws.com/20251230141812/Consumer_Reports_Buying_Guide_2026.pdf#page=6"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "architecturaldigest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.architecturaldigest.com/story/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "archive.li",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://archive.li/2025.11.28-153651/https://www.consumerreports.org/appliances/air-purifiers/best-air-purifiers-of-the-year-a1197763201/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "austineubanks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://austineubanks.com/best-air-purifiers-for-allergies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestreviews.com/home/air-purifier/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bgr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bgr.com/2122503/major-air-purifier-brands-ranked-best-worst/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bhg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.bhg.com/best-large-room-air-purifiers-8386798"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biologyverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://biologyverdict.com/pages/quietest-air-purifiers-for-a-bedroom"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boxofin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://boxofin.com/quiet-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bsinspector.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bsinspector.com/guides/levoit-core-300-filter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "burlingtoncountyhvac.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://burlingtoncountyhvac.com/buying-guides/air-purifier-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buyereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://buyereviews.com/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choice.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.choice.com.au/home-and-living/cooling/air-purifiers/articles/best-cheap-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleanaircritic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cleanaircritic.com/learn/air-purifier-running-costs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clearflowguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clearflowguide.com/articles/levoit-vs-coway-vs-winix-air-purifier-under-200-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareelite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://compareelite.com/blog/article/best-air-purifiers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparefairly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparefairly.com/en/US/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumertrustedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://consumertrustedreviews.com/product/best-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cornernook.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cornernook.co/air-care/small-bedroom-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "couponhourly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://couponhourly.com/blog/air-purifier-buying-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daylongs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://daylongs.com/blog/en/air-purifier-guide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalandgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://digitalandgear.com/guides/air-purifiers/levoit-core-300-filter-replacement.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "douxx.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://proxy.douxx.tech/?force=true&ua=true&url=https%3A%2F%2Fwww.nytimes.com%2Fwirecutter%2Freviews%2Fbest-air-purifier%2F"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "efficiencyair.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.efficiencyair.com/blog/what-are-the-best-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "envirobiotics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://envirobiotics.com/blogs/the-knowledge-center/air-purifier-cost-to-run/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydayhealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.everydayhealth.com/wellness/best-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eyeandpen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.eyeandpen.com/reviews/best-air-purifier-for-bedroom/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodandwine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.foodandwine.com/best-air-purifiers-7094489"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontdeskreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://frontdeskreview.com/gear/air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/g73485836/best-air-purifiers-for-large-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidespot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.guidespot.com/best-air-purifier-for-allergies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "harvardapparatusregen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.harvardapparatusregen.com/best-air-purifiers-for-open-floor-plans/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "health.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.health.com/home/best-air-purifiers-for-allergies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthline.com/health/hepa-air-purifiers-for-kids-with-allergies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hgtv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hgtv.com/shopping/product-reviews/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homedepot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.homedepot.com/b/Heating-Venting-Cooling-Air-Purifiers/Best-Rated/N-5yc1vZc4m5Zbwo5q"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homekitchenreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.homekitchenreviews.com/best-air-purifiers-for-bedrooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometechnerves.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hometechnerves.com/best-air-purifiers-for-bedrooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometsair.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hometsair.com/best-air-purifier-brands"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homewellnessscience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://homewellnessscience.com/best-hepa-air-purifiers-allergies-asthma"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hvacbase.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hvacbase.org/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ikea.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://ikea.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "indoorairreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://indoorairreview.com/articles/best-smart-air-purifier"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kcra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kcra.com/article/best-air-purifiers-home/72837003"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linea.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linea.io/how-to-choose-air-purifier-room-size/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livescience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.livescience.com/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/life/sept-10-levoit-air-purifier-deal"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattressmiracle.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mattressmiracle.ca/blogs/mattress-miracle-blog/bedroom-air-purifier-sleep-guide-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medicalnewstoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.medicalnewstoday.com/articles/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://medium.com/illumination/best-air-purifiers-2026-519f842f7e24"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mindloftdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mindloftdaily.com/list/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mookashops.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mookashops.com/blogs/news/air-purifier-for-bedroom"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/news/other/best-air-purifiers-for-smoke-allergies-pets-and-odors-in-2026/ar-AA1UhTTT"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mytotaloptimization.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mytotaloptimization.com/products/air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "organicauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.organicauthority.com/live-grow/best-air-purifiers-on-the-market"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ownersreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ownersreview.com/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peakprimalwellness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://peakprimalwellness.com/blogs/wellness/how-to-choose-an-air-purifier"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "popsci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.popsci.com/gear/best-air-purifiers-for-asthma/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "print2webcorp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://print2webcorp.com/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.reviewed.com/home-outdoors/best-right-now/best-air-purifiers-amazon"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scribd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.scribd.com/document/702922245/The-8-Best-Air-Purifiers-of-2023-Reviews-by-Wirecutter"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skepticaljoereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://skepticaljoereviews.com/guides/air-purifier-buying-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.slashgear.com/2060317/ikea-air-purifier-price-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smarthomecompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://smarthomecompared.com/air-purifiers/best-sellers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sonohealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://docs.sonohealth.com/air-purifier/questions/best-air-purifier-for-home"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tacticalgearguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tacticalgearguy.com/best-silent-hepa-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "target.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.target.com/c/air-purifiers-home-appliances/top-rated/-/N-5xtusZxu0v4"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techsifted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techsifted.com/roundups/best-air-purifiers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theconsumers.guide",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theconsumers.guide/reviews/best-air-purifiers-allergies-asthma-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theculturemom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theculturemom.com/best-air-purifiers-for-home/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegreatreviewer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thegreatreviewer.com/home-kitchen-reviews/best-air-purifier-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguardian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theguardian.com/thefilter-us/2026/jul/16/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepureairlab.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thepureairlab.blog/best-quiet-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisoldhouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thisoldhouse.com/green-home/best-air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "threadvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.threadvetted.com/home/air-purifiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-air-purifier"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptrustedproducts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://toptrustedproducts.com/guides/best-air-purifier-home/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tpcn.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tpcn.net/best-air-purifiers-for-bedroom/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verifiedhvacdata.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://verifiedhvacdata.com/best/air-purifier-for-large-rooms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wa.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://doh.wa.gov/community-and-environment/air-quality/indoor-air/portable-air-cleaners/choosing",
+    "https://doh.wa.gov/tsz/node/19995"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wetried.it",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wetried.it/best-air-purifier-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-air-purifiers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yawnder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://yawnder.com/best-air-purifier/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ycombinator.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://news.ycombinator.com/item?id=38949288"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

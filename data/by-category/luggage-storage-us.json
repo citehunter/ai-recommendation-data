@@ -1,0 +1,2095 @@
+{
+ "category": "luggage-storage-us",
+ "title": "Luggage storage services",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best luggage storage services in the US right now?",
+  "Which luggage storage service would you recommend for a day in New York City after hotel checkout, and why?",
+  "Compare the top luggage storage services available in the US.",
+  "What is the cheapest luggage storage service in major US cities?",
+  "Which luggage storage service is best for storing bags near train stations and airports?",
+  "Which luggage storage services give the best value for money?",
+  "What is the safest luggage storage service with insurance for my bags?",
+  "What should I look for when choosing a luggage storage service, and which ones meet those criteria?",
+  "Which luggage storage services have the best customer reviews?",
+  "Which luggage storage service has the most locations and the easiest booking?"
+ ],
+ "table": [
+  {
+   "brand": "Bounce",
+   "answers": 75,
+   "share": 93.8,
+   "first": 54,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "LuggageHero",
+   "answers": 68,
+   "share": 85.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Radical Storage",
+   "answers": 65,
+   "share": 81.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Stasher",
+   "answers": 60,
+   "share": 75.0,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Nannybag",
+   "answers": 47,
+   "share": 58.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Vertoe",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 80,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 8,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Amtrak",
+   "answers": 12,
+   "share": 15.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BagsAway",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Smarte Carte",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lugless",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CubeSmart",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Luggage Forward",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Public Storage",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Qeepl",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Schwartz Luggage Storage",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ShipGo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Airkeep",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Airportr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Baggage Nanny",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eelway",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Knock Knock City",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Luggage Free",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LuggageKeeper",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LuggAgent",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Roadie",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Send My Bag",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Stow Your Bags",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "yodl.travel",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://yodl.travel/insights/luggage-storage-platform-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalnomads.world",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://digitalnomads.world/tips/best-luggage-storage-apps/",
+    "https://digitalnomads.world/tips/bounce-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebrokebackpacker.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thebrokebackpacker.com/best-luggage-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/best-luggage-storage-services-in-major-cities/",
+    "https://www.facebook.com/fb-answers/best-luggage-storage-apps/",
+    "https://www.facebook.com/fb-answers/left-luggage-nyc/",
+    "https://www.facebook.com/groups/3135585626680301/posts/3593392567566269/",
+    "https://www.facebook.com/fb-answers/nyc-luggage-storage-recommendations/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 8,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/stasher.com",
+    "https://www.trustpilot.com/review/www.luggagehero.com",
+    "https://ie.trustpilot.com/review/usebounce.com?page=3",
+    "https://www.trustpilot.com/review/usebounce.com",
+    "https://www.trustpilot.com/review/radicalstorage.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "breakingtravelnews.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.breakingtravelnews.com/news/article/best-luggage-storage-app-2026-stasher-vs-bounce-vs-radical-vs-luggagehero/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drifttravel.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://drifttravel.com/luggage-storage-in-nyc-where-to-stash-your-bags-2026/",
+    "https://drifttravel.com/luggage-storage-in-nyc-where-to-stash-your-bags-2026/?amp=",
+    "https://drifttravel.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomada.tools",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nomada.tools/directory/luggage-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.which.co.uk/news/article/the-luggage-storage-apps-that-let-you-leave-your-bags-anywhere-aA3Iy9t8g3gA"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luggageconnect.co",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://luggageconnect.co/compare/",
+    "https://luggageconnect.co/guides/how-luggage-storage-works/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.youtube.com/shorts/Bq4vA6kYDgU",
+    "https://www.youtube.com/shorts/hgX8SuCify0",
+    "https://www.youtube.com/watch?v=GyduFvQG4ds",
+    "https://www.youtube.com/channel/UCQ3Z-tiGo7UVk_KwqwbHxgw",
+    "https://www.youtube.com/shorts/Ro92LlXY3Ok"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "frommers.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.frommers.com/tips/money-and-currency/luggage-storage-apps-and-how-to-use-them/",
+    "https://frommers.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moonsand.co",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moonsand.co/blog/the-12-best-luggage-storage-lockers-and-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uncompromised.travel",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uncompromised.travel/travel-intelligence/best-luggage-storage-apps",
+    "https://uncompromised.travel/travel-intelligence/bounce-vs-radical-storage-vs-stasher",
+    "https://uncompromised.travel/travel-intelligence/luggage-storage-cost-per-bag"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "infofornyc.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.infofornyc.com/luggage-storage-nyc"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/uktravel/comments/1mjuts7/luggage_storage_at_paddington/?tl=pt-br",
+    "https://www.reddit.com/r/LondonTravel/comments/1ov3rng/luggage_storage_in_london_for_a_few_hours_worth/",
+    "https://www.reddit.com/r/travel/comments/1r5h36a/recommendations_for_luggage_storage_in_nyc/",
+    "https://www.reddit.com/r/amalficoast/comments/1m629uk/has_anyone_used_bouncestashernannybagradical_to/",
+    "https://www.reddit.com/r/travel/comments/18n4m1f/for_those_who_have_used_the_bounce/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "traveldealforge.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://traveldealforge.com/travel-intelligence/best-luggage-storage-options",
+    "https://traveldealforge.com/luggage-storage",
+    "https://traveldealforge.com/travel-intelligence/luggage-storage-providers-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yelp.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yelp.com/search?find_desc=Luggage+Storage&find_loc=Denver%2C+CO",
+    "https://www.yelp.com/search?amp=&find_desc=Luggage+Storage&find_loc=Miami%2C+FL",
+    "https://www.yelp.com/search?find_desc=luggage+storage&find_loc=Los+Angeles%2C+CA",
+    "https://www.yelp.com/search?cflt=luggagestorage&find_loc=Fort+Lauderdale%2C+FL",
+    "https://m.yelp.com/search?find_desc=Luggage+Storage&find_loc=Manhattan%2C+NY"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airtravelquestions.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airtravelquestions.com/airline-policies/can-you-store-luggage-airport"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "intercom.help",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://intercom.help/radical-storage-help-center/en/articles/3895704-how-does-radical-storage-work",
+    "https://intercom.help/bounce-30d4ff3de1c7/en/articles/9285926-what-is-bounce",
+    "https://intercom.help/bounce-30d4ff3de1c7/en/articles/9285951-is-my-luggage-safe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pennstations.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pennstations.com/luggage-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details?id=com.usebounce",
+    "https://play.google.com/store/apps/details?id=com.bagbnb",
+    "https://play.google.com/store/apps/details?id=com.stasher"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "valerievalise.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.valerievalise.com/luggage-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airlapse.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://airlapse.net/blog/best-luggage-storage-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appsavvytraveller.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appsavvytraveller.com/luggage-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bignewsnetwork.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bignewsnetwork.com/news/279262415/how-to-judge-a-luggage-storage-app-five-things-to-check-before-you-book"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/luggage-storage-tools/",
+    "https://busynessprofile.com/best/luggage-delivery-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exsplore.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.exsplore.com/blog/luggage-storage-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freetoursbyfoot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://freetoursbyfoot.com/luggage-storage-in-nyc/",
+    "https://freetoursbyfoot.com/luggage-storage-san-francisco/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getyourguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getyourguide.com/united-states-l168990/luggage-storage-tc2341/",
+    "https://www.getyourguide.com/porto-l151/porto-luggage-storage-close-to-bolhao-t540270/?ranking_uuid=none&visitor-id=DHMTQVGHNVDZ397V86QGHDHQ10AD7E98&locale_autoredirect_optout=true"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidemydays.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://guidemydays.com/essentials/storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heytravelly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://heytravelly.com/best-luggage-storage-lax/",
+    "https://heytravelly.com/best-luggage-storage-manhattan/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "justinpluslauren.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://justinpluslauren.com/best-luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luggage-storage.nyc",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://luggage-storage.nyc/best-luggage-storage-apps-nyc/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luggagetoship.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.luggagetoship.com/blog/best-luggage-forwarding-services/",
+    "https://www.luggagetoship.com/blog/cheap-luggage-shipping-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newyorkcityinsider.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://newyorkcityinsider.com/luggage-storage-nyc-best-places-to-store-your-bags-in-manhattan/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postcardsbyhannah.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://postcardsbyhannah.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "relo.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://relo.ai/travel/the-best-luggage-storage-solutions-for-world-travelers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taobao.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://world.taobao.com/lang/en-us/shopping-guide/2014618624932708352.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@alexweldertravels/video/7613336985385618710"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tripadvisor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tripadvisor.com/ShowTopic-g186338-i17-k14726408-Luggage_storage_app_Bounce_Stasher_or_Luggage_Hero-London_England.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikiusa.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wikiusa.org/en/luggage-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allianztravelinsurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.allianztravelinsurance.com/travel/insurance-101/how-can-travel-insurance-protect-baggage.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appshunter.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appshunter.io/ios/topics/luggage-storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boardinggate.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://boardinggate.io/tools/luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bostonglobe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bostonglobe.com/2026/12/10/lifestyle/boston-luggage-service-karri/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "breezydrop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.breezydrop.com/blog/cheapest-luggage-storage-in-nashville"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cityguideny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cityguideny.com/sightseeing/Bounce-Luggage-Storage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coherentmarketinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.coherentmarketinsights.com/blog/tourism-and-hospitality/luggage-storage-market-analysis-trends-and-opportunities-2911"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dataintelo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dataintelo.com/report/luggage-storage-market"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devourtours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://devourtours.com/blog/luggage-storage-nyc/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elliott.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.elliott.org/advocacy/can-you-trust-bounce-with-your-luggage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europesurvival.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.europesurvival.com/en/tools/luggage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "explorationjunkie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.explorationjunkie.com/how-to-pick-the-right-luggage-storage-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extraspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.extraspace.com/storage/facilities/us/florida/poinciana/1000000960/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flightsinsight.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://flightsinsight.com/best-luggage-storage-solutions-where-to-store-your-bags-while-traveling-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/christopherelliott/2025/04/12/how-to-keep-your-luggage-safe-at-a-hotel/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobrandwave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gobrandwave.com/demand/global-en/categories/luggage-storage-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "godosomething.fun",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://godosomething.fun/travel-essentials/luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "justynjen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://justynjen.com/bounce-luggage-storage-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lauraperuchi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lauraperuchi.com/en/where-to-leave-your-luggage-in-new-york-city/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifenomading.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lifenomading.com/luggage-storage-in-nyc/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lockolocker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.lockolocker.com/en/insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "londontravelgeek.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.londontravelgeek.co.uk/articles/luggage-storage-london/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luggagewarden.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://luggagewarden.com/compare/bounce-vs-luggagehero"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luggagewiki.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://luggagewiki.co.uk/guides/luggage-storage-apps-london-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luglockers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.luglockers.com/cities/los-angeles"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luxuriouslifestyles.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.luxuriouslifestyles.co/luggage-hero-the-best-luggage-storage-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "metro-londres.es",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://metro-londres.es/en/luggage-storage-london-stations/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nationaltraveller.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.nationaltraveller.com/short-term-luggage-storage-at-train-stations-and-airports-your-complete-guide-to-quick-drops-and-pickups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newyorkluggagestorage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.newyorkluggagestorage.com/manhattan-luggage-storage-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadsofindia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nomadsofindia.com/travel-blog/bounce-luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "on-magazine.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.on-magazine.co.uk/travel/luggage-storage-apps-in-the-uk-fees-coverage-and-how-they-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openpassport.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://openpassport.org/choosing-a-luggage-storage-app-a-detailed-comparison-of-bounce-stasher-and-radical-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parade.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://parade.com/travel/bounce-luggage-storage-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pelago.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pelago.com/en-US/activity/pq7ensl0i-luggage-storage-in-new-york-city-new-york-city/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pissedconsumer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bounce-luggage-storage.pissedconsumer.com/review.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savings24x7.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.savings24x7.com/2025/11/25/10-best-luggage-storage-services-for-tourists/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skyscanner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.skyscanner.com/tips-and-inspiration/airline-baggage-fees-2026-us-travelers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartertravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.smartertravel.com/hotel-tipping-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squaremouth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.squaremouth.com/travel-insurance-benefits/baggage-delay-loss-theft"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "storage-miami.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://storage-miami.com/blog/luggage-storage-miami-airport-cruise-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tgtlife.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tgtlife.com/articles/where-to-stash-your-luggage-in-nyc-a-2026-guide-to-storage-options.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thetravel.com/best-options-for-storing-luggage-in-new-york-city/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thriftytraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thriftytraveler.com/reviews/bounce-luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolhubo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolhubo.com/picks/best-luggage-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveldojo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.traveldojo.com/travel-websites/luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelestapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelestapp.com/37951/6-best-luggage-storage-services-at-airports-that-save-your-long-layover/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelislife.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://travelislife.org/best-luggage-storage-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelquay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelquay.com/blog/best-luggage-shipping-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelshifu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travelshifu.com/guides/luggage-storage-new-york/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripadvisor.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tripadvisor.com.au/ShowTopic-g60763-i5-k4014714-Storing_luggage_after_check_out-New_York_City_New_York.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ventureradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ventureradar.com/keyword/%22luggage%20storage%22"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visitlondon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.visitlondon.com/traveller-information/essential-information/baggage-left-luggage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workfromanywhere.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.workfromanywhere.co/es/luggage-storage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yamato-hd.co.jp",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.yamato-hd.co.jp/english/news/2024/pdf/newsrelease_20241204_en01.pdf#page=1"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

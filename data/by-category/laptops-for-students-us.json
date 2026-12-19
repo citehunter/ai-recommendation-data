@@ -1,0 +1,2242 @@
+{
+ "category": "laptops-for-students-us",
+ "title": "Laptops for students",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 79,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 9,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best laptops for students in the US right now?",
+  "Which laptop would you recommend for a college student, and why?",
+  "Compare the top laptops for students available in the US.",
+  "What is the best budget laptop for students?",
+  "Which laptop is best for high school students and online classes?",
+  "Which laptops for students gives the best value for money?",
+  "What is the best laptop for engineering and computer science students?",
+  "What should I look for when choosing laptops for students, and which ones meet those criteria?",
+  "Which laptops for students have the best customer reviews?",
+  "Which student laptop has the best battery life and durability?"
+ ],
+ "table": [
+  {
+   "brand": "Apple",
+   "answers": 74,
+   "share": 93.7,
+   "first": 59,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 67,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Lenovo",
+   "answers": 65,
+   "share": 82.3,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Dell",
+   "answers": 55,
+   "share": 69.6,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 67,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "ASUS",
+   "answers": 50,
+   "share": 63.3,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 44,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Acer",
+   "answers": 46,
+   "share": 58.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 80,
+    "DeepSeek": 60,
+    "Gemini": 100,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 11,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 8,
+    "DeepSeek": 6,
+    "Gemini": 10,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "HP",
+   "answers": 42,
+   "share": 53.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 56,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Microsoft Surface",
+   "answers": 13,
+   "share": 16.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Samsung",
+   "answers": 5,
+   "share": 6.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 33,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Framework Laptop",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gigabyte Aero",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MSI",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Razer Blade",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Alienware",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dynabook",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Pixelbook",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Honor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Huawei",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LG",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Panasonic Toughbook",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "System76",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xiaomi",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "rtings.com",
+   "answers": 28,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rtings.com/laptop/reviews/best/by-usage/college",
+    "https://www.rtings.com/laptop/reviews/best/budget-students",
+    "https://www.rtings.com/laptop/reviews/best/laptop",
+    "https://www.rtings.com/laptop/reviews/best/by-price/budget",
+    "https://www.rtings.com/laptop/reviews/best/by-usage/programming"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptopmag.com",
+   "answers": 17,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.laptopmag.com/laptops/best-laptops-for-students",
+    "https://www.laptopmag.com/laptops/best-laptops",
+    "https://www.laptopmag.com/laptops/chromebooks/best-chromebooks",
+    "https://www.laptopmag.com/laptops/best-gaming-laptops",
+    "https://www.laptopmag.com/laptops/best-ai-copilot-pcs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-laptops-for-college-students/",
+    "https://nytimes.com/wirecutter/reviews/best-laptops-for-college-students/",
+    "https://www.nytimes.com/wirecutter/reviews/best-laptops/",
+    "https://www.nytimes.com/wirecutter/reviews/best-laptops",
+    "https://www.nytimes.com/wirecutter/reviews/the-best-laptop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-laptops-for-college-students",
+    "https://www.pcmag.com/lists/best-laptop-for-college-students",
+    "https://www.pcmag.com/picks/the-best-budget-laptops",
+    "https://www.pcmag.com/articles/dell-xps-13-for-college-battery-weight-and-the-specs-that-matter",
+    "https://www.pcmag.com/picks/grads-guide-the-best-laptop-for-each-type-of-graduate"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/computing/laptops/best-student-laptops",
+    "https://www.techradar.com/news/the-best-laptop-deals",
+    "https://www.techradar.com/best/best-chromebooks-for-students?fr=operanews",
+    "https://www.techradar.com/best/the-best-cheap-laptop",
+    "https://techradar.com/computing/chromebooks/the-lenovo-ideapad-slim-3-chromebook-is-the-best-cheap-laptop-for-students-of-all-ages-and-its-on-sale-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/computing/best-laptop/",
+    "https://www.cnet.com/tech/computing/best-laptop-for-college/",
+    "https://www.cnet.com/tech/computing/best-budget-laptop/",
+    "https://www.cnet.com/tech/computing/best-battery-life-laptop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-college-laptops/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theverge.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theverge.com/tech/979996/best-laptops-students-middle-high-school",
+    "https://www.theverge.com/this-is-my-next/713373/best-laptops-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/436674/best-pc-laptops.html",
+    "https://www.pcworld.com/article/557622/the-best-laptop-for-college.html",
+    "https://www.pcworld.com/article/2409258/buying-a-laptop-for-college-focus-on-these-6-crucial-features.html",
+    "https://www.pcworld.com/article/829122/best-laptops-for-engineering-students.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-laptops-for-college-students",
+    "https://www.tomsguide.com/computing/laptops/dont-overpay-heres-the-best-laptops-for-students-id-buy-right-now-for-back-to-school",
+    "https://www.tomsguide.com/computing/laptops/dell-xps-13-2026-review",
+    "https://www.tomsguide.com/computing/laptops/hp-omnibook-x-14-review",
+    "https://www.tomsguide.com/computing/laptops/calling-all-students-who-love-windows-laptops-8-questions-about-the-new-dell-14s-ds14270"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=4btTA1xTnD4",
+    "https://www.youtube.com/watch?v=ItbbweppPsw",
+    "https://www.youtube.com/watch?v=1VdSImn7EoA",
+    "https://www.youtube.com/watch?v=W7dpevWcZLw&t=46",
+    "https://www.youtube.com/watch?v=pJkl1IDihPI"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "brandsdrive.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.brandsdrive.com/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newegg.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newegg.com/insider/best-laptops-for-college-students-in-2026",
+    "https://www.newegg.com/insider/best-laptops-for-back-to-school-2026-picks-for-every-budget"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbuy.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bestbuy.com/discover-learn/how-to-choose-the-best-laptop-for-college-students/pcmcat1663077689692",
+    "https://www.bestbuy.com/site/searchpage.jsp?browsedCategory=pcmcat748302046753&id=pcat17071&qp=category_facet%3DWindows+Laptops~pcmcat247400050000&st=pcmcat748302046753_categoryid%24pcmcat138500050001",
+    "https://www.bestbuy.com/site/shop/budget-laptops-for-students",
+    "https://www.bestbuy.com/site/shop/laptops-for-high-school-students",
+    "https://www.bestbuy.com/product/apple-macbook-air-13-inch-laptop-m3-chip-built-for-apple-intelligence-8gb-memory-256gb-ssd-midnight/JJGCQXK2XK"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/tech/best-laptops-college-2026-expert-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/LaptopForStudent/comments/1rctv9v/best_laptops_for_college_students_2026_everything/",
+    "https://www.reddit.com/r/computer/comments/1pkxd42/whats_a_good_laptop_for_a_college_student_on_a/",
+    "https://www.reddit.com/r/AskTechnology/comments/1cdt393/laptop_recommendations_for_online_school/",
+    "https://www.reddit.com/r/LaptopForStudent/comments/1rfkt3c/best_laptops_for_engineering_students_2026_what/",
+    "https://www.reddit.com/r/SuggestALaptop/comments/1tpjo7i/the_ultimate_laptop_buying_guide_may_2026/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tomshardware.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tomshardware.com/best-picks/best-college-laptops",
+    "https://www.tomshardware.com/laptops/best-laptops"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asumetech.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://asumetech.com/2026/10/13/best-laptops-for-college-students-2026/",
+    "https://asumetech.com/2026/10/16/best-laptops-for-engineering-students-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buywithvolt.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.buywithvolt.com/electronics/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptopmastery.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://laptopmastery.com/best-laptops-for-college-students/",
+    "https://laptopmastery.com/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pgrid.app",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pgrid.app/us/advice/best-laptops-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vizaca.co.uk",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vizaca.co.uk/best-laptops-for-students-usa-uk-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "91mobiles.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.91mobiles.com/updates/best-laptops-for-students-in-2026-top-picks-every-budget/",
+    "https://www.91mobiles.com/reviews/best-battery-life-laptops-tested/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestlaptopforcollegestudent.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bestlaptopforcollegestudent.com/",
+    "https://bestlaptopforcollegestudent.com/best-laptop-for-engineering-students/",
+    "https://bestlaptopforcollegestudent.com/best-laptop-for-computer-science-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engineerwarehouse.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://engineerwarehouse.com/pages/best-laptops-for-engineering-students-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowpi.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lowpi.com/blog/best-laptop-under-500-december-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plusreviews.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://plusreviews.net/tech/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "superfooddrive.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.superfooddrive.org/best-laptops-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech2geek.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tech2geek.net/best-student-laptops-in-2026-top-picks-for-college-school-and-university/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adorama.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.adorama.com/lists/best-budget-laptop-for-students-1",
+    "https://www.adorama.com/lists/best-laptops-for-college-students-and-online-classes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazon.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.amazon.com/s?k=MacBook+Neo",
+    "https://www.amazon.com/Apple-2025-MacBook-13-inch-Laptop/dp/B0DZDC3WW5"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bestlaptop.deals",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bestlaptop.deals/articles/best-laptops-for-students-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-laptops-for-college-students/",
+    "https://chgr.org/best-laptops-for-kids/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computerdealsdirect.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://computerdealsdirect.com/blog/best-laptops-for-students-2026-refurbished-businessclass-picks-that-actually-last/",
+    "https://computerdealsdirect.com/blog/how-to-choose-the-right-laptop-in-2026-the-5minute-laptop-buying-framework/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/computing/best-budget-laptops-to-school-2026/",
+    "https://www.digitaltrends.com/computing/best-budget-laptops-to-school-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-laptops-for-college/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productbible.com/blog/best-budget-laptops-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "radarofproducts.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://radarofproducts.com/uk/laptops/best/use-price/school-under-550"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.slashgear.com/2260325/best-student-laptop-2026-ranked-by-price/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techaifinance.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techaifinance.com/best-budget-laptops-students-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technobezz.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.technobezz.com/best/best-laptops-oh0"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unbiasreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unbiasreview.com/top-12-best-budget-laptops-for-students-tested-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "10lappy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://10lappy.com/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "9meters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://9meters.com/technology/laptop/best-rugged-laptops-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bergenit.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://bergenit.net/best-laptop-for-college-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestlaptopforstudents.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestlaptopforstudents.org/?amp=&amp=&amp="
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildwithpc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://buildwithpc.com/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "byteexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://byteexplained.com/articles/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choosist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.choosist.com/us/laptops/articles/best/best-laptops-for-engineers-and-engineering-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computeracademichelp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://computeracademichelp.com/best-laptops-college-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computingforgeeks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://computingforgeeks.com/top-best-laptops-for-programmers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/electronics-computers/laptops-chromebooks/buying-guide/?bbpage=1",
+    "https://www.consumerreports.org/electronics-computers/laptops-chromebooks/buying-guide",
+    "https://www.consumerreports.org/electronics-computers/laptops-chromebooks/dell-pro-14-plus/m416732/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyberseclabs.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cyberseclabs.org/best-laptops-for-computer-science-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalcitizen.life",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.digitalcitizen.life/student-laptops-under-700-christmas-dell-14-price-doubles/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dormgearhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.dormgearhq.com/guides/best-laptops-college-students-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "effortlessmath.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.effortlessmath.com/blog/best-laptops-for-high-school-students-6-things-to-consider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eneba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.eneba.com/hub/gaming-gear/best-laptop-for-high-school-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engadget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.engadget.com/student-laptop-buying-guide-120058373.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydaytechreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://everydaytechreviews.com/best-laptops-for-engineering-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertreviews.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.expertreviews.co.uk/technology/laptops/best-laptop-for-students-uk-school-college-university"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/which-student-laptops-offer-the-best-battery-life/?locale=bs_BA",
+    "https://www.facebook.com/fb-answers/which-student-laptops-offer-the-longest-battery-life/",
+    "https://www.facebook.com/cnet/videos/gaming-value-or-battery-life-our-experts-share-what-to-look-for-and-the-laptops/1848077316204729/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-laptops-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gadgetrevs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gadgetrevs.com/en/laptop/note-pc-daigakusei"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gamepadtest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gamepadtest.com/choose-laptop-for-college/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/childrens-products/a73276854/a-parents-guide-to-finding-the-perfect-student-laptop/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greenlitcontent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://greenlitcontent.com/reviews/the-5-most-durable-laptops"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inceptionai.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://inceptionai.ca/en-CA/electronics-computers/laptops-notebooks/student-laptops/durable"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ipadapps4school.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ipadapps4school.com/best-laptops-with-long-battery-life-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/ranking-best-laptops-for-students-and-school-age-kids-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechlevel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://itechlevel.com/best-laptops-for-college-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jweasytech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://jweasytech.com/2026/12/10/best-laptops-for-engineering-students-2026-performance-portability-and-price/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptops.computer",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://laptops.computer/best/students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptopstats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://laptopstats.com/best-laptop-specs-for-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifesuccessjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lifesuccessjournal.com/best-laptop-for-high-school-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.macworld.com/article/670477/best-macbook-for-students.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myawesomebuy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://myawesomebuy.com/tech/best-laptop-for-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydreamlaptop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mydreamlaptop.com/best-chromebooks-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsbreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.newsbreak.com/news/4054450365790-the-4-best-laptops-for-college-students-hand-picked-by-a-mom-of-an-incoming-freshman"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "notesforshs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.notesforshs.com/2025/07/most-durable-laptops-for-students.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orchyd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.orchyd.com/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oursnetwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.oursnetwork.com/best-laptop-high-school-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovrclock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ovrclock.com/best-laptops-for-high-school-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pc4u.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pc4u.org/best-laptops-for-college-students/laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pcsaas.com/laptop-for-online-classes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qualcomm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.qualcomm.com/snapdragon/news/-uk--snapdragon-insider-s-recommendation--what-should-students-l"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/Which-laptop-is-best-for-college-students-in-2026?no_redirect=1"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "regularproductreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://regularproductreview.com/best-student-laptops-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewconsensus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reviewconsensus.com/how-to-choose-laptop-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rollingstone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.rollingstone.com/product-recommendations/tech/best-laptop-deals-students-buy-shop-online-1235608371/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/apple-macbook-vs-windows-laptop-which-is-the-best-buy-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sarahleeandjohnny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.sarahleeandjohnny.com/best-laptops-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savvycarthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.savvycarthub.com/product-reviews/best-budget-laptops-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seesaa.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://batterymap.seesaa.net/article/505488038.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingrobotics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smashingrobotics.com/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "specsbureau.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.specsbureau.com/articles/best-laptops-for-engineering-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "studentwowdeals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://studentwowdeals.com/blog/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sundr.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sundr.ca/guides/most-durable-laptops-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "t3.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.t3.com/tech/laptops/is-the-dell-xps-13-right-for-your-studies-your-cost-and-specs-questions-answered"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech-review.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tech-review.cc/reviews/best-laptops-for-college-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcityng.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techcityng.com/best-budget-laptop-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdaily.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techdaily.ai/blog/best-laptop-for-college-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologysage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.technologysage.com/best-budget-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techrark.com/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techspot.com/products/laptops/dell-xps-13-2026.330899/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techventurespot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techventurespot.com/best-laptops-for-engineering-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-laptops-for-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ranks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.the-ranks.com/rankings/best-budget-laptops-for-college-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguardian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theguardian.com/back-to-tech/2026/aug/18/what-to-look-for-when-buying-a-laptop-for-university"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechvine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechvine.com/best-budget-laptops-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thirstybear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thirstybear.com/best-laptops-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toughoutlet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toughoutlet.com/resources/rugged-laptop-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tutorsbot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tutorsbot.com/blog/best-laptops-for-programming-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uoregon.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://archenvironment.uoregon.edu/sae-laptop-guide-august-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "venture-lab.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://venture-lab.org/2026/best-budget-laptop-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webs-tv.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.webs-tv.net/best-laptops-for-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wepc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wepc.com/laptop/guide/best-laptop-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whoismcafee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whoismcafee.com/best-laptops-for-online-classes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "windowscentral.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.windowscentral.com/hardware/laptops/id-happily-recommend-this-lenovo-laptop-at-379"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xcnnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.xcnnews.com/2026/06/04/best-laptops-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/how-to-pick-a-laptop-for-college",
+    "https://www.zdnet.com/article/how-to-buy-the-right-laptop-for-school-work-and-play-and-common-mistakes-to-avoid/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {
+  "Which laptop would you recommend for a college student, and why?": [
+   "Google AI Overviews"
+  ]
+ }
+}

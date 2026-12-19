@@ -1,0 +1,2654 @@
+{
+ "category": "help-desk-software-us",
+ "title": "Help desk software",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best help desk software in the US right now?",
+  "Which help desk software would you recommend for a small business, and why?",
+  "Compare the top help desk software available in the US.",
+  "What is the best free help desk software?",
+  "Which help desk software is best for e-commerce stores?",
+  "Which help desk software gives the best value for money?",
+  "What is the best help desk software for a growing support team with AI features?",
+  "What should I look for when choosing help desk software, and which ones meet those criteria?",
+  "Which help desk software have the best customer reviews?",
+  "Which help desk software is the easiest to set up and has the best customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Freshdesk",
+   "answers": 73,
+   "share": 91.2,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Zendesk",
+   "answers": 68,
+   "share": 85.0,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Help Scout",
+   "answers": 57,
+   "share": 71.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Zoho Desk",
+   "answers": 48,
+   "share": 60.0,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 90,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 9,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Gorgias",
+   "answers": 34,
+   "share": 42.5,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "HubSpot Service Hub",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 90,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 9,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Jira Service Management",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Intercom",
+   "answers": 30,
+   "share": 37.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 20,
+    "DeepSeek": 70,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 2,
+    "DeepSeek": 7,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Freshservice",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "ServiceNow",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Front",
+   "answers": 13,
+   "share": 16.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "LiveAgent",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Spiceworks",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 40
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Tidio",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "osTicket",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Salesforce Service Cloud",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "eDesk",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "FreeScout",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zammad",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ManageEngine ServiceDesk Plus",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Hiver",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Re:amaze",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Richpanel",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Chatwoot",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HelpDesk",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gladly",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Groove",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SolarWinds Service Desk",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Crisp",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kustomer",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kayako",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Missive",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pylon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "asana.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://asana.com/resources/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 12,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-help-desk-software",
+    "https://learn.g2.com/help-desk-solutions-for-enterprises",
+    "https://learn.g2.com/best-help-desk-software-for-smbs",
+    "https://www.g2.com/categories/help-desk?hsLang=en",
+    "https://www.g2.com/products/zendesk-for-customer-service/reviews?authuser=2"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-it-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 10,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/best-help-desk-software-small-business/",
+    "https://www.capterra.com/help-desk-software/",
+    "https://www.capterra.com/help-desk-software/shortlist/",
+    "https://www.capterra.com/help-desk-software/s/free/",
+    "https://www.capterra.com/resources/choosing-customer-support-help-desk-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getmacha.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.getmacha.com/blog/best-free-help-desk-software",
+    "https://www.getmacha.com/blog/best-help-desk-for-small-business",
+    "https://www.getmacha.com/blog/how-to-choose-help-desk-software",
+    "https://www.getmacha.com/blog/best-help-desk-software",
+    "https://www.getmacha.com/blog/ai-agent-pricing-by-help-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/best/help-desk/for/small-businesses",
+    "https://toolradar.com/guides/best-help-desk-for-ecommerce",
+    "https://toolradar.com/statistics/help-desk",
+    "https://toolradar.com/best/free/help-desk",
+    "https://toolradar.com/best/help-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-service-desk-software-small-business",
+    "https://dupple.com/learn/best-free-help-desk-software",
+    "https://dupple.com/learn/best-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/free/help-desk-software",
+    "https://hackceleration.com/labs/best/help-desk-software-small-business",
+    "https://hackceleration.com/labs/best/help-desk-software",
+    "https://hackceleration.com/labs/use-case/customer-support-software",
+    "https://hackceleration.com/labs/use-case/ecommerce-customer-service-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/usa-best-helpdesk-software/",
+    "https://www.itserva.com/blog/top-rated-helpdesk-software-on-the-market/",
+    "https://www.itserva.com/blog/best-help-desk-software-for-small-teams/",
+    "https://www.itserva.com/blog/free-help-desk-ticketing-software/",
+    "https://www.itserva.com/blog/best-helpdesk-software-for-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/blog/best-helpdesk-software-for-small-business",
+    "https://www.saasworthy.com/blog/best-help-desk-software-for-ecommerce",
+    "https://www.saasworthy.com/blog/best-ai-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alloysoftware.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.alloysoftware.com/blog/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/it-help-desk-software/",
+    "https://www.itechguides.com/best/help-desk-software/",
+    "https://www.itechguides.com/best-help-desk-software-for-ecommerce-stores-buyers-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/ai-helpdesk-software",
+    "https://www.guideflow.com/blog/ecommerce-helpdesk-software",
+    "https://www.guideflow.com/blog/help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackreporter.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackreporter.com/help-desk-software/best-help-desk-software-for-small-business",
+    "https://stackreporter.com/help-desk-software/best-free-help-desk-software",
+    "https://stackreporter.com/help-desk-software/help-desk-software-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bluetweak.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bluetweak.com/blog/how-to-choose-help-desk-software",
+    "https://www.bluetweak.com/blog/ecommerce-help-desk-software",
+    "https://www.bluetweak.com/blog/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desk365.io",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.desk365.io/blog/helpdesk-software-pricing-compared/",
+    "https://www.desk365.io/blog/free-ticketing-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eesel.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.eesel.ai/blog/best-helpdesk-software-with-ai",
+    "https://www.eesel.ai/blog/gorgias-alternatives-for-shopify",
+    "https://www.eesel.ai/blog/best-helpdesk-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enjo.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.enjo.ai/post/best-helpdesk-ticketing-systems",
+    "https://www.enjo.ai/post/help-desk-software-pricing",
+    "https://www.enjo.ai/post/ai-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getomnichannel.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://getomnichannel.com/helpdesk-ticketing/best-helpdesk-ticketing-software/",
+    "https://getomnichannel.com/helpdesk-ticketing/help-scout-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/it-help-desk-software-for-small-business/",
+    "https://saascritique.com/best/help-desk-software-with-ai-features/",
+    "https://saascritique.com/best/help-desk-software-for-enterprises/",
+    "https://saascritique.com/best/help-desk-software-for-mid-size-companies/",
+    "https://saascritique.com/best/customer-service-software-for-saas/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sparrowdesk.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sparrowdesk.com/tools/free-helpdesk-software",
+    "https://www.sparrowdesk.com/tools/best-ai-help-desk-software",
+    "https://www.sparrowdesk.com/tools/help-desk-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/free-help-desk-software",
+    "https://www.spotsaas.com/blog/what-is-help-desk-software/",
+    "https://www.spotsaas.com/category/help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://techradar.com/best/best-helpdesk-software",
+    "https://www.techradar.com/pro/how-to-choose-help-desk-software",
+    "https://www.techradar.com/best/best-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/help-desk-and-ticketing-software/",
+    "https://whatarethebest.com/it-helpdesk-and-ticketing-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arahi.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://arahi.ai/blog/zendesk-alternatives",
+    "https://arahi.ai/blog/best-help-desk-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "assembly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://assembly.com/blog/help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackforsmall.blogspot.com/2026/12/best-help-desk-software-for-small.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ever-help.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ever-help.com/blog/best-help-desk-software-top-picks-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gettoolrankr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gettoolrankr.com/best/helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ones.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ones.com/blog/solution-guide/help-desk-software-2026-tools/",
+    "https://ones.com/blog/solution-guide/best-helpdesk-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outrightcrm.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.outrightcrm.com/blog/best-help-desk-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "perfectwikiforteams.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://perfectwikiforteams.com/blog/best-help-desk-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rackwave.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.rackwave.io/guides/best-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/it/comments/1tanqgv/recommendations_for_affordable_help_desk_software/",
+    "https://www.reddit.com/r/SaaS/comments/164a2o6/the_essential_stepbystep_guide_for_choosing_the/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saaspodium.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saaspodium.com/help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareworld.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareworld.co/ai-help-desk-software/",
+    "https://www.softwareworld.co/top-help-desk-software/comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/help-desk/usa/",
+    "https://sourceforge.net/software/service-desk/free-version/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/usa-best-helpdesk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zazachat.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zazachat.com/best/help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aftersales.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aftersales.co/blog/best-free-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentwhispers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.agentwhispers.com/reviews/gorgias-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiemaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aiemaily.com/blog/best-helpdesk-software-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigrow.gg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aigrow.gg/index/help-desk/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apps365.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.apps365.com/blog/help-desk-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appscribed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://appscribed.com/zendesk-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appvizer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.appvizer.com/customer/help-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "auditorical.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://auditorical.com/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bolddesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bolddesk.com/blogs/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "britcore-it.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://britcore-it.com/best-it-help-desk-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chosenlysaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://chosenlysaas.com/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cio-pulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.cio-pulse.com/blog/best-it-support-satisfaction-tools-2026-the-full-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clonepartner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://clonepartner.com/blog/freshdesk-alternatives-2026-features-migration-and-true-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://costbench.com/stats/help-desk-pricing-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "decageo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://decageo.ai/docs/best-tools/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dev.to/neuradynamics/how-much-does-help-desk-software-cost-for-small-businesses-in-2026-4o9a"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaldatahouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitaldatahouse.com/the-best-help-desk-software-in-depth-review-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dmstack.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dmstack.io/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-help-desk-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailmate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emailmate.com/blog/2018/08/help-desk-software-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "epifive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.epifive.com/blog/best-it-help-desk-software-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "featurebase.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.featurebase.app/blog/help-scout-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ferndesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://ferndesk.com/blog/freshdesk-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://findstack.com/resources/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-customer-service-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flyos.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://flyos.ai/blog/ecommerce-helpdesk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ghdsi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ghdsi.com/blog/how-to-choose-it-help-desk-ticketing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gist.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gist.ai/try-gist/gist-100-customer-support"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gleap.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gleap.ai/blog/help-desk-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globalresponse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.globalresponse.com/blog/how-evaluate-help-desk-service-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gogenuity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gogenuity.com/blog/6-things-to-look-for-in-it-help-desk-software-you-can-count-on/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goworkwize.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goworkwize.com/blog/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growthmarketingpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.growthmarketingpro.com/best-help-desk-software-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helixstax.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://helixstax.com/resources/top-help-desk-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpbird.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://helpbird.app/blog/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpzen.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://helpzen.io/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "invgate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.invgate.com/best-help-desk-software-for-quick-setup"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itsmloop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itsmloop.com/learn/gartner-2026-itsm-magic-quadrant-leaders"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iubenda.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.iubenda.com/en/blog/zendesk-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jitbit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.jitbit.com/saas-helpdesk/zendesk-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/help-desk-software/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lezzeti.ae",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lezzeti.ae/top-6-best-help-desk-ticketing-systems-free-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/free-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedhelper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.linkedhelper.com/blog/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martechmeter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://martechmeter.com/best-help-desk-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojohelpdesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.mojohelpdesk.com/blog/2026/04/best-help-desk-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "monday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://monday.com/blog/service/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://omr.com/en/reviews/contenthub/best-customer-service-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "osssoftware.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://osssoftware.org/categories/helpdesk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "preferwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://preferwise.com/best-ai-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-free-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-help-desk-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ratethetool.com/zendesk-vs-freshdesk-vs-help-scout-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/guides/choosing-software/how-to-choose-it-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashints.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saashints.com/best-ai-help-desk-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "salesdorado.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://salesdorado.com/en/retention/customer-support-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "screendesk.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.screendesk.io/help-desk-software-features/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackselectai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackselectai.com/best-help-desk-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-helpdesk-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stonly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://stonly.com/blog/best-help-center-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supplo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://supplo.io/blog/best-free-helpdesk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supportbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.supportbench.com/key-features-every-helpdesk-software-should-have/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techimply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techimply.com/software/help-desk-software/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techmixer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techmixer.com/help-desk-ticketing-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/how-much-does-help-desk-software-cost-for-small-teams-pricing-compared-november/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "text.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.text.com/blog/best-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thectoclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thectoclub.com/topics/how-to-choose-help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeeksclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thegeeksclub.com/best-help-desk-software-for-ecommerce-stores-a-buyers-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechhacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechhacker.com/2026/11/08/best-help-desk-software-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ticketbuddy.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ticketbuddy.ai/blog/helpdesk-software-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "txtcart.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://txtcart.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "udeskglobal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.udeskglobal.com/blog/best-help-desk-software-features-trade-offs-and-selection-checklist.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unthread.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://unthread.io/blog/help-desk-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usecarly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.usecarly.com/blog/ai-help-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "userjot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://userjot.com/blog/best-free-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/360-reviews/business/best-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallu.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wallu.ai/blog/help-scout-alternative-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wonderchat.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wonderchat.io/blog/best-free-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "woofresh.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://woofresh.com/help-desk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://work-management.org/itsm/best-helpdesk-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wotnot.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wotnot.io/blog/ecommerce-helpdesk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xgenious.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://xgenious.com/free-help-desk-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xurrent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.xurrent.com/blog/best-help-desk-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=aKN7LLbccno"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-customer-support-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zendikt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zendikt.com/category/help-desk-software"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

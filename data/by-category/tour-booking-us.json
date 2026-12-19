@@ -1,0 +1,3611 @@
+{
+ "category": "tour-booking-us",
+ "title": "Tour booking sites",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best tour booking sites in the US right now?",
+  "Which site would you recommend for booking guided tours and activities for a trip to Europe, and why?",
+  "Compare the top tour booking sites available in the US.",
+  "Where can I find the cheapest tours and activities for a city trip?",
+  "Which tour booking site is best for small-group and private tours with local guides?",
+  "Which tour booking sites give the best value for money?",
+  "What is the best company for booking a multi-day guided group tour?",
+  "What should I look for when choosing a tour booking site, and which ones meet those criteria?",
+  "Which tour booking sites have the best customer reviews?",
+  "Which tour booking site has the best cancellation policy and the most reliable tour operators?"
+ ],
+ "table": [
+  {
+   "brand": "Viator",
+   "answers": 70,
+   "share": 87.5,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "GetYourGuide",
+   "answers": 69,
+   "share": 86.2,
+   "first": 30,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Klook",
+   "answers": 45,
+   "share": 56.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Tripadvisor",
+   "answers": 44,
+   "share": 55.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 20
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Intrepid Travel",
+   "answers": 37,
+   "share": 46.2,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 70,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 7,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Tiqets",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 80,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 8,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Airbnb Experiences",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TourRadar",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 70,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 7,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "G Adventures",
+   "answers": 27,
+   "share": 33.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "ToursByLocals",
+   "answers": 21,
+   "share": 26.2,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Civitatis",
+   "answers": 16,
+   "share": 20.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Expedia",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Withlocals",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Trafalgar",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GuruWalk",
+   "answers": 10,
+   "share": 12.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Globus",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Go City",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Headout",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Groupon",
+   "answers": 8,
+   "share": 10.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "CityPASS",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Tauck",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Exodus",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Abercrombie & Kent",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Booking.com",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Contiki",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rick Steves",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Context Travel",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Insight Vacations",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Road Scholar",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 29,
+   "tied": false,
+   "rank_label": "29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Backroads",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Collette",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Musement",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "National Geographic Expeditions",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "KKday",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Peek",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "REI Adventures",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tours4Fun",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EF Go Ahead Tours",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Free Tours by Foot",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gate 1 Travel",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Recreation.gov",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Walks",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 38,
+   "tied": true,
+   "rank_label": "=38",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Big Bus Tours",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bookaway",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "City Experiences",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cosmos",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Costco Travel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eatwith",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Evaneos",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fever",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gray Line",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kensington Tours",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kimkim",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LivTours",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Manawa",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Much Better Adventures",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Odysseys Unlimited",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Overseas Adventure Travel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Project Expedition",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shore Excursions Group",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sightseeing Pass",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Thrillophilia",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trip.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trova Trip",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Urban Adventures",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 43,
+   "tied": true,
+   "rank_label": "=43",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "forbes.com",
+   "answers": 24,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/credit-cards/travel-rewards/best-sites-for-tours-and-activities/",
+    "https://www.forbes.com/advisor/credit-cards/best-sites-for-tours-and-activities/",
+    "https://tollbit.forbes.com/advisor/credit-cards/travel-rewards/best-sites-for-tours-and-activities/",
+    "https://www.forbes.com/advisor/credit-cards/travel-rewards/best-sites-for-vacation-packages/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/2025/12/02/travel-tuesday-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findingtheuniverse.com",
+   "answers": 20,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.findingtheuniverse.com/best-tour-booking-sites/",
+    "https://www.findingtheuniverse.com/the-best-tour-booking-sites-getyourguide-viator-klook-tiqets-and-toursbylocals-compared/",
+    "https://www.findingtheuniverse.com/best-tour-booking-sites",
+    "https://findingtheuniverse.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nortonmediaenterprise.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nortonmediaenterprise.com/travel/top-tours-and-activities/",
+    "https://nortonmediaenterprise.com/travel/best-travel-booking/",
+    "https://nortonmediaenterprise.com/travel/top-tours-and-activities/best-tours-in-the-us/",
+    "https://nortonmediaenterprise.com/best-travel-booking-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelanywhere.blog",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelanywhere.blog/blog/tour-activity-booking-platforms-2026-viator-getyourguide-klook-tiqets-headout-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/timzmode/videos/best-apps-to-use-when-booking-vacation-activities/2373097726487592/",
+    "https://www.facebook.com/groups/596526160767608/posts/2348030265617180/",
+    "https://www.facebook.com/groups/596526160767608/posts/1940633076356903/",
+    "https://www.facebook.com/groups/637749458928218/posts/928879413148553/",
+    "https://www.facebook.com/fb-answers/best-guided-travel-companies-reviews/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "joytkt.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joytkt.com/best-tour-booking-sites/",
+    "https://joytkt.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amateurtraveler.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://amateurtraveler.com/best-websites-booking-tours/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-tour-booking-sites",
+    "https://comredix.com/topics/travel",
+    "https://comredix.com/review/getyourguide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DFYmQTmRHoM/?hl=en",
+    "https://www.instagram.com/reel/DWT22drhYDL/",
+    "https://www.instagram.com/reel/DXRc02AjHh4/",
+    "https://www.instagram.com/p/DaAx-gYjr3R/",
+    "https://www.instagram.com/reel/DV9hydNEzI_/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopback.com/blog/travel/viator-vs-getyourguide-vs-tripadvisor-us-2026-tours-activities"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/activities_tours",
+    "https://www.trustpilot.com/review/www.toursbylocals.com",
+    "https://www.trustpilot.com/review/www.getyourguide.com",
+    "https://www.trustpilot.com/categories/tour_operator?page=3",
+    "https://www.trustpilot.com/categories/tour_agency?page=52"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "uncompromised.travel",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uncompromised.travel/travel-intelligence/tour-booking-sites-budget-travellers",
+    "https://uncompromised.travel/travel-intelligence/best-tour-booking-sites-by-traveller",
+    "https://uncompromised.travel/travel-intelligence/best-way-to-book-activities-in-europe-2026",
+    "https://uncompromised.travel/things-to-do-split",
+    "https://uncompromised.travel/travel-intelligence/tour-booking-sites-best-price-guarantee"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tourscoop.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tourscoop.com/best-guided-tours-and-group-travel-companies/",
+    "https://tourscoop.com/best-tour-companies-for-seniors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makutet.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.makutet.com/best-tour-booking-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartertravel.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.smartertravel.com/best-ticket-websites-tours-activities/",
+    "https://www.smartertravel.com/best-travel-package-sites-vacation-booking/",
+    "https://www.smartertravel.com/find-out-tour-cancellation-rules-before-you-book/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripdealcompass.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tripdealcompass.com/best-tours-and-activities-sites-viator-vs-getyourguide-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadicmatt.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nomadicmatt.com/travel-tips/choosing-the-right-tour-company/",
+    "https://www.nomadicmatt.com/travel-blogs/best-tour-companies-in-europe/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "otaplaybook.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://otaplaybook.com/airbnb-experiences-operator-guide/",
+    "https://otaplaybook.com/ota-cancellations/",
+    "https://otaplaybook.com/viator-vs-getyourguide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/benefits-private-independent-cruise-shore-excursions-12029508",
+    "https://www.travelandleisure.com/top-usa-experiences-tripadvisor-ranking-11961180",
+    "https://www.travelandleisure.com/tcs-world-travel-is-the-worlds-best-tour-operator-according-to-tl-readers-12011433"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trekquill.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trekquill.com/things-to-do/best-tour-booking-sites/",
+    "https://trekquill.com/things-to-do/getyourguide-vs-viator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acouplefortheroad.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.acouplefortheroad.com/viator-vs-getyourguide-which-is-better-for-booking-tours-and-activities/",
+    "https://www.acouplefortheroad.com/is-viator-worth-it/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beyondbaggage.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://beyondbaggage.com/2025/03/22/best-group-tour-companies-reviewed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheshirepeopleandplaces.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cheshirepeopleandplaces.com/picks/best-group-tour-companies/",
+    "https://www.cheshirepeopleandplaces.com/picks/best-tour-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cntraveler.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cntraveler.com/story/citypass-promo-code",
+    "https://www.cntraveler.com/story/rethinking-private-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailystoke.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailystoke.com/travel/best-tour-booking-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dealmartx.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dealmartx.com/2830-2/best-tour-booking-sites-in-2026-tourradar-viator-cruisedirect-and-hopegoo-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidez.app",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://web.guidez.app/blog/viator-vs-getyourguide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostelz.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hostelz.com/travel-brands-comparison/cheap-activity-booking-sites",
+    "https://www.hostelz.com/travel-brands-comparison/best-activity-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "journeysbyjacqy.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.journeysbyjacqy.com/post/best-websites-for-booking-tours-activities-and-attractions-around-the-world"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keptlist.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keptlist.com/best-experiences-booking-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lokafy.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://lokafy.com/blog/best-viator-alternatives",
+    "https://lokafy.com/blog/best-toursbylocals-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mexicotours.travel",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mexicotours.travel/how-to-choose-the-best-website-to-book-tours/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rakuten.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rakuten.com/events-entertainment/local-activities",
+    "https://www.rakuten.com/blog/best-travel-websites-to-save-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/travel/comments/1rpysg1/best_website_to_find_private_tour_guides/",
+    "https://www.reddit.com/r/femaletravelers/comments/1xqhbv9/when_you_book_tours_and_activities_while/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "resmarksystems.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.resmarksystems.com/top-7-tour-booking-software-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sascrossingcountries.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sascrossingcountries.com/best-tour-booking-site/",
+    "https://sascrossingcountries.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "staybook.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://staybook.net/tour-booking-sites-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ticketinghub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ticketinghub.com/blog/best-tour-booking-software",
+    "https://www.ticketinghub.com/blog/top-tour-booking-platforms-that-wont-drain-your-wallet"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@windy_citychicago/video/7542247123559959863",
+    "https://www.tiktok.com/@travel_saver/video/7320575271189417217"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "travelawaits.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelawaits.com/3005083/breakdown-of-the-most-popular-platforms-for-booking-tours/",
+    "https://www.travelawaits.com/3028559/third-party-booking-platforms-with-the-best-ratings-via-trustpilot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveldealsaver.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.traveldealsaver.com/activities"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveldojo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.traveldojo.com/travel-websites/tours-activities/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelfreak.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://travelfreak.com/best-tour-companies/",
+    "https://cms.travelfreak.com/best-tour-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelherstory.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelherstory.com/viator-vs-getyourguide-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelstride.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelstride.com/tc/guided-group-tour-companies?p=1",
+    "https://www.travelstride.com/tc/united-states-budget-independent-tours-companies",
+    "https://www.travelstride.com/tc/united-states-luxury-custom-private-tours-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viatravelers.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://viatravelers.com/top-sites-for-booking-tours/",
+    "https://viatravelers.com/getyourguide-vs-viator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/shorts/AtPp1tGitAA",
+    "https://www.youtube.com/watch?v=QOv1q6mh140"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "18-35.travel",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://18-35.travel/compare/g-adventures-vs-intrepid-travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazingeurope.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://amazingeurope.net/tour-finder/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "androidsis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://en.androidsis.com/apps-to-book-free-tours-during-vacations/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/app/tourradar-tours-adventures/id1460099102"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "austinadventures.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://austinadventures.com/blog/10-tips-for-choosing-the-right-tour-operator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bonzivo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bonzivo.com/guides/best-tours-and-activities-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bookmundi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bookmundi.com/g/europe-escorted-and-guided-tours"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compares.cheap",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://compares.cheap/posts/klook-vs-getyourguide-vs-viator-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumoteca.com.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://consumoteca.com.co/articles/en/tripadvisor-viator-vs-getyourguide-refund-policy-comparison-2026-update/%20%20%20%20%20%20%3Cmeta%20property="
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdriff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://crowdriff.com/resources/best-tour-operator-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "destination.chat",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://destination.chat/tours-activities/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easy-trips.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://easy-trips.net/blog/choosing-reliable-tour-guides"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elevatedmagazines.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.elevatedmagazines.com/single-post/top-10-private-tour-local-guide-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "f6s.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.f6s.com/companies/tour-operators/united-states/co"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "familyvacationist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://familyvacationist.com/best-guided-tours-and-group-tour-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "feefo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.feefo.com/en-US/reviews/viator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firebirdtours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.firebirdtours.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flashpack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flashpack.com/us/solo/travel/best-group-travel-tours-which-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flightsfinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flightsfinder.com/things-to-do"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobrandwave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gobrandwave.com/demand/us/categories/us-guided-tour-operators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/small-group-tour-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gorealtravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gorealtravel.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gother.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gother.com/en-us/tour-packages/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grouptravelreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.grouptravelreviews.com/post/highly-rated-group-travel-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/tour-booking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "idealonlinebusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://idealonlinebusiness.com/category/tours-activities-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itravelai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itravelai.com/best-tour-booking-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ivisitkorea.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ivisitkorea.com/best-websites-for-booking-day-tours-travel-activities/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iwander.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://iwander.io/free-walking-tour-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jktourcrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://jktourcrm.com/blog/how-to-choose-a-travel-agency"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kgun9.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kgun9.com/money/consumer/dont-waste-your-money/find-cheap-things-city-make-travel-budget-go-even"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/slideshow/spending/t059-s001-24-best-travel-websites-to-save-you-money/index.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.localio.com/en-us/travel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localsinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://localsinsider.com/travel-insights/hire-a-local-guide-best-apps-and-websites-for-guides/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/free-cheap-things-to-do"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankings.newsweek.com/americas-best-online-platforms-2025/travel-tourism"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nexttrip.travel",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nexttrip.travel/blogs/news/best-adventure-travel-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nextviewtours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nextviewtours.com/top-private-tour-companies-europe-6/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadsbeyond.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nomadsbeyond.com/how-to-travel-cheap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadswipe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nomadswipe.com/alternatives/which-is-better-viator-or-get-your-guide.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officialguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://officialguides.com/best-platforms-for-tour-guides/",
+    "https://officialguides.com/viator-alternatives-for-tour-guides/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openlycompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://openlycompared.com/tours"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openpr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.openpr.com/news/4714369/toursbylocals-recognises-top-travel-advisors-as-more-than-3-700"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outofyourcomfortzone.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://outofyourcomfortzone.net/best-guided-group-tours-to-explore-europe-prices-itineraries/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pages.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tripdaybook.pages.dev/best-tour-booking-sites-for-usa",
+    "https://tripdaybook.pages.dev/best-tour-booking-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "passforless.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.passforless.com/all/washington-dc/5-10-days"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/How-do-you-choose-a-reliable-tour-guide"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rawtravelproject.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rawtravelproject.com/blog/getyourguide-vs-klook-vs-viator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rushxo.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rushxo.co.uk/best-tour-booking-apps-compared.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecttraveler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://selecttraveler.com/articles/tips-for-choosing-a-tour-operator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semrush.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.semrush.com/trending-websites/us/travel-and-tourism"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similartours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://similartours.com/blog/are-tour-booking-sites-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tallypack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tallypack.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbullion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techbullion.com/where-to-book-tours-online-a-comparison-of-the-top-travel-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tembezo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tembezo.com/reviews/tourradar"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theatlasheart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theatlasheart.com/getyourguide-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeuroconcierge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theeuroconcierge.com/tours/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thepointsguy.com/news/private-tour-on-toursbylocals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therealjapan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.therealjapan.com/is-klook-legit-honest-review-tips-for-japan-travellers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theroamdiary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theroamdiary.com/comparison/getyourguide-vs-viator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestudyabroadportal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thestudyabroadportal.com/studyabroadblog/5-best-tour-comparison-websites-for-planning-day-trips-abroad-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetourguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thetourguy.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetraveler.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thetraveler.org/how-to-find-affordable-tours-and-activities-anywhere-you-go/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetraveltinker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://thetraveltinker.com/planning/getyourguide-vs-viator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tony-adventure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tony-adventure.com/en/tour-activity-booking-sites-comparison-2026-en/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tours.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tours.com/how-to-choose-a-tour/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tourscanner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tourscanner.com/find-local-tour-guides"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tourtify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tourtify.com/blog/best-tour-booking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelanddestinations.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelanddestinations.com/best-places-book-tours-activities-experiences-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelbeyondboundaries.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.travelbeyondboundaries.com/posts/top-rated-europe-tour-comparison-reliable-sites-filters-and-expert-tips/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelertribes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://travelertribes.com/getyourguide-vs-viator-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelocity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelocity.com/Activities"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelpulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelpulse.com/gallery/tour-operators/2024-travvy-awards-honors-the-top-tour-operators-and-vacation-packagers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelshifu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travelshifu.com/deals/tour-activity-deals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tunextravels.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tunextravels.com/viator-vs-getyourguide-vs-klook-which-wins-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usatoday.com/story/travel/2026/01/10/best-tour-companies-for-2026/88034758007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vincentvacations.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.vincentvacations.com/suppliers/globus-trafalgar-collette-comparing-premium-escorted-tour-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.which.co.uk/reviews/travel-agents/article/travel-agents/best-and-worst-escorted-tour-providers-arblW8x9Pbkb"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/GuruWalk"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "worthepenny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://worthepenny.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.yahoo.com/lifestyle/articles/10-tour-companies-travelers-know-080038105.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yelp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yelp.com/search?find_desc=Travel+%26+Activities&find_loc=Chicago%2C+IL+60603",
+    "https://www.yelp.com/search?find_desc=Day+Trips&find_loc=Granite+City%2C+IL+62040",
+    "https://www.yelp.com/search?find_desc=Cheap+Things+To+Do&find_loc=San+Jose%2C+CA"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

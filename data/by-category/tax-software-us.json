@@ -1,0 +1,2239 @@
+{
+ "category": "tax-software-us",
+ "title": "Tax software",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best tax software in the US right now?",
+  "Which tax software would you recommend for filing personal taxes, and why?",
+  "Compare the top tax software available in the US.",
+  "What is the best free tax software for simple returns?",
+  "Which tax software is best for freelancers and self-employed people?",
+  "Which tax software gives the best value for money?",
+  "What is the best tax software for small business owners?",
+  "What should I look for when choosing tax software, and which ones meet those criteria?",
+  "Which tax software has the best customer reviews?",
+  "What is the most accurate tax software with good customer support?"
+ ],
+ "table": [
+  {
+   "brand": "TurboTax",
+   "answers": 79,
+   "share": 98.8,
+   "first": 23,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "H&R Block",
+   "answers": 78,
+   "share": 97.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "FreeTaxUSA",
+   "answers": 73,
+   "share": 91.2,
+   "first": 33,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "TaxSlayer",
+   "answers": 53,
+   "share": 66.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 40,
+    "Gemini": 70,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 4,
+    "Gemini": 7,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Cash App Taxes",
+   "answers": 49,
+   "share": 61.2,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "TaxAct",
+   "answers": 49,
+   "share": 61.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "IRS Free File",
+   "answers": 39,
+   "share": 48.8,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "IRS Direct File",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lacerte",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Free File Fillable Forms",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jackson Hewitt",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Drake Tax",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TaxHawk",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "1040.com",
+   "answers": 2,
+   "share": 2.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Liberty Tax",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "UltraTax CS",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Block Advisors",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Keeper Tax",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avalara",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Column Tax",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "eFile.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OLT",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tax Hub",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TaxAct Professional",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Taxfyle",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TaxJar",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 22,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-tax-software",
+    "https://ca.pcmag.com/tax-software/198/the-best-tax-software",
+    "https://www.pcmag.com/articles/readers-choice-2026-tax-apps-software",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/deals/tax-software-filing-service-deals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-tax-software/",
+    "https://www.cnbc.com/select/best-tax-software-for-small-businesses/",
+    "https://www.cnbc.com/select/best-free-tax-software/",
+    "https://www.cnbc.com/select/best-free-tax-software",
+    "https://www.cnbc.com/select/credit-karma-tax-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 19,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/the-best-tax-software-8780098",
+    "https://www.investopedia.com/the-best-tax-software-for-small-business-8780637"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 16,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-tax-software-2026/",
+    "https://www.cnet.com/tech/services-and-software/best-free-tax-software-2026/",
+    "https://www.cnet.com/tech/services-and-software/best-tax-software-self-employed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/taxes/tax-software/",
+    "https://www.forbes.com/advisor/taxes/best-tax-software/",
+    "https://www.forbes.com/advisor/taxes/best-tax-software-for-self-employed/",
+    "https://www.forbes.com/advisor/taxes/best-tax-apps/",
+    "https://tollbit.forbes.com/advisor/taxes/turbotax-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/p/best/taxes/tax-software",
+    "https://nerdwallet.com/taxes/learn/best-tax-software",
+    "https://www.nerdwallet.com/taxes/learn/free-tax-filing-how-to-file-taxes-for-free",
+    "https://www.nerdwallet.com/taxes/learn/best-tax-software/",
+    "https://www.nerdwallet.com/business/software/reviews/quickbooks-online"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "federaltaxcredits.org",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://federaltaxcredits.org/best-tax-software-small-business/",
+    "https://federaltaxcredits.org/best-tax-software-self-employed/",
+    "https://federaltaxcredits.org/form-1065-software/",
+    "https://federaltaxcredits.org/free-tax-filing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.usnews.com/personal-finance/tax-software/best-tax-software",
+    "https://money.usnews.com/personal-finance/tax-software/articles/how-to-buy-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "journalofaccountancy.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.journalofaccountancy.com/issues/2026/sep/2026-tax-software-survey/",
+    "https://editions.journalofaccountancy.com/publication/?i=868374&article_id=5190106&view=articleBrowser",
+    "https://www.journalofaccountancy.com/issues/2025/sep/2025-tax-software-survey/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/taxes/tax-software/kiplinger-readers-choice-awards-2026-tax-software",
+    "https://www.kiplinger.com/personal-finance/kiplinger-readers-choice-awards-2025-tax-software",
+    "https://www.kiplinger.com/personal-finance/the-best-tax-prep-software-for-every-tax-situation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecuratedweekly.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thecuratedweekly.com/money/best-tax-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theguidex.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theguidex.com/resources/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/finance/taxes/best-tax-software/",
+    "https://www.zdnet.com/finance/taxes/best-free-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financer.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financer.com/personal-finance/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/freelance-tax-software",
+    "https://www.guideflow.com/blog/professional-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/personalfinance/comments/1qfcm9n/tax_filing_software_megathread_a_comprehensive/",
+    "https://reddit.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "sun-sentinel.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sun-sentinel.com/2026/03/05/best-tax-software-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-tax-software/index.php",
+    "https://www.topconsumerreviews.com/best-tax-software/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/tax_preparation_software?filteredbusinessespage=1&filteredbusinessestotalpages=0&recentlyreviewedoffset=0&recentlyreviewedpage=1&recentlyreviewedperpage=20",
+    "https://www.trustpilot.com/categories/tax_preparation_software",
+    "https://trustpilot.com/",
+    "https://www.trustpilot.com/review/turbotax.intuit.com",
+    "https://www.trustpilot.com/review/www.hrblock.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wealthypot.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://wealthypot.com/best-free-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "falconexpenses.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://falconexpenses.com/blog/best-tax-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-business-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/professional-tax",
+    "https://www.g2.com/categories/tax-software",
+    "https://www.g2.com/products/drake-tax/reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "hellobonsai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hellobonsai.com/blog/best-tax-software-1099",
+    "https://www.hellobonsai.com/blog/best-tax-software-for-professionals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/the-best-free-tax-software-of-2026/",
+    "https://www.itechguides.com/best/small-business-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/work--income/freelance-tax-apps-comparison",
+    "https://joingerald.com/learn/money-basics/compare-free-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyranked.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://moneyranked.com/tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "refundatlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://refundatlas.com/best-tax-software/simple-returns",
+    "https://refundatlas.com/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/taxes/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/news/best-tax-software-2026-one-174300963.html",
+    "https://finance.yahoo.com/personal-finance/taxes/article/irs-eliminates-direct-file-how-can-i-file-my-taxes-for-free-now-230748237.html",
+    "https://www.yahoo.com/lifestyle/tax-filing-software-depends-factors-113129399.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "abc7.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://abc7.com/post/irs-direct-file-available-year-heres-what-means-taxpayers/18121410/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accountingtotaxes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.accountingtotaxes.com/blog/the-ultimate-guide-to-the-best-tax-software-for-tax-preparers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aftertaxplanner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aftertaxplanner.com/guides/best-tax-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankrate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bankrate.com/taxes/best-tax-software/?caret=1d"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizora.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bizora.ai/post/free-tax-filing-in-2026-every-option-every-catch-and-which-one-fits-your-situation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mymoneywiseguide.blogspot.com/2026/12/best-tax-software-in-2026-turbotax-vs-h.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "breanto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.breanto.com/en-us/article/accounting-and-auditing/how-to-pick-and-use-tax-software-in-the-united-states-4289484529"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/personal-finance/taxes/best-tax-software-small-business-owners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ca.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ftb.ca.gov/file/ways-to-file/online/free-tax-usa.html",
+    "https://www.ftb.ca.gov/file/ways-to-file/online/calfile/index.asp"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "colormango.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://top.colormango.com/top-tax-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparebiztech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://resources.comparebiztech.com/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/finance/tax_prep.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creditkarma.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.creditkarma.com/tax/library/free-filing/is-irs-direct-file-gone-and-what-does-it-mean-for-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyvanguard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dailyvanguard.com/best-tax-software-freelancers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deduction.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://deduction.com/blog/best-tax-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarscout.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dollarscout.net/taxes/best/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elitedaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.elitedaily.com/p/how-does-turbo-tax-work-it-requires-these-simple-steps-8364192"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-tax-software-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finance-easytips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://finance-easytips.com/taxes/tax-tips/best-free-tax-filing-software-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financecitycenter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://financecitycenter.com/articles/best-tax-software-2026-turbotax-vs-hr-block-vs-freetaxusa-vs-1781025472573/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://financeradar.com/best/tax-software-for-self-employed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finpresso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://finpresso.com/reviews/best-tax-software-for-self-employed",
+    "https://finpresso.com/blog/turbotax-vs-hr-block"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobankingrates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.gobankingrates.com/taxes/filing/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hakaru.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hakaru.io/guides/best-tax-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hi-network.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hi-network.com/the-best-tax-software-self-employed-and-smb-options.html",
+    "https://ru.hi-network.com/the-best-tax-software-self-employed-and-smb-options.html",
+    "https://pt.hi-network.com/the-best-tax-software-self-employed-and-smb-options.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "himalayantax.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://himalayantax.com/resources/free-tax-filing-options-california/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investormint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://investormint.com/small-business/best-tax-software-self-employed-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jdpower.com/business/press-releases/2025-us-tax-preparation-satisfaction-study/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "levyio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://levyio.com/blog/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/7-most-popular-self-filing-tax-services-reviewed-ready-use-onpathcu-lqrcc"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "lockabylaw.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lockabylaw.com/the-death-of-the-irss-direct-file-program"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://management.org/best-tax-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-tax-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydollarbills.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mydollarbills.com/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-business-tax-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pasadenastarnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pasadenastarnews.com/2026/03/05/best-tax-software-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paychecksimplified.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://paychecksimplified.com/guides/free-tax-filing-options-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "practicereturns.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.practicereturns.com/articles/professional-tax-software-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "primewayfcu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.primewayfcu.com/blog/turbotax-vs-hr-block-vs-taxact-vs-taxslayer-vs-freetaxusa-vs-cash-app-taxes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "profitjets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://profitjets.com/blog/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "questo.media",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://leadspark.questo.media/articles/best-tax-software-self-employed-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicken.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.quicken.com/blog/best-tax-preparation-and-compliance-tools-for-small-businesses-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramseysolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.ramseysolutions.com/taxes/tax-software-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "readfirsthand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://readfirsthand.com/money/best/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selffinancehub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://selffinancehub.com/best-tax-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serpastra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://serpastra.com/blog/best-tax-preparation-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sheetgo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sheetgo.com/blog/finance-processes/best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidehustletaxhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sidehustletaxhub.com/articles/best-tax-software-freelancers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplybusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.simplybusiness.com/resource/best-small-business-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skfinancial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.skfinancial.com/blog/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartasset.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://smartasset.com/taxes/best-tax-software",
+    "https://smartasset.com/taxes/hr-block-vs-turbotax"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softdecide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softdecide.com/best-small-business-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/tax-practice-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solofinanceco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://solofinanceco.com/2026/09/26/best-tax-software-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solofinancehub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://solofinancehub.com/blog/best-tax-software-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solofinancestack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://solofinancestack.com/taxes/best-tax-software-for-freelancers-digital-nomads-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taxexpertsofoc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://taxexpertsofoc.com/blog/irs-free-file"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taxo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://taxo.com/best-tax-software-2026-comparison/",
+    "https://taxo.com/best-tax-software-compared/",
+    "https://taxo.com/best-tax-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taxplaniq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.taxplaniq.com/blog/how-to-choose-a-tax-planning-software-everything-you-need-to-know"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taxxsavage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://taxxsavage.com/blog/most-popular-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-business-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "terms.law",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://terms.law/ToS-Watchdog/tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecollegeinvestor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thecollegeinvestor.com/21156/the-best-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedailyfiscal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thedailyfiscal.com/blog/best-tax-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesimplifiedbudget.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thesimplifiedbudget.com/best-tax-planning-software-of-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "treasurflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://treasurflow.com/best-tax-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletgrower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://walletgrower.com/compare/turbotax-vs-hrblock-vs-freetaxusa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wealthvieu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wealthvieu.com/taxes/tax-filing/taxact-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Free_File"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-tax-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/picks/the-best-tax-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worksolo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.worksolo.com/blog/best-tax-software-gig-workers-1099-contractors-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldmetrics.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://worldmetrics.org/best/us-tax-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=JTzqw20Gp_s"
+   ],
+   "platform": true
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

@@ -1,0 +1,55 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+file-transfer-us,File transfer services,US,2026-12-18,1,WeTransfer,77.5,62,22,80,80,80,90,90,50,60,90,80
+file-transfer-us,File transfer services,US,2026-12-18,2,Dropbox,65.0,52,4,80,90,80,90,50,50,60,50,50
+file-transfer-us,File transfer services,US,2026-12-18,3,MASV,52.5,42,9,80,20,60,50,70,50,30,70,70
+file-transfer-us,File transfer services,US,2026-12-18,4,Smash,48.8,39,11,80,0,60,20,80,40,40,90,60
+file-transfer-us,File transfer services,US,2026-12-18,5,Google Drive,47.5,38,1,80,50,30,70,40,30,60,60,40
+file-transfer-us,File transfer services,US,2026-12-18,6,SwissTransfer,42.5,34,12,80,0,60,10,40,40,30,90,70
+file-transfer-us,File transfer services,US,2026-12-18,7,Filemail,38.8,31,4,80,10,50,40,40,0,30,90,50
+file-transfer-us,File transfer services,US,2026-12-18,8,TransferNow,31.2,25,3,80,10,50,30,10,10,20,80,40
+file-transfer-us,File transfer services,US,2026-12-18,9,Tresorit,30.0,24,6,80,0,40,50,40,20,10,40,40
+file-transfer-us,File transfer services,US,2026-12-18,=10,Proton Drive,21.2,17,2,80,10,20,30,30,30,20,20,10
+file-transfer-us,File transfer services,US,2026-12-18,=10,Send Anywhere,21.2,17,0,80,40,10,20,20,20,20,30,10
+file-transfer-us,File transfer services,US,2026-12-18,=12,GoAnywhere,20.0,16,0,80,0,20,20,10,20,10,60,20
+file-transfer-us,File transfer services,US,2026-12-18,=12,OneDrive,20.0,16,0,80,20,10,60,10,10,20,20,10
+file-transfer-us,File transfer services,US,2026-12-18,14,Box,17.5,14,0,80,10,20,60,10,20,0,10,10
+file-transfer-us,File transfer services,US,2026-12-18,15,pCloud,16.2,13,1,80,30,10,20,0,10,10,50,0
+file-transfer-us,File transfer services,US,2026-12-18,16,ShareFile,15.0,12,0,80,10,30,30,10,10,20,0,10
+file-transfer-us,File transfer services,US,2026-12-18,=17,Kiteworks,13.8,11,0,80,0,40,20,0,0,0,20,30
+file-transfer-us,File transfer services,US,2026-12-18,=17,Sync.com,13.8,11,0,80,10,20,50,0,0,0,10,20
+file-transfer-us,File transfer services,US,2026-12-18,=19,Wormhole,12.5,10,1,80,0,0,0,50,10,0,30,10
+file-transfer-us,File transfer services,US,2026-12-18,=19,Frame.io,12.5,10,0,80,0,10,10,20,20,20,10,10
+file-transfer-us,File transfer services,US,2026-12-18,=19,IBM Aspera,12.5,10,0,80,0,10,20,30,20,0,10,10
+file-transfer-us,File transfer services,US,2026-12-18,=19,MOVEit,12.5,10,0,80,0,10,20,0,0,0,50,20
+file-transfer-us,File transfer services,US,2026-12-18,=23,SendSafely,11.2,9,0,80,0,0,20,0,0,0,60,10
+file-transfer-us,File transfer services,US,2026-12-18,=23,Signiant,11.2,9,0,80,0,20,20,30,0,10,10,0
+file-transfer-us,File transfer services,US,2026-12-18,25,Files.com,10.0,8,0,80,0,60,0,0,20,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,26,AWS Transfer Family,8.8,7,0,80,0,30,0,0,0,0,30,10
+file-transfer-us,File transfer services,US,2026-12-18,27,Egnyte,7.5,6,1,80,0,10,50,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=28,PairDrop,6.2,5,1,80,0,20,0,0,0,10,20,0
+file-transfer-us,File transfer services,US,2026-12-18,=28,ToffeeShare,6.2,5,0,80,0,10,0,30,10,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,30,Resilio Sync,5.0,4,0,80,0,0,20,0,10,0,10,0
+file-transfer-us,File transfer services,US,2026-12-18,=31,Internxt,3.8,3,1,80,0,20,0,0,0,10,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=31,MEGA,3.8,3,0,80,0,0,0,0,0,20,10,0
+file-transfer-us,File transfer services,US,2026-12-18,=31,Virtru,3.8,3,0,80,0,20,0,10,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,34,FileZilla,2.5,2,0,80,0,0,0,0,0,20,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,FileCatalyst,1.2,1,0,80,0,0,10,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,Firefox Send,1.2,1,0,80,0,0,0,10,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,iCloud,1.2,1,0,80,0,0,0,0,0,10,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,LocalSend,1.2,1,0,80,0,10,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,OnionShare,1.2,1,0,80,0,0,0,10,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=35,TransferXL,1.2,1,0,80,0,0,0,0,0,10,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,AirDrop,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Bitwarden Send,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Blip,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,DropSend,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,FileTransfer.io,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Hightail,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Jumpshare,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,MediaFire,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Raysync,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Sendspace,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Syncthing,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,Telegram,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,TeraBox,0.0,0,0,80,0,0,0,0,0,0,0,0
+file-transfer-us,File transfer services,US,2026-12-18,=41,WeSendit,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -24,7 +24,7 @@ configs:
 
 # CiteHunter AI Recommendation Data: brands named by AI assistants
 
-How often 6 AI assistants (ChatGPT, Claude, DeepSeek, Gemini, Grok, Perplexity) and 2 AI features of Google Search (Google AI Mode and Google AI Overviews) name each brand when asked buyer-style questions. 25 product categories, 250 questions, 1998 collected answers, 838 tracked brands (692 named at least once); US market, answers collected 2026-12-08 to 2026-12-10.
+How often 6 AI assistants (ChatGPT, Claude, DeepSeek, Gemini, Grok, Perplexity) and 2 AI features of Google Search (Google AI Mode and Google AI Overviews) name each brand when asked buyer-style questions. 70 product categories, 699 questions, 5587 collected answers, 2316 tracked brands (1686 named at least once); US market, answers collected 2026-12-08 to 2026-12-18.
 
 Published by [CiteHunter](https://citehunter.com/). The same figures are shown on the rankings at https://citehunter.com/r/ and on https://citehunter.com/open-data/.
 
@@ -44,11 +44,11 @@ Full method: https://citehunter.com/methodology/
 
 | File | Rows | What it holds |
 |---|---:|---|
-| `data/ratings.csv` | 925 | One row per brand per category: rank, share of answers, counts per AI system |
-| `data/categories.csv` | 25 | One row per category: date, number of questions and answers, AI systems and model names |
-| `data/questions.csv` | 250 | The questions asked in each category |
-| `data/cited_domains.csv` | 3814 | Websites the AI answers cited, per category |
-| `data/by-category/*.csv`, `*.json` | 25 each | The per-category files exactly as served on citehunter.com |
+| `data/ratings.csv` | 2632 | One row per brand per category: rank, share of answers, counts per AI system |
+| `data/categories.csv` | 70 | One row per category: date, number of questions and answers, AI systems and model names |
+| `data/questions.csv` | 699 | The questions asked in each category |
+| `data/cited_domains.csv` | 10102 | Websites the AI answers cited, per category |
+| `data/by-category/*.csv`, `*.json` | 70 each | The per-category files exactly as served on citehunter.com |
 
 ## Columns of `data/ratings.csv`
 
@@ -68,7 +68,7 @@ also list the cited page addresses. Their fields are described at https://citehu
 ## Limits
 
 - One market (US), English questions, one run per question per system.
-- Small samples: a category has 79–80 answers in total, so small differences between brands are not meaningful.
+- Small samples: a category has 72–80 answers in total, so small differences between brands are not meaningful.
 - Google AI Overviews and Google AI Mode do not answer every query; the answer counts show how many answers were actually collected.
 - Brand names are matched from answer text; rare misspellings may be missed.
 - The verbatim answer texts are not part of this dataset.
@@ -78,6 +78,6 @@ also list the cited page addresses. Their fields are described at https://citehu
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use and republish it with attribution and a link to https://citehunter.com/open-data/.
 Copyright © 2026 People PRO Inc. (CiteHunter). Full license text: `LICENSE`.
 
-> CiteHunter. CiteHunter AI Recommendation Data: brands named by AI assistants. Data collected 2026-12-08 to 2026-12-10. https://citehunter.com/open-data/
+> CiteHunter. CiteHunter AI Recommendation Data: brands named by AI assistants. Data collected 2026-12-08 to 2026-12-18. https://citehunter.com/open-data/
 
 Corrections: https://citehunter.com/corrections/

@@ -1,0 +1,3449 @@
+{
+ "category": "standing-desks-us",
+ "title": "Standing desks",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best standing desks in the US right now?",
+  "Which standing desk would you recommend for a home office, and why?",
+  "Compare the top standing desks available in the US.",
+  "What is the best budget standing desk?",
+  "Which standing desk is best for tall people and heavy multi-monitor setups?",
+  "Which standing desks give the best value for money?",
+  "What is the best standing desk for a small apartment?",
+  "What should I look for when choosing a standing desk, and which ones meet those criteria?",
+  "Which standing desks have the best customer reviews?",
+  "Which standing desk is the most stable at full height and has the best warranty?"
+ ],
+ "table": [
+  {
+   "brand": "FlexiSpot",
+   "answers": 76,
+   "share": 95.0,
+   "first": 25,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Uplift Desk",
+   "answers": 66,
+   "share": 82.5,
+   "first": 41,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Vari",
+   "answers": 38,
+   "share": 47.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Branch",
+   "answers": 27,
+   "share": 33.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Fezibo",
+   "answers": 25,
+   "share": 31.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 0,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 0,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Fully Jarvis",
+   "answers": 20,
+   "share": 25.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Autonomous",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Deskhaus",
+   "answers": 14,
+   "share": 17.5,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "IKEA",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Secretlab",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "ErGear",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Desky",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "VIVO",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "StandDesk",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Herman Miller",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SHW",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Huanuo",
+   "answers": 4,
+   "share": 5.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Costco",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ergonofis",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lillipad",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Steelcase",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ergotron",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Furmax",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Humanscale",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "iMovR",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mount-It!",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Progressive Desk",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Radlove",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Seville Classics",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Veken",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Amazon Basics",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ApexDesk",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BDI",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Beflo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bush Business Furniture",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Claiks",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Corsair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dezctop",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EFFYDESK",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eureka Ergonomic",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Friant",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Haworth",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Knoll",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LifeSpan",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Maidesite",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Marsail",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Moft",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Monoprice",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Oakywood",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Realspace",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sanodesk",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Stand Up Desk Store",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Staples",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tresanti",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tribesigns",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wayfair",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xdesk",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "nytimes.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-standing-desk/",
+    "https://www.nytimes.com/wirecutter/reviews/best-standing-desk",
+    "https://www.nytimes.com/wirecutter/reviews/the-best-home-office-furniture-and-supplies/",
+    "https://www.nytimes.com/wirecutter/reviews/the-best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/news/best-standing-desk",
+    "https://www.techradar.com/en-ae/news/best-standing-desk",
+    "https://www.techradar.com/pro/best-standing-desks-of-2026-stay-active-and-energized-with-these-height-adjustable-desks",
+    "https://www.techradar.com/news/best-standing-desk?_unique_id=5e74794ccfd63&feed_id=19073",
+    "https://www.techradar.com/pro/dont-buy-a-standing-desk-yet-im-an-office-furniture-pro-and-these-are-the-7-specs-i-always-check-first"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 14,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/home/best-standing-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/home/kitchen-and-household/best-standing-desk/",
+    "https://www.cnet.com/home/best-desks-of-2026-ive-spent-nearly-4000-hours-testing-desks-these-are-the-ones-you-want",
+    "https://www.cnet.com/home/kitchen-and-household/best-standing-desks-of-2026",
+    "https://www.cnet.com/home/best-desks-of-2026-ive-spent-nearly-4000-hours-testing-desks-these-are-the-ones-you-want/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 13,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-standing-desk/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-standing-desk",
+    "https://forbes.com/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-desks/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspaces.xyz",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://workspaces.xyz/guides/best-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productbible.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productbible.com/blog/best-standing-desks",
+    "https://productbible.com/blog/best-standing-desks-for-tall-people",
+    "https://productbible.com/blog/uplift-vs-vari",
+    "https://productbible.com/blog/most-stable-standing-desks",
+    "https://productbible.com/blog/standing-desk-warranties"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-standing-desks/",
+    "https://www.wired.com/review/vari-ergo-electric-standing-desk/",
+    "https://www.wired.com/story/best-early-black-friday-deals-on-standing-desks-11-9-26/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/StandingDesk/comments/1es3e56/is_it_possible_to_get_a_solid_standing_desk_for/",
+    "https://www.reddit.com/r/StandingDesk/comments/1suj2ua/deskhaus_peak_pro_stability/",
+    "https://www.reddit.com/r/StandingDesk/comments/1aheexp/uplift_4_leg_vs_apex_pro/",
+    "https://www.reddit.com/r/StandingDesk/comments/1h2ahn0/how_to_choose_a_standing_desk_a_guide_from_an/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "thedeskriser.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedeskriser.com/blog/best-budget-standing-desk-2026",
+    "https://thedeskriser.com/blog/best-standing-desk-for-small-spaces-2026",
+    "https://thedeskriser.com/blog/best-standing-desk-for-home-office",
+    "https://thedeskriser.com/blog/sit-stand-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/home/home-office/best-standing-desks",
+    "https://www.tomsguide.com/opinion/ive-tested-a-dozen-standing-desks-and-this-one-is-my-favorite",
+    "https://www.tomsguide.com/home/home-office/uplift-v3-standing-desk-review?hss_channel=fbp-1743798952544345",
+    "https://www.tomsguide.com/reviews/vari-electric-standing-desk",
+    "https://www.tomsguide.com/home/home-office/flexispot-e7-plus-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=6_vFNb9uNEs",
+    "https://www.youtube.com/watch?v=ppJFCWGjbZA",
+    "https://www.youtube.com/watch?v=stvnE7gT-Tw",
+    "https://www.youtube.com/watch?v=W_sbV_phAa4",
+    "https://www.youtube.com/watch?v=r6eYxfpbPPE&t=18"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "healthline.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthline.com/health/best-standing-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remoteofficeguy.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.remoteofficeguy.com/best-budget-standing-desk/",
+    "https://www.remoteofficeguy.com/best-standing-desk/",
+    "https://www.remoteofficeguy.com/uplift-v3-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "people.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://people.com/best-standing-desks-8422205"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplythebest.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://simplythebest.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "standingdeskreference.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://standingdeskreference.com/posts/best-standing-desk-2026/",
+    "https://standingdeskreference.com/posts/standing-desk-lifespan-warranty/",
+    "https://standingdeskreference.com/posts/are-premium-desks-worth-it/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wfhworld.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wfhworld.com/best-standing-desks/",
+    "https://wfhworld.com/how-to-choose-a-standing-desk-for-tall-people/",
+    "https://wfhworld.com/best-standing-desks-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "btod.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.btod.com/blog/most-stable-standing-desks/",
+    "https://www.btod.com/blog/newheights-elegante-xt-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyhealthybody.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dailyhealthybody.com/remedies/standing-desk-back-pain/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expatnetwork.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://expatnetwork.com/15-best-standing-desks-in-the-us-for-2026-2027-ranked-for-daily-office-use-after-3-years-of-hands-on-testing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "standingdeskpicks.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://standingdeskpicks.com/12-best-standing-desks-in-2026-tested-and-reviewed/",
+    "https://standingdeskpicks.com/best-standing-desks-of-2026-tested-and-reviewed-for-every-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wfhlounge.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wfhlounge.com/blog/standing-desk-for-small-apartment",
+    "https://www.wfhlounge.com/blog/best-standing-desks-home-office-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desk.haus",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://desk.haus/products/apex-pro-2",
+    "https://desk.haus/pages/warranty",
+    "https://desk.haus/",
+    "https://desk.haus/policies/refund-policy",
+    "https://desk.haus/pages/return-policy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergingtechhowto.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emergingtechhowto.com/lists/best-standing-desk/",
+    "https://emergingtechhowto.com/lists/best-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/health/other/the-best-standing-desks-in-2026-tested-in-our-home-offices/ar-AA1ElVyk",
+    "https://www.msn.com/en-us/news/other/the-best-standing-desks-of-2025-tested-in-our-home-offices/ar-AA1ElVyk",
+    "https://www.msn.com/en-us/health/work-life-balance/the-best-standing-desks-of-2026/ar-AA1ElVyk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ocdevel.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ocdevel.com/ergo/desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspacetested.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://workspacetested.com/best-standing-desk/",
+    "https://workspacetested.com/best-standing-desks-for-tall-people-2026-buyers-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cornernook.co",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cornernook.co/work-nook/small-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desknerdy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://desknerdy.com/best-budget-standing-desk/",
+    "https://desknerdy.com/best-standing-desk-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskstance.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://deskstance.com/standing-desks/best-standing-desks-for-home-office",
+    "https://deskstance.com/standing-desks/best-standing-desks-for-small-spaces"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flexi-chair.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://flexi-chair.com/standing-desks/best-standing-desks-2026-independent-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foxylabny.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://foxylabny.com/leading-standing-desks-usa-wirecutter-nyt-winners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontdeskreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://frontdeskreview.com/gear/standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowledgelib.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://knowledgelib.io/home/furniture/standing-desks/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyaisle.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneyaisle.com/top-standing-desks-stability-warranty",
+    "https://moneyaisle.com/top-standing-desks-stability-warranty/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "my-best.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://us.my-best.com/22199"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "patincarrera.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.patincarrera.com/best-budget-standing-desks/",
+    "https://www.patincarrera.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remoteworksetup.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://remoteworksetup.com/guides/best-budget-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rigworthy.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://rigworthy.com/guides/best-standing-desks-for-heavy-setups"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitbetterlab.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sitbetterlab.com/best-standing-desk-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingrobotics.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.smashingrobotics.com/best-standing-desks-under-400-dollar/",
+    "https://www.smashingrobotics.com/best-standing-desks-for-small-apartments-under-300-dollar/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acfc.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://acfc.org/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amazingfinding.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://amazingfinding.com/best-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arekoreshop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://arekoreshop.com/lp/en/blog/flexispot-vs-uplift-standing-desk-2026/",
+    "https://arekoreshop.com/lp/en/blog/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beatcopgame.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beatcopgame.com/best-standing-desks-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beforeyoucart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://beforeyoucart.com/home-office/best-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestdeskgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestdeskgear.com/blog/best-standing-desk-for-two-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestreviews.com/office/desks/best-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterbike.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://betterbike.org/best-standing-desks-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bhg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bhg.com/best-standing-desks-8637908"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bsuperb.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bsuperb.com/top-11-standing-desks-with-best-warranty-for-home-office-use-in-the-us-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bureau-expert.fr",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bureau-expert.fr/en/comparatif/bureau-assis-debout-silencieux-comparatif/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessplannerhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://businessplannerhq.com/small-standing-desks-for-tight-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "butactuallygood.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.butactuallygood.com/post/best-standing-desk-for-home-office"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chgr.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chgr.org/best-electric-standing-desks-for-tall-users/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/home-garden/furniture/best-standing-desks-a3147045358/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "criticalcactus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://criticalcactus.com/best-mini-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdrecap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://crowdrecap.com/standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cusheal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cusheal.com/blogs/blog/best-standing-desk-buyers-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/work/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskdeploy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://deskdeploy.com/articles/best-standing-desks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskgearhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://deskgearhq.com/guides/best-standing-desks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desklivo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://desklivo.com/standing-desks/best-standing-desks-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskrisehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://deskrisehq.com/compare/best-standing-desk-for-dual-monitors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deskriser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://deskriser.com/collections/standing-desk-for-tall-person"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desksetupbuilder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.desksetupbuilder.com/blog/best-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desksetuppicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://desksetuppicks.com/guides/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalwellnesslabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.digitalwellnesslabs.com/best-standing-desks-for-small-spaces-ergonomic-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "discompare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://discompare.com/blog/best-standing-desks-home-office/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dismoneyfied.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dismoneyfied.com/top-standing-desks-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "domino.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.domino.com/content/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enzosoler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://enzosoler.com/guides/best-standing-desk-home-office/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergodeskpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ergodeskpicks.com/article/best-standing-desk-for-small-spaces"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergomotion.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ergomotion.com.au/standing-desk-blog/how-to-choose-the-perfect-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ergorated.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ergorated.com/guides/best-standing-desk-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eyeonannapolis.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.eyeonannapolis.net/2026/08/8-best-standing-desks-for-u-s-buyers-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findofficefurniture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.findofficefurniture.com/guides/sit-stand-desks-10-questions.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fittechreview.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fittechreview.me/standing-desk-7-things-to-know-before-you-buy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "havokjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://havokjournal.com/life-2/uplift-v3-vs-flexispot-e7-pro-vs-desky-dual-which-is-the-best-overall-standing-desk-for-u-s-buyers-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hedgethink.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hedgethink.com/recommended-standing-desk-buyers-guide-canada/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "height.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://height.tools/best-standing-desk-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hispotion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hispotion.com/how-to-choose-standing-desk-109184"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeofficeergoonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homeofficeergoonline.com/articles/best-standing-desks.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homeofficepicks.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://homeofficepicks.org/best-standing-desk-under-400/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ideal.house",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ideal.house/fr/community/news/the-3-best-standing-desks-in-2026-reviews-by-wirecutter"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ign.com/articles/best-standing-desk"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "illuspress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://illuspress.com/best-standing-desks-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "independent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.independent.co.uk/extras/indybest/house-garden/furniture/best-standing-desks-a9371281.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "labtestedpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://labtestedpicks.com/reviews/best-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptopbee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.laptopbee.com/best-budget-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifetimeluxury.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lifetimeluxury.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loiterpoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://loiterpoint.com/articles/best-standing-desks.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "motiongrey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://motiongrey.com/blogs/news/the-10-best-standing-desk-reviews-for-2022"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mswott.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://web.mswott.net/p?__src=https%3A%2F%2Fwww.wired.com%2Fgallery%2Fbest-office-chairs%2F&__type=xmlhttprequest&url=https%3A%2F%2Fwww.wired.com%2Fgallery%2Fbest-standing-desks%2F%23intcid%3D8daa2a28-04de-4ecd-9a27-afc76ce0a3c4"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mylyconet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mylyconet.com/best-standing-desks-for-small-spaces/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "navoergonomics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://navoergonomics.com/blog/selecting-the-best-standing-desk-key-features-you-need-to-know/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neufutur.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://neufutur.com/2026/04/13-recommended-standing-desks-for-small-apartments-in-the-us-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ntd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ntd.com/best-standing-desks-reviews_1069979.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officeanything.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.officeanything.com/blog/best-standing-desks-of-2026-expert-picks-for-every-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officechairsusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.officechairsusa.com/more-than-just-chairs/standing-desk-guide-styles-features-top-brands-explained/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officedeskreviewer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://officedeskreviewer.com/best/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officefurnitureonline.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.officefurnitureonline.co.uk/blog/standing-desk-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officepicks.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://officepicks.net/blog/height-adjustable-standing-desk-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postlypress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://postlypress.com/standing-desks-american-buyers-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "price.review",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://price.review/articles/best-standing-desks-home-office-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "propelrc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.propelrc.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankedrev.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankedrev.com/blog/best-standing-desks-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redrecs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.redrecs.com/best-standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remotechance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://remotechance.com/articles/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "retailcoupons.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.retailcoupons.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riserandrail.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://riserandrail.com/standing-desks/heavy-duty"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riseworktop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://riseworktop.com/articles/best-standing-desk-for-tall-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "setupworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.setupworthy.com/guides/best-standing-desk-small-spaces"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sixstoreys.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sixstoreys.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartworkspaceguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://smartworkspaceguide.com/best-standing-desks-for-home-office-2026-top-5-standing-desks-reviewed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "software995.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.software995.net/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourcedreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourcedreviews.com/reviews/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackandvalue.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stackandvalue.com/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkofthehouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.talkofthehouse.com/best-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdeskzone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techdeskzone.com/best-standing-desk-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "terrapurely.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://terrapurely.com/budget-standing-desk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theinventory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theinventory.com/the-seven-best-standing-desks-according-to-our-readers-1842411993"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thereporter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thereporter.com/2026/07/19/the-best-standing-desks-for-improved-workplace-ergonomics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theworkflowguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theworkflowguide.com/articles/how-to-choose-a-standing-desk-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolvaults.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolvaults.net/guides/best-standing-desks-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unfolddesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://unfolddesk.com/best-standing-desks-small-apartments/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "updowndesk.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://updowndesk.com.au/blogs/featured-blog/the-ultimate-standing-desk-buying-guide-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vernalspace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.vernalspace.com/collections/standing-desks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "virtual-pc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.virtual-pc.com/best-budget-standing-desks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wfhprotips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wfhprotips.com/buy-it-once/standing-desks/deskhaus-apex-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ziprecs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ziprecs.com/best-standing-desks"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

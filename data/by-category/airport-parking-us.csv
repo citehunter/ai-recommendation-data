@@ -1,0 +1,50 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+airport-parking-us,Airport parking services,US,2026-12-18,1,SpotHero,73.8,59,21,80,30,70,90,100,100,70,80,50
+airport-parking-us,Airport parking services,US,2026-12-18,=2,The Parking Spot,62.5,50,26,80,50,20,50,90,60,80,90,60
+airport-parking-us,Airport parking services,US,2026-12-18,=2,AirportParkingReservations.com,62.5,50,13,80,50,40,90,90,50,40,70,70
+airport-parking-us,Airport parking services,US,2026-12-18,4,Way.com,40.0,32,1,80,10,30,20,80,30,40,70,40
+airport-parking-us,Airport parking services,US,2026-12-18,5,Park 'N Fly,32.5,26,2,80,30,20,30,20,50,30,70,10
+airport-parking-us,Airport parking services,US,2026-12-18,6,ParkWhiz,30.0,24,0,80,10,30,50,30,0,30,70,20
+airport-parking-us,Airport parking services,US,2026-12-18,7,Fast Park & Relax,28.8,23,4,80,0,10,30,80,40,40,20,10
+airport-parking-us,Airport parking services,US,2026-12-18,8,WallyPark,26.2,21,0,80,10,10,30,60,20,20,40,20
+airport-parking-us,Airport parking services,US,2026-12-18,9,PreFlight Airport Parking,15.0,12,0,80,0,10,30,50,20,10,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,10,On Air Parking,13.8,11,4,80,0,30,0,0,20,30,20,10
+airport-parking-us,Airport parking services,US,2026-12-18,11,ParkSleepFly,12.5,10,0,80,20,0,30,30,0,0,0,20
+airport-parking-us,Airport parking services,US,2026-12-18,=12,Holiday Extras,10.0,8,0,80,0,0,10,50,0,0,20,0
+airport-parking-us,Airport parking services,US,2026-12-18,=12,Parking Access,10.0,8,0,80,10,20,0,0,0,0,50,0
+airport-parking-us,Airport parking services,US,2026-12-18,14,ParkON,7.5,6,1,80,0,10,0,0,0,0,30,20
+airport-parking-us,Airport parking services,US,2026-12-18,=15,CheapAirportParking,5.0,4,1,80,10,0,0,10,10,10,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=15,OneStopParking,5.0,4,0,80,0,0,20,0,0,20,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=15,Rightway Parking,5.0,4,0,80,10,0,0,0,10,10,0,10
+airport-parking-us,Airport parking services,US,2026-12-18,=18,BestParking,3.8,3,0,80,10,0,0,10,0,10,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=18,TakeOffPark,3.8,3,0,80,10,10,0,0,0,0,10,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,Global Airport Parking,2.5,2,0,80,0,0,0,0,20,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,Groupon,2.5,2,0,80,0,0,10,10,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,LAZ Parking,2.5,2,0,80,0,10,0,0,0,0,10,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,Parking.com,2.5,2,0,80,0,0,0,0,0,20,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,Parkos,2.5,2,0,80,0,0,0,20,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=20,SP+,2.5,2,0,80,0,10,0,0,0,0,10,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,Peachy Airport Parking,1.2,1,1,80,0,10,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,ABM Parking,1.2,1,0,80,0,10,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,BuyReservations,1.2,1,0,80,0,0,0,10,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,Looking4.com,1.2,1,0,80,0,0,0,10,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,Park 'N Go,1.2,1,0,80,0,0,0,0,0,10,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,Park Ride Fly,1.2,1,0,80,0,0,0,0,10,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=26,QuikPark,1.2,1,0,80,0,0,10,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,AirGarage,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Airport Parking Helper,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,EZ Way Parking,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,InstaPark,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Jiffy Airport Parking,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,JustPark,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Noson,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Parclick,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Park Shuttle & Fly,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,ParkFellows,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,ParkMobile,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Parkway Parking,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Pavemint,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Premium Parking,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,Propark,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,SpotAngels,0.0,0,0,80,0,0,0,0,0,0,0,0
+airport-parking-us,Airport parking services,US,2026-12-18,=33,StayParkTravel,0.0,0,0,80,0,0,0,0,0,0,0,0

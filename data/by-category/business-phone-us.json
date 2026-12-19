@@ -1,0 +1,3470 @@
+{
+ "category": "business-phone-us",
+ "title": "Business phone systems",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best business phone systems in the US right now?",
+  "Which business phone system would you recommend for a small business, and why?",
+  "Compare the top business phone systems available in the US.",
+  "What is the cheapest business phone system for a team of five?",
+  "Which business phone system is best for a remote team that takes calls on mobile phones?",
+  "Which business phone systems give the best value for money?",
+  "What is the best business phone system for a sales or support team that needs call routing and CRM integrations?",
+  "What should I look for when choosing a business phone system, and which ones meet those criteria?",
+  "Which business phone systems have the best customer reviews?",
+  "Which business phone system has the best call quality and is the easiest to set up?"
+ ],
+ "table": [
+  {
+   "brand": "Zoom Phone",
+   "answers": 65,
+   "share": 81.2,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Nextiva",
+   "answers": 62,
+   "share": 77.5,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 70,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 7,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "RingCentral",
+   "answers": 61,
+   "share": 76.2,
+   "first": 24,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Dialpad",
+   "answers": 54,
+   "share": 67.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Ooma",
+   "answers": 49,
+   "share": 61.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Quo",
+   "answers": 47,
+   "share": 58.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 30,
+    "Gemini": 70,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 3,
+    "Gemini": 7,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Grasshopper",
+   "answers": 34,
+   "share": 42.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Google Voice",
+   "answers": 26,
+   "share": 32.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 80,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 8,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Aircall",
+   "answers": 20,
+   "share": 25.0,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Microsoft Teams Phone",
+   "answers": 20,
+   "share": 25.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "8x8",
+   "answers": 20,
+   "share": 25.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": true,
+   "rank_label": "=9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Vonage",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "GoTo Connect",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "3CX",
+   "answers": 8,
+   "share": 10.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CloudTalk",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "JustCall",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Intermedia",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Talkdesk",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Twilio",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Five9",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Allo",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FreePBX",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avaya",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CallHippo",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Freshcaller",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Phone.com",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ringover",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Mitel",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OnSIP",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "T-Mobile",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Talkroute",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Unitel Voice",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Verizon",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webex Calling",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AT&T",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Comcast Business",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "iPlum",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Line2",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "magicJack",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MightyCall",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "net2phone",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Numa",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ring4",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sideline",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skype",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Spectrum Business",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Telzio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tresta",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "VirtualPBX",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zadarma",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoho Voice",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 20,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-business-voip-providers",
+    "https://uk.pcmag.com/voip-phone-services/41717/the-best-business-voip-providers",
+    "https://www.pcmag.com/reviews/categories/communications",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/picks/the-best-business-voip-providers%e2%80%8b"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 19,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/categories/business-phone-systems/",
+    "https://www.business.com/articles/aircall-vs-dialpad/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-voip-service/",
+    "https://tollbit.forbes.com/advisor/business/software/best-voip-service-zx1fa",
+    "https://tollbit.forbes.com/advisor/business/software/google-voice-review",
+    "https://tollbit.forbes.com/advisor/business/best-cheap-voip-services",
+    "https://tollbit.forbes.com/advisor/business/software/google-voice-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-virtual-phone-systems/",
+    "https://fitsmallbusiness.com/small-business-voip-service/",
+    "https://fitsmallbusiness.com/best-business-phone-systems/",
+    "https://fitsmallbusiness.com/best-business-phone-plans-for-remote-workers/",
+    "https://fitsmallbusiness.com/best-cheap-voip-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skipcall.io",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://skipcall.io/en/blog/best-small-business-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-business-phone-system",
+    "https://www.techradar.com/reviews/microsoft-teams-phone-system-review",
+    "https://www.techradar.com/reviews/aircall-voip-review",
+    "https://www.techradar.com/pro/phone-communications/quo-review",
+    "https://www.techradar.com/pro/7-mistakes-your-business-could-make-when-choosing-a-voip-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/business-phone/best-business-phone-system-2026",
+    "https://resources.rework.com/tools/business-phone/best-dialpad-alternatives",
+    "https://resources.rework.com/tools/business-phone/best-vonage-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appscribed.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appscribed.com/voip-for-small-business/",
+    "https://appscribed.com/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crazyegg.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crazyegg.com/blog/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpwise.io",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://helpwise.io/blog/best-business-phone-systems",
+    "https://helpwise.io/blog/best-cloud-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/smallbusiness/comments/18nuaq2/question_best_voip_phone_system_for_small/",
+    "https://www.reddit.com/r/SaaS/comments/1lo8nmx/anyone_compared_ringcentral_vs_dialpad_for_a_team/",
+    "https://www.reddit.com/r/PhoneSystem/comments/1mx51as/best_phone_systems_for_small_businesses/",
+    "https://www.reddit.com/r/CloudTalk_Official/comments/1xsozww/what_are_the_best_virtual_business_phone_numbers/",
+    "https://www.reddit.com/r/CloudTalk_Official/comments/1vmc8m6/best_ivr_systems_in_2026_a_practical_breakdown/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://savedelete.com/article/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=pEgc6eQXSvA",
+    "https://www.youtube.com/watch?v=mgb_iccRNy8",
+    "https://www.youtube.com/watch?v=H0_bD1bUoOk&t=205",
+    "https://www.youtube.com/watch?v=2y9-xsuIUro&vl=en&t=185",
+    "https://www.youtube.com/watch?v=hSub72gV0Xw&t=186"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-small-business-voip-providers/",
+    "https://www.zdnet.com/article/best-cloud-phone-systems/",
+    "https://zdnet.com/article/best-business-voip-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beside.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.beside.com/blog/10-best-business-phone-services-for-small-businesses-in-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cartesia.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cartesia.ai/learn/best-small-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidebysidereviews.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sidebysidereviews.com/phone-system-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technology.org",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.technology.org/2026/09/23/10-best-business-phone-systems-for-small-businesses-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techpresso.co/reviews/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/business-voip-and-cloud-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestbusinessphonesystem.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bestbusinessphonesystem.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/best-voip-software-reviews-analysis/",
+    "https://capterra.com/",
+    "https://www.capterra.com/voip-software/s/small-businesses/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "dirjournal.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dirjournal.com/expert/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getvoip.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getvoip.com/blog/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "matrixmspllc.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://matrixmspllc.com/feeds/blog/best-phone-systems-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaslist.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saaslist.com/business-voip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://technologyadvice.com/blog/voip/voip-cell-phone-service/",
+    "https://technologyadvice.com/voip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-business-phone-voip-services-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audiencescience.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.audiencescience.com/best-business-phone-systems-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/6780-best-business-phone-systems.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "centraip.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://centraip.com/blog/dialing-down-the-budget-a-guide-to-cheap-business-telephone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnicsolutions.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cnicsolutions.com/unified-communications-ucaas/voice-telephony/best-business-phone-systems-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/gokul_krishna_5cb68b2138c/voip-phone-systems-with-crm-integration-the-5-levels-of-integration-depth-and-the-best-options-in-c47",
+    "https://dev.to/alexdevson/the-16-best-business-phone-systems-in-2026-i-ran-my-team-on-all-5-6k8"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaldatahouse.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitaldatahouse.com/best-business-phone-systems-2/",
+    "https://digitaldatahouse.com/best-business-phone-systems-4/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gitnux.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://gitnux.org/best/business-cloud-phone-systems/",
+    "https://gitnux.org/best/enterprise-voip-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globenewswire.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globenewswire.com/news-release/2026/11/18/3406132/0/en/business-phone-system-comparison-nine-of-ten-publish-an-entry-price-seat-minimums-and-billing-periods-keep-them-from-being-comparable.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helixstax.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://helixstax.com/resources/top-voip-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-voip-providers-for-small-teams/",
+    "https://www.itserva.com/blog/best-voip-phone-systems-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "panterranetworks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.panterranetworks.com/insights/best-voip-for-small-business",
+    "https://blog.panterranetworks.com/insights/best-cloud-phone-system-for-remote-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "retellai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.retellai.com/blog/best-voip-phone-system-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "runo.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://runo.ai/blog/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascompared.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascompared.io/blog/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/business-phone-systems/cheapest-voip-phone-service",
+    "https://tech.co/business-phone-systems/cloud-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "telcosolutions.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://telcosolutions.net/2026/12/07/phone-services-small-business/",
+    "https://telcosolutions.net/feeds/blog/remote-working-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "telecomauditguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.telecomauditguide.com/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaireport.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theaireport.ai/best-tools/business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theexpertranking.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theexpertranking.com/customer-service/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/how-much-does-a-business-phone-system-cost",
+    "https://toolradar.com/guides/cheapest-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-business-phone-systems/index.php",
+    "https://www.topconsumerreviews.com/best-business-phone-systems/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tritechcoa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tritechcoa.com/post/best-business-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://business.usnews.com/business-phone-systems/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vivantcorp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vivantcorp.com/best-voip-phone-systems-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voipforsmallbusiness.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://voipforsmallbusiness.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspace.google.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://workspace.google.com/products/voice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpforms.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpforms.com/best-business-voip-and-internet-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-virtual-phone-voip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agilitycommunications.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://blog.agilitycommunications.net/small-business-phone-system-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allocommunications.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.allocommunications.com/business/business-voice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amitdeora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://amitdeora.com/blog/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apexbusinesstech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.apexbusinesstech.com/best-business-phone-system-voip-smb-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestvoipforsmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestvoipforsmallbusiness.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestvoipsolution.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestvoipsolution.com/insights/best-voip-providers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bravotech.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bravotech.org/best-voip-service-providers-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.business.org/services/phone/best-mobile-voip-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ceotodaymagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ceotodaymagazine.com/2026/07/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chamberofcommerce.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.chamberofcommerce.com/blog/business/best-business-phone-systems-and-services-6681"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheqsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cheqsoft.com/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/business-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "claap.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.claap.io/blog/best-voip-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consio.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consio.ai/blog/consio-vs-aircall-vs-openphone-vs-dialpad"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumersadvocate.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumersadvocate.org/business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costofsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://costofsoftware.com/business-phone-system/article-82"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crowdreviews.com/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cybernews.com/privacy-tools/best-business-voip-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dialaxy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dialaxy.com/voip/enterprise-voip-solutions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dialerhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dialerhq.com/blog/voip/business-phone-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diallink.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://diallink.com/blog/best-business-phone-systems-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dialnote.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dialnote.com/en/blog/best-voip-providers-compared-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/business/best-voip-phone-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elev1solutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.elev1solutions.com/best-small-business-phone-systems-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "etollfree.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.etollfree.net/telephone-systems-for-business/best-business-phone-systems-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "focusintoprofits.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://focusintoprofits.com/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "formanorden.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://formanorden.com/blog/aircall-vs-dialpad-vs-ringcentral/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://g2.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/unified-communications-as-a-service/compare/3cx-vs-nextiva",
+    "https://www.gartner.com/reviews/product/zoom-phone",
+    "https://www.gartner.com/reviews/market/unified-communications-as-a-service/compare/dialpad-vs-ericsson-vonage",
+    "https://www.gartner.com/reviews/market/unified-communications-as-a-service/vendor/ringcentral",
+    "https://www.gartner.com/reviews/product/vonage-business-communications"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekchamp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://geekchamp.com/best/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geeksultants.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://geeksultants.com/blog/best-business-voip-phone-systems-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getomnichannel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getomnichannel.com/call-center-software/best-call-center-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/voip-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gtcomputing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gtcomputing.com/best-voip-systems-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/cheap/voip-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "i-telecoms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://i-telecoms.com/best-voip-system-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ipcomms.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ipcomms.net/blog/voip-phone-buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itshawaii.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itshawaii.com/blogs/factors-to-consider-before-buying-a-business-phone-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jaketechlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://jaketechlab.com/business-phone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lawrencesystems.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://forums.lawrencesystems.com/t/how-to-choose-the-right-voip-system/20436"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leanpbx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://leanpbx.com/blog/best-ringcentral-alternatives-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedhelper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.linkedhelper.com/alternatives/ringcentral"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-voip"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-business-phone-systems-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketsplash.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketsplash.com/best-business-phone-systems-marketing-sales-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-business-phone-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/money/general/nextiva-vs-ooma-office-which-business-phone-system-is-better/ar-AA20Nbn5"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myaifrontdesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.myaifrontdesk.com/blogs/a-guide-to-business-phone-systems-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myrateplan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.myrateplan.com/business-phone-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newrocktech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.newrocktech.com/news/info_itemid_4813.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nutmegtech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nutmegtech.com/best-voip-phone-systems-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://omr.com/en/reviews/contenthub/voip-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openpr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.openpr.com/news/4540649/best-phone-systems-for-business-in-2026-reviewed-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outrightsystems.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.outrightsystems.org/blog/business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "phone2.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.phone2.io/best/best-business-phone-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "phound.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://phound.app/blog/best-voip-phone-service-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "practicalpicks.guide",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://practicalpicks.guide/comparisons/small-office-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "presti.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.presti.ai/blog/best-voip-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicksprout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.quicksprout.com/best-business-phone-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/How-do-I-choose-the-best-business-phone-system"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-cheap-phone-service-providers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-voip-services-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "renewalmath.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://renewalmath.com/categories/phone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ringeden.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ringeden.com/blog/small-business-phone-systems-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ringoffice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ringoffice.com/blog/small-business-phone-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ringy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ringy.com/articles/voip-phone-systems-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rozper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rozper.com/blog/business-phone-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sagesolutionsllc.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sagesolutionsllc.net/blog/business-voip-providers-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortlistsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shortlistsoftware.com/best-business-phone-service-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sip.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sip.us/blog/latest-news/which-business-voip-phone-systems-are-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skillmammoth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://skillmammoth.com/blog/crm-with-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skyretel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://skyretel.com/best-crm-integrated-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartreach.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartreach.io/blog/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soundline.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://soundline.io/small-business-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squaretalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://squaretalk.com/best-business-voip-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stork.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stork.ai/blog/best-business-phone-systems-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teloz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.teloz.com/blog/business-phone-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "telsysinc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://telsysinc.com/blogs/for-ooma-office-vs-ringcentral-vs-nextiva-which-should-you-pick"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/business-phones"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topchoicefor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topchoicefor.com/business/communication/business-phones/best-business-phone-systems-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/voip"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "turncom360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.turncom360.com/top%205%20voip%20phone%20systems%20to%20help%20you%20scale%20your%20business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ucaasreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ucaasreview.com/business-voip-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unbounddigital.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.unbounddigital.net/choosing-the-right-voip-provider/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usecarly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.usecarly.com/blog/quo-vs-ringcentral/",
+    "https://www.usecarly.com/blog/quo-vs-dialpad/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viasocket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://viasocket.com/discovery/blog/xfw0br/crm/7-best-crm-integrated-telephony-tools-for-sales"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wildcore.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wildcore.studio/blog/business-phone-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisesmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wisesmallbusiness.com/best-business-phone-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpbeginner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wpbeginner.com/showcase/best-business-phone-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yeastar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yeastar.com/blog/small-business-voip-systems-buyers-guide/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

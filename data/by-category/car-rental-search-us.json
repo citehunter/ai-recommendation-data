@@ -1,0 +1,3118 @@
+{
+ "category": "car-rental-search-us",
+ "title": "Car rental sites",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best car rental sites in the US right now?",
+  "Which site would you recommend for booking a rental car for a one-week road trip, and why?",
+  "Compare the top car rental sites available in the US.",
+  "Where can I find the cheapest car rental deals?",
+  "Which car rental site is best for comparing prices across rental companies?",
+  "Which car rental sites give the best value for money?",
+  "What is the best place to book a rental car at an airport with no hidden fees?",
+  "What should I look for when choosing a car rental site, and which ones meet those criteria?",
+  "Which car rental sites have the best customer reviews?",
+  "Which car rental site has the most flexible cancellation and the best customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Enterprise",
+   "answers": 59,
+   "share": 73.8,
+   "first": 17,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "AutoSlash",
+   "answers": 51,
+   "share": 63.8,
+   "first": 16,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 40,
+    "Perplexity": 50
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 4,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Costco Travel",
+   "answers": 48,
+   "share": 60.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 70,
+    "Grok": 30,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 7,
+    "Grok": 3,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "National",
+   "answers": 45,
+   "share": 56.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Kayak",
+   "answers": 44,
+   "share": 55.0,
+   "first": 17,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Hertz",
+   "answers": 42,
+   "share": 52.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Alamo",
+   "answers": 42,
+   "share": 52.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 60,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Avis",
+   "answers": 40,
+   "share": 50.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Budget",
+   "answers": 40,
+   "share": 50.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": true,
+   "rank_label": "=8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Expedia",
+   "answers": 39,
+   "share": 48.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Priceline",
+   "answers": 38,
+   "share": 47.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Turo",
+   "answers": 37,
+   "share": 46.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Rentalcars.com",
+   "answers": 33,
+   "share": 41.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Discover Cars",
+   "answers": 31,
+   "share": 38.8,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 30
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Sixt",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Thrifty",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Economy Bookings",
+   "answers": 16,
+   "share": 20.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skyscanner",
+   "answers": 15,
+   "share": 18.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Dollar",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Auto Europe",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Booking.com",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 30
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Payless",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hotwire",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Advantage",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Getaround",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Capital One Travel",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Momondo",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "QEEQ",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Travelocity",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zipcar",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Autorentals.com",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Chase Travel",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CarRentals.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Europcar",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fox Rent A Car",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kyte",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Orbitz",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rentcars.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tripadvisor",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "VIP Cars",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ace Rent A Car",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Avail",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Carla",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hopper",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Midway Car Rental",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Silvercar",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trip.com",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trivago",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "U-Haul",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 42,
+   "tied": true,
+   "rank_label": "=42",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "uber.com",
+   "answers": 17,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.uber.com/us/en/blog/best-car-rental-sites/",
+    "https://www.uber.com/us/en/blog/best-car-rental-sites/?countryiso2=us%2525252525252525255cu0022"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upgradedpoints.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://upgradedpoints.com/travel/car-rentals/best-websites-for-cheap-car-rentals/",
+    "https://upgradedpoints.com/travel/car-rentals/best-car-rental-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/travel/learn/what-is-the-best-car-rental-company",
+    "https://www.nerdwallet.com/travel/learn/find-cheap-car-rental",
+    "https://www.nerdwallet.com/travel/learn/find-cheap-car-rental?trk_location=ssrp&trk_page=2&trk_position=3&trk_query=rental+car",
+    "https://www.nerdwallet.com/travel/learn/car-rental-pricing-statistics",
+    "https://www.nerdwallet.com/travel/learn/cheapest-car-rental-company"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 9,
+   "questions": 9,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/christuckpage/posts/the-best-rental-car-companies-in-the-usa/122403982106002365/",
+    "https://www.facebook.com/SusanHoganTV/posts/do-you-need-to-rent-a-car-before-you-do-im-revealing-where-you-can-find-the-chea/1547647980507142/",
+    "https://www.facebook.com/christuckpage/videos/the-best-rental-car-companies-in-the-usa/984979171225256/",
+    "https://www.facebook.com/fb-answers/best-car-rental-companies-in-us/",
+    "https://www.facebook.com/fb-answers/best-car-rental-companies-in-usa/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "familyvacationist.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://familyvacationist.com/car-rental-booking-sites-deals-cheap-prices/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grabon.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://grabon.com/blog/best-car-rental-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ordinarytraveler.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://ordinarytraveler.com/best-car-rental-comparison-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourmileagemayvary.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://yourmileagemayvary.com/2026/12/15/the-rental-car-companies-with-the-happiest-customers-in-2026/",
+    "https://yourmileagemayvary.com/2026/08/06/checked-every-rental-car-portal/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/shorts/IGiBHNkduu4",
+    "https://www.youtube.com/shorts/FwnZjbOqKts",
+    "https://www.youtube.com/shorts/xHi8ECGFg6M",
+    "https://www.youtube.com/watch?v=mHCUs8zBiQQ&t=36"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "auto-jardim.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://auto-jardim.com/best-car-rental-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jalopnik.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.jalopnik.com/2310814/best-rental-car-companies-2026-jd-power/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jdpower.com/business/press-releases/2026-north-america-rental-car-satisfaction-study/",
+    "https://jdpower.com/",
+    "https://www.jdpower.com/business/press-releases/2025-north-america-rental-car-satisfaction-study/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/travel/comments/14u54od/best_place_to_rent_a_car_for_a_road_trip/",
+    "https://www.reddit.com/r/travel/comments/1f23hos/which_car_rental_company_would_you_focus_on_usa/",
+    "https://www.reddit.com/r/CarHireDeals/comments/1yfpz32/best_car_rental_comparison_website_what_we_use_to/",
+    "https://www.reddit.com/r/usatravel/comments/1stqh9d/what_are_the_bestcheapest_car_rental_companies/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/vehical_rental?page=",
+    "https://www.trustpilot.com/categories/vehical_rental",
+    "https://www.trustpilot.com/review/turo.com",
+    "https://trustpilot.com/",
+    "https://www.trustpilot.com/categories/car_rental_agency?page=26"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getcarhire.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.getcarhire.com/blog/best-car-rental-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopback.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopback.com/guide/shopping/best-site-use-rental-cars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartertravel.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.smartertravel.com/best-car-rental-booking-sites/",
+    "https://www.smartertravel.com/best-car-rental-booking-sites/?mi_u=HBWNW2IRDP&nl_cs=51861882%3A%3A%3A%3A%3A%3A&nltv=&u=HBWNW2IRDP"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelandleisure.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.travelandleisure.com/best-rental-car-company-of-2026-12025577",
+    "https://www.travelandleisure.com/travel-tips/ground-transportation/how-get-cheaper-car-rentals",
+    "https://www.travelandleisure.com/best-car-rental-companies-2026-ranked-11942734"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "authentikusa.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.authentikusa.com/us-en/blog/best-car-rental-comparison-websites-in-the-usa",
+    "https://www.authentikusa.com/en/blog/best-car-rental-comparison-websites-in-the-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carrentalsavers.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://carrentalsavers.com/best-car-rental-comparison-site-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myrentright.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://myrentright.com/tips/rental-company-comparison",
+    "https://myrentright.com/tips/one-way-rental-tips",
+    "https://myrentright.com/tips/return-rental-car-early",
+    "https://myrentright.com/tips/rental-company-comparison.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savoredjourneys.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.savoredjourneys.com/best-car-rental-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themanduls.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://themanduls.com/best-car-rental-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autorentalnews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.autorentalnews.com/news/advantage-sixt-place-among-top-five-in-annual-satisfaction-study"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chasingwhereabouts.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://chasingwhereabouts.com/blog/best-car-rental-comparison-sites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapotrav.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cheapotrav.com/compare/best-car-rental-comparison-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cntraveler.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cntraveler.com/story/top-car-rental-companies-readers-choice-awards"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hearsmart.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hearsmart.org/best/best-rental-car-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "holacarrentals.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://holacarrentals.com/united-states",
+    "https://holacarrentals.com/budget",
+    "https://holacarrentals.com/es-es/blogs/car-rental-united-states/which-are-the-best-car-rental-companies-across-the-u-s",
+    "https://holacarrentals.com/fr/blogs/car-rental-united-states/free-cancellation-car-rental-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insidethetravellab.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.insidethetravellab.com/the-best-car-rental-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/life--lifestyle/car-rental-price-comparison-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedailyautomotive.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thedailyautomotive.com/what-car-rental-companies-dont-charge-drop-fee/",
+    "https://thedailyautomotive.com/best-car-rental-review-site/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetravelhack.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thetravelhack.com/travel-tips/best-car-hire-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "totheseastories.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.totheseastories.com/post/the-best-car-rental-booking-sites-from-a-experienced-user"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travel.yahoo.com/rental-cars/articles/best-car-rental-companies-2026-151100168.html",
+    "https://travel.yahoo.com/rental-cars/articles/pay-less-rental-car-price-120000768.html",
+    "https://www.yahoo.com/lifestyle/articles/best-worst-company-car-rental-143127106.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yelp.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://m.yelp.com/search?find_desc=Airport+Car+Rental&find_loc=Clairemont%2C+San+Diego%2C+CA",
+    "https://m.yelp.com/search?find_desc=Car+Rental+Airport&find_loc=Los+Angeles%2C+CA",
+    "https://m.yelp.com/search?find_desc=Car+Rental+Services&find_loc=Las+Vegas%2C+NV",
+    "https://m.yelp.com/search?find_desc=Rental+Car+Companies&find_loc=Brooklyn%2C+NY",
+    "https://m.yelp.com/search?find_desc=Car+Rental+Companies&find_loc=Orlando%2C+FL"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aaa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.aaa.com/tripcanvas/article/cheapest-ways-to-rent-a-car-CM794",
+    "https://readingberks.aaa.com/sites/default/files/home/On_The_Go_MayJune_2026%20compressed.pdf#page=4",
+    "https://www.ace.aaa.com/travel/category/car-rentals.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestwayautotransport.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestwayautotransport.com/best-car-rental-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/travel/best-rental-cars-a2880178207/",
+    "https://www.consumerreports.org/fees-billing/how-to-avoid-sneaky-car-rental-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "extrabux.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.extrabux.com/en/guide/4860441"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/credit-cards/travel-rewards/best-car-rental-websites/",
+    "https://www.forbes.com/sites/laurabegleybloom/2025/10/20/the-best-car-rental-companies-according-to-a-new-report/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greenspicks.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://greenspicks.com/cheap-car-rental-comparison/",
+    "https://greenspicks.com/costco-rental-car/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/DTkoGI1jU3h/?hl=en",
+    "https://www.instagram.com/reel/DJB4k2kuNEg/?hl=en",
+    "https://www.instagram.com/reel/DMIpacmxKmg/?hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "krgv.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.krgv.com/videos/consumer-reports-real-deal-car-rental-advice/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketwatch.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.marketwatch.com/guides/rental-car/best-car-rental-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mycarhirenow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mycarhirenow.com/pages/compare/best-car-rental-sites.html",
+    "https://mycarhirenow.com/pages/compare/best-car-rental-usa.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nomadsister.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.nomadsister.com/en/blog/articles/which-are-the-best-car-rental-comparison-sites-right-now/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parse.gl",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://parse.gl/topics/airport-car-rental-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similarweb.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.similarweb.com/top-websites/travel-and-tourism/car-rentals/",
+    "https://www.similarweb.com/top-websites/united-states/travel-and-tourism/car-rentals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-car-rental-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkofthehouse.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.talkofthehouse.com/best-car-rental-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thinkingnomads.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thinkingnomads.com/best-car-rental-comparison-sites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wealthvieu.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wealthvieu.com/personal-finance/budgeting/rental-car-discounts/",
+    "https://wealthvieu.com/personal-finance/travel/best-car-rental-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airportrentals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airportrentals.com/nocreditcardfees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aisyndicate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aisyndicate.com/ai-brands/car-rental-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amerifreight.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.amerifreight.net/information/best-car-rental-sites-top-9-picks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autalo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://autalo.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autoprio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.autoprio.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "awaylands.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.awaylands.com/story/best-car-rental-booking-sites-compared-which-platform-finds-the-lowest-prices/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bookrenia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bookrenia.com/blogs/car-rental-cancellation-policy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carpriceradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://carpriceradar.com/car-rental-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carrentallab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://carrentallab.com/info/what-is-the-best-website-to-rent-a-car-a-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carrentalrating.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.carrentalrating.com"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cars-renta.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cars-renta.com/blog/which-rental-car-brands-ranked-highest-in-jd-power-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carsbibles.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://carsbibles.com/which-car-rental-website-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheaperthancars.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cheaperthancars.com/united-states/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheapflights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cheapflights.com/book-car-hire/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkmego.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.checkmego.com/blog/best-car-rental-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/car-rental-companies/hertz/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collegelife.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://collegelife.co/magazine/best-site-car-rental"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coopermotorsales.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coopermotorsales.com/rent-a-car/the-best-car-rental-companies-in-the-united-states-for-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dishtsai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dishtsai.com/en/rent-car-in-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dreambigtravelfarblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dreambigtravelfarblog.com/blog/best-car-rentals-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easyrentacar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://easyrentacar.com/car-hire-aggregator-vs-direct-booking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "engine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://engine.com/blog/best-car-rental-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findprices.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://findprices.com/stores/turo-prices"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fleetiqo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fleetiqo.com/blog/turo-vs-traditional-car-rental"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flysimple.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.flysimple.net/blog/cheapest-car-rental-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freecancellationcarhire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freecancellationcarhire.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gingeritsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gingeritsolutions.com/blog/features-for-car-rental-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goatsontheroad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goatsontheroad.com/best-rental-booking-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "going.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.going.com/guides/how-to-find-cheap-rental-cars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodmenproject.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodmenproject.com/everyday-life-2/top-rental-car-sites-compared-economybookings-discovercars-vipcars-rentalcars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "govibe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://govibe.com/blog/best-search-engines-for-cheap-rental-cars-in-2023"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "groupon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.groupon.com/coupons/rentalcars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "holafly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://esim.holafly.com/trip-planning/best-car-rental-companies-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "huntingforbliss.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://huntingforbliss.com/best-car-rental-comparison-sites-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "in-right.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://in-right.com/products/carla/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kristatheexplorer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kristatheexplorer.com/post/helpful-car-rental-booking-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/largest-car-rental-companies-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mercedesblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mercedesblog.com/5-tips-for-choosing-your-next-rental-car/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-car-rental-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mybudgetcar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mybudgetcar.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myusastay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.myusastay.com/we-compared-7-car-rental-companies-across-3-road-trip-scenarios-here-is-which-one-to-pick"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ohtheplaceswesee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ohtheplaceswesee.com/best-car-rental-booking-sites-which-one-should-you-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orbitcarhire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.orbitcarhire.com/en/blog/how-to-find-the-best-rental-car/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-best-sites-for-car-rentals-in-2019"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankingrentacar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankingrentacar.com/en/usa/ranking-best-car-rental-companies-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rentacar24.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://online.rentacar24.org/best-car-rental-website-top-choices-for-travelers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "renterrules.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://renterrules.com/rental-car-deposit-index"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rentingcarz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.rentingcarz.com/en/blog/5-top-things-to-consider-when-renting-a-car/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "revenuebase.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://revenuebase.ai/companies/car-rental-platforms/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savinggain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.savinggain.com/blog/finding-the-best-car-rental-services-for-road-trips/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scrapehero.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.scrapehero.com/location-reports/10-largest-car-rentals-in-the-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopsitesee.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.shopsitesee.com/blog/best-sites-to-book-rental-cars"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slashgear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.slashgear.com/2097824/jd-power-top-rated-car-rental-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebrokebackpacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thebrokebackpacker.com/best-car-rental-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@whereintheworldiselshu/video/7135928549214522667"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tipsclear.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tipsclear.com/how-to-save-money-on-a-car-rental/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelfreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cms.travelfreak.com/best-car-rental-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelisse.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travelisse.org/articles/car-rental-sites-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travellersworldwide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://travellersworldwide.com/best-rental-car-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelmag.com/articles/car-rental-comparison-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trekquill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trekquill.com/travel-essentials/best-car-rental-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trip-cache.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://trip-cache.com/blog/car-rental-cancellation-policies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triplolo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://triplolo.com/car-rental-platforms-with-transparent-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripsponge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tripsponge.com/best-car-rental-sites-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trywanderingmore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://trywanderingmore.com/best-car-rental-booking-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.usatoday.com/story/travel/news/2026/10/07/car-rental-customer-satisfaction-rankings-jd-power/92108776007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vacaynetwork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.vacaynetwork.com/best-car-rental-comparison-sites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vegasnofeecarhire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vegasnofeecarhire.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vsscout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vsscout.com/compare/alamo-vs-avis-vs-national-car-rental/",
+    "https://vsscout.com/compare/avis-vs-enterprise-vs-sixt/",
+    "https://vsscout.com/compare/avis-vs-budget-vs-national-car-rental/",
+    "https://vsscout.com/compare/enterprise-vs-sixt-vs-turo/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zadcars.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zadcars.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zoominfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zoominfo.com/top-lists/top-consumer-services-car-rental-companies-in-US"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

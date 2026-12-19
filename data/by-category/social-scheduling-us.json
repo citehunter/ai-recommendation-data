@@ -1,0 +1,3298 @@
+{
+ "category": "social-scheduling-us",
+ "title": "Social media scheduling tools",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best social media scheduling tools in the US right now?",
+  "Which social media scheduling tool would you recommend for a small business, and why?",
+  "Compare the top social media scheduling tools available in the US.",
+  "What is the best free social media scheduling tool?",
+  "Which social media scheduling tool is best for agencies managing many client accounts?",
+  "Which social media scheduling tools give the best value for money?",
+  "What is the best social media scheduling tool for a solo creator posting short videos?",
+  "What should I look for when choosing a social media scheduling tool, and which ones meet those criteria?",
+  "Which social media scheduling tools have the best customer reviews?",
+  "Which social media scheduling tool has the best analytics and is the easiest to use?"
+ ],
+ "table": [
+  {
+   "brand": "Buffer",
+   "answers": 71,
+   "share": 88.8,
+   "first": 49,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Metricool",
+   "answers": 61,
+   "share": 76.2,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Sprout Social",
+   "answers": 54,
+   "share": 67.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": true,
+   "rank_label": "=3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Hootsuite",
+   "answers": 54,
+   "share": 67.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": true,
+   "rank_label": "=3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Later",
+   "answers": 48,
+   "share": 60.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Publer",
+   "answers": 37,
+   "share": 46.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Agorapulse",
+   "answers": 27,
+   "share": 33.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Planable",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Meta Business Suite",
+   "answers": 21,
+   "share": 26.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 60
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "SocialPilot",
+   "answers": 19,
+   "share": 23.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 50
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "SocialBee",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Vista Social",
+   "answers": 16,
+   "share": 20.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sendible",
+   "answers": 15,
+   "share": 18.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Loomly",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pallyy",
+   "answers": 9,
+   "share": 11.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Zoho Social",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "CoSchedule",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Postiz",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MeetEdgar",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "OneUp",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "SocialChamp",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tailwind",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Typefully",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Planoly",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sprinklr",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Statusbrew",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Brandwatch",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ContentStudio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Crowdfire",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "eClincher",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hypefury",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Iconosquare",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Missinglettr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NapoleonCat",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Oktopost",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Postly",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Postpone",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "zapier.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-social-media-management-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thenextscoop.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thenextscoop.com/resources/social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tlinky.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tlinky.com/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "campaignswift.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://campaignswift.com/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "curator.io",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://curator.io/blog/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nathanojaokomo.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://nathanojaokomo.com/blog/best-social-media-scheduling-tools",
+    "https://nathanojaokomo.com/blog/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scheduler.social",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scheduler.social/schedulers",
+    "https://scheduler.social/",
+    "https://scheduler.social/use-cases/solo-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/social-media-mgmt",
+    "https://www.g2.com/categories/social-media-mgmt/themes/social-media-scheduling",
+    "https://www.g2.com/categories/social-media-mgmt?order=strength_score",
+    "https://g2.com/",
+    "https://learn.g2.com/best-social-media-suites"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "postmonk.co",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://postmonk.co/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/SocialMediaMarketing/comments/1w9miz8/what_is_the_best_social_media_scheduling_software/",
+    "https://www.reddit.com/r/marketing/comments/15vvbvq/any_decent_free_social_media_scheduling_platforms/",
+    "https://www.reddit.com/r/SocialMediaManagers/comments/1l9ve54/what_social_media_scheduler_is_best_affordable/",
+    "https://www.reddit.com/r/socialmedia/comments/1je6pwd/strong_social_media_schedulinganalytics_platform/",
+    "https://www.reddit.com/r/SocialMediaManagers/comments/1qy44au/best_social_media_scheduler_which_tools_actually/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "tryordinal.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tryordinal.com/blog/best-social-media-scheduling-tools",
+    "https://www.tryordinal.com/compare/social-media-scheduling-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=Zhh81UPteSs&vl=en&t=207",
+    "https://www.youtube.com/watch?v=IpBF0mS4iTU&t=158",
+    "https://www.youtube.com/watch?v=IpBF0mS4iTU&t=582",
+    "https://www.youtube.com/watch?v=P_5IOe2-7Gk",
+    "https://www.youtube.com/watch?v=wRajXIYqaPs"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "adamconnell.me",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://adamconnell.me/social-media-scheduler-tools/",
+    "https://adamconnell.me/social-media-calendar-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getsocialclaw.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getsocialclaw.com/blog/best-social-media-scheduling-tools-2026",
+    "https://getsocialclaw.com/blog/best-free-social-media-schedulers",
+    "https://getsocialclaw.com/blog/best-social-media-scheduler-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "il.ly",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://il.ly/blog/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tikfuel.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tikfuel.com/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blaze.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.blaze.ai/blog/social-media-scheduling-tools",
+    "https://www.blaze.ai/blog/best-social-media-scheduler-for-a-one-person-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://capterra.com/",
+    "https://www.capterra.com/compare/121701-143492/HootSuite-vs-Buffer",
+    "https://www.capterra.com/compare/121447-123971/Sprout-Social-vs-Agorapulse",
+    "https://www.capterra.com/social-media-management-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-social-media-schedulers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pozy.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pozy.ai/blog/best-social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/social-media-scheduling-tools-for-small-business/",
+    "https://saascritique.com/best/social-media-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schedulala.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://schedulala.com/blog/free-social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-social-media-scheduling-tools-for-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stork.ai",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.stork.ai/blog/best-social-media-schedulers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "superframeworks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://superframeworks.com/articles/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theoryroad.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theoryroad.com/insights/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agencybuilders.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://agencybuilders.com/resources/articles/best-social-media-scheduling-tools-for-agency-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aidelly.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aidelly.ai/blog/best-social-media-scheduling-tools-in-2026-an-honest-feature-by-feature-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arahi.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://arahi.ai/blog/best-social-media-schedulers-2026",
+    "https://arahi.ai/articles/best-social-media-schedulers-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestsocialmediascheduler.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://bestsocialmediascheduler.com/best/tiktok-scheduler",
+    "https://bestsocialmediascheduler.com/best/free-social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggingwizard.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bloggingwizard.com/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/blog/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "delulu.social",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.delulu.social/blog/best-social-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalapplied.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalapplied.com/blog/ai-social-media-management-tools-2026-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "distribb.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://distribb.io/blog/best-social-media-scheduling-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "evergreenfeed.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.evergreenfeed.com/blog/best-social-media-scheduling-tools/",
+    "https://www.evergreenfeed.com/blog/social-media-management-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabric.so",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabric.so/comparison/best-social-media-scheduler-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-free-social-media-scheduler/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ihateposting.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ihateposting.com/blog/best-social-media-management-tools-for-agencies",
+    "https://ihateposting.com/blog/social-media-scheduling-software-free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/social-media-schedulers/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knownwise.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knownwise.com/ai-recommends/social-media-schedulers-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "londonmiddlebury.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.londonmiddlebury.com/blog-resources/our-top-5-social-media-schedulers-choosing-the-right-one-for-your-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mediaalacarte.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mediaalacarte.com/post/the-best-social-media-scheduling-tools-ranked-reviewed"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omnisocials.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://omnisocials.com/blog/free-social-media-scheduler",
+    "https://omnisocials.com/blog/post-one-video-to-tiktok-instagram-youtube"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opus.pro",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "urls": [
+    "https://www.opus.pro/blog/best-tools-edit-schedule-short-form-video"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postel.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.postel.app/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prodshort.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://prodshort.com/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quimbydigital.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://quimbydigital.com/best-social-media-scheduling-tools-compared-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schedpilot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://schedpilot.com/best-social-media-scheduler-for-agencies/",
+    "https://schedpilot.com/best-social-media-scheduler/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schedulesocialmedia.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://schedulesocialmedia.com/news/best-social-media-scheduler-small-business/",
+    "https://schedulesocialmedia.com/news/free-social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortsninja.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shortsninja.com/blog/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "social9.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://social9.com/blog/best-social-media-scheduling-tools-2026",
+    "https://social9.com/resources/best-free-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialmate.studio",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://socialmate.studio/blog/social-media-scheduling-tools-comparison",
+    "https://socialmate.studio/blog/cheapest-social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialmediacurve.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://socialmediacurve.com/social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolinsightpro.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolinsightpro.com/best-social-media-scheduling-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-social-media-scheduling-tools-for-creators",
+    "https://toolradar.com/best/content-scheduling"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voxtya.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://voxtya.com/en/blog/hootsuite-alternatives-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zmedia.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zmedia.co/buffer-hootsuite-later-sprout-social-metricool-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiclippost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiclippost.com/publishing/best-social-media-schedulers-for-short-form-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aipromptshub.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aipromptshub.co/marketing/ai-social-media-management-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amplitudemktg.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://amplitudemktg.com/social-media/13-best-social-media-scheduling-tools-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "authencio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.authencio.com/blog/11-best-social-media-scheduling-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blastra.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blastra.io/reviews/social-media-scheduling-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bragly.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bragly.io/blog/social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandid.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brandid.app/blog/social-media-calendar-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/tiktok-scheduler-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudcampaign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudcampaign.com/smm-tips/social-media-management-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datafume.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datafume.com/free-social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "demandbird.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://demandbird.com/resources/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "demilked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.demilked.com/buffer-review-the-best-social-media-scheduler-for-solo-creators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "designloopstudio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://designloopstudio.com/blog/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalmarketingknight.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalmarketingknight.com/best-social-media-tools-for-content-scheduling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dima.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.dima.tools/en/business/best-social-media-scheduling-tool-small-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "distinctful.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.distinctful.com/blog/buffer-vs-later-vs-metricool-for-entrepreneurs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "donivo.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://donivo.app/blog/social-media-scheduling-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-social-media-scheduling-tool-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eden.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://eden.so/blog/best-social-media-schedulers-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "efficient.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://efficient.app/best/social-media-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enstacked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://enstacked.com/social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-social-media-scheduling-tools-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fanclaw.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fanclaw.ai/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "favstash.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.favstash.app/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filipkonecny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://filipkonecny.com/blog/tiktok-post-scheduler/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "folk.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.folk.app/articles/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-social-media-schedulers-for-creatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frameos.studio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://frameos.studio/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fs-poster.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.fs-poster.com/blog/best-social-media-scheduler-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fulinlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fulinlabs.com/blog/best-tools-schedule-tiktok-reels-shorts-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futuretweets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://futuretweets.com/best-social-media-scheduling-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getprolifik.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getprolifik.com/compare/clip-tools-that-auto-post"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goviraldev.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goviraldev.com/blog/best-social-media-scheduling-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guptadeepak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://guptadeepak.com/tools/top-5-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hashtagtools.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hashtagtools.io/blog/buffer-vs-metricool-social-media-scheduler-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpernova.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.helpernova.com/social-media-tools-compare-save-time-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heytrendy.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://heytrendy.app/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hivra.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hivra.app/best/social-media-tool-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hooked.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hooked.so/blog/best-free-social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.hubspot.com/marketing/social-media-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ifttt.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ifttt.ai/explore/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instantdm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://instantdm.com/blog/8-best-social-media-management-tools-in-2026-real-pricing-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kompozy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kompozy.io/roundups/13-social-media-scheduling-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/which-social-media-scheduling-tool-best-chroma-marketing-ltd"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "marketful.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketful.com/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingcasestudy.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://marketingcasestudy.io/blog/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingshot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://marketingshot.com/reviews/hootsuite-review",
+    "https://marketingshot.com/reviews/buffer-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysmartmedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mysmartmedia.com/marketing/social-media-schedulers-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsdigestai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://newsdigestai.com/ai-tools/compare/buffer-vs-hootsuite-vs-later-vs-sprout-social-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "octoque.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://octoque.com/best-social-media-schedulers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlysocial.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://onlysocial.io/best-social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oposto.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://oposto.app/en/blog/free-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "optimatesocial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.optimatesocial.com/best/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outstand.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.outstand.so/blog/best-free-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ovia.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ovia.co/blog-best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagedart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pagedart.com/blog/best-social-media-management-tools-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pikaseo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pikaseo.com/articles/best-social-media-scheduling-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "platypusreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://platypusreviews.com/review/buffer/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plumefy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://plumefy.com/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "post-bridge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.post-bridge.com/blog/best-free-social-media-schedulers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "post.buzz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://post.buzz/blog/buffer-vs-hootsuite-vs-metricool-vs-later"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posteverywhere.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://posteverywhere.ai/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postey.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://postey.ai/blog/metricool-vs-buffer-vs-later-vs-postey"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postpane.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.postpane.com/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postplanner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.postplanner.com/blog/best-social-media-management-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postquick.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.postquick.ai/blog/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "poststories.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://poststories.app/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "postsyncer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://postsyncer.com/blog/cost-of-managing-50-social-accounts"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ratethetool.com/buffer-vs-hootsuite-vs-later-scheduling-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "review-now.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://review-now.com/best/social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewedstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reviewedstack.com/marketing-seo/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewflowz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reviewflowz.com/blog/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspirate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saaspirate.com/best-social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schedchie.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.schedchie.com/blog/6-best-affordable-social-media-scheduling-tools-in-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schedulin.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.schedulin.app/best/free-social-media-schedulers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seolocale.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://seolocale.com/the-best-social-media-scheduler-for-agencies-10-tools-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shdsocialmedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://shdsocialmedia.com/blog/buffer-vs-later-vs-hootsuite-free-plans/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortsync.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.shortsync.app/best/content-scheduling-tool",
+    "https://www.shortsync.app/best/video-editing-and-scheduling",
+    "https://www.shortsync.app/best/short-form-video-scheduler"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sintra.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sintra.ai/blog/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skedcast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://skedcast.com/resources/blog/best-social-media-scheduling-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skedsocial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://skedsocial.com/social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinessaireview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://smallbusinessaireview.com/best-ai-social-media-analytics-tools-for-small-businesses-in-2026-metricool-vs-buffer-vs-hootsuite/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesstools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smallbusinesstools.org/guides/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialbu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://socialbu.com/blog/social-media-management-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialecho.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.socialecho.net/en/blog/docs/best-social-media-schedulers-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "socialrails.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://socialrails.com/blog/best-social-media-scheduling-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/social-media-schedulers/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spyglassci.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.spyglassci.com/hootsuite-vs-buffer-vs-sprout-social"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackbuilt.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stackbuilt.co/blog/buffer-vs-hootsuite-vs-later-vs-socialpilot-for-small-businesses-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startingovertoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://startingovertoday.com/the-social-media-manager-8-scheduling-tools-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supabird.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://supabird.io/articles/buffer-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "taplio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://taplio.com/blog/best-social-media-scheduling-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tareno.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tareno.co/compare/buffer-vs-metricool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://technologyadvice.com/blog/marketing/best-social-media-schedulers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecmo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thecmo.com/tools/best-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themepatio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://themepatio.com/best/best-social-media-schedulers-for-small-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesmmstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thesmmstack.com/best-free-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/social-media"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tools8020.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tools8020.com/best/free-social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolsolved.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolsolved.com/guides/best-social-media-scheduling-tools-in-2026-11-platforms-ranked-for-every-team-size"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tridigiam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tridigiam.com/best-social-media-scheduling-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/social-media-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "velocity.li",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.velocity.li/blog/best-social-media-scheduling-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vettedstuff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vettedstuff.com/social-media-scheduling-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vidpal.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.vidpal.ai/blog/best-social-media-scheduling-tools-for-video-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viralinfuse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://viralinfuse.com/best-free-social-media-scheduling-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viraly.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://viraly.io/blog/best-social-media-post-schedulers-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webfactoryltd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.webfactoryltd.com/best-6-social-media-scheduling-tools-agency-teams-use-for-multi-client-accounts/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wemify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wemify.com/compare/best-social-media-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourtechcompass.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://yourtechcompass.com/buffer-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zyntaflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.zyntaflow.com/blog/best-social-media-scheduler"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

@@ -1,0 +1,2267 @@
+{
+ "category": "car-insurance-us",
+ "title": "Car insurance companies",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best car insurance in the US right now?",
+  "Which car insurance company would you recommend for a typical driver, and why?",
+  "Compare the top car insurance available in the US.",
+  "What is the cheapest car insurance company in the US?",
+  "Which car insurance company is best for young drivers and students?",
+  "Which car insurance gives the best value for money?",
+  "What is the best car insurance company for claims service and customer satisfaction?",
+  "What should I look for when choosing car insurance, and which ones meet those criteria?",
+  "Which car insurance have the best customer reviews?",
+  "Which car insurance company is best for drivers with a speeding ticket or an accident on record?"
+ ],
+ "table": [
+  {
+   "brand": "USAA",
+   "answers": 72,
+   "share": 90.0,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Erie Insurance",
+   "answers": 66,
+   "share": 82.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "GEICO",
+   "answers": 65,
+   "share": 81.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 100,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 10,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "State Farm",
+   "answers": 60,
+   "share": 75.0,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Travelers",
+   "answers": 55,
+   "share": 68.8,
+   "first": 15,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 100
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Progressive",
+   "answers": 54,
+   "share": 67.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Amica",
+   "answers": 47,
+   "share": 58.8,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Auto-Owners",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 30,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 3,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Nationwide",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "NJM",
+   "answers": 19,
+   "share": 23.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Allstate",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "American Family",
+   "answers": 17,
+   "share": 21.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Acuity",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dairyland",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Farmers",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Country Financial",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Liberty Mutual",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "The General",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "National General",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shelter Insurance",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bristol West",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Direct Auto",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "The Hartford",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lemonade",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": false,
+   "rank_label": "24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Clearcover",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Esurance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hagerty",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kemper",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kin Insurance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mercury Insurance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "MetLife Auto",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Metromile",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Root Insurance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Safeco",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "nerdwallet.com",
+   "answers": 30,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/insurance/auto/best-car-insurance-companies",
+    "https://www.nerdwallet.com/insurance/auto/cheapest-car-insurance",
+    "https://www.nerdwallet.com/article/insurance/find-complaints-insurance-companies",
+    "https://www.nerdwallet.com/insurance/auto/best-cheap-car-insurance",
+    "https://www.nerdwallet.com/insurance/auto/cheap-full-coverage-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurify.com",
+   "answers": 24,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://insurify.com/car-insurance/best-car-insurance/",
+    "https://insurify.com/car-insurance/reviews/",
+    "https://insurify.com/car-insurance/best-car-insurance/value-for-money/",
+    "https://insurify.com/car-insurance/best-car-insurance/customer-service/",
+    "https://insurify.com/car-insurance/companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurance.com",
+   "answers": 20,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.insurance.com/auto-insurance/best-and-worst-auto-insurance-companies/",
+    "https://www.insurance.com/auto-insurance/best-car-insurance-companies",
+    "https://www.insurance.com/auto-insurance/jd-powers-best-and-worst-car-insurance-companies-for-customer-satisfaction/",
+    "https://www.insurance.com/auto-insurance/life-events/car-insurance-for-young-adults.aspx",
+    "https://www.insurance.com/auto-insurance/best-car-insurance-companies-for-claims/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 18,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-car-insurance-companies/",
+    "https://cnbc.com/",
+    "https://www.cnbc.com/select/best-car-insurance-college-students/",
+    "https://www.cnbc.com/select/best-car-insurance-young-adults/",
+    "https://www.cnbc.com/amp/select/best-car-insurance-high-risk-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/car-insurance/best-car-insurance-companies/",
+    "https://forbes.com/",
+    "https://www.forbes.com/advisor/car-insurance/best-car-insurance-for-teens/",
+    "https://www.forbes.com/advisor/l/best-car-insurance-rates/",
+    "https://www.forbes.com/advisor/car-insurance/cheapest-car-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 14,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/insurance/auto/cheapest-car-insurance-companies",
+    "https://www.usnews.com/insurance/auto/best-car-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketwatch.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.marketwatch.com/insurance-services/auto-insurance/best-car-insurance/",
+    "https://www.marketwatch.com/insurance-services/auto-insurance/cheap-car-insurance/",
+    "https://www.marketwatch.com/insurance-services/auto-insurance/auto-insurance-survey/",
+    "https://marketwatch.com/insurance-services/auto-insurance/best-car-insurance/",
+    "https://www.marketwatch.com/insurance-services/auto-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thezebra.com",
+   "answers": 12,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thezebra.com/auto-insurance/how-to-shop/best-cheap-auto-insurance/",
+    "https://thezebra.com/",
+    "https://www.thezebra.com/auto-insurance/driver/other-factors/cheap-car-insurance-high-risk-drivers/",
+    "https://www.thezebra.com/auto-insurance/reviews/",
+    "https://www.thezebra.com/auto-insurance/how-to-shop/average-auto-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "valuepenguin.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.valuepenguin.com/best-auto-insurance",
+    "https://www.valuepenguin.com/best-cheap-car-insurance",
+    "https://www.valuepenguin.com/best-cheap-car-insurance-bad-driving-record",
+    "https://www.staging.valuepenguin.com/best-auto-insurance",
+    "https://www.valuepenguin.com/best-cheap-full-coverage-auto-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compare.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.compare.com/auto-insurance/best-car-insurance-companies",
+    "https://www.compare.com/auto-insurance/cheap-car-insurance",
+    "https://www.compare.com/auto-insurance/compare-insurance-companies",
+    "https://www.compare.com/auto-insurance/cheap-car-insurance/student-car-insurance",
+    "https://www.compare.com/auto-insurance/cheap-car-insurance/cheapest-car-insurance-for-new-drivers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 10,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jdpower.com/business/press-releases/2026-us-auto-insurance-study",
+    "https://jdpower.com/",
+    "https://www.jdpower.com/business/press-releases/2026-u-s-auto-claims-satisfaction-study/",
+    "https://www.jdpower.com/business/press-releases/2025-us-auto-claims-satisfaction-study/",
+    "https://jdpower.com/business/press-releases/2026-us-auto-insurance-study"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsj.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wsj.com/buyside/personal-finance/auto-insurance/best-car-insurance",
+    "https://www.wsj.com/buyside/personal-finance/auto-insurance/cheapest-full-coverage-car-insurance",
+    "https://www.wsj.com/buyside/personal-finance/auto-insurance/best-car-insurance-for-teens",
+    "https://www.wsj.com/buyside/personal-finance/auto-insurance/how-to-get-car-insurance",
+    "https://www.wsj.com/buyside/personal-finance/auto-insurance/cheapest-car-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneygeek.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneygeek.com/insurance/auto/best-car-insurance-companies/",
+    "https://www.moneygeek.com/insurance/auto/companies-with-the-best-claims-service-settlement/",
+    "https://www.moneygeek.com/insurance/auto/cheapest-car-insurance-for-young-adults/",
+    "https://www.moneygeek.com/insurance/auto/best-car-insurance-companies/&rut=09251e5d7ec9a1905f25af727e46be56ae0d233dc6525cfc703bde6ba464c938/",
+    "https://www.moneygeek.com/insurance/auto/cheap-car-insurance-after-a-bad-driving-record/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wallethub.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wallethub.com/edu/ci/best-car-insurance-for-teens/88189",
+    "https://wallethub.com/cheap-car-insurance",
+    "https://wallethub.com/edu/ci/best-car-insurance-for-high-risk-drivers/126192",
+    "https://wallethub.com/edu/ci/compare-car-insurance/93611",
+    "https://wallethub.com/edu/ci/best-car-insurance-for-college-students/88064"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carinsurance.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.carinsurance.com/cheapest-car-insurance.aspx",
+    "https://www.carinsurance.com/best-car-insurance-companies",
+    "https://www.carinsurance.com/largest-auto-insurance-companies/",
+    "https://www.carinsurance.com/trends-and-insights/auto-insurers-ranked-by-naic-complaint-data/",
+    "https://www.carinsurance.com/insurance-company-ratings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/money/car-insurance/buying-guide/",
+    "https://www.consumerreports.org/money/car-insurance/car-insurance-companies-with-best-claims-settlements-a8531510496/",
+    "https://www.consumerreports.org/car-insurance/best-car-insurance-companies-a8534720090/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experian.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.experian.com/blogs/ask-experian/cheapest-car-insurance/",
+    "https://www.experian.com/blogs/ask-experian/how-much-car-insurance-do-i-need/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/best-auto-insurance/",
+    "https://money.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=Mm-IvoQL_-g",
+    "https://www.youtube.com/watch?v=bYeHmaSUgMo",
+    "https://www.youtube.com/watch?v=e26WsiO-e1g",
+    "https://www.youtube.com/watch?v=ilJUVZIrnrU",
+    "https://www.youtube.com/watch?v=-m24QmW1Gt0"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "carpro.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.carpro.com/blog/jd-power-2026-auto-insurance-claim-satisfaction",
+    "https://www.carpro.com/blog/which-insurance-companies-have-the-best-claims-satisfaction"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insure.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.insure.com/best-car-insurance-companies/",
+    "https://www.insure.com/car-insurance/best-car-insurance-companies-speeding-tickets/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurezly.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.insurezly.com/company-reviews/best-customer-satisfaction-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lendingtree.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lendingtree.com/car-insurance/cheapest-car-insurance/",
+    "https://www.lendingtree.com/car-insurance/",
+    "https://www.lendingtree.com/car-insurance/best-car-insurance-for-bad-driving-record/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autoinsurance.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.autoinsurance.com/best/",
+    "https://www.autoinsurance.com/companies/",
+    "https://www.autoinsurance.com/best/bad-record/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financedevil.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.financedevil.com/8-best-car-insurance-companies-for-young-and-new-drivers-compared-2026/",
+    "https://www.financedevil.com/10-biggest-us-car-insurance-companies-compared-for-2026-rates-claims-and-who-each-one-suits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/personalfinance/comments/1bpxi5a/affordable_car_insurance_for_young_drivers/",
+    "https://www.reddit.com/r/Insurance/comments/1scaw75/trying_to_be_smart_not_cheap_which_auto_insurance/",
+    "https://www.reddit.com/r/Insurance/comments/6t84dx/which_car_insurance_company_provides_the_best/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "autoinsuresavings.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.autoinsuresavings.org/find-the-best-auto-insurance-companies-for-delivery-drivers/",
+    "https://www.autoinsuresavings.org/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bankrate.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bankrate.com/insurance/car/best-car-insurance-companies/",
+    "https://www.bankrate.com/insurance/car/how-to-choose-best-car-insurance-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cars.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cars.com/car-insurance/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cbsnews.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cbsnews.com/news/how-to-choose-the-best-car-insurance-coverage-for-your-needs/",
+    "https://www.cbsnews.com/news/how-to-choose-the-right-car-insurance-policy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuremojo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.insuremojo.com/car-insurance-good-student-discount/",
+    "https://www.insuremojo.com/best-car-insurance-high-risk-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.luva.com/car-insurance/companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/autos/car-insurance/best-car-insurance-companies-of-2026/ar-AA2iEcss",
+    "https://www.msn.com/en-us/money/personalfinance/cheapest-car-insurance-options-2026/ar-AA27jZ2S"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naic.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://content.naic.org/article/how-file-complaint-and-research-complaints-against-insurance-carriers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savemaxauto.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.savemaxauto.com/news/best-car-insurance-companies-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solvable.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.solvable.com/articles/auto/best-car-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "americhoiceadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.americhoiceadvisor.com/auto-insurance/best-car-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autoinsurance.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.autoinsurance.org/top-auto-insurance-companies-according-to-consumer-reports/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "autonewsline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.autonewsline.com/2026/10/best-car-insurance-companies-2026-comparison.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "baldwin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://baldwin.com/insights/best-car-insurance-for-new-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "besecurednow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://besecurednow.com/pages/auto/best-auto-insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://embed.businessinsider.com/personal-finance/auto-insurance/best-car-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesstalkmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://businesstalkmagazine.com/blog/best-car-insurance-companies-in-the-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capitalone.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capitalone.com/cars/learn/managing-your-money-wisely/how-to-compare-car-insurance/1670"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cartalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://cartalk.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkbook.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.checkbook.org/national/auto-insurance/articles/Which-Auto-Insurance-Companies-Offer-the-Best-Claims-Service-5797"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choosefi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://choosefi.com/insurance/car-insurance/car-insurance-young-drivers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chron.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.chron.com/news/article/which-insurance-companies-have-the-best-claims-22218612.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "claimsjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.claimsjournal.com/news/national/2026/12/02/341613.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "claimspages.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.claimspages.com/news/jd-power-finds-digital-claims-satisfaction-rising-except-for-total-losses-20261204/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collisionweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://collisionweek.com/2026/10/28/total-loss-satisfaction-falls-third-straight-year-j-d-power-claims-study/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparethemarket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://comparethemarket.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumersadvocate.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consumersadvocate.org/cheap-car-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coveragesmartt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coveragesmartt.com/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarbreak.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dollarbreak.com/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financebuzz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financebuzz.com/best-full-coverage-car-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financenavigatorpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://financenavigatorpro.com/cheapest-car-insurance-companies-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financenovels.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://financenovels.com/blog/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financialist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://financialist.com/guides/best-auto-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findlaw.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.findlaw.com/consumer/lemon-law/checklist-obtaining-car-insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.freeadvice.com/insurance/best-car-insurance-for-teens-in-michigan/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goautoinsurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://get.goautoinsurance.com/learning-center/car-insurance-with-a-ticket-or-accident-costs-and-coverage/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guardianinsurancemn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.guardianinsurancemn.com/blog/best-auto-insurances-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insightsoninsurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insightsoninsurance.com/best-insurance-for-new-drivers-under-21/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuranceclarify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insuranceclarify.com/auto-insurance/best-for-tickets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurancegeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.insurancegeek.com/auto-insurance/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurancenewsnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://insurancenewsnet.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuranceprofinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.insuranceprofinder.com/best-car-insurance-young-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuredspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insuredspot.com/best-car-insurance-for-new-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuretro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://insuretro.com/car-insurance/cheapest-car-insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuriainsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://insuriainsights.com/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jerry.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://jerry.ai/car-insurance/best-car-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/financial-wellness/best-car-insurance-ratings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/personal-finance/car-insurance/kiplinger-readers-choice-awards-2026-auto-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mediapost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mediapost.com/publications/article/418146/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyatlas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.moneyatlas.com/blog/best-auto-insurance-young-drivers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneycrashers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.moneycrashers.com/progressive-car-insurance-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quote.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quote.com/auto-insurance/best-for-young-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/best-car-insurance-companies-2025-consumer-reports"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rateroots.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.rateroots.com/library/best-car-insurance-bad-driving-record-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realcostreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://realcostreport.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "settlementinsight.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://settlementinsight.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theinsurancenerd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theinsurancenerd.com/reviews/best-car-insurance-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustmypolicy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trustmypolicy.com/best-car-insurance-for-first-time-drivers-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/auto_insurance_agency"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trybeem.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trybeem.com/blog/best-car-insurance-for-young-drivers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usedcarnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usedcarnews.com/news-page/car-culture/jd-power-releases-auto-claims-satisfaction-study"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/personal-finance/insurance/article/best-insurers-for-filing-a-car-insurance-claim-205650115.html"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "financial": true
+}

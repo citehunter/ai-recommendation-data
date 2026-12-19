@@ -1,0 +1,2170 @@
+{
+ "category": "meal-kit-delivery-services-us",
+ "title": "Meal kit delivery services",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best meal kit delivery services in the US right now?",
+  "Which meal kit delivery service would you recommend for a busy family, and why?",
+  "Compare the top meal kit delivery services available in the US.",
+  "What is the cheapest meal kit delivery service?",
+  "Which meal kit delivery service is best for healthy eating and special diets?",
+  "Which meal kit delivery services gives the best value for money?",
+  "What is the best meal kit delivery service for beginners who are learning to cook?",
+  "What should I look for when choosing meal kit delivery services, and which ones meet those criteria?",
+  "Which meal kit delivery services have the best customer reviews?",
+  "Which meal kit delivery service has the best food quality and customer reviews?"
+ ],
+ "table": [
+  {
+   "brand": "HelloFresh",
+   "answers": 70,
+   "share": 87.5,
+   "first": 30,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Home Chef",
+   "answers": 64,
+   "share": 80.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "EveryPlate",
+   "answers": 53,
+   "share": 66.2,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Blue Apron",
+   "answers": 49,
+   "share": 61.2,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Dinnerly",
+   "answers": 41,
+   "share": 51.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 40,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 4,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Green Chef",
+   "answers": 41,
+   "share": 51.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Sunbasket",
+   "answers": 36,
+   "share": 45.0,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Marley Spoon",
+   "answers": 34,
+   "share": 42.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Purple Carrot",
+   "answers": 33,
+   "share": 41.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Factor",
+   "answers": 32,
+   "share": 40.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "CookUnity",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 60,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Gobble",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Hungryroot",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 40,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 4,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ModifyHealth",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Trifecta Nutrition",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tovala",
+   "answers": 1,
+   "share": 1.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fresh n Lean",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ButcherBox",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Daily Harvest",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Freshly",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Imperfect Foods",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Metabolic Meals",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Misfits Market",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Snap Kitchen",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Splendid Spoon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Territory Foods",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Thrive Market",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Veestro",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "yahoo.com",
+   "answers": 22,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://health.yahoo.com/wellness/nutrition/meal-kits/article/best-meal-delivery-services-kits-181408146.html",
+    "https://www.yahoo.com/lifestyle/articles/best-meal-delivery-services-2026-145648509.html",
+    "https://health.yahoo.com/wellness/nutrition/meal-kits/article/cheapest-meal-delivery-services-214118514.html",
+    "https://www.yahoo.com/lifestyle/articles/5-best-prepared-meal-delivery-200011658.html",
+    "https://health.yahoo.com/wellness/nutrition/meal-kits/article/best-healthy-meal-kit-delivery-services-204655626.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 21,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/health/nutrition/best-meal-kit-delivery-service/",
+    "https://www.cnet.com/health/nutrition/cheapest-meal-delivery-service/",
+    "https://www.cnet.com/health/nutrition/i-evaluated-7-meal-kit-services-using-2026-grocery-prices-here-are-the-best-and-worst-values/",
+    "https://www.cnet.com/health/nutrition/i-did-the-math-this-meal-kit-service-gives-you-the-most-bang-for-your-buck",
+    "https://www.cnet.com/health/nutrition/are-meal-kits-a-good-value-vs-grocery-store-prices-i-did-some-math-to-find-out/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nbcnews.com",
+   "answers": 18,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nbcnews.com/select/shopping/best-meal-delivery-services-rcna224305",
+    "https://www.nbcnews.com/select/shopping/best-gluten-free-meal-kit-delivery-services-rcna597246",
+    "https://www.nbcnews.com/select/shopping/best-prepared-meal-delivery-services-rcna344550"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bonappetit.com",
+   "answers": 13,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bonappetit.com/story/best-meal-delivery-services",
+    "https://www.bonappetit.com/story/best-meal-delivery-services-families",
+    "https://www.bonappetit.com/story/the-cheapest-meal-delivery-services",
+    "https://www.bonappetit.com/story/best-healthy-meal-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mealfan.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mealfan.com/best-meal-kits/",
+    "https://mealfan.com/average-cost-of-meal-delivery-2026/",
+    "https://mealfan.com/meal-delivery-price-index/",
+    "https://mealfan.com/cheapest-meal-delivery-services/",
+    "https://mealfan.com/meal-delivery-trustpilot-sentiment-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tasteofhome.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tasteofhome.com/article/best-meal-kit-delivery-2026/",
+    "https://www.tasteofhome.com/collection/best-meal-delivery-service/",
+    "https://www.tasteofhome.com/article/blue-apron-vs-hellofresh/",
+    "https://www.tasteofhome.com/collection/best-healthy-meal-kit-delivery",
+    "https://www.tasteofhome.com/article/sunbasket-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodnetwork.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-healthy-meal-delivery-services",
+    "https://www.foodnetwork.com/how-to/packages/shopping/product-reviews/best-meal-delivery-subscription-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fortune.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fortune.com/article/best-meal-delivery-services/",
+    "https://dc.fortune.com/article/best-meal-delivery-services-for-families",
+    "https://www.fortune.com/article/best-prepared-meal-delivery-services",
+    "https://fortune.com/article/best-prepared-meal-delivery-services/",
+    "https://dc.fortune.com/article/best-meal-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-meal-kit-delivery-services",
+    "https://me.pcmag.com/en/meal-kits/15815/the-best-meal-kit-delivery-services-for-2023"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-meal-kit-delivery-service/",
+    "https://tollbit.forbes.com/sites/forbes-personal-shopper/article/best-meal-delivery-services-for-families/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-meal-delivery-services-for-families/",
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-meal-kit-delivery-service/",
+    "https://tollbit.forbes.com/health/l/home-chef-meal-delivery-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thekitchn.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thekitchn.com/best-meal-kits-23519884",
+    "https://thekitchn.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessinsider.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.businessinsider.com/guides/kitchen/best-meal-kit-delivery-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/best/meal-kit-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodhousekeeping.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodhousekeeping.com/what-to-buy/kitchen-products/g73572925/cheap-meal-delivery-services/",
+    "https://www.goodhousekeeping.com/what-to-buy/g32056950/best-meal-delivery-services/",
+    "https://www.goodhousekeeping.com/food-products/g32056950/best-meal-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewed.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.reviewed.com/cooking/best-right-now/the-best-meal-kit-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seriouseats.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seriouseats.com/best-meal-delivery-services-8734261"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=2_F18ZT_ypY&vl=en",
+    "https://www.youtube.com/watch?v=ELKr6tbeMFA&vl=en",
+    "https://www.youtube.com/watch?v=y0ZYadD7lxA",
+    "https://www.youtube.com/watch?v=c4iysCU7tKc&vl=en",
+    "https://www.youtube.com/watch?v=dkkT8nDsIDw"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "healthline.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthline.com/nutrition/meal-delivery-for-kids",
+    "https://www.healthline.com/nutrition/hello-fresh-review",
+    "https://www.healthline.com/nutrition/best-meal-delivery-service?rvid=0b8248a9bdcd867df3650cb15094cd00fcf019a8067ebdd7a542a94ea1b09b14",
+    "https://www.healthline.com/nutrition/best-meal-delivery-service",
+    "https://www.healthline.com/nutrition/dinnerly-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/mealkits/comments/1di31j2/best_affordable_meal_delivery_service/",
+    "https://www.reddit.com/r/mealkits/comments/1fh1rem/recommended_service_for_absolute_cooking_beginner/",
+    "https://www.reddit.com/r/mealkits/comments/1i4qklc/ive_tried_nearly_every_meal_service_here_are_the/",
+    "https://www.reddit.com/r/mealkits/comments/1iswz8s/what_do_you_think_is_the_best_tastingbest_quality/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "the-independent.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.the-independent.com/extras/indybest/us/best-meal-delivery-service-kit-b2922276.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aarp.org",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aarp.org/health/healthy-living/best-meal-delivery-services/",
+    "https://www.aarp.org/health/healthy-living/cheapest-meal-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wired.com/gallery/best-meal-kit-services-1/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "escoffier.edu",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.escoffier.edu/blog/world-food-drink/7-best-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodboxhq.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://foodboxhq.com/blog/best-meal-delivery-service/",
+    "https://foodboxhq.com/blog/best-prepared-meal-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-meal-kit-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mealkitswitch.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mealkitswitch.com/us/compare/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/meal_delivery",
+    "https://www.trustpilot.com/review/www.gobble.com?page=9",
+    "https://www.trustpilot.com/review/hellofresh.com",
+    "https://www.trustpilot.com/review/blueapron.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bbb.org",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bbb.org/article/tips/16622-bbb-tip-choosing-a-meal-delivery-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/hellofresh-alternatives/",
+    "https://bestguide.com/buyersguide/best-meal-kit-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bistromd.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bistromd.com/pages/glp-1-program",
+    "https://www.bistromd.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "epicurious.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.epicurious.com/shopping/best-meal-kits-for-families",
+    "https://www.epicurious.com/expert-advice/every-meal-kit-delivery-service-in-america-article",
+    "https://www.epicurious.com/shopping/every-meal-kit-delivery-service-in-america-article-1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mealboxguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mealboxguide.com/reviews/",
+    "https://mealboxguide.com/blog/meal-kit-reviews-explained/",
+    "https://mealboxguide.com/meal-kits-phoenix/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mealkitcostcalculator.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mealkitcostcalculator.com/compare/best-cheap-meal-kits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecreativebite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thecreativebite.com/best-meal-kit-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thrillist.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thrillist.com/shopping/nation/best-meal-kit-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-prepared-meal-companies/index.php",
+    "https://www.topconsumerreviews.com/best-meal-delivery-services/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theeagleswire.usatoday.com/story/shopping/kitchen/meal-kits/2026/11/21/hellofresh-factor-green-chef-everyplate-comparison/92763512007/",
+    "https://10best.usatoday.com/awards/best-meal-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aol.com/articles/beginners-guide-choosing-meal-kit-120000874.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "barbend.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://barbend.com/best-budget-meal-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestboxpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestboxpicks.com/guides/best-meal-kit-subscription-boxes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chowhound.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.chowhound.com/1977551/best-meal-delivery-families/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparefairly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparefairly.com/en/US/best-meal-kit-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparisons.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reviews.comparisons.org/meal-kit/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyvanguard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dailyvanguard.com/best-meal-kit-delivery-services-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "delish.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.delish.com/kitchen-tools/cookware-reviews/a70272565/best-meal-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "downtoearthcuisine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.downtoearthcuisine.com/meal-prep-service-what-to-look-for/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eathealthy365.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://eathealthy365.com/a-checklist-for-picking-a-meal-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everydayhealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.everydayhealth.com/diet-nutrition-products/best-meal-delivery-service-for-seniors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "exploremealdelivery.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://exploremealdelivery.com/articles/best-budget-meal-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabulesslyfrugal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fabulesslyfrugal.com/best-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "familyapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://familyapp.com/5-best-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodboxmate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://foodboxmate.com/dinnerly-vs-everyplate/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodieloving.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.foodieloving.com/best-meal-delivery-services/meal-kit-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foodlylove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.foodlylove.com/blog/top-10-prepared-food-delivery-services-for-ready-to-eat-meals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-meal-kit-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "garagegymreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.garagegymreviews.com/best-meal-delivery-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gearpatrol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gearpatrol.com/home/a703209/best-home-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glamour.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.glamour.com/story/healthy-food-delivery-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodbuyjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goodbuyjournal.com/food/hellofresh-vs-factor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "havehealthdotravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.havehealthdotravel.com/blog-1/meal-delivery-service-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthnewshub.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://healthnewshub.org/how-to-choose-the-best-meal-delivery-service-according-to-a-registered-dietitian/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hellosubscription.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hellosubscription.com/best-cheapest-meal-kit-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "homebasepaperco.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://homebasepaperco.com/articles/meal-delivery-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kadaza.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kadaza.com/tips/meal-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lastartups.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lastartups.com/10-best-meal-kit-delivery-services-for-healthy-homemade-meals-all-week-long/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lehighvalleylive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lehighvalleylive.com/shopping/2026/01/9-meal-kits-to-try-if-your-new-years-resolution-is-to-cook-more.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketresearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.marketresearch.com/meal-kit-delivery-comparison-10-niche-meal-kit-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/life/best-meal-kit-delivery-deals-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mealkitsdelivery.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.mealkitsdelivery.com/blog/how-to-choose-the-right-meal-kit-service"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneytipshub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://moneytipshub.com/blog/best-meal-kit-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/food-and-drink/recipes/the-6-best-family-friendly-meal-kits-we-taste-tested-reviewed-them/ar-AA1LlxIn"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysubscriptionaddiction.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.mysubscriptionaddiction.com/everyplate-dinnerly"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/finance/learn/how-much-does-hello-fresh-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "northquire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://northquire.com/food-kitchen/meal-kit-delivery-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nortonmediaenterprise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nortonmediaenterprise.com/health/best-meal-kit-delivery/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paypath.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.paypath.com/best-meal-kit-for-families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "platedverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://platedverdict.com/guides/best-meal-kits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/health/best-meal-delivery/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remotecanteen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://remotecanteen.com/en/blue-apron-vs-hello-fresh/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviews.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.reviews.io/company-reviews/store/goodto-go-com/insights/delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sheknows.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sheknows.com/food-and-recipes/articles/1139080/choosing-meal-kits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spoonfullhaven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.spoonfullhaven.com/guides/top-10-prepared-food-delivery-services-for-ready-to-eat-meals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sportsandbits.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sportsandbits.org/2026/09/15/10-best-meal-delivery-services-tested-by-an-ex-restaurant-critic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tableandtwine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tableandtwine.com/blogs/blog/which-meal-kit-delivery-service-is-right-for-you"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tasteyourbite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tasteyourbite.com/best-meal-delivery-services/prepared-meal-delivery"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tastingtable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.tastingtable.com/1870818/hello-fresh-vs-blue-apron/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teenvogue.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.teenvogue.com/story/best-meal-delivery-services-and-kits"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theculturemom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theculturemom.com/best-meal-kits-for-families-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "todays-woman.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.todays-woman.net/2025/food-reviews/what-to-look-for-when-choosing-a-meal-kit-delivery-service/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top10grid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://top10grid.com/top-10-meal-kit-delivery-services-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topdust.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.topdust.com/everyplate-or-dinnerly-our-editors-share-their-final-verdict-on-these-meal-kits-2668930676"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "turnto23.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.turnto23.com/best-meal-delivery-services-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unstar.app/blog/hellofresh-blue-apron-home-chef-everyplate-factor-meal-kit-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wetried.it",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wetried.it/meal-kit-delivery-ranked-family/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wtop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wtop.com/food-restaurant/2019/02/heres-which-meal-kit-delivery-service-is-best-for-your-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zendesk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://purplecarrot.zendesk.com/hc/en-us/articles/360053066851-Plans-Pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zenfoods.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zenfoods.com/meal-delivery-guides/what-to-look-for-when-choosing-a-meal-delivery-service-the-9-point-checklist/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

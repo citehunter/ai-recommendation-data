@@ -1,0 +1,3044 @@
+{
+ "category": "website-analytics-tools-us",
+ "title": "Website analytics tools",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [
+  "Which website analytics tool is the best privacy-friendly alternative to Google Analytics?"
+ ],
+ "answers_total": 72,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 9,
+  "Claude": 9,
+  "DeepSeek": 9,
+  "Gemini": 9,
+  "Google AI Mode": 9,
+  "Google AI Overviews": 9,
+  "Grok": 9,
+  "Perplexity": 9
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best website analytics tools in the US right now?",
+  "Which website analytics tool would you recommend for a small business, and why?",
+  "Compare the top website analytics tools available in the US.",
+  "What is the best free website analytics tool?",
+  "Which website analytics tools gives the best value for money?",
+  "What is the best website analytics tool for e-commerce and product teams?",
+  "What should I look for when choosing website analytics tools, and which ones meet those criteria?",
+  "Which website analytics tools have the best customer reviews?",
+  "Which website analytics tool is the easiest to set up and understand?"
+ ],
+ "table": [
+  {
+   "brand": "Google Analytics",
+   "answers": 72,
+   "share": 100.0,
+   "first": 46,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Plausible",
+   "answers": 58,
+   "share": 80.6,
+   "first": 16,
+   "by_engine": {
+    "ChatGPT": 67,
+    "Claude": 100,
+    "DeepSeek": 89,
+    "Gemini": 78,
+    "Google AI Mode": 67,
+    "Google AI Overviews": 78,
+    "Grok": 100,
+    "Perplexity": 67
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Matomo",
+   "answers": 51,
+   "share": 70.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 44,
+    "Claude": 78,
+    "DeepSeek": 100,
+    "Gemini": 44,
+    "Google AI Mode": 44,
+    "Google AI Overviews": 78,
+    "Grok": 100,
+    "Perplexity": 78
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Microsoft Clarity",
+   "answers": 41,
+   "share": 56.9,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 78,
+    "DeepSeek": 56,
+    "Gemini": 44,
+    "Google AI Mode": 56,
+    "Google AI Overviews": 78,
+    "Grok": 89,
+    "Perplexity": 56
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 7,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Fathom",
+   "answers": 39,
+   "share": 54.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 33,
+    "Claude": 44,
+    "DeepSeek": 78,
+    "Gemini": 67,
+    "Google AI Mode": 56,
+    "Google AI Overviews": 56,
+    "Grok": 67,
+    "Perplexity": 33
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "PostHog",
+   "answers": 36,
+   "share": 50.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 44,
+    "Claude": 44,
+    "DeepSeek": 44,
+    "Gemini": 78,
+    "Google AI Mode": 22,
+    "Google AI Overviews": 44,
+    "Grok": 78,
+    "Perplexity": 44
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 7,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Mixpanel",
+   "answers": 35,
+   "share": 48.6,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 33,
+    "Claude": 44,
+    "DeepSeek": 67,
+    "Gemini": 56,
+    "Google AI Mode": 33,
+    "Google AI Overviews": 67,
+    "Grok": 56,
+    "Perplexity": 33
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Amplitude",
+   "answers": 33,
+   "share": 45.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 33,
+    "Claude": 44,
+    "DeepSeek": 67,
+    "Gemini": 44,
+    "Google AI Mode": 44,
+    "Google AI Overviews": 33,
+    "Grok": 56,
+    "Perplexity": 44
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Umami",
+   "answers": 25,
+   "share": 34.7,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 11,
+    "Claude": 67,
+    "DeepSeek": 44,
+    "Gemini": 33,
+    "Google AI Mode": 11,
+    "Google AI Overviews": 22,
+    "Grok": 67,
+    "Perplexity": 22
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Adobe Analytics",
+   "answers": 24,
+   "share": 33.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 22,
+    "Claude": 22,
+    "DeepSeek": 67,
+    "Gemini": 22,
+    "Google AI Mode": 11,
+    "Google AI Overviews": 44,
+    "Grok": 33,
+    "Perplexity": 44
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 3,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Hotjar",
+   "answers": 24,
+   "share": 33.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 11,
+    "Claude": 33,
+    "DeepSeek": 33,
+    "Gemini": 56,
+    "Google AI Mode": 33,
+    "Google AI Overviews": 44,
+    "Grok": 44,
+    "Perplexity": 11
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Cloudflare Web Analytics",
+   "answers": 22,
+   "share": 30.6,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 56,
+    "DeepSeek": 44,
+    "Gemini": 22,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 22,
+    "Grok": 78,
+    "Perplexity": 22
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Simple Analytics",
+   "answers": 16,
+   "share": 22.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 22,
+    "Claude": 56,
+    "DeepSeek": 44,
+    "Gemini": 0,
+    "Google AI Mode": 11,
+    "Google AI Overviews": 0,
+    "Grok": 44,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Contentsquare",
+   "answers": 11,
+   "share": 15.3,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 22,
+    "DeepSeek": 0,
+    "Gemini": 11,
+    "Google AI Mode": 11,
+    "Google AI Overviews": 33,
+    "Grok": 33,
+    "Perplexity": 11
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Piwik PRO",
+   "answers": 8,
+   "share": 11.1,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 11,
+    "DeepSeek": 22,
+    "Gemini": 22,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 11,
+    "Perplexity": 11
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Clicky",
+   "answers": 5,
+   "share": 6.9,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 33,
+    "Grok": 22,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pirsch",
+   "answers": 5,
+   "share": 6.9,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 22,
+    "DeepSeek": 11,
+    "Gemini": 11,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 11,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Crazy Egg",
+   "answers": 4,
+   "share": 5.6,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 11,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 22,
+    "Grok": 0,
+    "Perplexity": 11
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GoatCounter",
+   "answers": 4,
+   "share": 5.6,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 11,
+    "DeepSeek": 11,
+    "Gemini": 11,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 11,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fullstory",
+   "answers": 3,
+   "share": 4.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 11,
+    "Claude": 11,
+    "DeepSeek": 11,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "RudderStack",
+   "answers": 3,
+   "share": 4.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 22,
+    "Gemini": 11,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Semrush",
+   "answers": 3,
+   "share": 4.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 11,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 11,
+    "Perplexity": 11
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Mouseflow",
+   "answers": 2,
+   "share": 2.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 11,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 11,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Statcounter",
+   "answers": 2,
+   "share": 2.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 11,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lucky Orange",
+   "answers": 1,
+   "share": 1.4,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 11,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": false,
+   "rank_label": "25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ahrefs",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kissmetrics",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pendo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Woopra",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "itechguides.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/web-analytics-tools/",
+    "https://www.itechguides.com/best/website-analytics-software/",
+    "https://www.itechguides.com/best/product-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leadfeeder.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.leadfeeder.com/blog/marketing-analytics/website-analytics-tools/",
+    "https://www.leadfeeder.com/blog/comparisons/google-analytics-alternatives/",
+    "https://www.leadfeeder.com/blog/marketing-analytics/free-website-analytics-tools/",
+    "https://www.leadfeeder.com/blog/marketing-analytics/gpdr-analytics-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/web-analytics",
+    "https://toolradar.com/guides/web-analytics-pricing-compared",
+    "https://toolradar.com/best/free/web-analytics",
+    "https://toolradar.com/guides/best-free-web-analytics",
+    "https://toolradar.com/best/web-analytics/for/small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/product-analytics?order=g2_score",
+    "https://www.g2.com/products/google-analytics/reviews?_hubs_post-cta=fr-blog-plain",
+    "https://www.g2.com/categories/digital-analytics?order=g2_score",
+    "https://www.g2.com/products/statcounter/reviews",
+    "https://www.g2.com/categories/digital-analytics?order=g2_score&page=7&roistat_visit=331287&segment=all"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "humblytics.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://humblytics.com/blog/free-website-analytics-tools",
+    "https://humblytics.com/blog/ga4-vs-matomo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-web-analytics-tools-for-small-business/",
+    "https://appterly.com/web-analytics/",
+    "https://appterly.com/blog/best-free-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cardinaldigital.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cardinaldigital.com/blog-article/the-most-effective-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/web-product-and-digital-experience-analytics",
+    "https://gartner.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openpanel.dev",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://openpanel.dev/articles/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-website-analytics-tools",
+    "https://rankozo.com/best/best-free-website-analytics-tools",
+    "https://rankozo.com/best/best-free-free-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/webdev/comments/1lvjgrx/what_do_you_use_for_web_analytics/",
+    "https://www.reddit.com/r/webdev/comments/qety61/what_is_a_good_lightweight_free_alternative_to/",
+    "https://www.reddit.com/r/ecommerce/comments/1hufl6k/tools_for_analytics/",
+    "https://www.reddit.com/r/ProductManagement/comments/1ea5dp2/product_analytics_tool_recommendation/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/analytics/country/us/",
+    "https://www.wmtips.com/technologies/analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "billiondollarpitchdecks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.billiondollarpitchdecks.com/blog/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.capterra.com/web-analytics-software/?pk_campaign=Capterra+Shortlist&pk_source=Newsletter",
+    "https://www.capterra.com/p/183761/Visitor-Analytics/reviews/",
+    "https://capterra.com/",
+    "https://www.capterra.com/web-analytics-software/features/website-analytics/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "embertribe.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://embertribe.com/blog/web-analytics-tool",
+    "https://embertribe.com/blog/ecommerce-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/web-analytics-tools",
+    "https://hackceleration.com/labs/best/product-analytics-product-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leadforensics.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.leadforensics.com/blog/top-30-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingplatform.google.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://marketingplatform.google.com/about/analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seline.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://seline.com/blog/web-analytics-tools",
+    "https://seline.com/blog/simple-web-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sorank.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sorank.com/blog-geo-seo/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/web-analytics/usa/",
+    "https://sourceforge.net/software/web-analytics/for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "support.google.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://support.google.com/analytics/answer/14430645?hl=en-EN",
+    "https://support.google.com/analytics/answer/9304153?hl=en&k=EAIaIQobChMI5fTM-cmj9QIVVcmUCR07wQYrEAAYASAAEgIw-PD_BwE",
+    "https://support.google.com/analytics/answer/9304153?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-digital-analytics-software/",
+    "https://toolnimba.com/blog/best-website-analytics-software/",
+    "https://toolnimba.com/blog/best-analytics-software-for-ecommerce-brands/",
+    "https://toolnimba.com/blog/best-product-analytics-software-for-ecommerce-brands/",
+    "https://toolnimba.com/blog/best-e-commerce-customer-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptooladvisor.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toptooladvisor.com/best/best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usestickybeak.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usestickybeak.com/guides/best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpmailsmtp.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpmailsmtp.com/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axept.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.axept.io/blog/6-best-web-analytics-platforms-2026-ga4-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "barrazacarlos.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://barrazacarlos.com/best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bootstrap.build",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bootstrap.build/articles/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/free/website-analytics-for-privacy-tools/",
+    "https://busynessprofile.com/best/free/web-analytics-tools/",
+    "https://busynessprofile.com/best/checklist/web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/g2/reviews",
+    "https://checkthat.ai/answers/what-are-the-best-data-discovery-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devhunt.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://devhunt.org/blog/compare-top-web-analytics-services-for-tracking-your-sites-performance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "faun.dev",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://faun.dev/toolbox/compare-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/web-analytics-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/top-analytics-software-for-small-businesses/",
+    "https://www.itserva.com/blog/best-website-analytics-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/free-website-analytics/",
+    "https://www.lilachbullock.com/best-ecommerce-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localio.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://localio.com/public/en-us/analytics/web-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketingbyali.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://marketingbyali.com/marketing-tools/best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pageduel.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pageduel.com/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prettyinsights.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://prettyinsights.com/top-website-visitor-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "producthunt.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.producthunt.com/categories/website-analytics",
+    "https://www.producthunt.com/categories/website-analytics?order=top_free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "similarweb.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.similarweb.com/",
+    "https://aisearch.similarweb.com/blog/top-web-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/top-5-web-analytics-software",
+    "https://www.spotsaas.com/category/web-analytics-software",
+    "https://www.spotsaas.com/list/web-analytics-software/for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swetrix.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://swetrix.com/blog/web-analytics/for-local-business",
+    "https://swetrix.com/blog/web-analytics-tools-free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologychecker.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://technologychecker.io/blog/web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webflow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://webflow.com/blog/website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "woofresh.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://woofresh.com/website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "20minutemarketing.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.20minutemarketing.com.au/blog/top-google-analytics-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "admetrics.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.admetrics.io/compare/10-best-ecommerce-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airframe.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://app.airframe.ai/product/plausible-io"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aistackpicks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aistackpicks.com/reviews/best-analytics-tools-for-ecommerce-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "albato.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://albato.com/blog/publications/best-ecommerce-analytics-tools-track-sales-every-channel"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altaitools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://altaitools.com/top/best-web-analytics-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analitas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://analitas.com/academy/a-comprehensive-guide-to-the-best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analytics-alternative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://analytics-alternative.com/compare-web-analytics-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "analytics-alternatives.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://analytics-alternatives.com/matomo-vs-google-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arahi.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arahi.ai/blog/best-product-analytics-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arbor.zone",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arbor.zone/blog/best-free-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asidehouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://asidehouse.com/story/plausible-vs-matomo-privacy-friendly-analytics-you-host-yourself/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ask-luca.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ask-luca.com/blogs/no-code-analytics-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "attrifast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://attrifast.com/blog/best-privacy-first-analytics-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "awesome.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://awesome.tools/best/website-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axiobench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://axiobench.com/best/website-analytic-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://business.google.com/us/privacy/products/google-analytics-4/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chartbeat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chartbeat.com/resources/general/the-1090-rule-of-analytics-or-how-to-save-100000-a-year-in-costs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clicksgeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clicksgeek.com/website-analytics-and-tracking-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collegian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://collegian.com/sponsored/2026/10/8-best-free-web-analytics-tools-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cometly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cometly.com/post/affordable-marketing-analytics-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "conversiongems.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.conversiongems.com/tools/matomo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "convertnow.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://convertnow.tools/blog/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crowdreviews.com/best-web-analytics-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ctrlaltorion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ctrlaltorion.com/blog/privacy-friendly-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cysoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cysoro.com/blog/best-web-analytics-tools-for-small-business/",
+    "https://www.cysoro.com/blog/top-analytics-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "darwinapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.darwinapps.com/blog/10-affordable-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datawebot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.datawebot.com/blog/ecommerce-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "decisionwire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://decisionwire.com/c/web-analytics/for-privacy/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "developers.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://developers.google.com/analytics/devguides/collection/ga4/web"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergingtechhowto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://emergingtechhowto.com/lists/10-website-analytics-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-website-analytics-tools-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findalternative.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://findalternative.to/categories/web-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findmarketingtools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://findmarketingtools.com/web-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ful.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ful.io/articles/web-analytics-market-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fullsession.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.fullsession.io/blog/web-analytics-tools-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2crowd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.g2crowd.com/press-release/best-mid-market-digital-analytics-software-according-g2-crowd-spring-2017-rankings"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekflare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://geekflare.com/guides/best-google-analytics-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geoswap.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://geoswap.co/blog/best-website-analytics-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getapp.com/business-intelligence-analytics-software/web-analytics/f/website-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getopen.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://getopen.so/blog/plausible-vs-fathom-vs-simple-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://github.com/plausible/analytics"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "glassbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.glassbox.com/web-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobrandwave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gobrandwave.com/demand/global-en/categories/web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goorbit.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goorbit.io/best/web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "happierleads.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://happierleads.com/blog/best-free-website-analytics-tools-marketing-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "infotech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www1.infotech.com/software-reviews/categories/website-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "intempt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://intempt.com/blog/best-analytics-tools-for-website-user-behavior"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jetpack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://jetpack.com/resources/simple-web-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jin-design.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://jin-design.com/blog/website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "klymentiev.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://klymentiev.com/blog/best-free-analytics-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knowi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.knowi.com/blog/best-ecommerce-analytics-tools-in-2026-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kobedigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kobedigital.com/best-website-analytics-tools-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kukie.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kukie.io/blog/plausible-vs-fathom-vs-matomo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/free-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchllama.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tools.launchllama.co/blog/best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkedin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.linkedin.com/pulse/criteria-help-you-choose-right-web-analytics-tool-without-zhou"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "lister.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.lister.ai/saas/top-10-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lite14.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lite14.net/blog/2026/10/28/20-best-website-analytics-tools-for-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lookkle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lookkle.com/best-free-website-traffic-analysis-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketintelligencetools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketintelligencetools.com/reports/web-analytics-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketmaze.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.marketmaze.me/p/ecommerce-analytics-attribution"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/one-x-tech/7-best-tools-for-website-tracking-and-analytics-in-2019-c35e349165ba"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "merchtitans.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://merchtitans.com/blog/ecommerce-analytics-tools-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mktg.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mktg.tech/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "muroanalytics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://muroanalytics.com/blog/which-analytics-tool-should-i-use"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nrichsystems.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nrichsystems.com/website-analytics-you-the-10-best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omniconvert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.omniconvert.com/what-is/best-free-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ossalt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ossalt.com/guides/matomo-vs-plausible-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outmano.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://outmano.com/categories/analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peerspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.peerspot.com/categories/web-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "personyze.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.personyze.com/best-website-analytics-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rakibulinux.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rakibulinux.com/blogs/privacy-analytics-plausible-umami-fathom-vs-ga4"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/top-analytics-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "redclawey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://redclawey.com/en/blog/ga4-vs-other-analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reviewgalore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://reviewgalore.com/category/web-analytics-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rfp.wiki",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.rfp.wiki/retail-ecommerce/web-analytics/plausible-analytics/klaviyo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rutgers.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://communications.rutgers.edu/website-guidelines/analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rybbit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rybbit.com/blog/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saas-finder.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saas-finder.ai/guides/best-web-analytics-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-analytics-tools-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasgraded.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://saasgraded.com/best/best-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasimpulse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saasimpulse.com/analytics-software-guide-matomo-vs-plausible-vs-ga/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspodium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saaspodium.com/web-analytics-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sealmetrics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://sealmetrics.com/blog/best-web-analytics-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchengineland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://searchengineland.com/guide/google-analytics-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seedprod.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seedprod.com/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "services.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://services.google.com/fh/files/misc/analytics_product_overview.pdf#page=3"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shoutpost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.shoutpost.com/best-google-analytics-alternatives-privacy-first/amp/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skailama.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.skailama.com/blog/best-shopify-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slateindex.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://slateindex.ai/prompt/which-web-analytics-tool-has-the-best-reviews-ml6wtgjuws"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stack18.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stack18.com/marketplace/software/matomo"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statsig.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.statsig.com/comparison/best-web-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statsy.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://statsy.co/blog/best-free-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecmo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thecmo.com/tools/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thecxlead.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thecxlead.com/tools/best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeeksclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thegeeksclub.com/best/website-analytics-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thestacc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://thestacc.com/reviews/plausible/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinystartups.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tinystartups.com/blog/best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolguide.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolguide.online/best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topanalyticstools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topanalyticstools.com/blog/best-web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topgrowthmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topgrowthmarketing.com/ecommerce-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelpayouts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.travelpayouts.com/blog/site-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tuffyetibusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tuffyetibusiness.com/best-website-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uno.directory",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://uno.directory/guides/web-analytics-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "us.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tools.us.org/tools/analytics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/run/technology/website-analytics-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usehardal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://usehardal.com/blog/top-12-cookieless-analytics-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usermaven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://usermaven.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "userpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://userpilot.com/blog/customer-analytics-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uxcam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://uxcam.com/blog/website-visitor-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vancouverseoagency.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vancouverseoagency.ca/blog/affordable-marketing-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "venbit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://venbit.com/articles/simple-website-analytics-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vtiger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.vtiger.com/blog/web-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webatla.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://webatla.com/technology/hubspot-analytics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichranks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whichranks.com/blog/mixpanel-vs-amplitude-vs-ga4/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wix.com/blog/best-website-analytics-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "woocommerce.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://woocommerce.com/posts/ecommerce-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://work-management.org/analytics/best-analytics-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workflowautomation.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://workflowautomation.net/reviews/google-analytics-4"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourwebteam.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://yourwebteam.io/best-website-analytics-tools-small-business-2026/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 9,
+   "asked": 9
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 9
+  }
+ },
+ "no_ai_answer": {}
+}

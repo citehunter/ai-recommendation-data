@@ -1,0 +1,51 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,1,Acuity Scheduling,83.8,67,27,80,90,100,80,80,80,80,80,80
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,2,Calendly,81.2,65,29,80,60,90,90,90,90,60,90,80
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,3,Square Appointments,80.0,64,3,80,90,90,90,60,80,40,100,90
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,4,Setmore,58.8,47,6,80,40,80,70,40,50,30,100,60
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,5,Cal.com,41.2,33,3,80,10,70,10,60,20,10,90,60
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,6,Vagaro,27.5,22,4,80,10,50,80,10,10,20,30,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,7,SimplyBook.me,25.0,20,0,80,10,40,50,0,20,10,60,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,8,Fresha,22.5,18,1,80,20,40,70,10,10,10,10,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,9,Zoho Bookings,21.2,17,1,80,0,40,10,0,10,10,60,40
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=10,Google Calendar appointment schedules,16.2,13,0,80,0,30,60,30,0,10,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=10,Microsoft Bookings,16.2,13,0,80,0,0,50,10,10,20,30,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,12,Booksy,13.8,11,0,80,0,30,60,0,0,0,20,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=13,GlossGenius,12.5,10,0,80,20,0,20,20,10,10,20,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=13,Jobber,12.5,10,0,80,0,10,30,10,20,0,10,20
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=13,YouCanBook.me,12.5,10,0,80,0,30,10,0,20,0,40,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,16,Mindbody,11.2,9,0,80,10,20,50,0,0,0,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,Mangomint,8.8,7,3,80,0,10,0,10,10,10,20,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,Paperbell,8.8,7,1,80,0,10,10,10,10,10,10,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,Boulevard,8.8,7,0,80,0,0,20,10,10,10,10,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,Housecall Pro,8.8,7,0,80,0,10,30,10,0,0,0,20
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,HubSpot Meetings,8.8,7,0,80,0,10,10,40,0,0,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=17,TidyCal,8.8,7,0,80,0,0,0,30,0,0,40,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,23,Appointlet,5.0,4,1,80,0,10,0,10,0,10,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=24,Doodle,3.8,3,0,80,0,0,20,0,0,0,10,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=24,Zenoti,3.8,3,0,80,0,10,0,10,0,0,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=26,Chili Piper,2.5,2,0,80,0,0,0,20,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=26,HoneyBook,2.5,2,0,80,0,0,10,10,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=26,Jane App,2.5,2,0,80,0,0,20,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=26,Koalendar,2.5,2,0,80,0,0,0,0,10,0,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=26,SavvyCal,2.5,2,0,80,0,0,0,10,0,0,0,10
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=31,Picktime,1.2,1,1,80,10,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=31,Amelia,1.2,1,0,80,0,0,0,0,0,10,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=31,Reclaim.ai,1.2,1,0,80,0,0,0,0,0,10,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=31,Zcal,1.2,1,0,80,0,0,0,0,0,0,10,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,10to8,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Appointy,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Bookafy,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Bookeo,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Calendesk,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Noona,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,OnceHub,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Phorest,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Schedulicity,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Schedulista,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Squire,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,StyleSeat,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Timely,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Trafft,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,vcita,0.0,0,0,80,0,0,0,0,0,0,0,0
+appointment-booking-us,Appointment scheduling software,US,2026-12-18,=35,Wix Bookings,0.0,0,0,80,0,0,0,0,0,0,0,0

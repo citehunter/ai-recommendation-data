@@ -1,0 +1,4904 @@
+{
+ "category": "ai-visibility-tools-us",
+ "title": "AI visibility tools",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best AI visibility tools for tracking how AI assistants mention a brand in the US right now?",
+  "Which AI visibility tool would you recommend for a small marketing team, and why?",
+  "Compare the top AI visibility tools available in the US.",
+  "What is the best free or low-cost tool to check whether AI assistants recommend my brand?",
+  "Which tools are best for tracking brand mentions in AI assistants and AI search results?",
+  "Which AI visibility tools give the best value for money?",
+  "What is the best AI visibility tool for an agency that manages many client brands?",
+  "What should I look for when choosing an AI visibility tool, and which ones meet those criteria?",
+  "Which AI visibility tools have the best customer reviews?",
+  "Which AI visibility tool shows the sources that AI answers cite and is the easiest to set up?"
+ ],
+ "table": [
+  {
+   "brand": "Otterly.AI",
+   "answers": 68,
+   "share": 85.0,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Semrush",
+   "answers": 65,
+   "share": 81.2,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Peec AI",
+   "answers": 63,
+   "share": 78.8,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Profound",
+   "answers": 53,
+   "share": 66.2,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Ahrefs",
+   "answers": 50,
+   "share": 62.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Scrunch AI",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "SE Ranking",
+   "answers": 30,
+   "share": 37.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "AthenaHQ",
+   "answers": 28,
+   "share": 35.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Rankscale",
+   "answers": 21,
+   "share": 26.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "HubSpot AI Search Grader",
+   "answers": 11,
+   "share": 13.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Promptwatch",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "LLMrefs",
+   "answers": 10,
+   "share": 12.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ZipTie",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Searchable",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Brand24",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Meltwater",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Brandlight",
+   "answers": 5,
+   "share": 6.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Writesonic",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BrightEdge",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Conductor",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Goodie AI",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Surfer",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Trakkr",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Mangools",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "seoClarity",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Similarweb",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Yext",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AirOps",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Keyword.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Knowatoa",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rank Prompt",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Waikay",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Adobe LLM Optimizer",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Advanced Web Ranking",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Am I On AI",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Authoritas",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bluefish AI",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "CiteHunter",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Evertune",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Geneo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gumshoe",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hall",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Moz",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nightwatch",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Promptmonitor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Semji",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "XFunnel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "zapier.com",
+   "answers": 18,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-ai-visibility-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=UJLbV6owriw",
+    "https://www.youtube.com/watch?v=mU7TV_kr_PY",
+    "https://www.youtube.com/watch?v=ggF9BiS2C_s",
+    "https://www.youtube.com/watch?v=avg4QT5R65c",
+    "https://www.youtube.com/watch?v=JbkkcqED5Fs"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/ai_smb/comments/1uiydhk/top_4_ai_search_visibility_tools_and_methods_for/",
+    "https://www.reddit.com/r/SEO_for_AI/comments/1whtmsq/aeo_tools_for_tracking_brand_visibility_in_ai/",
+    "https://www.reddit.com/r/Agentic_SEO/comments/1v0xh99/10_tools_for_tracking_brand_mentions_in_chatgpt/",
+    "https://www.reddit.com/r/AI_Agents/comments/1w6gobe/compared_all_6_ai_visibility_tools_in_2026_the/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "shortlist.io",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://shortlist.io/blog/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/ai-search-visibility-optimization-tools",
+    "https://www.g2.com/categories/answer-engine-optimization-aeo?order=popular&page=17",
+    "https://www.g2.com/products/semrush/pricing",
+    "https://www.g2.com/categories/multi-location-marketing-platforms/enterprise",
+    "https://www.g2.com/products/brandlight-ai/reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "justinmckelvey.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://justinmckelvey.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitepoint.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sitepoint.com/best-generative-engine-optimization-tools/",
+    "https://www.sitepoint.com/ai-brand-visibility-monitoring-tools/",
+    "https://www.sitepoint.com/best-ai-brand-mention-tracking-tools-enterprises/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aboutmartech.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aboutmartech.com/blog/ai-visibility-tools/",
+    "https://aboutmartech.com/blog/ai-visibility-tool-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accessibilitychecker.org",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.accessibilitychecker.org/guides/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ansvisor.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ansvisor.com/blog/best-ai-visibility-tools",
+    "https://www.ansvisor.com/blog/top-tools-for-monitoring-brand-mentions-citations-in-ai-answers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blastra.io",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://blastra.io/blog/ai-visibility-tools-ranked-by-review-platform-presence/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bydefault.so",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bydefault.so/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fimo.ai",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fimo.ai/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flowninja.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flowninja.com/blog/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llmpulse.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://llmpulse.ai/blog/best-llm-monitoring-tools/",
+    "https://llmpulse.ai/ai-visibility-report",
+    "https://llmpulse.ai/blog/best-ai-visibility-tools/",
+    "https://llmpulse.ai/blog/best-perplexity-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masters-of-search.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.masters-of-search.com/shortlist/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetopk.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thetopk.com/tools/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trysight.ai",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trysight.ai/blog/chatgpt-vs-perplexity-monitoring",
+    "https://www.trysight.ai/blog/ai-brand-mention-tracking-software",
+    "https://www.trysight.ai/blog/track-brand-mentions-ai-tools",
+    "https://www.trysight.ai/blog/ai-search-visibility-solutions",
+    "https://www.trysight.ai/blog/ai-mention-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zio-ai.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zio-ai.com/blog/ai-visibility-tools-list"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "avorice.de",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.avorice.de/blog/die-besten-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builtin.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://builtin.com/articles/ai-visibility-geo-monitoring-tools-to-know"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/categories/best-ai-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/how-to-choose-ai-search-visibility-tools/",
+    "https://www.capterra.com/ai-search-visibility-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "derivatex.agency",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://derivatex.agency/blog/best-ai-brand-monitoring-tools-chatgpt-gemini-perplexity/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fingerlakes1.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.fingerlakes1.com/2026/11/24/5-best-ai-visibility-tools-of-2026-ranked-by-user-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geotoolbox.ai",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://geotoolbox.ai/blog/best-generative-engine-optimization-tools",
+    "https://geotoolbox.ai/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "get3rd.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.get3rd.com/articles/best-ai-visibility-tools-2026",
+    "https://www.get3rd.com/articles/best-ai-visibility-platforms-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gotcatalyst.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gotcatalyst.com/ai-visibility/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "honeyb.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.honeyb.ai/blog/free-ai-brand-monitoring-tools",
+    "https://www.honeyb.ai/blog/brand-mention-tracking-tools",
+    "https://www.honeyb.ai/blog/ai-visibility-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kite.ai",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kite.ai/blog/best-ai-visibility-tools-for-small-teams",
+    "https://kite.ai/use-cases/ai-visibility-tracking",
+    "https://kite.ai/how-to/how-to-check-whether-chatgpt-recommends-your-company",
+    "https://kite.ai/blog/the-best-free-ai-visibility-checkers-and-what-each-one-actually-checks",
+    "https://kite.ai/blog/free-aeo-graders-compared-what-hubspot-mangools-and-the-other-free-che"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "martechly.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://martechly.io/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nathanojaokomo.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nathanojaokomo.com/blog/best-ai-visibility-tools",
+    "https://nathanojaokomo.com/blog/best-ai-visibility-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "radyant.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.radyant.io/comparison/best-ai-brand-mention-tracking-tools",
+    "https://www.radyant.io/comparison/best-ai-citation-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seomonitor.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.seomonitor.com/learning-hub/best-ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "superframeworks.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://superframeworks.com/articles/best-chatgpt-mentions-tool",
+    "https://superframeworks.com/articles/best-ai-search-visibility-tools-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trygeosuite.it",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://trygeosuite.it/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "useomnia.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.useomnia.com/blog/best-ai-visibility-tools-for-agencies",
+    "https://www.useomnia.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "11x.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.11x.ai/guides/ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aboudblog.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aboudblog.com/best-ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aeoangel.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aeoangel.com/blog/ai-visibility-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aeopad.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aeopad.com/blog/best-tools-to-track-ai-brand-mentions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aissist.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aissist.io/insights/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arobis.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://arobis.ai/blog/17-best-ai-visibility-tools",
+    "https://arobis.ai/blog/best-free-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arrowsterr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arrowsterr.com/blog/best-llm-tracking-tools/",
+    "https://arrowsterr.com/blog/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "authoritytech.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://authoritytech.io/blog/peec-ai-review-alternatives-2026",
+    "https://authoritytech.io/blog/best-geo-tools-2026-what-engines-recommend-what-they-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandappart.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.brandappart.com/blog/best-geo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandengineering.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brandengineering.ai/blog/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "breakingb2b.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.breakingb2b.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetseo.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.budgetseo.ai/blog/ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesscloud.co.uk",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://businesscloud.co.uk/news/the-best-rated-ai-visibility-tools-of-2026-according-to-users/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chatfeatured.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chatfeatured.com/blog/ai-search-tracking-tools-how-to-monitor-your-brand-across-chatgpt-perplexity-gemini-more",
+    "https://chatfeatured.com/blog/ai-search-visibility-platforms-agencies-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citationlab.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://citationlab.ai/comparison/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citino.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.citino.ai/resources/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cometly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cometly.com/post/ai-visibility-optimization-tools",
+    "https://www.cometly.com/post/best-ai-search-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cuescout.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://cuescout.com/blog/ai-visibility-tools-for-small-marketing-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "customerimpact.be",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.customerimpact.be/en/blog/geo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deepsmith.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://deepsmith.ai/blog/otterly-review",
+    "https://deepsmith.ai/blog/profound-vs-peec-vs-otterly"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "demandsage.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.demandsage.com/ai-visibility-tools/",
+    "https://www.demandsage.com/ai-visibility-tools-for-marketing-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elmohq.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.elmohq.com/blog/free-ai-visibility-tools",
+    "https://www.elmohq.com/blog/best-ai-brand-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geostackhq.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://geostackhq.com/best/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gmkdigital.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://gmkdigital.com/insights/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gumloop.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gumloop.com/blog/brand-mentions-tool",
+    "https://www.gumloop.com/blog/brand-mentions-tool?5e63b592_page=29"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "icecubedigital.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.icecubedigital.com/blog/how-to-track-your-brand-in-ai-overviews-llms-with-25-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "licheo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.licheo.com/blog/best-geo-tools-ai-visibility-tracking-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilbigthings.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.lilbigthings.com/post/best-ai-visibility-tools-in-2026-12-platforms-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "llmclicks.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://llmclicks.ai/blog/top-ai-visibility-tracker-tools/",
+    "https://llmclicks.ai/ai-visibility-checker/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "metehan.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://metehan.ai/articles/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neuralmarketer.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://neuralmarketer.com/blog/ai-visibility-trackers-peec-vs-profound-vs-otterly"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neuralminute.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.neuralminute.com/best-ai-for/ai-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nicklafferty.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nicklafferty.com/blog/best-ai-visibility-optimization-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nrlc.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nrlc.ai/en-us/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "optimizegeo.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.optimizegeo.ai/blog/best-ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outreachbloom.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://outreachbloom.com/aeo-geo-pricing-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagelens.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pagelens.ai/best/ai-brand-monitoring-tools",
+    "https://pagelens.ai/best/ai-citation-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qvery.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://qvery.ai/blog/best-ai-citation-tracking-tools/",
+    "https://qvery.ai/blog/best-ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-ai-visibility-software",
+    "https://rankite.com/blog/best-ai-search-visibility-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankmonster.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.rankmonster.ai/blog/12-best-ai-search-tracking-tools-for-marketing-agencies-and-brands-2026",
+    "https://www.rankmonster.ai/blog/12-best-ai-visibility-tracking-tools-for-agencies-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankscope.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://rankscope.ai/blog/ai-visibility-tool-pricing",
+    "https://rankscope.ai/tools/ai-citation-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "riffanalytics.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://riffanalytics.ai/blog/ai-search-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sapianmetrics.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://sapianmetrics.com/en/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scalenut.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.scalenut.com/blogs/best-ai-visibility-tools-for-marketing-agencies",
+    "https://www.scalenut.com/blogs/top-ai-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchatlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://searchatlas.com/llm-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seo-stuff.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.seo-stuff.com/ai-visibility-checker",
+    "https://www.seo-stuff.com/compare/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surmado.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.surmado.com/blog/best-ai-visibility-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surva.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.surva.ai/compare/ai-visibility-platforms",
+    "https://www.surva.ai/blog/tools-to-track-brand-mentions-across-ai-platforms-look-beyond-one-visibility-score"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theairankings.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-geo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visby.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://visby.ai/blogs/best-ai-visibility-tools-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visibilityos.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://visibilityos.io/notes/best-ai-visibility-tools-for-small-businesses",
+    "https://visibilityos.io/notes/how-to-choose-an-ai-visibility-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wix.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.wix.com/studio/ai-search-lab/best-tools-to-track-brand-visibility-in-ai-search"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workduo.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.workduo.ai/blog/best-tools-for-tracking-ai-brand-mentions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xicmo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://xicmo.com/buyers-guide/ai-search-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "01net.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.01net.com/en/seo/ai-visibility-tools/how-to-track-brand-mentions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "95projects.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://95projects.com/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aeonut.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aeonut.com/blog/free-ai-citation-source-analysis-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "affine.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://affine.pro/blog/best-ai-visibility-tools",
+    "https://affine.pro/blog/ai-visibility-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agentvisibilitytools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://agentvisibilitytools.com/best-aeo-tools/",
+    "https://agentvisibilitytools.com/free-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-visibility-software.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ai-visibility-software.com/blog/best-ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aibrandreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aibrandreport.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiclicks.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiclicks.io/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aipeekaboo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aipeekaboo.com/blog/top-tools-for-managing-multiple-clients-ai-search-visibility"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airanked.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://airanked.ai/guides/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiseo.solutions",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiseo.solutions/blog/ai-visibility-tools-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolrush.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aitoolrush.com/best/ai-search-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivisibilityapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aivisibilityapp.com/best-ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivisibilitytools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aivisibilitytools.org/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiwebguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiwebguide.com/best/best-tools-to-track-chatgpt-brand-mentions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alwayscited.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://alwayscited.com/blog/best-ai-brand-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apiforgeo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apiforgeo.com/tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://apify.com/blueskyscraper/ai-visibility-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "archive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://archive.com/blog/ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "askylabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://askylabs.com/learn/compare/ai-visibility-tools-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atomicagi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.atomicagi.com/blog/key-features-of-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atomikdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://atomikdigital.com/blog/ai-visibility-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "automatebasics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://automatebasics.com/guides/how-to-choose-an-ai-visibility-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "backlinkprice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://backlinkprice.com/blog/best-ai-visibility-tools-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bcited.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bcited.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beamtrace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beamtrace.com/blog/ai-visibility-tool-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "best-ai-visibility-tools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://best-ai-visibility-tools.com/tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bing.ly",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bing.ly/blog/best-ai-visibility-tools-complete-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloomiro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bloomiro.com/blog/best-affordable-ai-search-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "botric.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.botric.ai/blog/ai-visibility-tools-for-marketing-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brimcove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://brimcove.com/ai-brand-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buttonblock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://buttonblock.com/blog/ai-visibility-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "campaignsoftheworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://campaignsoftheworld.com/news/best-ai-visibility-tools-for-marketing-teams-in-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chatseo.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chatseo.app/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheers.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.cheers.tech/geo-academy/best-platforms-track-chatgpt-gemini-perplexity"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cite42.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cite42.dev/blog/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cituna.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cituna.com/learn/ai-visibility-tools-for-marketing-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "closelyhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.closelyhq.com/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collaborator.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://collaborator.pro/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contentpen.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://contentpen.ai/blog/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "convika.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://convika.com/nl/guides/see-sources-chatgpt-cites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "copycrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://copycrest.com/resources/best-free-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ctseo.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://ctseo.de/en/blog-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cysoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cysoro.com/blog/best-ai-brand-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datairi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://datairi.com/lab/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dev.to/clairehutchins/best-ai-visibility-tools-picking-a-tracker-for-your-buyer-prompts-4m74"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltatva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitaltatva.com/ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "discoveredlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://discoveredlabs.com/blog/profound-vs-peec-vs-otterly-which-ai-visibility-platform-should-you-buy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-ai-brand-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dynamicglobalmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dynamicglobalmarketing.com/blog/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eclincher.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.eclincher.com/articles/best-ai-visibility-tool-for-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elarislabs.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.elarislabs.ai/blog/best-ai-visibility-tools-in-2026-geo-and-aeo-platforms-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "empact.partners",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.empact.partners/empact-zone/best-ai-visibility-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eoxysit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://eoxysit.com/blogs/ai-visibility-tools-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esadigitalagency.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.esadigitalagency.com/blog/best-ai-visibility-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eseospace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://eseospace.com/blog/ai-visibility-tools-track-brand-mentions-competitors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "estran.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://estran.io/meilleurs-outils-suivi-marque-ia?lang=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flipsnack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.flipsnack.com/best-answer-engine-optimization-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fluenta.space",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://fluenta.space/resources/guides/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frankmasotti.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://frankmasotti.com/insights/how-to-choose-the-best-ai-visibility-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frizerly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.frizerly.com/22973/_best_ai_visibility_software_platforms_for_agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geniusfirms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.geniusfirms.com/insight/best-ai-brand-monitoring-tools-for-ai-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geoboom.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.geoboom.io/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geocitely.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://geocitely.com/categories/ai-visibility-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geocontextai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.geocontextai.com/blog/best-tools-to-track-what-ai-says-about-your-brand"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geoecho.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://geoecho.ai/blog/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geosalience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://geosalience.com/measurement/ai-visibility-tools-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getairefs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getairefs.com/blog/ai-search-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gethatter.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gethatter.ai/learn/5-powerful-tools-to-see-exactly-how-your-brand-appears-in-ai-search"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getintel.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getintel.ai/blog/best-ai-citation-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getreferenced.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://getreferenced.ai//"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getseopen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getseopen.com/guides/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getvisibly.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getvisibly.app/best-ai-citation-monitoring-tool-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/ai-visibility-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goorbit.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goorbit.io/best/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gracker.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://gracker.ai/blog/ai-search-visibility-tools-citation-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grovant.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://grovant.co/resources/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growthproai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://growthproai.com/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "growthtribune.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://growthtribune.com/best-ai-brand-mention-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helloaisearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://helloaisearch.com/top-tools-for-tracking-ai-brand-mentions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heraldsun.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.heraldsun.com/press-releases/article318583801.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "industry-lens.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://industry-lens.com/intelligence/ai-search"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "influencermarketinghub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://influencermarketinghub.com/how-to-choose-ai-visibility-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joinoasis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://joinoasis.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/ai-visibility-tools/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "juliangoldie.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://juliangoldie.co.uk/best-ai-visibility-tools-for-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keytomic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://keytomic.com/blog/peec-ai-vs-keytomic"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kime.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://kime.ai/blog/ai-citation-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "klicksdesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://klicksdesign.com/insights/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "knownwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://knownwise.com/ai-recommends/ai-visibility-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kollavo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kollavo.com/blog/cheapest-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchit.fast",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://launchit.fast/blog/best-chatgpt-brand-mention-tracking-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://launchranked.com/best/best-cheap-ai-visibility-trackers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lava.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lava.so/blog/ai-search-tools-marketing-teams-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listablelabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.listablelabs.com/blog/8-best-llm-rank-trackers-chatgpt-gemini-and-perplexity"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logotouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.logotouse.com/post/best-ai-brand-monitoring-tools-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maysonai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://maysonai.com/en/insights/ai-visibility-tools-ranked"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://navdeepraj.medium.com/the-best-free-way-to-see-if-chatgpt-recommends-your-business-stop-guessing-what-ai-says-about-you-dfcbb8cb26cc"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mencoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mencoro.com/best/ai-brand-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mentionlytics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.mentionlytics.com/?content_language=English"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mentionsapi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://mentionsapi.com/blog/best-generative-engine-optimization-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moderntechlap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moderntechlap.com/compare/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nostra.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nostra.ai/learn/leading-software-for-ai-visibility-and-generative-engine-optimization"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "novastacks-ai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.novastacks-ai.com/blog/best-ai-citation-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "occyy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://occyy.com/10-best-ai-visibility-tools-for-small-marketing-teams-in-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "odeist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://odeist.com/blog/ai-answer-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "offpageatlas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://offpageatlas.com/reviews/otterly-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://omr.com/de/reviews/contenthub/generative-engine-optimization"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onsaas.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.onsaas.me/blog/ai-brand-mention-tracking-tools-for-enterprises"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outflare.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://outflare.ai/docs/guides/ai-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paradigmmedianetworks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://paradigmmedianetworks.com/best-ai-search-optimization-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peakanswer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://peakanswer.com/blog/ai-visibility-tools-by-price"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "polydraft.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://polydraft.ai/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "position.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.position.digital/blog/best-ai-visibility-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promodo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.promodo.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promptrush.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.promptrush.ai/blog/best-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promptscout.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.promptscout.app/blog/ai-visibility-tool-category-map"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proofsource.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://proofsource.co/see-the-ai-answers-behind-your-visibility"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-the-best-tools-for-tracking-and-improving-brand-visibility-in-ChatGPT-and-other-AI-answers"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "radarkit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://radarkit.ai/blog/7-best-ai-visibility-tools-with-citation-level-evidence-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankai.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankai.ai/blog/what-are-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankshift.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rankshift.ai/blog/best-ai-visibility-tools-for-marketing-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankspot.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rankspot.ai/blog/best-ai-brand-monitoring-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rctrl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rctrl.com/blog/best-tools-track-brand-mentions-ai-search-engines"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reachllm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reachllm.com/blog/best-ai-visibility-tools-small-lean-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rebootonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.rebootonline.com/geo/geo-tracking-and-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "refd.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://refd.ai/compare/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saffronedge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saffronedge.com/blog/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scaletheory.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.scaletheory.ai/blog/best-geo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchengineland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://searchengineland.com/guide/how-to-build-an-ai-visibility-dashboard",
+    "https://searchengineland.com/tools/ai-visibility-checker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searchenginewatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://searchenginewatch.com/ai-visibility-tools-small-agencies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "searcheye.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://searcheye.io/blog/best-ai-visibility-tools-for-marketing-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seocrawl.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://seocrawl.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seoptimer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.seoptimer.com/blog/best-ai-citation-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serpier.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://serpier.com/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shila.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://shila.so/blog/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "siftly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://siftly.ai/blog/ai-visibility-tools-pricing-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slanginsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://slanginsights.com/the-8-best-ai-visibility-tools-in-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartbizads.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.smartbizads.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sokosumi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.sokosumi.com/guides/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sona.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.sona.com/ai-visibility/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squirrelscan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://squirrelscan.com/learn/geo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "straightnorth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.straightnorth.com/blog/top-11-ai-visibility-and-geo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strategi.is",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://strategi.is/blogs/ai-visibility-tool-pricing-compared-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supaintent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://supaintent.com/blog/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suparank.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://suparank.io/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech-critter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.tech-critter.com/7-best-ai-seo-tools-for-2027-how-to-stay-visible-as-search-changes-with-semrush/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technetwork.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://technetwork.io/best-ai-visibility-tracking-tools-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technovapartners.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://technovapartners.com/en/insights/best-ai-visibility-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tenpointlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tenpointlabs.com/post/ai-citation-tracker"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "terradium.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://terradium.io/best-ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thatsnoble.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thatsnoble.com/resources/top-10-ai-search-monitoring-tools-for-2026-which-one-is-right-for-your-team-pricing-features-pros-cons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therankingrobot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://therankingrobot.com/geo-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therundown.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.therundown.ai/tools/hubspot-ai-search-grader"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theseoagent.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.theseoagent.ai/blog/best-geo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theseopedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theseopedia.com/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/ai-visibility"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topgeoagencies.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://topgeoagencies.net/research/ai-visibility-tools-market-share-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackbase.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://trackbase.ai/features"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackerly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://trackerly.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripcite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tripcite.com/blog/best-geo-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustmary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://trustmary.com/ai-visibility/best-ai-search-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryaivisibility.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tryaivisibility.com/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryera.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tryera.ai/blog/track-brand-mentions-ai-assistants-5"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryprefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tryprefer.com/best/ai-brand-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryrenown.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tryrenown.com/compare/most-cost-effective-ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tryzene.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tryzene.com/blog/ai-visibility-tracker-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unmentioned.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://unmentioned.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ustechautomations.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ustechautomations.com/resources/blog/best-aivisibility-tracking-tool-for-agencies-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verbatimdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://verbatimdigital.com/articles/best-solutions-for-ai-visibility-blog"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visibilitykit.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://visibilitykit.app/tools/brand-in-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visibilityland.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://visibilityland.com/best-llm-monitoring-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visibilitystack.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.visibilitystack.ai/signals/listicle/best-ai-visibility-tools-marketing-agencies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visiblee.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.visiblee.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visiby.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://visiby.net/blog/ai-visibility-tool-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "visilay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.visilay.com/blog/ai-visibility-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vistaai.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.vistaai.io/features/brand-visibility-dashboard"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vizibleai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://vizibleai.com/en/blog/best-ai-visibility-tools-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webmatik.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://webmatik.ai/best/ai-visibility-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wowktv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wowktv.com/business/press-releases/cision/20261210PH17155/as-chatgpt-opens-its-numbers-to-brands-writesonic-unifies-them-in-ai-search-console"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yoast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://yoast.com/features/ai-features/ai-brand-insights/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yozigo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.yozigo.ai/blogs/tools-to-monitor-brand-visibility-chatgpt-gemini-perplexity"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zerorank.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://zerorank.ai/blog/best-ai-visibility-tracking-tools-for-agencies"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

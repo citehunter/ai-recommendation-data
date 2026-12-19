@@ -1,0 +1,29 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+note-taking-apps-us,Note-taking apps,US,2026-12-17,1,Obsidian,90.0,72,13,80,50,90,100,90,90,100,100,100
+note-taking-apps-us,Note-taking apps,US,2026-12-17,2,Notion,86.2,69,24,80,60,90,100,100,70,80,90,100
+note-taking-apps-us,Note-taking apps,US,2026-12-17,3,OneNote,83.8,67,23,80,70,90,100,70,80,70,100,90
+note-taking-apps-us,Note-taking apps,US,2026-12-17,4,Apple Notes,77.5,62,6,80,40,90,90,80,90,80,90,60
+note-taking-apps-us,Note-taking apps,US,2026-12-17,5,Google Keep,57.5,46,0,80,40,40,80,50,30,50,100,70
+note-taking-apps-us,Note-taking apps,US,2026-12-17,6,Evernote,48.8,39,1,80,60,40,70,40,10,40,90,40
+note-taking-apps-us,Note-taking apps,US,2026-12-17,7,GoodNotes,42.5,34,2,80,20,50,60,40,20,50,50,50
+note-taking-apps-us,Note-taking apps,US,2026-12-17,8,Joplin,41.2,33,1,80,20,30,60,20,20,50,60,70
+note-taking-apps-us,Note-taking apps,US,2026-12-17,9,Notability,22.5,18,0,80,10,20,40,30,10,20,40,10
+note-taking-apps-us,Note-taking apps,US,2026-12-17,10,Bear,20.0,16,0,80,0,20,40,10,0,10,50,30
+note-taking-apps-us,Note-taking apps,US,2026-12-17,11,Standard Notes,17.5,14,7,80,10,20,30,10,10,10,30,20
+note-taking-apps-us,Note-taking apps,US,2026-12-17,12,Notesnook,13.8,11,1,80,10,20,0,10,10,20,30,10
+note-taking-apps-us,Note-taking apps,US,2026-12-17,13,UpNote,12.5,10,2,80,0,10,0,30,10,20,10,20
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=14,Coda,6.2,5,0,80,0,0,20,10,10,0,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=14,Craft,6.2,5,0,80,0,0,20,20,0,0,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=14,Logseq,6.2,5,0,80,0,0,30,10,0,0,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=14,Samsung Notes,6.2,5,0,80,0,0,30,10,0,0,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,18,Anytype,5.0,4,0,80,0,0,20,10,0,0,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=19,Amplenote,3.8,3,0,80,10,0,0,0,0,20,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=19,RemNote,3.8,3,0,80,0,0,10,0,0,10,0,10
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=19,Simplenote,3.8,3,0,80,0,10,0,0,0,10,10,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,22,Capacities,2.5,2,0,80,0,0,10,0,0,10,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,23,Roam Research,1.2,1,0,80,0,0,0,10,0,0,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=24,Mem,0.0,0,0,80,0,0,0,0,0,0,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=24,TickTick,0.0,0,0,80,0,0,0,0,0,0,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=24,Todoist,0.0,0,0,80,0,0,0,0,0,0,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=24,Ulysses,0.0,0,0,80,0,0,0,0,0,0,0,0
+note-taking-apps-us,Note-taking apps,US,2026-12-17,=24,Zoho Notebook,0.0,0,0,80,0,0,0,0,0,0,0,0

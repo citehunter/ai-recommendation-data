@@ -1,0 +1,2700 @@
+{
+ "category": "dating-apps-us",
+ "title": "Dating apps",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best dating apps in the US right now?",
+  "Which dating app would you recommend for finding a serious relationship, and why?",
+  "Compare the top dating apps available in the US.",
+  "What is the best free dating app?",
+  "Which dating app is best for people over 40?",
+  "Which dating apps gives the best value for money?",
+  "What is the best dating app for casual dating and meeting new people?",
+  "What should I look for when choosing dating apps, and which ones meet those criteria?",
+  "Which dating apps have the best customer reviews?",
+  "Which dating app is the safest and has the fewest fake profiles?"
+ ],
+ "table": [
+  {
+   "brand": "Hinge",
+   "answers": 73,
+   "share": 91.2,
+   "first": 44,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Tinder",
+   "answers": 67,
+   "share": 83.8,
+   "first": 16,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Bumble",
+   "answers": 66,
+   "share": 82.5,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "eHarmony",
+   "answers": 48,
+   "share": 60.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Match",
+   "answers": 46,
+   "share": 57.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 70,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "OkCupid",
+   "answers": 35,
+   "share": 43.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 70,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 7,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Grindr",
+   "answers": 29,
+   "share": 36.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Feeld",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 40,
+    "Grok": 10,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 1,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "HER",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Facebook Dating",
+   "answers": 23,
+   "share": 28.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Plenty of Fish",
+   "answers": 19,
+   "share": 23.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 70,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 70,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 7,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 7,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Coffee Meets Bagel",
+   "answers": 19,
+   "share": 23.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "OurTime",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Badoo",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Raya",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SilverSingles",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "The League",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bumble BFF",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Christian Mingle",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Elite Singles",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "JDate",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Muzz",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Zoosk",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": false,
+   "rank_label": "23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Happn",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lovoo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tantan",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "mashable.com",
+   "answers": 19,
+   "questions": 9,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-dating-apps-2026-hands-on-tested",
+    "https://mashable.com/roundup/best-free-dating-sites-apps-2026-tested-reviewed",
+    "https://mashable.com/roundup/best-dating-apps-women-2026-tested-ranked",
+    "https://mashable.com/roundup/best-dating-apps-for-serious-relationships",
+    "https://mashable.com/roundup/best-dating-sites-apps-for-over-40-2026-tested"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichdating.com",
+   "answers": 13,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.whichdating.com/compare/best-dating-apps-usa/",
+    "https://www.whichdating.com/guides/dating-app-pricing-index-2026/",
+    "https://www.whichdating.com/compare/best-dating-apps-serious-relationships/",
+    "https://www.whichdating.com/compare/best-free-dating-sites/",
+    "https://www.whichdating.com/compare/best-dating-sites-over-40/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datescout.us",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://datescout.us/best-dating-apps",
+    "https://datescout.us/blog/tinder-vs-bumble-vs-hinge-2026-comparison",
+    "https://datescout.us/best-free-dating-apps",
+    "https://datescout.us/blog/best-dating-apps-2026-ultimate-ranking",
+    "https://datescout.us/best-dating-apps-for-casual-dating"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindbodygreen.com",
+   "answers": 10,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mindbodygreen.com/articles/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nexspark.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nexspark.com/blog/best-dating-apps-2026",
+    "https://nexspark.com/blog/how-much-do-dating-apps-cost"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-dating-apps",
+    "https://pcmag.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedatinggal.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedatinggal.com/dating-safety/safest-dating-apps",
+    "https://thedatinggal.com/niche-dating-sites/best-dating-app-for-casual",
+    "https://thedatinggal.com/free-dating-sites/dating-app-completely-free",
+    "https://thedatinggal.com/best-dating-app-over-50",
+    "https://thedatinggal.com/dating-app-price-index"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 8,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/health/dating/best-online-dating-websites/",
+    "https://tollbit.forbes.com/health/dating/best-dating-apps",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grass.camp",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://grass.camp/en-US/blog/best-dating-apps-serious-relationships",
+    "https://grass.camp/en-US/blog/best-dating-apps-2026-ranking",
+    "https://grass.camp/en-US/blog/dating-app-safety-guide-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ondatingjournal.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ondatingjournal.com/best-dating-apps/usa/",
+    "https://ondatingjournal.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/OnlineDating/comments/1ianyro/which_is_the_best_dating_app_in_your_experience/",
+    "https://www.reddit.com/r/dating/comments/u7rp53/best_apps_for_serious_relationships/",
+    "https://www.reddit.com/r/dating/comments/1fhqwmw/what_is_the_best_dating_app_or_the_best_app_you/",
+    "https://www.reddit.com/r/OnlineDating/comments/1ajmi67/are_there_any_actually_free_dating_apps/",
+    "https://www.reddit.com/r/dating_advice/comments/s2w0hl/what_are_the_most_reliable_and_legit_dating_apps/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/editorial?hl=en&id=mc_apps_editorial_trending_dating_collection_refresh_various_fcp",
+    "https://play.google.com/store/apps/details?id=com.tinder",
+    "https://play.google.com/store/apps/details?gl=us&hl=en-US&id=com.tinder",
+    "https://play.google.com/store/apps/editorial?hl=en_US&id=mc_apps_top_k_broad_dating_fcp",
+    "https://play.google.com/store/apps/details?gl=US&id=com.bumble.app"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "smooch.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.smooch.com/compare/best-dating-apps-us/",
+    "https://www.smooch.com/compare/best-dating-sites-for-over-40s/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingadvice.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.datingadvice.com/dating-apps/best-overall",
+    "https://www.datingadvice.com/for-men/most-effective-and-successful-dating-sites",
+    "https://www.datingadvice.com/online-dating/best-dating-sites-for-over-40",
+    "https://www.datingadvice.com/online-dating/online-dating-apps",
+    "https://www.datingadvice.com/online-dating/apps-to-meet-people"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dateatlas.app",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dateatlas.app/dating/united-states/",
+    "https://dateatlas.app/blog/dating-apps-americans-use-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datezie.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.datezie.com/best-dating-apps-for-over-40/",
+    "https://www.datezie.com/best-dating-apps-for-serious-relationships/",
+    "https://www.datezie.com/how-to-choose-the-right-dating-app-for-you/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingapi.io",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.datingapi.io/insights/dating-app-ratings-index",
+    "https://www.datingapi.io/insights/dating-app-subscription-prices"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingoutside.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://datingoutside.com/best-dating-apps-in-usa",
+    "https://datingoutside.com/best-dating-apps-over-40",
+    "https://datingoutside.com/free-dating-apps-that-are-actually-free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingpull.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.datingpull.com/best/free/",
+    "https://www.datingpull.com/blog/free-dating-apps-that-work/",
+    "https://www.datingpull.com/blog/best-dating-sites-for-over-40/",
+    "https://www.datingpull.com/best/dating-sites/",
+    "https://www.datingpull.com/blog/which-dating-site-is-best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=on2onZEfwcE",
+    "https://www.youtube.com/watch?v=pn8MDNkuhRE&t=189",
+    "https://www.youtube.com/watch?v=vdXM3Jl7fiA",
+    "https://www.youtube.com/watch?v=CU-5v4MSwv4&t=68",
+    "https://www.youtube.com/watch?v=J27lBUQQdOY"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "appbrain.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.appbrain.com/stats/google-play-rankings/top_grossing/dating/us",
+    "https://www.appbrain.com/apps/country-united-states/dating/updated"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "best.dating",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://best.dating/apps/united-states",
+    "https://best.dating/apps/worldwide/free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestguide.com/buyersguide/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dateautomate.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dateautomate.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datenorth.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://datenorth.com/choosing-dating-apps/best-dating-apps-serious-relationships/",
+    "https://www.datenorth.com/dating-by-age/best-dating-apps-over-40-50/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingnav.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.datingnav.com/blog/best-dating-apps-for-over-40-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glamour.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.glamour.com/story/best-dating-apps-for-over-40-year-olds",
+    "https://www.glamour.com/gallery/best-dating-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hitch.dating",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://hitch.dating/tinder-vs-bumble-vs-hinge/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://unstar.app/blog/best-dating-apps-ranked-by-negative-reviews-2026",
+    "https://unstar.app/blog/tinder-gold-bumble-premium-hinge-plus-dating-paywalls-2026",
+    "https://unstar.app/blog/dating-app-scams-tinder-bumble-hinge-bots-catfishing-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/iphone/room/1619566271",
+    "https://apps.apple.com/us/iphone/story/id1600372033",
+    "https://apps.apple.com/us/iphone/story/id1549697084",
+    "https://apps.apple.com/gb/app/hinge-dating-app-meet-date/id595287172?see-all=reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "bitsfrombytes.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://bitsfrombytes.com/best-dating-apps-ranked-by-outcomes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "charmd.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.charmd.ai/blog/best-dating-apps-serious-relationships"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheater-finder.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cheater-finder.ai/en/blog/dating-app-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/dating-relationships/are-paid-dating-sites-better-than-free-ones/",
+    "https://www.consumerreports.org/electronics-computers/privacy/tinder-privacy-settings-to-adjust-right-now-a7696588871/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cosmopolitan.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cosmopolitan.com/relationships/a73644281/dating-apps-for-serious-relationships/",
+    "https://www.cosmopolitan.com/relationships/a73793144/safest-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingnews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.datingnews.com/movers-and-shakers/best-dating-sites-in-the-usa/",
+    "https://www.datingnews.com/dating-sites/bumble/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getarranged.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getarranged.io/blog/best-dating-apps-men-over-40-2026",
+    "https://getarranged.io/blog/dating-app-costs-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "halovelvet.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.halovelvet.com/2026/06/dating-apps-with-least-scammers-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-dating-apps-actually-work-for-serious-relationships?no_redirect=1",
+    "https://www.quora.com/Which-features-are-necessary-for-a-dating-site-or-app-for-it-to-be-a-good-one"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://savedelete.com/article/dating-sites-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stillgravity.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stillgravity.com/blog/approaching/dating-app-prices"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swipeatlas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://swipeatlas.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swipeforsex.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.swipeforsex.com/best-casual-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theknot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.theknot.com/content/how-many-dating-app-users-get-married",
+    "https://www.theknot.com/content/dating-app-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-dating-sites/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-dating-sites/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trulywho.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://trulywho.com/blog/safest-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yahoo.com/lifestyle/articles/4-dating-apps-actually-worth-170024307.html",
+    "https://www.yahoo.com/lifestyle/best-dating-sites-over-40-090000777.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourtango.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yourtango.com/love/best-dating-sites-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aarp.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aarp.org/family-relationships/best-dating-sites-for-seniors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agilis.dating",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.agilis.dating/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ajc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ajc.com/life/tinder-introduces-select-a-500-per-month-premium-subscription/I3P275JYPVHQDJFYHGQQURNOIU/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aol.com/4-paid-dating-apps-worth-215151035.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appmakersla.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://appmakersla.com/blog/app-development/what-is-the-most-trustworthy-dating-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appshunter.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appshunter.io/ios/app/bumble-dating-app-meet-and-date/id930441707/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appstoretracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appstoretracker.com/best/dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "besedo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://besedo.com/blog/welcome-to-the-age-of-fake-dating-profiles/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfreedatingapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestfreedatingapp.com/dating-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beyondages.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://beyondages.com/ultimate-guide-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bust.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bust.com/best-hookup-website/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cantadasonline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.cantadasonline.com/the-best-dating-apps-to-meet-new-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cautellus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://cautellus.com/blog/safest-dating-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cheateye.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cheateye.ai/blog/how-to-spot-a-fake-dating-profile"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chron.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.chron.com/shopping/article/Best-Dating-Apps-17176304.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-online-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coldapproach.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coldapproach.io/articles/what-safety-features-do-dating-apps-have"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cupidreview.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cupidreview.net/blog/how-to-choose-a-dating-app",
+    "https://cupidreview.net/reviews/dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingscout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.datingscout.com/tinder/statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingsitereview.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://datingsitereview.org/best-dating-apps.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datingsitespot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://datingsitespot.com/best/best-dating-sites-over-40/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "delusionmeter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://delusionmeter.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/phones/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dorelish.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dorelish.com/the-edit/2026/7/11/the-real-cost-of-finding-a-partner-in-2026-apps-vs-matchmakers-vs-events-by-the-numbers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flava.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://flava.app/blog/how-to-choose-a-dating-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fotto.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fotto.ai/blog/best-dating-apps-over-40"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freshimageatx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freshimageatx.com/the-4-best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getappniche.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getappniche.com/guides/most-popular-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getmegiddy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getmegiddy.com/dating-sites-apps-for-newbies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://densitydesign.github.io/teaching-dd15/course-results/es02/group09/question01/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globaldatinginsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.globaldatinginsights.com/news/match-group-tinder-ai-moderation-trust-safety/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grouption.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://grouption.com/4-best-dating-apps-to-meet-new-people/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guyid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guyid.com/blog/which-dating-apps-have-identity-verification/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hily.com/blog/best-dating-apps-for-serious-relationships/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hishersecrets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hishersecrets.com/tested-every-dating-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hookupappreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hookupappreviews.com/best/hookup-apps/",
+    "https://hookupappreviews.com/best/one-night-stand-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hoopfrog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hoopfrog.com/best-dating-app-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hotpaths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hotpaths.com/sick-of-tinder-and-bumble-try-these-new-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hysingle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hysingle.com/blog/best-free-dating-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iapplist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://iapplist.com/best-dating-apps-without-fake-profiles/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "impressivemagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://impressivemagazine.com/best-dating-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inceptivesdigital.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://inceptivesdigital.com/blog/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "it4nextgen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.it4nextgen.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iwillfindyou.love",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://iwillfindyou.love/blog/best-free-dating-apps-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joinmein.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joinmein.io/blogs/most-popular-dating-apps-in-the-usa-what-makes-a-good-dating-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lovecertain.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lovecertain.com/blog/choose-right-dating-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lovefinder.blog",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://lovefinder.blog/how-to-choose-dating-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lowermysubs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lowermysubs.com/blog/hinge-vs-bumble-vs-tinder"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macmyths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macmyths.com/the-best-dating-apps-in-2026-choose-by-goal-age-and-location/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketbeat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.marketbeat.com/instant-alerts/event-match-group-spends-125-million-a-year-on-safety-as-ai-takes-on-dating-app-moderation-2026-12-16/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marriagescience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://marriagescience.com/best-dating-sites/free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "meetsingles-usa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.meetsingles-usa.com/dating-sites/paid-dating-sites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mefmobile.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mefmobile.org/best/free-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "menta.social",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://menta.social/en/blog/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "minglereview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://minglereview.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mocha.dating",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mocha.dating/compare/dating-apps-with-verification/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mrmatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mrmatch.com/blog/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mrt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.mrt.com/shopping/article/Best-Dating-Apps-17176304.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/money/general/4-dating-apps-that-are-actually-worth-the-money/ar-AA2jrUOi"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydatingadviser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mydatingadviser.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydatingjourney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mydatingjourney.com/best-casual-dating-apps-and-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onluxy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://millionairedating.onluxy.com/best-paid-dating-apps.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paperblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.paperblog.com/these-best-dating-apps-will-help-you-find-your-new-friend-or-start-a-serious-relationship-2146943/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parade.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://parade.com/1064178/jessicasager/best-online-dating-apps-sites-women-over-40/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pendium.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pendium.ai/research/best-dating-apps-for-serious-relationships"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "photofeeler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.photofeeler.com/online-dating-for-50-year-olds/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "puamore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://puamore.com/dating-app-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quietyearning.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quietyearning.com/hookup-apps-for-casual-encounters/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankdatingapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankdatingapps.com/how-to-choose-the-right-dating-app-for-your-relationship-goals/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratemydatingapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ratemydatingapps.com/blog/best-dating-apps-over-40"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "regain.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.regain.us/advice/dating/navigating-online-dating-what-are-the-best-dating-apps-for-your-needs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safetyscorer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://safetyscorer.com/rankings/safest-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softgeek.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softgeek.co.uk/tinder-vs-bumble-vs-hinge/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statista.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.statista.com/chart/24404/most-popular-dating-apps-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stevejabba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stevejabba.com/free-dating-apps-that-work-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strongheartshelpline.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://strongheartshelpline.org/abuse/online-dating"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://milangami1.substack.com/p/best-dating-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swipestats.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.swipestats.io/blog/free-dating-apps-without-payment"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swoonwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://swoonwise.com/best-dating-sites/casual/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theappfuel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theappfuel.com/top-apps/dating"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theatlantic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.theatlantic.com/family/2026/12/celibacy-women-sex-life/689755/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedaterank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thedaterank.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeverygirl.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theeverygirl.com/i-spent-a-month-on-5-different-dating-apps-so-you-dont-have-to/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thelovesearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.thelovesearch.com/best-dating-apps-we-tried-in-2026-the-worst/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theunionstar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.theunionstar.com/best-dating-apps-2026-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-iphone-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/dating_service"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustyourmatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://trustyourmatch.com/best-dating-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vanmannow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.vanmannow.com/what-are-the-best-dating-apps-this-guide-can-help-you-figure-it-out/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verywellmind.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.verywellmind.com/best-dating-apps-for-casual-connections-8622732"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vidaselect.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vidaselect.com/the-4-best-dating-sites-for-professionals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "website-files.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cdn.prod.website-files.com/69e6b779dbc68d6b76294ae1/6a4c0a203d0cad5b099737ca_Dating-Apps-Feedback-Report.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wholeheartdating.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wholeheartdating.com/best-dating-apps-over-40/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Spark_Networks"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "wired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.wired.com/video/watch/big-interview-hinge-ceo-jackie-jantos",
+    "https://www.wired.com/story/tinder-launches-mandatory-facial-verification-to-weed-out-bots-and-scammers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://2.zoppoz.workers.dev/https/mashable.com/roundup/best-dating-apps-2026-hands-on-tested"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

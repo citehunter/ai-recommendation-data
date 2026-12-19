@@ -1,0 +1,2771 @@
+{
+ "category": "pos-systems-us",
+ "title": "POS systems",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best POS systems in the US right now?",
+  "Which POS system would you recommend for a small retail store, and why?",
+  "Compare the top POS systems available in the US.",
+  "What is the best POS system for restaurants?",
+  "What is the best free or low-cost POS system?",
+  "Which POS systems gives the best value for money?",
+  "Which POS system is best for a business that sells both online and in person?",
+  "What should I look for when choosing POS systems, and which ones meet those criteria?",
+  "Which POS systems have the best customer reviews?",
+  "Which POS system has the lowest processing fees and the best customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Square",
+   "answers": 79,
+   "share": 98.8,
+   "first": 56,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Shopify POS",
+   "answers": 63,
+   "share": 78.8,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Toast",
+   "answers": 62,
+   "share": 77.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Lightspeed",
+   "answers": 58,
+   "share": 72.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Clover",
+   "answers": 56,
+   "share": 70.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Helcim",
+   "answers": 27,
+   "share": 33.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Loyverse",
+   "answers": 26,
+   "share": 32.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "TouchBistro",
+   "answers": 20,
+   "share": 25.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "SpotOn",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "PayPal Zettle",
+   "answers": 16,
+   "share": 20.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Korona POS",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "SumUp",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 40,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 4,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Shift4",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NCR Voyix",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Revel Systems",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Oracle MICROS",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Epos Now",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Heartland",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lavu",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Stripe Terminal",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bindo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ecwid POS",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Poster POS",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ShopKeep",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Springboard Retail",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Upserve",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "forbes.com",
+   "answers": 21,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-pos-system-for-small-business/",
+    "https://www.forbes.com/advisor/business/software/best-retail-pos-system/",
+    "https://www.forbes.com/advisor/business/software/best-restaurant-pos-systems/",
+    "https://www.forbes.com/advisor/business/software/free-pos-systems/",
+    "https://www.forbes.com/advisor/business/software/best-mobile-pos-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 14,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/business/software/best/point-of-sale-pos-systems",
+    "https://www.nerdwallet.com/business/software/learn/clover-vs-square",
+    "https://www.nerdwallet.com/business/software/best/restaurant-pos-systems",
+    "https://www.nerdwallet.com/business/software/best/free-pos-software",
+    "https://www.nerdwallet.com/business/software/reviews/square-pos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-pos-system-software/",
+    "https://fitsmallbusiness.com/best-retail-pos-systems/",
+    "https://fitsmallbusiness.com/best-free-pos-software-small-business/",
+    "https://fitsmallbusiness.com/multichannel-pos-systems/",
+    "https://fitsmallbusiness.com/best-pos-system-software-lp/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=Jh8lJ3UILOU&t=82",
+    "https://www.youtube.com/watch?v=eZagw2oH9G0",
+    "https://www.youtube.com/watch?v=2lT8-e8vhDE&t=73",
+    "https://www.youtube.com/watch?v=NNs6-wkMtkA&t=172",
+    "https://www.youtube.com/watch?v=37Z2Vf1E7Cc&t=98"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-retail-pos-systems",
+    "https://www.g2.com/categories/pos",
+    "https://learn.g2.com/best-restaurant-pos-systems",
+    "https://www.g2.com/products/square-point-of-sale/reviews",
+    "https://www.g2.com/products/toast/reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://technologyadvice.com/point-of-sale-software/",
+    "https://technologyadvice.com/blog/sales/pos-system-for-small-business/",
+    "https://technologyadvice.com/blog/sales/free-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/news/the-best-pos-system",
+    "https://www.techradar.com/news/the-best-pos-system-for-restaurants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-pos-systems",
+    "https://toolradar.com/guides/cheapest-pos-systems",
+    "https://toolradar.com/guides/best-restaurant-pos-systems",
+    "https://toolradar.com/statistics/restaurant-pos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/categories/best-pos-systems/",
+    "https://www.business.com/categories/best-retail-pos-systems/",
+    "https://www.business.com/categories/best-pos-systems/?t=1578339084",
+    "https://www.business.com/categories/best-restaurant-pos-systems/",
+    "https://www.business.com/reviews/helcim-credit-card-processing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 5,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/point-of-sale-software/s/free/",
+    "https://www.capterra.com/resources/best-convenience-store-pos-system-reviews-analysis/",
+    "https://capterra.com/",
+    "https://www.capterra.com/point-of-sale-software/s/small-businesses/",
+    "https://www.capterra.com/point-of-sale-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/retail-pos-systems",
+    "https://www.guideflow.com/blog/restaurant-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/point-of-sale-pos-software/",
+    "https://www.itechguides.com/best/restaurant-pos-software/",
+    "https://www.itechguides.com/best/point-of-sale-software/",
+    "https://www.itechguides.com/best/omnichannel-commerce-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-point-sale-system-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/pos-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smbcompare.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smbcompare.com/pos-systems/for-retail",
+    "https://smbcompare.com/compare/pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/2955-best-pos-systems.html",
+    "https://www.businessnewsdaily.com/8062-best-credit-card-processor-overall.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mypayadvisor.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mypayadvisor.com/comparisons/best-pos-systems-for-small-business-2026",
+    "https://www.mypayadvisor.com/insights/lowest-transaction-fees-for-merchant-payment-apps-2026-a-mypayadvisor-guide",
+    "https://www.mypayadvisor.com/comparisons/best-low-fee-payment-processors-2026",
+    "https://www.mypayadvisor.com/insights/best-pos-systems-for-small-business-2026-niche-comparison-expert-picks"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/software/best-pos-systems/",
+    "https://www.ravereviews.org/software/best-pos-systems-for-restaurants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/smallbusiness/comments/tn2fxh/retail_owners_what_pos_system/",
+    "https://www.reddit.com/r/restaurant/comments/1hfcr9f/opening_a_restaurant_whats_the_best_pos_system/",
+    "https://www.reddit.com/r/smallbusiness/comments/1mi8h7m/best_online_store_and_in_person_pos_solution/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "retailpresso.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://retailpresso.com/reviews/best-pos-for-small-retail-stores",
+    "https://retailpresso.com/reviews/best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-pos-systems-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichpos.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whichpos.com/",
+    "https://whichpos.com/best-pos-for-retail",
+    "https://whichpos.com/cheapest-pos-system",
+    "https://whichpos.com/best-pos-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financeradar.com/best/pos-systems",
+    "https://financeradar.com/blog/best-pos-systems-for-retail-stores",
+    "https://financeradar.com/statistics/payment-processing-fees/report.pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/pos-systems-for-small-retail-stores/",
+    "https://saascritique.com/best/cheap-pos-systems-for-small-business/",
+    "https://saascritique.com/categories/pos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareconnect.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://softwareconnect.com/roundups/best-point-of-sale-software/",
+    "https://softwareconnect.com/roundups/best-small-business-pos-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sonary.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://sonary.com/pos/best-retail-pos-systems/",
+    "https://sonary.com/pos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tailoredtransactions.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tailoredtransactions.com/resources/tailored-tips/best-pos-systems-for-small-business",
+    "https://www.tailoredtransactions.com/pos-solutions/clover"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timelinedigi.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://timelinedigi.com/cheapest-pos-system-for-small-business",
+    "https://timelinedigi.com/free-pos-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizzyadvisors.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bizzyadvisors.com/resources/best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chase.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.chase.com/business/knowledge-center/manage/how-to-choose-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/helcim/reviews",
+    "https://checkthat.ai/answers/what-are-the-best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "commercetools.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://commercetools.com/blog/enterprise-pos-system-evaluation-key-criteria"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "doubt.biz",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.doubt.biz/best-pos-systems-for-small-business/1188/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertmarket.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.expertmarket.com/pos/best-pos-system",
+    "https://www.expertmarket.com/pos/best-bar-pos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fiserv.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://merchants.fiserv.com/en-us/resources/pos-system-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/restaurant-pos-system",
+    "https://hackceleration.com/labs/use-case/omnichannel-pos-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ilearnlot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ilearnlot.com/best-pos-system-for-small-business/2934828/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "katalystos.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.katalystos.com/reviews/toast-vs-square-vs-clover",
+    "https://www.katalystos.com/reviews/toast-vs-clover"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "limelightpayments.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.limelightpayments.com/blog/best-pos-system-for-small-business-owners-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "management.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://management.org/software/best-pos-system-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/best-point-of-sale-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paymentusa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://paymentusa.com/blog/best-pos-system-small-business",
+    "https://paymentusa.com/blog/best-pos-system-small-business-buyers-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posbull.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://posbull.com/best-pos-systems-2026",
+    "https://posbull.com/2026-q2-pos-pricing-report"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posusa.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.posusa.com/best-pos-systems-for-restaurants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicksync.pro",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://quicksync.pro/blog/omnichannel-pos/",
+    "https://quicksync.pro/blog/square-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-free-free-pos-systems",
+    "https://rankozo.com/best/best-pos-systems-for-retail"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restaurantvelocity.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://restaurantvelocity.com/blog/best-restaurant-pos-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "retailposplus.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://retailposplus.com/best-pos/omnichannel/",
+    "https://retailposplus.com/best-pos/retail/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saasproven.com/best-pos-systems-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/pos-software/united-states",
+    "https://www.spotsaas.com/category/pos-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techimply.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techimply.com/blog/best-free-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theretailexec.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://theretailexec.com/payment-processing/how-to-choose-point-of-sale-system/",
+    "https://theretailexec.com/tools/best-retail-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-point-of-sale-software-in-usa/",
+    "https://toolnimba.com/blog/best-point-of-sale-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/clover.com",
+    "https://www.trustpilot.com/review/helcim.com",
+    "https://www.trustpilot.com/review/zettle.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zipdo.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://zipdo.co/best/pos-payment-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "99minds.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.99minds.io/blog/best-point-of-sale-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adatasol.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://adatasol.com/best-pos-systems-small-restaurants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advanton.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://advanton.com/best-free-point-of-sale-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "askbiz.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://askbiz.co/blog/best-pos-system-small-retail-shop-us-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "b2breviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.b2breviews.com/retail-pos-systems/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/08/13/square-vs-shopify-pos-vs-clover-vs-helcim-small-business-2026-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizjournals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bizjournals.com/bizjournals/how-to/technology/2019/02/3-tips-for-selecting-the-best-pos-system-for-your.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bizorix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://bizorix.com/blog/best-restaurant-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biztoolkit.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://biztoolkit.net/best-pos-systems-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bmc-pos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://bmc-pos.com/square-pos-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bsvsolution.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bsvsolution.com/best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business-software.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.business-software.com/blog/pos-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/free/point-of-sale-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cardfeecheck.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cardfeecheck.com/guides/pos-system-cost-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cashierpos.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cashierpos.io/best-free-pos-system-for-stores-and-retail-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "celerant.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.celerant.com/blog/how-to-evaluate-a-pos-system-a-practical-checklist-for-retailers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chase.ca",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.chase.ca/en/resources/articles/how-to-choose-a-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chowbus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.chowbus.com/blog/best-restaurant-pos-systems-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparebestpossystems.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://comparebestpossystems.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compazz.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.compazz.app/blog/best-pos-software-us-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "connectpos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.connectpos.com/best-pos-system-for-retail/",
+    "https://www.connectpos.com/pos-system-company-in-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crowdreviews.com/best-pos-software",
+    "https://www.crowdreviews.com/best-online-pos-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ehopper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ehopper.com/free-processing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergingtechhowto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emergingtechhowto.com/lists/best-pos-system-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "expertpicked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.expertpicked.com/e-commerce-retail-and-marketplace/pos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-pos-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeinsteadof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freeinsteadof.com/blog/free-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best-point-of-sale"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getholdings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getholdings.com/resources/guides/best-pos-system-restaurants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpos.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getpos.io/choosing-the-right-pos-system-for-your-retail-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gobrandwave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gobrandwave.com/demand/us/categories/us-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "godaddy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.godaddy.com/resources/skills/best-pos-system-retail-store",
+    "https://www.godaddy.com/resources/skills/best-pos-systems-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/pos-systems-for-small-retail-stores"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hashmato.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hashmato.com/best-pos-systems-retail-transactions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hi-network.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hi-network.com/the-best-pos-systems-get-the-right-one-for-your-business.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hikeup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hikeup.com/blog/how-to-choose-the-best-pos-system-for-your-business-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "honest-reviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://honest-reviews.org/pos/pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jdpower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jdpower.com/business/press-releases/2025-us-merchant-services-satisfaction-study"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kingtechiz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kingtechiz.com/top-best-free-pos-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kunnpos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kunnpos.com/blog/how-to-choose-the-right-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://logo.com/guides/best-pos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-retail-pos-systems-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "magestore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.magestore.com/blog/magento-pos-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "menusifu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.menusifu.com/blog/best-pos-system-for-restaurant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "merchantsbancard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.merchantsbancard.com/choose-pos-system-restaurant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mybestpos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mybestpos.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mymillennialguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mymillennialguide.com/best-merchant-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neapes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.neapes.com/blog/best-pos-system-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netfor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.netfor.com/resource-center/blog/pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nineguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nineguides.com/suppliers/pos-system-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onehubpos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.onehubpos.com/blog/6-essential-things-you-must-know-before-buying-a-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "payclarify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://payclarify.com/helcim-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paysafe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.paysafe.com/us-en/resource-center/what-to-consider-when-choosing-a-pos-system-for-your-small-and-medium-sized-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-point-of-sale-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "posadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://posadvice.com/best-free-pos-systems-2026-real-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "poscircle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://poscircle.com/blog/10-must-have-pos-system-features/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "possystemcost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://possystemcost.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "psu.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://extension.psu.edu/considerations-for-selecting-a-point-of-sale-pos-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-point-of-sale-software-for-retail"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restaurant365.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.restaurant365.com/blog/best-pos-system-for-a-restaurant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restaurantbottomline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://restaurantbottomline.com/2026/08/19/toast-vs-clover-vs-square-full-2026-pos-comparison-for-restaurants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restaurantlaunchpad.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://restaurantlaunchpad.io/toast-vs-square-vs-clover/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restauranttools.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://restauranttools.ai/blog/best-restaurant-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "restolabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.restolabs.com/blog/best-pos-systems-for-restaurants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rottenwifi.com/7-pos-platforms-for-omnichannel-retail-how-to-choose-the-right-fit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/list/pos-software-for-free"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://savedelete.com/article/pos-software-for-your-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sidebysidereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sidebysidereviews.com/pos-system-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sites.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sites.google.com/view/best-free-pos-system/home"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbusinesstools.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smallbusinesstools.org/guides/best-pos-systems-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/retail/hardware-pos-software-comparison/free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwaresuggest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwaresuggest.com/retail-pos-software/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-pos-systems-for-small-business",
+    "https://statlyst.com/best/best-pos-systems-for-retail"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "successknocks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://successknocks.com/best-pos-systems-for-small-retail-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "suitpos.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://suitpos.com/en/how-to-choose-best-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "szzcs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.szzcs.com/blog/top-5-tips-for-choosing-the-best-restaurant-pos-system-for-your-business.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tech.co/pos-system/best-restaurant-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techbloat.com/best/point-of-sale-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therestauranthq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.therestauranthq.com/technology/best-restaurant-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/point-of-sale"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpayments.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trustpayments.com/blog/six-things-you-need-to-consider-when-choosing-a-pos-machine/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/point-of-sale?company-size=small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ultimatefosters.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ultimatefosters.com/blog/cheapest-pos-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/run/technology/pos-systems-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://business.usnews.com/point-of-sale/best-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "veirahq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://veirahq.com/us/guides/best-pos-systems-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viberetail.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://viberetail.com/blog/small-business-retail-pos-systems"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "weblasser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.weblasser.com/top-best-pos-system-for-your-large-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websiteplanet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.websiteplanet.com/credit-card-processing/helcim/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisesmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wisesmallbusiness.com/pos-systems-no-monthly-fee/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wordpress.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://retailprofitlab.wordpress.com/2026/12/16/pos-system-small-retail-store/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zigpoll.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zigpoll.com/content/shopify-pos-vs-square-pos-choose"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zoho.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.zoho.com/pos/free-pos-software.html"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

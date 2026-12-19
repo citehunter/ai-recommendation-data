@@ -1,6 +1,6 @@
 ﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
-seo-tools-us,SEO tools,US,2026-12-10,1,Semrush,100.0,80,30,80,100,100,100,100,100,100,100,100
-seo-tools-us,SEO tools,US,2026-12-10,2,Ahrefs,98.8,79,7,80,100,100,100,100,90,100,100,100
+seo-tools-us,SEO tools,US,2026-12-10,1,Semrush,100.0,80,32,80,100,100,100,100,100,100,100,100
+seo-tools-us,SEO tools,US,2026-12-10,2,Ahrefs,98.8,79,8,80,100,100,100,100,90,100,100,100
 seo-tools-us,SEO tools,US,2026-12-10,3,Google Search Console,88.8,71,24,80,50,100,90,90,90,90,100,100
 seo-tools-us,SEO tools,US,2026-12-10,4,Screaming Frog,75.0,60,1,80,50,80,90,80,80,60,90,70
 seo-tools-us,SEO tools,US,2026-12-10,5,SE Ranking,70.0,56,13,80,50,90,70,70,70,40,100,70
@@ -10,34 +10,34 @@ seo-tools-us,SEO tools,US,2026-12-10,8,Ubersuggest,31.2,25,0,80,10,40,20,40,20,4
 seo-tools-us,SEO tools,US,2026-12-10,9,Moz,30.0,24,0,80,50,30,30,20,10,20,60,20
 seo-tools-us,SEO tools,US,2026-12-10,10,Google Analytics,28.8,23,0,80,20,10,40,20,30,40,30,40
 seo-tools-us,SEO tools,US,2026-12-10,11,Clearscope,27.5,22,1,80,10,20,30,40,10,40,40,30
-seo-tools-us,SEO tools,US,2026-12-10,=12,AIOSEO,23.8,19,3,80,20,20,10,30,30,30,10,40
-seo-tools-us,SEO tools,US,2026-12-10,=12,Google Keyword Planner,23.8,19,0,80,0,30,50,10,10,10,70,10
-seo-tools-us,SEO tools,US,2026-12-10,14,Sitebulb,21.2,17,0,80,10,10,40,50,10,0,20,30
-seo-tools-us,SEO tools,US,2026-12-10,15,Bing Webmaster Tools,20.0,16,0,80,0,20,60,30,0,0,40,10
-seo-tools-us,SEO tools,US,2026-12-10,=16,Google PageSpeed Insights,16.2,13,0,80,10,10,20,10,10,10,30,30
-seo-tools-us,SEO tools,US,2026-12-10,=16,Yoast SEO,16.2,13,0,80,0,40,30,20,0,10,20,10
-seo-tools-us,SEO tools,US,2026-12-10,=18,BrightLocal,15.0,12,0,80,0,10,30,10,10,10,10,40
-seo-tools-us,SEO tools,US,2026-12-10,=18,Rank Math,15.0,12,0,80,0,40,30,20,0,10,20,0
-seo-tools-us,SEO tools,US,2026-12-10,20,Google Business Profile,11.2,9,0,80,0,10,20,10,10,20,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=21,AccuRanker,10.0,8,0,80,0,10,20,20,0,10,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=21,Botify,10.0,8,0,80,10,0,30,20,0,10,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=21,Serpstat,10.0,8,0,80,10,20,10,10,0,20,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=24,Conductor,7.5,6,0,80,0,0,20,0,0,10,10,20
-seo-tools-us,SEO tools,US,2026-12-10,=24,Lumar,7.5,6,0,80,0,10,10,20,0,10,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=26,Google Rich Results Test,6.2,5,0,80,10,0,10,10,0,0,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=26,Lighthouse,6.2,5,0,80,10,0,10,10,0,0,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=26,Majestic,6.2,5,0,80,0,10,10,0,0,0,10,20
-seo-tools-us,SEO tools,US,2026-12-10,=26,seoClarity,6.2,5,0,80,10,10,10,0,0,0,0,20
-seo-tools-us,SEO tools,US,2026-12-10,=26,SpyFu,6.2,5,0,80,10,10,10,0,0,0,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=26,WebPageTest,6.2,5,0,80,10,0,10,10,10,0,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=32,Frase,5.0,4,0,80,10,10,0,10,0,10,0,0
-seo-tools-us,SEO tools,US,2026-12-10,=32,Nightwatch,5.0,4,0,80,0,10,0,10,0,10,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=32,Wincher,5.0,4,0,80,10,0,10,10,0,0,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=35,BrightEdge,3.8,3,0,80,0,0,10,0,0,0,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=35,Keywords Everywhere,3.8,3,0,80,0,0,10,0,0,10,10,0
-seo-tools-us,SEO tools,US,2026-12-10,=35,SEO PowerSuite,3.8,3,0,80,0,0,10,0,0,0,10,10
-seo-tools-us,SEO tools,US,2026-12-10,=35,Similarweb,3.8,3,0,80,10,10,10,0,0,0,0,0
-seo-tools-us,SEO tools,US,2026-12-10,39,AnswerThePublic,1.2,1,0,80,0,0,0,10,0,0,0,0
+seo-tools-us,SEO tools,US,2026-12-10,12,Google Keyword Planner,23.8,19,0,80,0,30,50,10,10,10,70,10
+seo-tools-us,SEO tools,US,2026-12-10,13,Sitebulb,21.2,17,0,80,10,10,40,50,10,0,20,30
+seo-tools-us,SEO tools,US,2026-12-10,14,Bing Webmaster Tools,20.0,16,0,80,0,20,60,30,0,0,40,10
+seo-tools-us,SEO tools,US,2026-12-10,=15,Google PageSpeed Insights,16.2,13,0,80,10,10,20,10,10,10,30,30
+seo-tools-us,SEO tools,US,2026-12-10,=15,Yoast SEO,16.2,13,0,80,0,40,30,20,0,10,20,10
+seo-tools-us,SEO tools,US,2026-12-10,=17,BrightLocal,15.0,12,0,80,0,10,30,10,10,10,10,40
+seo-tools-us,SEO tools,US,2026-12-10,=17,Rank Math,15.0,12,0,80,0,40,30,20,0,10,20,0
+seo-tools-us,SEO tools,US,2026-12-10,19,Google Business Profile,11.2,9,0,80,0,10,20,10,10,20,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=20,AccuRanker,10.0,8,0,80,0,10,20,20,0,10,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=20,Botify,10.0,8,0,80,10,0,30,20,0,10,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=20,Serpstat,10.0,8,0,80,10,20,10,10,0,20,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=23,Conductor,7.5,6,0,80,0,0,20,0,0,10,10,20
+seo-tools-us,SEO tools,US,2026-12-10,=23,Lumar,7.5,6,0,80,0,10,10,20,0,10,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=25,Google Rich Results Test,6.2,5,0,80,10,0,10,10,0,0,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=25,Lighthouse,6.2,5,0,80,10,0,10,10,0,0,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=25,Majestic,6.2,5,0,80,0,10,10,0,0,0,10,20
+seo-tools-us,SEO tools,US,2026-12-10,=25,seoClarity,6.2,5,0,80,10,10,10,0,0,0,0,20
+seo-tools-us,SEO tools,US,2026-12-10,=25,SpyFu,6.2,5,0,80,10,10,10,0,0,0,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=25,WebPageTest,6.2,5,0,80,10,0,10,10,10,0,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=31,Frase,5.0,4,0,80,10,10,0,10,0,10,0,0
+seo-tools-us,SEO tools,US,2026-12-10,=31,Nightwatch,5.0,4,0,80,0,10,0,10,0,10,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=31,Wincher,5.0,4,0,80,10,0,10,10,0,0,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=34,BrightEdge,3.8,3,0,80,0,0,10,0,0,0,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=34,Keywords Everywhere,3.8,3,0,80,0,0,10,0,0,10,10,0
+seo-tools-us,SEO tools,US,2026-12-10,=34,SEO PowerSuite,3.8,3,0,80,0,0,10,0,0,0,10,10
+seo-tools-us,SEO tools,US,2026-12-10,=34,Similarweb,3.8,3,0,80,10,10,10,0,0,0,0,0
+seo-tools-us,SEO tools,US,2026-12-10,=38,AIOSEO,1.2,1,0,80,0,0,0,0,0,0,0,10
+seo-tools-us,SEO tools,US,2026-12-10,=38,AnswerThePublic,1.2,1,0,80,0,0,0,10,0,0,0,0
 seo-tools-us,SEO tools,US,2026-12-10,=40,MarketMuse,0.0,0,0,80,0,0,0,0,0,0,0,0
 seo-tools-us,SEO tools,US,2026-12-10,=40,Raven Tools,0.0,0,0,80,0,0,0,0,0,0,0,0
 seo-tools-us,SEO tools,US,2026-12-10,=40,SEOptimer,0.0,0,0,80,0,0,0,0,0,0,0,0

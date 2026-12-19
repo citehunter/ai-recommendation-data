@@ -1,0 +1,2520 @@
+{
+ "category": "pet-insurance-us",
+ "title": "Pet insurance companies",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best pet insurance in the US right now?",
+  "Which pet insurance company would you recommend for a dog owner, and why?",
+  "Compare the top pet insurance available in the US.",
+  "What is the cheapest pet insurance company?",
+  "Which pet insurance company is best for cats?",
+  "Which pet insurance gives the best value for money?",
+  "What is the best pet insurance for pets with pre-existing conditions or older pets?",
+  "What should I look for when choosing pet insurance, and which ones meet those criteria?",
+  "Which pet insurance have the best customer reviews?",
+  "Which pet insurance company has the best claims process and customer reviews?"
+ ],
+ "table": [
+  {
+   "brand": "Pets Best",
+   "answers": 61,
+   "share": 76.2,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 60,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 80,
+    "Grok": 80,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 6,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 8,
+    "Grok": 8,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Lemonade",
+   "answers": 59,
+   "share": 73.8,
+   "first": 16,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 80,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 8,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Spot",
+   "answers": 50,
+   "share": 62.5,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 70,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 90,
+    "Perplexity": 50
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 7,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Trupanion",
+   "answers": 48,
+   "share": 60.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 30
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "ASPCA Pet Health Insurance",
+   "answers": 43,
+   "share": 53.8,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 80,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 8,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Embrace",
+   "answers": 37,
+   "share": 46.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Fetch",
+   "answers": 33,
+   "share": 41.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Pumpkin",
+   "answers": 32,
+   "share": 40.0,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Healthy Paws",
+   "answers": 30,
+   "share": 37.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 70,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 7,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Figo",
+   "answers": 21,
+   "share": 26.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "MetLife Pet Insurance",
+   "answers": 18,
+   "share": 22.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Nationwide",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "AKC Pet Insurance",
+   "answers": 17,
+   "share": 21.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 30
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Prudent Pet",
+   "answers": 16,
+   "share": 20.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Petplan",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ManyPets",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hartville",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Odie Pet Insurance",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wagmo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Banfield",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bivvy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Chewy CarePlus",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eusoh",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pawp",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Paws Protection",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PetFirst",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PetPartners",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Progressive Pet Insurance",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "forbes.com",
+   "answers": 34,
+   "questions": 10,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tollbit.forbes.com/advisor/insurance/best-pet-insurance",
+    "https://www.forbes.com/financial-services/best-pet-insurance/",
+    "https://www.forbes.com/advisor/pet-insurance/best-pet-insurance/",
+    "https://forbes.com/",
+    "https://www.forbes.com/advisor/pet-insurance/best-cheap-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdwallet.com",
+   "answers": 21,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nerdwallet.com/insurance/pet/best-pet-insurance-companies",
+    "https://www.nerdwallet.com/insurance/pet/cheap-pet-insurance",
+    "https://www.nerdwallet.com/insurance/pet/pet-insurance-pre-existing-conditions",
+    "https://www.nerdwallet.com/insurance/pet/hubs/pet-insurance-reviews",
+    "https://www.nerdwallet.com/insurance/pet/learn/cost-of-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usnews.com",
+   "answers": 21,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usnews.com/insurance/pet-insurance",
+    "https://www.usnews.com/insurance/pet-insurance/best-cheap-pet-insurance",
+    "https://www.usnews.com/info/blogs/press-room/articles/2026-08-13/u-s-news-world-report-announces-winners-of-the-2026-2027-pet-insurance-awards",
+    "https://www.usnews.com/insurance/pet-insurance/best-pet-insurance-for-older-dogs",
+    "https://www.usnews.com/insurance/pet-insurance/pumpkin-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cbsnews.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cbsnews.com/moneywatch/insurance/pets/",
+    "https://www.cbsnews.com/moneywatch/insurance/cats/",
+    "https://www.cbsnews.com/moneywatch/insurance/dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketwatch.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.marketwatch.com/insurance-services/pet-insurance/best-pet-insurance/",
+    "https://www.marketwatch.com/insurance-services/pet-insurance/cheap-pet-insurance/",
+    "https://www.marketwatch.com/insurance-services/pet-insurance/pet-insurance-california/",
+    "https://www.marketwatch.com/insurance-services/pet-insurance/costco-pet-insurance-review/",
+    "https://www.marketwatch.com/insurance-services/pet-insurance/senior-dogs-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneygeek.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneygeek.com/insurance/pet/best-pet-insurance/",
+    "https://www.moneygeek.com/insurance/pet/best-pet-insurance/pre-existing-conditions/",
+    "https://www.moneygeek.com/insurance/pet/cheap-pet-insurance-dogs-cats/",
+    "https://www.moneygeek.com/insurance/pet/cats/",
+    "https://www.moneygeek.com/insurance/pet/dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsj.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wsj.com/buyside/personal-finance/pet-insurance/best-pet-insurance",
+    "https://www.wsj.com/buyside/personal-finance/pet-insurance/compare-pet-insurance-quotes",
+    "https://www.wsj.com/buyside/personal-finance/pet-insurance/cheap-pet-insurance",
+    "https://www.wsj.com/buyside/personal-finance/pet-insurance/senior-dog-pet-insurance",
+    "https://www.wsj.com/buyside/personal-finance/pet-insurance/best-cat-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pawlicy.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pawlicy.com/",
+    "https://www.pawlicy.com/blog/pet-insurance-comparison/",
+    "https://www.pawlicy.com/blog/best-pet-insurance/",
+    "https://www.pawlicy.com/blog/pet-insurance-for-older-pets/",
+    "https://pawlicy.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petsdigest.com",
+   "answers": 8,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://petsdigest.com/best-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-pet-insurance/",
+    "https://www.cnbc.com/select/best-pet-insurance-pre-existing-conditions/",
+    "https://www.cnbc.com/amp/select/best-pet-insurance-pre-existing-conditions/",
+    "https://cnbc.com/",
+    "https://www.cnbc.com/select/best-cheap-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/",
+    "https://money.com/a/best-pet-insurance/",
+    "https://money.com/best-dog-insurance/",
+    "https://money.com/best-pet-insurance/?amp=true",
+    "https://money.com/how-to-buy-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "policy-wire.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://policy-wire.com/top-rated-pet-insurance-providers-for-december-2026-a-comprehensive-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 6,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/pet_insurance_company",
+    "https://www.trustpilot.com/review/fetchpet.com",
+    "https://www.trustpilot.com/review/www.petinsurance.com",
+    "https://www.trustpilot.com/review/trupanion.com",
+    "https://www.trustpilot.com/review/www.healthypawspetinsurance.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "yahoo.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://finance.yahoo.com/healthcare/articles/whats-best-pet-insurance-2026-214700464.html",
+    "https://finance.yahoo.com/personal-finance/insurance/article/cheapest-pet-insurance-191646538.html",
+    "https://finance.yahoo.com/healthcare/articles/best-pet-insurance-dogs-2026-134232773.html",
+    "https://finance.yahoo.com/personal-finance/insurance/article/best-pet-insurance-171529421.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compare.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.compare.com/pet-insurance",
+    "https://www.compare.com/pet-insurance/dogs",
+    "https://www.compare.com/pet-insurance/cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerreports.org",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumerreports.org/money/pet-insurance/best-pet-insurance-companies-a4738423520/",
+    "https://www.consumerreports.org/money/pet-insurance/best-pet-insurance-companies-a4738423520",
+    "https://www.consumerreports.org/money/pet-insurance/buying-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancecomparison.us",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://petinsurancecomparison.us/",
+    "https://petinsurancecomparison.us/best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-dog-insurance/index.php",
+    "https://www.topconsumerreviews.com/best-pet-insurance/detailed-reviews.php",
+    "https://www.topconsumerreviews.com/best-cat-insurance/index.php",
+    "https://www.topconsumerreviews.com/best-pet-insurance/index.php",
+    "https://www.topconsumerreviews.com/best-dog-insurance/detailed-reviews.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aaha.org",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aaha.org/resources/pet-insurance/how-do-i-choose-the-right-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "barkhappy.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://barkhappy.com/pet-insurance/best-pet-insurance-for-dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestmoney.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestmoney.com/pet-insurance/articles/cheap-pet-insurance",
+    "https://www.bestmoney.com/pet-insurance/compare-pets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeraffairs.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.consumeraffairs.com/pets/pets-best-insurance.html",
+    "https://www.consumeraffairs.com/pets/pet-insurance/",
+    "https://consumeraffairs.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeadvice.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.freeadvice.com/insurance/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insurify.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://insurify.com/pet-insurance/average-pet-insurance-cost/",
+    "https://insurify.com/pet-insurance/cat-insurance/",
+    "https://insurify.com/pet-insurance/companies/compare/fetch-vs-trupanion/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pet-insurance-hub.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pet-insurance-hub.com/articles/best-cat-insurance",
+    "https://pet-insurance-hub.com/articles/affordable-pet-insurance-plans",
+    "https://pet-insurance-hub.com/articles/compare-pet-insurance-for-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancebystate.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://petinsurancebystate.com/articles/best-pet-insurance-providers-2026",
+    "https://petinsurancebystate.com/providers",
+    "https://petinsurancebystate.com/articles/best-pet-insurance-for-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancereview.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.petinsurancereview.com/pet-insurance-claims-speed-comparison",
+    "https://www.petinsurancereview.com/insurers",
+    "https://www.petinsurancereview.com/insurers/pets-best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancewise.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://petinsurancewise.com/cheapest-pet-insurance/",
+    "https://petinsurancewise.com/best-pet-insurance/",
+    "https://petinsurancewise.com/best-pet-insurance-senior-cats/",
+    "https://petinsurancewise.com/best-pet-insurance-senior-dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sniffspot.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.sniffspot.com/blog/dog-enrichment/best-dog-insurance",
+    "https://sniffspot.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotpet.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://spotpet.com/commonly-asked-questions",
+    "https://spotpet.com/blog/how-pet-insurance-works/choose-the-best-pet-insurance",
+    "https://spotpet.com/pet-insurance-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestiepaws.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestiepaws.com/dog/best-pet-insurance-for-pre-existing-conditions/",
+    "https://www.bestiepaws.com/dog/akc-pet-insurance-pre-existing-conditions-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthy-pet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthy-pet.com/blogs/healthy-pet-vet-blog/top-rated-pet-insurance-for-cats-and-dogs-in-2026-best-plans-ranked-for-coverage-cost-real-world-value"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hello-pets.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hello-pets.com/pet-insurance/dogs",
+    "https://hello-pets.com/pet-insurance/senior-dogs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hepper.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://articles.hepper.com/pet-insurance-comparisons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investingandretirement.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.investingandretirement.com/guides/best-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-pet-insurance-provider-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pet-insurance-university.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pet-insurance-university.com/review_of_akc_pet_insurance.html",
+    "https://www.pet-insurance-university.com/review_of_aspca_pet_insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pethealthcareonline.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pethealthcareonline.com/best-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancegurus.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://petinsurancegurus.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurancelab.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petinsurancelab.com/best-pet-insurance/",
+    "https://petinsurancelab.com/guides/pet-insurance-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petplace.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.petplace.com/insurance/akc-pet-insurance",
+    "https://www.petplace.com/insurance/advice/pet-insurance-for-older-dogs",
+    "https://www.petplace.com/insurance/aspca-pet-health-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realvetcost.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://realvetcost.com/blog/pet-insurance-for-senior-dogs/",
+    "https://realvetcost.com/blog/pet-insurance-age-limit/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/puppy101/comments/1dvdlp6/which_pet_insurance_do_you_use_and_why_did_you/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "vetbillwise.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://vetbillwise.com/guides/best-pet-insurance",
+    "https://vetbillwise.com/guides/pet-insurance-for-multiple-pets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wildcatfamily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.wildcatfamily.com/blog/z-domestic-cats/the-11-best-pet-insurance-companies-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=w2dehMhuC3A&t=1",
+    "https://www.youtube.com/watch?v=w2dehMhuC3A&t=63",
+    "https://www.youtube.com/watch?v=WdrSfWUn4X4",
+    "https://www.youtube.com/watch?v=1rWjxff3aO4&t=755",
+    "https://www.youtube.com/watch?v=52lPKqJcQ0Y"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aboutpethealth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aboutpethealth.com/blog/best-pet-insurance-dogs-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "akc.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.akc.org/expert-advice/health/pre-existing-condition-world-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allineedformypet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.allineedformypet.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "animalia.pet",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://animalia.pet/knowledge/pet-insurance-pre-existing-conditions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "animalso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://animalso.com/how-to-choose-a-pet-insurance-plan-for-your-pet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "barklopedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.barklopedia.com/pet-insurance/us/covers/pre-existing-conditions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestguide.com/review/pumpkin-review/",
+    "https://bestguide.com/review/prudent-pet-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestreviews.net/best-cat-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mymoneywiseguide.blogspot.com/2026/12/best-pet-insurance-in-2026-lemonade-vs.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ca.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.insurance.ca.gov/01-consumers/105-type/8-pet/pet-qa.cfm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "caninebible.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.caninebible.com/pet-insurance-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "caninejournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.caninejournal.com/best-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carecredit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.carecredit.com/well-u/pet-care/how-to-choose-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "catlifedaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://catlifedaily.com/best-cat-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkmypetclaim.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://checkmypetclaim.com/learn/which-pet-insurers-cover-cured-pre-existing-conditions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumeradviser.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.consumeradviser.org/pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumersadvocate.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consumersadvocate.org/pet-insurance/the-best-dog-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumervoice.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consumervoice.org/top-dog-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dogsvets.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dogsvets.com/best-pet-insurance-policies-for-pre-existing-conditions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drfossums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://drfossums.com/vet-costs/pet-insurance-older-dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edefines.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://edefines.com/best-pet-insurance-companies-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financenavigatorpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://financenavigatorpro.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fintechessential.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.fintechessential.com/insurance/pet/best-pet-insurance-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodrx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.goodrx.com/pet-health/pets/pet-insurance-and-pre-existing-conditions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.healthline.com/health/pet-health/best-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuranceforcatanddog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://insuranceforcatanddog.com/how-to-choose-pet-insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "insuremyfur.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://insuremyfur.com/best-cat-insurance-plans/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/best-dog-insurance-companies-7098094"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifehacks.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lifehacks.io/what-to-look-out-for-in-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lovehappensmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.lovehappensmag.com/blog/2026/10/16/best-pet-insurance-for-cats-in-2026-top-7-picks-for-every-budget-and-breed/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.marketreview.com/insurance/pet/best/pre-existing-conditions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mattalderton.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.mattalderton.com/wp-content/uploads/2026/04/AARP_PetInsurance.pdf#page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyinc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://moneyinc.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/news/other/best-pet-insurance-companies-of-2026/ar-AA2iEfU7"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mypetsproduct.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.mypetsproduct.com/best-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "naic.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://content.naic.org/insurance-topics/pet-insurance?trk=article-ssr-frontend-pulse_little-text-block"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nathanwoodsdogtrainer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nathanwoodsdogtrainer.com/guides/pet-insurance-how-to-choose/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdnation.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "http://nerdnation.org/cheap-pet-insurance.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-pet-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "palmettoscoopers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.palmettoscoopers.com/post/the-top-reviewed-dog-health-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pawbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pawbench.com/blog/best-pet-insurance-plans-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pawholt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://pawholt.com/blog/best-pet-insurance-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pawinsuranceguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pawinsuranceguide.com/article/top-10-pet-insurance-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pawsguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pawsguides.com/pet-insurance-comparison-for-dogs/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petassure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.petassure.com/insuring-pet-pre-existing-condition/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petautumn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petautumn.com/cats/cat-health/the-best-pet-insurance-for-cats-in-2026-what-we-actually-found-after-testing-10-plans/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petcosthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://petcosthub.com/cheapest-pet-insurance-companies/",
+    "https://petcosthub.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petfriendlyhouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.petfriendlyhouse.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petful.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.petful.com/spotlight/pet-insurance-for-pre-existing-conditions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.petguide.com/pets/what-s-the-best-pet-insurance-in-2026-10-providers-ranked-44635627"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pethealthanswers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pethealthanswers.com/articles/pet-insurance-comparison-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsuranceinfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://petinsuranceinfo.com/plans-and-policies/choosing-a-plan"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsuranceu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.petinsuranceu.com/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petinsurecompare.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petinsurecompare.org/blog-how-to-choose-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petmaxxing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petmaxxing.com/articles/best-pet-insurance-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petmd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.petmd.com/general-health/pet-insurance-comparison-101"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petpolicyfinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://petpolicyfinance.com/finding-the-best-pet-insurance-for-cats/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petpolicypros.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petpolicypros.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petshealthhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://petshealthhub.com/guides/best-pet-insurance-for-cats/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "petstore.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://petstore.com/blogs/general-pet-care/pet-insurance-coverage-explained-what-gets-paid-what-gets-denied-and-how-to-choose-a-plan"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prnewswire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.prnewswire.com/news-releases/us-news--world-report-announces-winners-of-the-2026-2027-pet-insurance-awards-302850081.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "puppytoob.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://puppytoob.com/15-best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickpetinsurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quickpetinsurance.com/pet-insurance/coverage/pre-existing-conditions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/How-can-I-choose-the-best-pet-insurance-that-truly-covers-all-emergencies-and-chronic-conditions-for-my-dog"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "qz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://qz.com/best-pet-insurance-2026-protecting-pets-budget-us-news"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/insurance/best-pet-insurance-companies-for-cats/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selectyourcover.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://selectyourcover.com/pet-insurance/guides/best-pet-insurance-for-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartpetinsure.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.smartpetinsure.com/blog/best-pet-insurance-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "snoutdex.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://snoutdex.io/blog/best-pet-insurance-for-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/insurance/best-pet-insurance-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetop10petinsurance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thetop10petinsurance.com/best-dog-insurance/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thisoldhouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thisoldhouse.com/pets/best-pet-insurance-for-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "valuepenguin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.valuepenguin.com/pet-insurance/best-cheap-pet-insurance",
+    "https://www.valuepenguin.com/pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vetcostatlas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://vetcostatlas.com/best-pet-insurance-for-dogs-price-and-coverage-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vetlens.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vetlens.com/blog/best-pet-insurance-senior-cats"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "waggle.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.waggle.org/resource-center/options-for-pets-with-pre-existing-conditions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichpetplan.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://whichpetplan.com/best-pet-insurance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youcompare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.youcompare.com/pet-insurance-older-pets/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "financial": true
+}

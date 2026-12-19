@@ -1,0 +1,3381 @@
+{
+ "category": "time-tracking-us",
+ "title": "Time tracking software",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best time tracking software in the US right now?",
+  "Which time tracking software would you recommend for a small business, and why?",
+  "Compare the top time tracking software available in the US.",
+  "What is the best free time tracking software?",
+  "Which time tracking software is best for freelancers who bill clients by the hour?",
+  "Which time tracking software gives the best value for money?",
+  "What is the best time tracking software for hourly employees with GPS and a mobile time clock?",
+  "What should I look for when choosing time tracking software, and which ones meet those criteria?",
+  "Which time tracking software has the best customer reviews?",
+  "Which time tracking software is the easiest to use and has the best reports and integrations?"
+ ],
+ "table": [
+  {
+   "brand": "Toggl Track",
+   "answers": 71,
+   "share": 88.8,
+   "first": 31,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Clockify",
+   "answers": 69,
+   "share": 86.2,
+   "first": 30,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Harvest",
+   "answers": 54,
+   "share": 67.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 90,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 9,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "QuickBooks Time",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 40,
+    "Gemini": 50,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 4,
+    "Gemini": 5,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Jibble",
+   "answers": 34,
+   "share": 42.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 70,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 7,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Hubstaff",
+   "answers": 31,
+   "share": 38.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Timely",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Connecteam",
+   "answers": 20,
+   "share": 25.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Homebase",
+   "answers": 17,
+   "share": 21.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 40
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "ClickUp",
+   "answers": 14,
+   "share": 17.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "TimeCamp",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Time Doctor",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Everhour",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "RescueTime",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Buddy Punch",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ClockShark",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "FreshBooks",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "monday.com",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Insightful",
+   "answers": 5,
+   "share": 6.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kimai",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Paymo",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rize",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ActivityWatch",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bonsai",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Deputy",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "OnTheClock",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "My Hours",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": false,
+   "rank_label": "27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "busybusy",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Timeero",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WebWork",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "When I Work",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Workyard",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": true,
+   "rank_label": "=28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "actiTIME",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Clockk",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DeskTime",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Teamwork.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Timesheets.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "WakaTime",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "7shifts",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ActivTrak",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Apploye",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Atto",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ManicTime",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Memtime",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Monitask",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Replicon",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Scoro",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Teramind",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tick",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Timeneye",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Timeular",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Timing",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TMetric",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Traqq",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoho Projects",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 39,
+   "tied": true,
+   "rank_label": "=39",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "capterra.com",
+   "answers": 19,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/resources/best-time-tracking-software-reviews-analysis/",
+    "https://www.capterra.com/resources/best-free-time-tracking-software-reviews-analysis/",
+    "https://www.capterra.com/time-tracking-software/",
+    "https://www.capterra.com/time-tracking-software/s/free/",
+    "https://www.capterra.com/time-tracking-software/trending-topics/which-time-tracking-software-uses-gps-and-geofencing-so-field-crews-can-only-clock-in-at/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 17,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 12,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-time-tracking-software",
+    "https://toolradar.com/best/time-tracking/for/small-business",
+    "https://toolradar.com/guides/cheapest-time-tracking-software",
+    "https://toolradar.com/guides/best-free-time-tracking-apps",
+    "https://toolradar.com/best/time-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-time-tracking-apps/",
+    "https://zapier.com/blog/free-timesheet-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-time-tracking-software",
+    "https://dupple.com/learn/best-time-and-attendance-software",
+    "https://dupple.com/learn/best-free-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-time-tracking-software/",
+    "https://www.forbes.com/advisor/business/software/free-time-tracking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/time-tracking-software",
+    "https://learn.g2.com/best-time-tracking-software",
+    "https://www.g2.com/categories/time-attendance",
+    "https://www.g2.com/categories/time-tracking-software/featured",
+    "https://www.g2.com/products/timely-time-tracking/reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "timesheet.io",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://timesheet.io/en/blog/best-time-tracking-software",
+    "https://timesheet.io/en/blog/best-time-tracking-apps-freelancers",
+    "https://timesheet.io/en/blog/best-time-tracking-apps-teams",
+    "https://timesheet.io/en/blog/best-free-time-tracking-apps",
+    "https://timesheet.io/en/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackingtime.co",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trackingtime.co/time-tracking-software/best-time-tracking-software.html",
+    "https://trackingtime.co/timesheet-software/best-timesheet-software.html",
+    "https://trackingtime.co/time-attendance-software/best-time-attendance-software.html",
+    "https://trackingtime.co/time-tracking-software/how-to-choose-time-tracking-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/time-tracking-software/",
+    "https://www.itechguides.com/12-best-gps-employee-tracking-apps-for-android-ios-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/productivity/comments/tcfmat/best_time_tracker/",
+    "https://www.reddit.com/r/ProductivityApps/comments/1mego8h/reviewed_15_timesheet_software_check_whats_best/",
+    "https://www.reddit.com/r/TimeTrackingSoftware/comments/1rzhcb8/whats_the_best_time_tracker_for_freelancers_who/",
+    "https://www.reddit.com/r/TimeTrackingSoftware/comments/1v1pu1k/whats_the_best_time_tracking_software_youve/",
+    "https://www.reddit.com/r/ProductivityApps/comments/1kn3s41/i_tested_5_free_time_tracking_tools_so_you_dont/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/",
+    "https://thedigitalprojectmanager.com/tools/best-free-time-tracking-software/",
+    "https://thedigitalprojectmanager.com/tools/best-time-tracking-software-for-small-business/",
+    "https://thedigitalprojectmanager.com/tools/enterprise-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebusinessdive.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thebusinessdive.com/time-tracking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "b2breviews.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.b2breviews.com/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bamboohr.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bamboohr.com/blog/best-employee-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/employee-time-clock/",
+    "https://fitsmallbusiness.com/free-time-tracking-software/",
+    "https://fitsmallbusiness.com/best-employee-time-tracking-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "greta.sh",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.greta.sh/blog/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hivedesk.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hivedesk.com/cheapest-time-tracking-software",
+    "https://www.hivedesk.com/blog/top-features-time-tracking-software/",
+    "https://www.hivedesk.com/blog/time-tracking/top-features-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reflow.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reflow.ai/blog/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/employee-timesheet-software-for-small-business/",
+    "https://saascritique.com/best/time-tracking-software/",
+    "https://saascritique.com/best/time-clock-apps-for-hourly-employees/",
+    "https://saascritique.com/best/project-time-tracking-with-billing/",
+    "https://saascritique.com/best/employee-monitoring-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackeyflow.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://trackeyflow.com/time-tracking-software/",
+    "https://trackeyflow.com/time-tracking-software/pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/time-tracking-and-productivity-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wrike.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wrike.com/blog/best-time-tracking-software-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=XMBtung9PJo",
+    "https://www.youtube.com/watch?v=pqEi6xW20rY",
+    "https://www.youtube.com/watch?v=viKn5V5Ipnw&vl=en",
+    "https://www.youtube.com/watch?v=6vXcVt2bc2Q&vl=en",
+    "https://www.youtube.com/watch?v=ROIhCPqhnbw&t=262"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "beltstack.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.beltstack.com/time-tracking/best-time-tracking-software",
+    "https://www.beltstack.com/time-tracking/best-for/freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfirms.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.bestfirms.org/best-time-tracking-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestforbusiness.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestforbusiness.org/time-tracking/10-best-time-tracking-apps-for-small-business/",
+    "https://bestforbusiness.org/time-tracking/complete-guide-to-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chronoid.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.chronoid.app/blog/best-time-tracking-software-small-business",
+    "https://www.chronoid.app/blog/best-free-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "employee-monitoring.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.employee-monitoring.net/compare/employee-monitoring-software-reviews-2026",
+    "https://www.employee-monitoring.net/compare/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financial-cents.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://financial-cents.com/resources/articles/time-tracking-software-for-accountants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firsthr.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://firsthr.app/compare/time-tracking/time-tracking-software-for-small-business",
+    "https://firsthr.app/compare/time-tracking/free-time-tracking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gettimen.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gettimen.com/articles/time-tracking-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodlisticle.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://goodlisticle.com/blog/time-tracking-software-for-small-business",
+    "https://goodlisticle.com/blog/remote-time-tracking-software-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/time-clock-software",
+    "https://www.guideflow.com/blog/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrstacksolutions.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hrstacksolutions.com/blog/best-time-tracking-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-timekeeping-software-for-small-business/",
+    "https://www.itserva.com/blog/best-timesheet-software-for-small-business/",
+    "https://www.itserva.com/blog/best-time-tracking-software-for-employees/",
+    "https://www.itserva.com/blog/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noon.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.noon.ai/blog/articles/292-top-10-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orangehrm.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://orangehrm.com/resources/blog/best-time-and-attendance-software-for-small-businesses",
+    "https://orangehrm.com/resources/blog/best-time-and-attendance-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quillforms.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quillforms.com/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "research.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://research.com/software/time-management-software-for-small-business",
+    "https://research.com/software/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/time-attendance/best-time-tracking-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ruam.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ruam.ai/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascompared.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saascompared.io/blog/best-time-tracking-software-2026/",
+    "https://saascompared.io/blog/best-time-tracking-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sandtime.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sandtime.io/blog/best-time-tracking-apps-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/project-management/time-tracking-comparison/",
+    "https://www.softwareadvice.com/time-tracking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/time-tracking/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackfyi.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.stackfyi.com/guides/toggl-vs-clockify-vs-harvest-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stacknpilot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stacknpilot.com/articles/7-best-time-tracking-software-for-small-business-2026-real-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theinterregnum.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://theinterregnum.net/software-advice/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timodesk.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://timodesk.com/blog/top-10-best-time-tracking-software",
+    "https://timodesk.com/blog/top-time-tracking-tools-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "weekplan.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://weekplan.net/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wizbrand.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wizbrand.com/tutorials/top-10-time-tracking-software-features-pros-cons-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agiled.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://agiled.app/blog/best-time-tracking-software-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigrow.gg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aigrow.gg/index/time-tracking/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apps365.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.apps365.com/blog/time-tracking-software-features/",
+    "https://www.apps365.com/blog/time-tracking-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "astrolinks.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://astrolinks.org/blog/freelancing/best-time-tracking-apps-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ayyes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ayyes.com/blog/choose-the-best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesscollective.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://businesscollective.com/9-best-saas-products-for-tracking-billable-hours/index.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buyersprint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://buyersprint.com/2025/12/10/time-tracking-2025-free-vs-paid-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/editions/2026-11/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickfast.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clickfast.io/blog/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clockit.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://get.clockit.io/compare/connecteam-vs-homebase"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crazehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.crazehq.com/blog/time-tracking-software-features"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creativebits.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://creativebits.us/blog/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "darwinbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.darwinbox.com/blog/best-time-attendance-software-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deelo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.deelo.ai/blog/best-time-tracking-software-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devnitys.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://devnitys.com/blog/best-free-time-tracking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltaskcompass.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://digitaltaskcompass.com/best-time-tracking-apps-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dmstack.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dmstack.io/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "due.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://due.com/10-time-tracking-apps-to-help-freelancers-maximize-productivity-and-profitability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-time-tracking-software-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facetedmediamagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://facetedmediamagazine.com/best-time-tracking-invoicing-tools-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flexytime.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://flexytime.com/blog/time-tracking-software-in-2026-8-time-tracking-tools-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeinsteadof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freeinsteadof.com/blog/free-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekyexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://geekyexpert.com/research/best-employee-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidingdecisions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.guidingdecisions.com/what-is-the-best-time-tracking-software-top-10-solutions-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/how-to/track-employee-hours"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hellotime.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hellotime.ai/guides/how-to-choose-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helpcompare.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://helpcompare.com/time-tracking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrglassapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hrglassapp.com/best-time-tracking-apps-for-small-teams-on-a-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrpresso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hrpresso.com/reviews/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/free-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "layer3labs.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.layer3labs.io/guides/clockify-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/free-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "livetecs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://livetecs.com/blog/best-time-tracking-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-time-tracking-software-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobileappdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobileappdaily.com/products/time-management-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neurolaunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://neurolaunch.com/rescuetime-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nextbillion.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nextbillion.ai/feeds/blog/time-clock-software-gps-geofencing-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nicecoder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.nicecoder.com/blog/best-time-tracking-apps-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "officeclip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.officeclip.com/blog/post/top-10-features-a-time-tracking-software-must-have"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ones.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ones.com/blog/9-free-pm-time-tracking-apps-no-cost-picks-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orangehrmlive.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.orangehrmlive.com/resources/blog/best-time-and-attendance-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paylocity.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.paylocity.com/why-paylocity/compare/lists/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pcmag.com/news/5-things-to-consider-when-choosing-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peoplemanagingpeople.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://peoplemanagingpeople.com/tools/best-employee-time-clock-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-free-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "projectcor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://live.projectcor.com/blog/time-tracking-methods-ranked-from-worst-to-best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purist.online",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.purist.online/pages/blog/toggl-vs-harvest-vs-clockify-vs-hubstaff-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qandle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.qandle.com/blog/key-features-to-look-for-in-a-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-cheap-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remoteweek.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.remoteweek.io/blog/time-tracking-apps-for-freelancers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rippling.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.rippling.com/en-IN/blog/time-and-attendance-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasayer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saasayer.com/comparisons/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saasranked.com/best/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasverdicts.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saasverdicts.com/best-time-tracking-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.selecthub.com/time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbizfinancetools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smallbizfinancetools.com/best-time-tracking-software-for-small-business-owners-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softguide.com/software/time-recording/articles/time-tracking-software-selecting-what-companies-should-pay-attention-to"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "staffic.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://staffic.io/blog/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tcpsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tcpsoftware.com/articles/best-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teambridge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.teambridge.com/product/time-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techimply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techimply.com/blog/guide-to-choosing-best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechblog.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thetechblog.org/time-tracking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tickin.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tickin.pro/blog/best-free-time-tracking-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timechamp.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.timechamp.io/blogs/how-to-choose-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timeeting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://timeeting.com/employee-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timesolv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.timesolv.com/resources/blog/best-choices-time-tracking-software-increases-billable-hours/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timetackle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.timetackle.com/free-time-tracking-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/time-tracking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-productivity-tracker-for-freelancers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolscase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://timetracker.toolscase.com/guides/how-to-choose-time-tracking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topbizguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topbizguides.com/hiring-people/best-time-clocks-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tracklabs.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.tracklabs.in/blog/top-5-features-to-look-for-in-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viralmarketinglab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.viralmarketinglab.com/blog/best-time-tracking-apps-in-2026-what-actually-gets-used-vs.-what-gets-abandoned"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://work-management.org/productivity-tools/best-time-tracking-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workflowautomation.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://workflowautomation.net/guides/best-time-tracking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workintelhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://workintelhub.com/tools/best-time-tracking-software",
+    "https://workintelhub.com/blogs/time-tracking-software-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspace.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://workspace.google.com/marketplace/app/trackingtime/438303160091"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

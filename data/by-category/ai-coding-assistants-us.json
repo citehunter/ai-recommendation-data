@@ -1,0 +1,3367 @@
+{
+ "category": "ai-coding-assistants-us",
+ "title": "AI coding assistants",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best AI coding assistants in the US right now?",
+  "Which AI coding assistant would you recommend for a professional developer, and why?",
+  "Compare the top AI coding assistants available in the US.",
+  "What is the best free AI coding assistant?",
+  "Which AI coding assistant is best for beginners learning to code?",
+  "Which AI coding assistants gives the best value for money?",
+  "What is the best AI coding assistant for large codebases and teams?",
+  "What should I look for when choosing AI coding assistants, and which ones meet those criteria?",
+  "Which AI coding assistants have the best customer reviews?",
+  "Which AI coding assistant has the most accurate suggestions and the best privacy controls?"
+ ],
+ "table": [
+  {
+   "brand": "GitHub Copilot",
+   "answers": 79,
+   "share": 98.8,
+   "first": 38,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Cursor",
+   "answers": 70,
+   "share": 87.5,
+   "first": 18,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Claude Code",
+   "answers": 56,
+   "share": 70.0,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Tabnine",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 70,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 7,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Windsurf",
+   "answers": 34,
+   "share": 42.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "OpenAI Codex",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 30
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Cline",
+   "answers": 28,
+   "share": 35.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Amazon Q Developer",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 70,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 7,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "ChatGPT",
+   "answers": 24,
+   "share": 30.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Aider",
+   "answers": 22,
+   "share": 27.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Gemini Code Assist",
+   "answers": 22,
+   "share": 27.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 60,
+    "Gemini": 0,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": true,
+   "rank_label": "=10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 6,
+    "Gemini": 0,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "JetBrains AI Assistant",
+   "answers": 20,
+   "share": 25.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Sourcegraph Cody",
+   "answers": 15,
+   "share": 18.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Replit AI",
+   "answers": 14,
+   "share": 17.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Devin",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Continue.dev",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Grok Build",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 90,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 9,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Google Antigravity",
+   "answers": 11,
+   "share": 13.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Augment Code",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Roo Code",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kiro",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Qodo",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zed",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": false,
+   "rank_label": "23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "OpenCode",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Supermaven",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bolt",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "v0",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lovable",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 28,
+   "tied": false,
+   "rank_label": "28",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Blackbox AI",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Phind",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 29,
+   "tied": true,
+   "rank_label": "=29",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "theairankings.com",
+   "answers": 11,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-for-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/code-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/ai-coding-tools/",
+    "https://zapier.com/blog/claude-vs-chatgpt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/tyson_cung/i-tested-5-ai-coding-assistants-in-2026-heres-my-honest-ranking-2eg3",
+    "https://dev.to/raju-mandal/six-ai-coding-agents-worth-your-time-in-2026-and-how-to-pick-one-1408",
+    "https://dev.to/x0v2xnoe/ai-coding-tools-for-everyday-development-5-tools-compared-for-2026-4e0",
+    "https://dev.to/guideaitools/best-ai-coding-assistants-and-how-a-developer-should-pick-one-1m92",
+    "https://dev.to/kaviyarasu-viswanath/how-to-choose-an-ai-coding-assistant-in-2026-a-workflow-first-checklist-3paa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 6,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-ai-coding-assistants",
+    "https://vendor.g2.com/categories/ai-coding-assistants",
+    "https://www.g2.com/categories/ai-coding-assistants?order=popular&amp%3Bpage=2",
+    "https://www.g2.com/categories/ai-code-generation",
+    "https://g2.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-free-ai-coding-agents",
+    "https://emergent.sh/learn/best-ai-coding-assistant",
+    "https://emergent.sh/learn/best-ai-coding-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/learnprogramming/comments/1eblmns/best_ai_for_learning_coding/",
+    "https://www.reddit.com/r/LocalLLaMA/comments/1nhx3jp/whats_the_most_costeffective_and_best_ai_model/",
+    "https://www.reddit.com/r/GithubCopilot/comments/1u95cce/which_ai_coding_assistant_are_developers_actually/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "thesys.dev",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.thesys.dev/blogs/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daily.dev",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://daily.dev/blog/best-free-ai-coding-tools-no-credit-card-required/",
+    "https://daily.dev/blog/ai-coding-tools-cost-cursor-vs-copilot-vs-claude-code-pricing/",
+    "https://daily.dev/blog/best-ai-coding-assistants-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devtoolsreview.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://devtoolsreview.com/best-for/best-ai-coding-tools-beginners/",
+    "https://devtoolsreview.com/best-for/ai-coding-tools-complete-guide-2026/",
+    "https://devtoolsreview.com/pricing/ai-coding-tools-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onelittleweb.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://onelittleweb.com/top-tools/ai-coding-assistant-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pecollective.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pecollective.com/tools/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=zqiYTXiQq-0",
+    "https://www.youtube.com/watch?v=p67d9L8RRs4",
+    "https://www.youtube.com/shorts/MQDsfLpdeO4",
+    "https://www.youtube.com/watch?v=NAWcnIebQ-o&t=1112",
+    "https://www.youtube.com/watch?v=eS-7r6R6CHo&vl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-ai-coding-assistant/",
+    "https://aicomparison.ai/best-ai-chatbot-for-coding/",
+    "https://aicomparison.ai/ai-coding-tools-pricing-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimlapi.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aimlapi.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiplantracker.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiplantracker.com/best/cheapest-ai-coding-assistant/",
+    "https://aiplantracker.com/compare/best-free-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitheresa.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aitheresa.ai/blog/best-ai-for-code/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "angularminds.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.angularminds.com/blog/best-ai-for-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "anthropic.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www-cdn.anthropic.com/files/4zrzovbb/website/34783bca828d7fa331f515ced26f1c9232151b2c.pdf#page=7",
+    "https://www-cdn.anthropic.com/58284b19e702b49db9302d5b6f135ad8871e7658.pdf#page=9"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collabnix.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://collabnix.com/claude-code-vs-cursor-vs-github-copilot-the-ultimate-ai-coding-tool-comparison-2026/",
+    "https://collabnix.com/the-best-ai-coding-agents-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "futurepedia.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.futurepedia.io/ai-tools/code-assistant/best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "github.io",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://devopstales.github.io/ai/ai-coding-ides-comparison/",
+    "https://baeseokjae.github.io/posts/ai-coding-tool-data-privacy-comparison-2026/",
+    "https://scriptxeno.github.io/posts/best-ai-coding-assistants-2026-tested-and-ranked/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nxcode.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nxcode.io/resources/news/cursor-vs-claude-code-vs-github-copilot-2026-ultimate-comparison",
+    "https://www.nxcode.io/resources/news/ai-coding-tools-pricing-comparison-2026",
+    "https://www.nxcode.io/resources/news/best-free-ai-coding-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remova.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.remova.org/blog/best-ai-for-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/ai-tools/best-ai-coding-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tembo.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tembo.io/blog/best-ai-for-coding",
+    "https://www.tembo.io/blog/top-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebenchmarklab.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thebenchmarklab.com/best-ai-coding-assistants",
+    "https://thebenchmarklab.com/best-ai-coding-assistants-free",
+    "https://thebenchmarklab.com/best-ai-coding-assistants-for-large-codebases",
+    "https://thebenchmarklab.com/best-ai-coding-assistants-for-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "admix.software",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://admix.software/blog/best-free-ai-coding-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aidatahub.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.aidatahub.io/best/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiskillsagents.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiskillsagents.com/blog/how-to-choose-an-ai-coding-assistant",
+    "https://aiskillsagents.com/best-ai-tools/coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivaultblog.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aivaultblog.com/blog/top-ai-coding-assistants-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "askeygeek.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.askeygeek.com/best-ai-coding-tools-for-developers-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "benchleader.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.benchleader.com/leaderboards/best/coding",
+    "https://www.benchleader.com/benchmarks/coding",
+    "https://www.benchleader.com/best/llm-for-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bratgen.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bratgen.io/best-ai-coding-assistants-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codeintelligently.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://codeintelligently.com/blog/ai-coding-assistants-large-codebases"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coherentlab.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.coherentlab.com/blog/ai-coding-tools-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docs.cloud.google.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://docs.cloud.google.com/gemini/docs/codeassist/sunset?hl=en",
+    "https://docs.cloud.google.com/gemini/docs/codeassist/code-overview?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dynalord.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dynalord.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabricate.build",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabricate.build/best/ai-code-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "faros.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.faros.ai/blog/best-ai-coding-agents-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fast.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fast.io/resources/ai-assistant-for-developers-2026/",
+    "https://fast.io/resources/best-ai-for-coding-free-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "future-stack-reviews.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://future-stack-reviews.com/best-ai-coding-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getunblocked.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://getunblocked.com/blog/best-ai-coding-agents-large-codebases/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/ai-coding-assistants/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kdnuggets.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kdnuggets.com/7-best-ai-coding-plans-for-10-or-less-in-2026",
+    "https://www.kdnuggets.com/top-5-ai-coding-assistants-you-must-try"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketaiguide.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketaiguide.com/best/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prompttoprod.app",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://prompttoprod.app/best/free-ai-coding-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rinzara.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rinzara.com/articles/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simular.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.simular.ai/alternatives/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/cheapest-ai-coding-assistants",
+    "https://toolradar.com/statistics/ai-coding",
+    "https://toolradar.com/reports/ai-coding-assistants-statistics",
+    "https://toolradar.com/guides/best-ai-code-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trendingaitools.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trendingaitools.com/best-ai-code-completion-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acceptallhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://acceptallhq.com/pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "agively.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://agively.com/resources/blog/cursor-vs-github-copilot-vs-claude/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-best.deals",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ai-best.deals/blog/how-to-choose-an-ai-coding-assistant-buyers-checklist"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-plaza.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ai-plaza.io/blog/2026-top-5-ai-coding-assistants-ranked-for-developer-productivity-and-real-world-impact"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicodingdir.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicodingdir.com/blog/best-ai-coding-assistants-beginners-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiengineerinsights.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiengineerinsights.com/blog/best-ai-coding-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiforeverytask.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiforeverytask.com/ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiintelreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aiintelreport.com/ai-agents/best-ai-coding-assistants-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimodelscompared.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aimodelscompared.com/ai-coding-assistant-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aireviewrating.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aireviewrating.com/articles/best-ai-coding-assistants-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aistackwise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aistackwise.com/guides/cheapest-ai-coding-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolindex.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aitoolindex.org/free/ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolstutorial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aitoolstutorial.com/ai-tools/ai-coding-assistants-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitopkit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aitopkit.com/articles/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "akash-deep.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.akash-deep.com/blog/ai-coding-assistants-showdown"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "allaipedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.allaipedia.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alloq.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://alloq.digital/en/blog/best-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "andrew.ooo",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://andrew.ooo/answers/best-ai-coding-assistant-for-large-codebases-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arc.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://arc.dev/employer-blog/cursor-vs-copilot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arxiv.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://arxiv.org/abs/2602.08915"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asianefficiency.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.asianefficiency.com/technology/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asiridev.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://asiridev.com/best-ai-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atifsiddique.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://atifsiddique.com/blog/claude-code-vs-cursor-vs-github-copilot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ax-sentinel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ax-sentinel.com/blog/ai-data-retention-policies-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ayautomate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.ayautomate.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "azumo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://azumo.com/custom-software-development/ai-native-handbook/how-to-choose-the-right-ai-coding-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beginnerstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://beginnerstack.com/best-ai-coding-assistants-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beingaiready.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://beingaiready.com/blog/best-ai-coding-assistants-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestai.com/research/ai-coding-assistants-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestaicodetools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestaicodetools.com/blog/how-to-choose-an-ai-coding-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestaitoolrank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestaitoolrank.com/reviews/best-ai-coding-tools-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best-free-ai-coding-assistants-free-tiers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestreviews.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bestreviews.net/best-ai-coding-agents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "better-design.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://better-design.com/blog/best-ai-for-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bipinz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bipinz.com/blog/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bluehost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.bluehost.com/blog/best-ai-coding-assistant-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "briangershon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.briangershon.com/blog/securing-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildjury.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://buildjury.com/use-cases/coding-in-existing-codebase/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://clickup.com/blog/ai-code-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coderfile.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://coderfile.io/blog/best-free-ai-code-assistants-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codmaker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.codmaker.com/blog/ai-code-completion-enterprise-checklist"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "computersoftwaretoday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://computersoftwaretoday.com/ai-coding-assistants-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "convly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://convly.ai/best-ai-for-coding-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coworker.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coworker.ai/blog/best-ai-for-coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cybernock.com/categories/ai-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dancumberlandlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://dancumberlandlabs.com/blog/best-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "data-unplugged.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.data-unplugged.de/en/blog/ai-coding-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deepai.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://deepai.org/chat/ai-code"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://desinance.com/ai/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "developerproductivitytools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://developerproductivitytools.com/free-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "direct2app.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.direct2app.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docodehere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://docodehere.com/editors-and-ai-coding/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "educba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.educba.com/ai-coding-agent/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "embeddings.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://embeddings.au/ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/top-assistants-that-offer-real-time-suggestions-for-cleaner-code/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "findyouragent.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://findyouragent.ai/blog/best-ai-coding-agents-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firecrawl.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.firecrawl.dev/blog/best-ai-coding-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstpagesage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://firstpagesage.com/seo-blog/which-ai-is-best-for-coding-and-vibe-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "five.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.five.reviews/ai-tools/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fone.tips",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fone.tips/best-ai-for-coding/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frankx.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.frankx.ai/blog/best-ai-coding-tools-for-beginners-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeapihub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://freeapihub.com/blog/best-free-ai-coding-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freetierfinder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://freetierfinder.com/compare/best-free-ai-coding-tools",
+    "https://freetierfinder.com/guides/free-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frontendmentor.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.frontendmentor.io/articles/ai-coding-assistants-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/ai-coding-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guru99.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guru99.com/best-ai-coding-assistant-tools.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "havenwulf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://havenwulf.com/i-spent-6-months-testing-ai-code-assistants-github-copilot-vs-cursor-vs-tabnine-performance-breakdown/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "havoptic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.havoptic.com/blog/enterprise-buyers-guide-october-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hireskillr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hireskillr.com/blog/best-ai-coding-agents-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "huby.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://huby.ai/leaderboard/coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-enterprise-ai-code-assistant-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jaketechlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://jaketechlab.com/ai-coding-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "johal.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://johal.in/2026-benchmark-15-ai-coding-assistants-ranked-accuracy-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "labfin.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://labfin.org/best-ai-for-coding-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lobsterone.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lobsterone.ai/blog/privacy-first-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localalternative.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.localalternative.io/categories/code-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masaischool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.masaischool.com/resources/tools/free-ai-coding-assistants",
+    "https://www.masaischool.com/resources/tools/free-ai-coding-agents"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maxtdesign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://maxtdesign.com/learn/ai-tools/best-ai-code-assistant-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://learn.microsoft.com/en-us/visualstudio/ide/copilot-free-plan?view=visualstudio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindstudio.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.mindstudio.ai/blog/best-ai-code-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "needanai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://needanai.com/blog/choosing-right-ai-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nhimg.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nhimg.org/ai-coding-assistant-buyers-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oobeya.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://oobeya.io/blog/complete-developers-guide-to-ai-coding-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openmel.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.openmel.dev/learn/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcealternatives.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.opensourcealternatives.to/blog/best-open-source-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opentools.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://opentools.ai/resources/github-copilot-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orange.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://orange.reviews/ai-tools/best-ai-coding-assistant/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickyour-ai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pickyour-ai.com/blog/best-ai-coding-assistants-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plugroute.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://plugroute.com/best-ai-coding-assistants-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "polarison.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://polarison.com/coding-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.privacyon.com/blog/privacy-risks-of-ai-code-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quasa.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://quasa.io/video/tabnine-review-private-powerful-ai-for-developers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quvir.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.quvir.com/2026/05/cursor-3-vs-claude-code-vs-github.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankgrids.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankgrids.com/guides/how-to-choose-an-ai-coding-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "revoyant.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.revoyant.com/compare/github-copilot-vs-sourcegraph-cody"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ryzlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://learn.ryzlabs.com/ai-coding-assistants/10-key-features-to-look-for-in-ai-coding-assistants-in-2026",
+    "https://learn.ryzlabs.com/ai-coding-assistants/10-essential-features-to-look-for-in-ai-coding-assistants-for-2026",
+    "https://learn.ryzlabs.com/ai-coding-assistants/5-essential-tips-for-choosing-the-right-ai-coding-assistant-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saasproven.com/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saastrials.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saastrials.com/guides/free-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safeguard.sh",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://safeguard.sh/resources/blog/ai-coding-assistant-security-buyer-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sandbase.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.sandbase.ai/best-ai-coding-assistants-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scoredsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scoredsaas.com/best/ai-coding-assistant-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scrimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://scrimba.com/articles/best-ai-coding-assistants-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scriptandtools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://scriptandtools.com/blogs/10-ai-coding-assistants-for-developers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sdtimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sdtimes.com/ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "secondtalent.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.secondtalent.com/resources/ai-coding-agents-for-coding-and-app-development/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securetom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://securetom.com/blog/ai-coding-assistant-security-enterprise-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitepoint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.sitepoint.com/claude-code-vs-cursor-vs-copilot-the-2026-developer-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skillscouter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://skillscouter.com/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stealthcloud.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stealthcloud.ai/comparisons/github-copilot-vs-local-ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stork.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stork.ai/blog/best-ai-coding-assistant-large-codebases-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stratilyze.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stratilyze.com/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "strideaiacademy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://strideaiacademy.com/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "substack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiproductweekly.substack.com/p/best-ai-coding-assistant-2026-we"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sysart.consulting",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sysart.consulting/insights/ai-coding-agents-enterprise/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tech-insider.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tech-insider.org/best-ai-coding-assistants-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techiexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techiexpert.com/best-ai-coding-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ai-future.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://the-ai-future.com/tools/free-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thectoclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thectoclub.com/tools/best-ai-code-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeditorial.news",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theeditorial.news/ai-tools/github-copilot-vs-cursor-vs-claude-code-vs-codeium-vs-tabnine-bug-fix-speed-refactor-accuracy-an-mozddmrb"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thereisaitoolforthat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thereisaitoolforthat.com/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesoftwarescout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thesoftwarescout.com/github-copilot-vs-codeium-2026-which-free-ai-coding-assistant-wins/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tiktok.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tiktok.com/@mattpaige68/video/7458724342436793643"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "timesofai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.timesofai.com/top-ai-tools/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timtis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.timtis.com/blog/the-best-ai-coding-assistant-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolcenter.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.toolcenter.ai/en/articles/best-free-ai-coding-assistant-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolchase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolchase.com/blog/best-ai-coding-assistants-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "treq.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://treq.dev/compare/best-ai-coding-assistants/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "verdent.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.verdent.ai/guides/best-ai-coding-assistant-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "voidsyntax.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://voidsyntax.com/blog/claude-code-vs-cursor-vs-github-copilot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "what-will.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://what-will.ai/blog/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatiswhat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://whatiswhat.ai/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whitespacesolutions.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.whitespacesolutions.ai/content/best-ai-coding-assistant"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "witho2.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://witho2.com/ai/best-ai-coding-assistant-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zemith.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.zemith.com/blogs/best-ai-coding-assistants"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zenfixai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zenfixai.com/best-ai-tools-for/coding"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zonetechify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zonetechify.com/blog/best-ai-coding-assistant-for-beginners-2026"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

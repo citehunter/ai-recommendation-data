@@ -1,0 +1,2491 @@
+{
+ "category": "video-conferencing-software-us",
+ "title": "Video conferencing software",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 79,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 9,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best video conferencing software in the US right now?",
+  "Which video conferencing software would you recommend for a small business, and why?",
+  "Compare the top video conferencing software available in the US.",
+  "What is the best free video conferencing software?",
+  "Which video conferencing software is best for webinars and large meetings?",
+  "Which video conferencing software gives the best value for money?",
+  "What is the best video conferencing software for remote teams?",
+  "What should I look for when choosing video conferencing software, and which ones meet those criteria?",
+  "Which video conferencing software have the best customer reviews?",
+  "Which video conferencing software has the best video quality and security?"
+ ],
+ "table": [
+  {
+   "brand": "Zoom",
+   "answers": 77,
+   "share": 97.5,
+   "first": 49,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 89,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Microsoft Teams",
+   "answers": 75,
+   "share": 94.9,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 78,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Google Meet",
+   "answers": 69,
+   "share": 87.3,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 89,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Webex",
+   "answers": 62,
+   "share": 78.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 67,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Jitsi Meet",
+   "answers": 33,
+   "share": 41.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 44,
+    "Grok": 70,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "RingCentral Video",
+   "answers": 21,
+   "share": 26.6,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 33,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "GoToMeeting",
+   "answers": 19,
+   "share": 24.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 22,
+    "Grok": 30,
+    "Perplexity": 40
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Whereby",
+   "answers": 19,
+   "share": 24.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 44,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 4,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Zoho Meeting",
+   "answers": 18,
+   "share": 22.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 56,
+    "Grok": 30,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 3,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Dialpad Meetings",
+   "answers": 9,
+   "share": 11.4,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 11,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Livestorm",
+   "answers": 7,
+   "share": 8.9,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 22,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Slack Huddles",
+   "answers": 6,
+   "share": 7.6,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Riverside",
+   "answers": 4,
+   "share": 5.1,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Discord",
+   "answers": 4,
+   "share": 5.1,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ClickMeeting",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 11,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Demio",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pexip",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FaceTime",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skype",
+   "answers": 1,
+   "share": 1.3,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "8x8 Meet",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BlueJeans",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lifesize",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pumble",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "StreamYard",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tandem",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Vonage Meetings",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 20,
+   "questions": 10,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-video-conferencing-software",
+    "https://uk.pcmag.com/video-conferencing-software/9067/the-best-video-conferencing-software",
+    "https://me.pcmag.com/en/video-conferencing-software/14388/the-best-video-conferencing-software-for-2023",
+    "https://www.pcmag.com/reviews/categories/communications",
+    "https://www.pcmag.com/categories/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 16,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-video-conferencing-apps/",
+    "https://zapier.com/blog/best-webinar-software/",
+    "https://zapier.com/blog/google-meet-vs-zoom/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 13,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/video-conferencing",
+    "https://learn.g2.com/best-video-conferencing-software",
+    "https://www.g2.com/categories/video-conferencing/small-business",
+    "https://learn.g2.com/free-video-conferencing-software-for-remote-teams",
+    "https://www.g2.com/categories/best-video-conferencing-software/free?category_id=best-video-conferencing-software&order=g2_score"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "getomnichannel.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Grok"
+   ],
+   "urls": [
+    "https://getomnichannel.com/video-conferencing/best-video-conferencing-software/",
+    "https://getomnichannel.com/video-conferencing/getomnichannel-best-video-conferencing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-video-conferencing-software",
+    "https://toolradar.com/statistics/video-conferencing",
+    "https://toolradar.com/best/video-conferencing/for/small-business",
+    "https://toolradar.com/guides/best-free-video-conferencing-software",
+    "https://toolradar.com/tools/for/remote"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/video-conferencing-software/",
+    "https://www.itechguides.com/best/webinar-software/",
+    "https://www.itechguides.com/best/video-communications-software/",
+    "https://www.itechguides.com/the-best-video-conferencing-software-weve-tested-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=HNxry5ILPD8",
+    "https://www.youtube.com/shorts/lzFu-9VxXeI",
+    "https://www.youtube.com/watch?v=b9Sq0_4F6ps&vl=en&t=3",
+    "https://www.youtube.com/watch?v=sLCezPHf2Gw",
+    "https://www.youtube.com/watch?v=zTOtRCA2WCI"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "insighttechtalk.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://insighttechtalk.com/business-software/zoom-vs-google-meet-vs-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vibe.us",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://vibe.us/blog/best-video-conferencing-apps/",
+    "https://vibe.us/blog/best-video-conferencing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-video-conferencing-software/",
+    "https://tollbit.forbes.com/advisor/business/software/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "meetrix.io",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://meetrix.io/blogs/top-10-video-conferencing-tools-2026/",
+    "https://meetrix.io/blogs/secure-video-conferencing-tools-review-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "secumeet.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://secumeet.com/reviews/top-video-conference-tools",
+    "https://secumeet.com/reviews/secure-video-calling-services",
+    "https://secumeet.com/reviews/free-video-conferencing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jotme.io",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.jotme.io/blog/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "larksuite.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.larksuite.com/en_us/blog/video-conferencing-software",
+    "https://www.larksuite.com/en_us/blog/video-conferencing-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "memeburn.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://memeburn.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "merlin.computer",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.merlin.computer/blog/zoom-vs-google-meet-vs-teams-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/video-conferencing-software",
+    "https://www.spotsaas.com/list/video-conferencing-software/for-windows",
+    "https://www.spotsaas.com/list/video-conferencing-software/for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trueconf.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trueconf.com/blog/reviews-comparisons/video-conferencing-software",
+    "https://trueconf.com/blog/reviews-comparisons/free-video-conferencing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aonmeetings.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aonmeetings.com/blog/meeting-guides/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/video-conferencing-for-small-business-tools/",
+    "https://busynessprofile.com/best/free/video-conferencing-tools/",
+    "https://busynessprofile.com/best/webinar-platform-for-small-business-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/video-conferencing-software/",
+    "https://capterra.com/",
+    "https://www.capterra.com/web-conferencing-software/",
+    "https://www.capterra.com/video-conferencing-software/s/windows/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "computerworld.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.computerworld.com/article/3606596/enterprise-buyers-guide-how-to-choose-videoconferencing-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://findstack.com/software/webinar/pricing",
+    "https://findstack.com/software/video-conferencing",
+    "https://findstack.com/resources/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/video-conferencing-software-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/video-conferencing-small-business",
+    "https://hackceleration.com/labs/free/video-conferencing-software",
+    "https://hackceleration.com/labs/best/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/collaboration/best/10-best-video-conferencing-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/video-conferencing-software/",
+    "https://saascritique.com/best/video-conferencing-small-business-budget/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acta.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://acta.ai/blogs/zoom-vs-teams-vs-google-meet-for-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "auditorical.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://auditorical.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citadelsecops.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://citadelsecops.com/reviews/best-video-conferencing-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consolto.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.consolto.com/blog/best-small-business-video-conferencing",
+    "https://www.consolto.com/blog/best-video-conferencing-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "featuredcustomers.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.featuredcustomers.com/software/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kaltura.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://corp.kaltura.com/blog/video-conferencing-tools/",
+    "https://corp.kaltura.com/blog/live-streaming-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "meeyra.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://meeyra.com/en/blog/zoom-vs-teams-vs-skype-vs-google-meet",
+    "https://meeyra.com/en/blog/most-secure-video-conferencing-platforms",
+    "https://meeyra.com/en/blog/how-to-choose-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peoplemanagingpeople.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://peoplemanagingpeople.com/tools/best-free-video-conferencing-software/",
+    "https://peoplemanagingpeople.com/tools/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-virtual-meeting-platforms-for-large-groups",
+    "https://rankite.com/blog/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-free-free-video-conferencing-software",
+    "https://rankozo.com/best/cheapest-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaslist.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saaslist.com/video-conferencing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasproven.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saasproven.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarefinder.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://softwarefinder.com/resources/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spyglassci.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.spyglassci.com/zoom-vs-google-meet-vs-microsoft-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackkite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackkite.com/categories/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-video-conferencing-software",
+    "https://www.techradar.com/best/best-free-video-conferencing-services-for-year"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tekpon.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tekpon.com/categories/video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tuffyetibusiness.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tuffyetibusiness.com/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "updatestar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://news.updatestar.com/post/most-installed-video-conferencing-apps-on-windows-november-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/virtual-event-and-webinar-platforms/",
+    "https://whatarethebest.com/video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alphr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.alphr.com/the-best-video-conferencing-software-for-large-groups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apexbusinesstech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.apexbusinesstech.com/best-video-conferencing-software-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appscoutly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://appscoutly.com/reviews/zoom-vs-meet-vs-teams-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aversusb.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aversusb.net/compare/zoom-vs-google-meet-vs-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogmind360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blogmind360.com/best-video-conferencing-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brimcove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brimcove.com/best-video-collaboration-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesslang.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://businesslang.com/best/best-video-conferencing-software-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/9555-choosing-a-video-conference-service.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "canadacreate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://canadacreate.com/best-video-conferencing-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ceodeals.club",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ceodeals.club/productivity/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "choosesaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://choosesaas.com/guides/best-video-conferencing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cledara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cledara.com/blog/zoom-vs-google-meet-vs-microsoft-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparefairly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparefairly.com/en/US/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparetiers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparetiers.com/blog/best-video-conferencing-pricing-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "designrush.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.designrush.com/trends/best-webinar-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devoteam.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.devoteam.com/expert-view/security-privacy-in-google-meet-video-conferencing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalholics.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitalholics.com/the-top-5-video-conferencing-solutions-for-businesses-complete-2025-professional-technology-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digiwander.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digiwander.com/compared-best-video-conferencing-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eventcombo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.eventcombo.com/a/best-webinar-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fireflies.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fireflies.ai/blog/video-calling-and-conferencing-websites"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flat.social",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://flat.social/blog/is-google-meet-secure"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flaxxa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://flaxxa.com/product/webinar/guides/choose-webinar-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forasoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.forasoft.com/blog/article/video-conference-solution-features"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freeconference.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.freeconference.com/best-video-conferencing-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gappsy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gappsy.com/tool-categories/video-conferencing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/meeting-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gem.team",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gem.team/blog/the-best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getstream.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getstream.io/blog/video-collaboration-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "globehustle.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://globehustle.co.uk/best-webinar-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidetechly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://guidetechly.com/zoom-vs-google-meet-vs-microsoft-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "indeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.indeed.com/career-advice/career-development/video-conferencing-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "infotech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.infotech.com/software-reviews/categories/web-and-video-conferencing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "interact-technology.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://interact-technology.com/6-considerations-when-choosing-your-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/top-ten-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jabra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.jabra.com/discover/modern-work/video-conferencing-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jkn.co.kr",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://news.jkn.co.kr/editions/english/post/1159626"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "leadcardinal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.leadcardinal.com/insights/12-free-online-video-conference-tools-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/best-free-video-conferencing-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mymeet.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mymeet.ai/blog/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "obsbot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.obsbot.com/blog/video-conferencing/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "producthunt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.producthunt.com/categories/video-conferencing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proton.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://proton.me/meet/security"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/videoconferencing/comments/1cningc/free_video_conferencing_with_no_time_restrictions/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ringflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ringflow.com/blog/video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rirazu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://rirazu.com/best-video-conferencing-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rock.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.rock.so/blog/zoom-vs-google-meet"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspodium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saaspodium.com/video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://savedelete.com/article/best-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "screencapture.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.screencapture.com/blog/best-free-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smallbiztrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smallbiztrends.com/video-conferencing-software-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smashingapps.com/zoom-vs-microsoft-teams-vs-google-meet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softlist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.softlist.io/criteria-for-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/video-conferencing/",
+    "https://www.softwareadvice.com/voip/conference-calling-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarecompare.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwarecompare.net/comparison/best-video-conferencing-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sonary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sonary.com/voip/video-conferencing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/video-conferencing/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcoast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcoast.com/zoom-vs-googlemeet-vs-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackfyi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stackfyi.com/guides/zoom-vs-google-meet-vs-teams-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stateofsurveillance.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stateofsurveillance.org/articles/surveillance/video-call-privacy-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swiftnetwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://swiftnetwifi.com/blogs/news/best-video-conferencing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sybill.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sybill.ai/blogs/zoom-vs-google-meet"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkroute.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://talkroute.com/video-meetings-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technology.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.technology.org/how-and-why/best_video_conferencing_software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://technologyadvice.com/blog/information-technology/best-zoom-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techpresso.co/blog/video-conferencing-pricing-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/tools/video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechhacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechhacker.com/2026/11/08/best-small-business-video-conferencing-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theworkpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theworkpilot.com/best-video-conferencing-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-video-conferencing-software-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://solutions.trustradius.com/vendor-blog/2026-top-rated-award-winners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uic.edu",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://it.uic.edu/news-stories/choosing-the-right-web-conferencing-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "videocalling.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://videocalling.app/blog/best-free-video-calling-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "videoconferencesolutionssantaana.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.videoconferencesolutionssantaana.com/features-to-look-for-in-video-conference-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vistanet.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.vistanet.co/video-conferencing-systems-for-small-and-mid-sized-businesses/video-conferencing-system-pricing-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspace.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://workspace.google.com/products/meet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zeeg.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zeeg.me/en/blog/post/best-video-conferencing-software"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 9,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {
+  "What is the best video conferencing software for remote teams?": [
+   "Google AI Overviews"
+  ]
+ }
+}

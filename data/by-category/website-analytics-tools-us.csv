@@ -1,0 +1,30 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,1,Google Analytics,100.0,72,46,72,100,100,100,100,100,100,100,100
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,2,Plausible,80.6,58,16,72,67,100,89,78,67,78,100,67
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,3,Matomo,70.8,51,0,72,44,78,100,44,44,78,100,78
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,4,Microsoft Clarity,56.9,41,1,72,0,78,56,44,56,78,89,56
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,5,Fathom,54.2,39,0,72,33,44,78,67,56,56,67,33
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,6,PostHog,50.0,36,0,72,44,44,44,78,22,44,78,44
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,7,Mixpanel,48.6,35,2,72,33,44,67,56,33,67,56,33
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,8,Amplitude,45.8,33,2,72,33,44,67,44,44,33,56,44
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,9,Umami,34.7,25,1,72,11,67,44,33,11,22,67,22
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=10,Adobe Analytics,33.3,24,0,72,22,22,67,22,11,44,33,44
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=10,Hotjar,33.3,24,0,72,11,33,33,56,33,44,44,11
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,12,Cloudflare Web Analytics,30.6,22,0,72,0,56,44,22,0,22,78,22
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,13,Simple Analytics,22.2,16,0,72,22,56,44,0,11,0,44,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,14,Contentsquare,15.3,11,2,72,0,22,0,11,11,33,33,11
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,15,Piwik PRO,11.1,8,1,72,0,11,22,22,0,11,11,11
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=16,Clicky,6.9,5,0,72,0,0,0,0,0,33,22,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=16,Pirsch,6.9,5,0,72,0,22,11,11,0,0,11,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=18,Crazy Egg,5.6,4,0,72,0,11,0,0,0,22,0,11
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=18,GoatCounter,5.6,4,0,72,0,11,11,11,0,0,11,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=20,Fullstory,4.2,3,0,72,11,11,11,0,0,0,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=20,RudderStack,4.2,3,0,72,0,0,22,11,0,0,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=20,Semrush,4.2,3,0,72,11,0,0,0,0,0,11,11
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=23,Mouseflow,2.8,2,0,72,0,11,0,0,0,0,11,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=23,Statcounter,2.8,2,0,72,11,0,0,0,0,11,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,25,Lucky Orange,1.4,1,1,72,0,0,0,0,0,0,11,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=26,Ahrefs,0.0,0,0,72,0,0,0,0,0,0,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=26,Kissmetrics,0.0,0,0,72,0,0,0,0,0,0,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=26,Pendo,0.0,0,0,72,0,0,0,0,0,0,0,0
+website-analytics-tools-us,Website analytics tools,US,2026-12-17,=26,Woopra,0.0,0,0,72,0,0,0,0,0,0,0,0

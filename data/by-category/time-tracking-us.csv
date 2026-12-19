@@ -1,0 +1,56 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+time-tracking-us,Time tracking software,US,2026-12-18,1,Toggl Track,88.8,71,31,80,90,80,90,90,90,90,90,90
+time-tracking-us,Time tracking software,US,2026-12-18,2,Clockify,86.2,69,30,80,90,90,90,90,90,70,100,70
+time-tracking-us,Time tracking software,US,2026-12-18,3,Harvest,67.5,54,7,80,10,90,80,80,60,70,90,60
+time-tracking-us,Time tracking software,US,2026-12-18,4,QuickBooks Time,43.8,35,1,80,30,70,40,50,40,10,50,60
+time-tracking-us,Time tracking software,US,2026-12-18,5,Jibble,42.5,34,1,80,20,70,30,10,30,20,80,80
+time-tracking-us,Time tracking software,US,2026-12-18,6,Hubstaff,38.8,31,0,80,40,60,80,50,0,10,40,30
+time-tracking-us,Time tracking software,US,2026-12-18,7,Timely,27.5,22,0,80,0,50,20,30,20,20,50,30
+time-tracking-us,Time tracking software,US,2026-12-18,8,Connecteam,25.0,20,4,80,30,30,10,30,20,0,60,20
+time-tracking-us,Time tracking software,US,2026-12-18,9,Homebase,21.2,17,2,80,0,20,10,40,10,10,40,40
+time-tracking-us,Time tracking software,US,2026-12-18,10,ClickUp,17.5,14,3,80,0,10,40,30,0,20,10,30
+time-tracking-us,Time tracking software,US,2026-12-18,11,TimeCamp,16.2,13,0,80,0,60,0,0,10,10,30,20
+time-tracking-us,Time tracking software,US,2026-12-18,12,Time Doctor,15.0,12,0,80,20,50,20,20,0,0,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,13,Everhour,13.8,11,0,80,0,40,30,20,10,0,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,14,RescueTime,12.5,10,0,80,0,30,20,0,0,0,40,10
+time-tracking-us,Time tracking software,US,2026-12-18,15,Buddy Punch,10.0,8,0,80,0,20,0,0,20,10,20,10
+time-tracking-us,Time tracking software,US,2026-12-18,16,ClockShark,8.8,7,0,80,0,10,10,10,10,10,10,10
+time-tracking-us,Time tracking software,US,2026-12-18,=17,FreshBooks,7.5,6,0,80,0,10,20,10,0,10,10,0
+time-tracking-us,Time tracking software,US,2026-12-18,=17,monday.com,7.5,6,0,80,0,0,10,30,0,10,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,=19,Insightful,6.2,5,1,80,0,0,0,0,0,0,50,0
+time-tracking-us,Time tracking software,US,2026-12-18,=19,Kimai,6.2,5,0,80,0,0,10,0,10,10,10,10
+time-tracking-us,Time tracking software,US,2026-12-18,=19,Paymo,6.2,5,0,80,0,10,30,0,0,0,10,0
+time-tracking-us,Time tracking software,US,2026-12-18,=19,Rize,6.2,5,0,80,0,20,0,10,0,10,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,=23,ActivityWatch,5.0,4,0,80,0,10,10,10,0,0,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,=23,Bonsai,5.0,4,0,80,0,10,10,0,0,0,10,10
+time-tracking-us,Time tracking software,US,2026-12-18,=23,Deputy,5.0,4,0,80,0,10,10,0,0,0,0,20
+time-tracking-us,Time tracking software,US,2026-12-18,=23,OnTheClock,5.0,4,0,80,20,0,10,0,0,0,10,0
+time-tracking-us,Time tracking software,US,2026-12-18,27,My Hours,3.8,3,0,80,0,0,0,10,0,0,20,0
+time-tracking-us,Time tracking software,US,2026-12-18,=28,busybusy,2.5,2,0,80,0,10,0,0,0,10,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=28,Timeero,2.5,2,0,80,0,0,0,0,0,0,10,10
+time-tracking-us,Time tracking software,US,2026-12-18,=28,WebWork,2.5,2,0,80,20,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=28,When I Work,2.5,2,0,80,0,0,10,0,0,0,0,10
+time-tracking-us,Time tracking software,US,2026-12-18,=28,Workyard,2.5,2,0,80,0,10,0,0,0,0,10,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,actiTIME,1.2,1,0,80,0,0,0,0,0,0,10,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,Clockk,1.2,1,0,80,0,10,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,DeskTime,1.2,1,0,80,0,0,10,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,Teamwork.com,1.2,1,0,80,0,0,10,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,Timesheets.com,1.2,1,0,80,10,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=33,WakaTime,1.2,1,0,80,0,10,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,7shifts,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,ActivTrak,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Apploye,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Atto,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,ManicTime,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Memtime,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Monitask,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Replicon,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Scoro,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Teramind,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Tick,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Timeneye,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Timeular,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Timing,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,TMetric,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Traqq,0.0,0,0,80,0,0,0,0,0,0,0,0
+time-tracking-us,Time tracking software,US,2026-12-18,=39,Zoho Projects,0.0,0,0,80,0,0,0,0,0,0,0,0

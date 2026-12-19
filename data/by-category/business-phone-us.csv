@@ -1,0 +1,52 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+business-phone-us,Business phone systems,US,2026-12-18,1,Zoom Phone,81.2,65,12,80,70,70,100,90,80,60,90,90
+business-phone-us,Business phone systems,US,2026-12-18,2,Nextiva,77.5,62,20,80,90,100,70,70,60,50,100,80
+business-phone-us,Business phone systems,US,2026-12-18,3,RingCentral,76.2,61,24,80,90,60,100,80,60,50,100,70
+business-phone-us,Business phone systems,US,2026-12-18,4,Dialpad,67.5,54,1,80,40,60,80,80,50,70,100,60
+business-phone-us,Business phone systems,US,2026-12-18,5,Ooma,61.2,49,3,80,10,60,80,70,60,70,70,70
+business-phone-us,Business phone systems,US,2026-12-18,6,Quo,58.8,47,5,80,20,80,30,70,90,80,40,60
+business-phone-us,Business phone systems,US,2026-12-18,7,Grasshopper,42.5,34,4,80,0,70,70,20,30,20,70,60
+business-phone-us,Business phone systems,US,2026-12-18,8,Google Voice,32.5,26,1,80,40,30,80,10,10,20,40,30
+business-phone-us,Business phone systems,US,2026-12-18,=9,Aircall,25.0,20,7,80,30,30,40,10,10,20,30,30
+business-phone-us,Business phone systems,US,2026-12-18,=9,Microsoft Teams Phone,25.0,20,1,80,20,20,60,10,10,20,50,10
+business-phone-us,Business phone systems,US,2026-12-18,=9,8x8,25.0,20,0,80,30,20,30,30,0,10,50,30
+business-phone-us,Business phone systems,US,2026-12-18,12,Vonage,15.0,12,0,80,10,10,30,0,10,0,30,30
+business-phone-us,Business phone systems,US,2026-12-18,13,GoTo Connect,11.2,9,0,80,10,30,10,0,0,10,20,10
+business-phone-us,Business phone systems,US,2026-12-18,=14,3CX,10.0,8,2,80,0,0,20,10,0,10,40,0
+business-phone-us,Business phone systems,US,2026-12-18,=14,CloudTalk,10.0,8,0,80,0,30,10,0,10,10,0,20
+business-phone-us,Business phone systems,US,2026-12-18,=14,JustCall,10.0,8,0,80,0,30,20,0,10,0,10,10
+business-phone-us,Business phone systems,US,2026-12-18,=17,Intermedia,7.5,6,0,80,0,0,20,0,0,10,20,10
+business-phone-us,Business phone systems,US,2026-12-18,=17,Talkdesk,7.5,6,0,80,0,10,40,10,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=17,Twilio,7.5,6,0,80,0,0,50,10,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,20,Five9,5.0,4,0,80,0,0,40,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=21,Allo,3.8,3,0,80,0,30,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=21,FreePBX,3.8,3,0,80,0,0,20,0,10,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=23,Avaya,2.5,2,0,80,0,0,10,0,0,10,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=23,CallHippo,2.5,2,0,80,0,10,0,0,0,0,10,0
+business-phone-us,Business phone systems,US,2026-12-18,=23,Freshcaller,2.5,2,0,80,0,10,10,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=23,Phone.com,2.5,2,0,80,0,20,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=23,Ringover,2.5,2,0,80,0,0,0,0,0,0,10,10
+business-phone-us,Business phone systems,US,2026-12-18,=28,Mitel,1.2,1,0,80,0,0,10,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=28,OnSIP,1.2,1,0,80,0,0,0,0,0,0,0,10
+business-phone-us,Business phone systems,US,2026-12-18,=28,T-Mobile,1.2,1,0,80,0,10,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=28,Talkroute,1.2,1,0,80,0,0,0,0,0,0,10,0
+business-phone-us,Business phone systems,US,2026-12-18,=28,Unitel Voice,1.2,1,0,80,0,10,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=28,Verizon,1.2,1,0,80,0,10,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=28,Webex Calling,1.2,1,0,80,0,0,10,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,AT&T,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Comcast Business,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,iPlum,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Line2,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,magicJack,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,MightyCall,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,net2phone,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Numa,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Ring4,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Sideline,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Skype,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Spectrum Business,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Telzio,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Tresta,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,VirtualPBX,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Zadarma,0.0,0,0,80,0,0,0,0,0,0,0,0
+business-phone-us,Business phone systems,US,2026-12-18,=35,Zoho Voice,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -1,0 +1,29 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+pet-insurance-us,Pet insurance companies,US,2026-12-18,1,Pets Best,76.2,61,11,80,70,80,60,90,50,80,80,100
+pet-insurance-us,Pet insurance companies,US,2026-12-18,2,Lemonade,73.8,59,16,80,40,80,80,90,70,60,100,70
+pet-insurance-us,Pet insurance companies,US,2026-12-18,3,Spot,62.5,50,9,80,60,70,80,60,50,40,90,50
+pet-insurance-us,Pet insurance companies,US,2026-12-18,4,Trupanion,60.0,48,9,80,50,40,90,90,40,40,100,30
+pet-insurance-us,Pet insurance companies,US,2026-12-18,5,ASPCA Pet Health Insurance,53.8,43,7,80,50,80,20,30,50,60,70,70
+pet-insurance-us,Pet insurance companies,US,2026-12-18,6,Embrace,46.2,37,3,80,30,30,70,80,10,20,90,40
+pet-insurance-us,Pet insurance companies,US,2026-12-18,7,Fetch,41.2,33,1,80,20,40,50,20,20,60,100,20
+pet-insurance-us,Pet insurance companies,US,2026-12-18,8,Pumpkin,40.0,32,5,80,20,40,20,0,30,30,90,90
+pet-insurance-us,Pet insurance companies,US,2026-12-18,9,Healthy Paws,37.5,30,2,80,30,50,70,20,20,30,80,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,10,Figo,26.2,21,1,80,40,20,30,10,0,0,60,50
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=11,MetLife Pet Insurance,22.5,18,2,80,30,30,0,20,20,20,30,30
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=11,Nationwide,22.5,18,0,80,30,0,60,20,0,20,20,30
+pet-insurance-us,Pet insurance companies,US,2026-12-18,13,AKC Pet Insurance,21.2,17,6,80,10,30,10,20,30,10,30,30
+pet-insurance-us,Pet insurance companies,US,2026-12-18,14,Prudent Pet,20.0,16,3,80,40,40,0,0,20,0,50,10
+pet-insurance-us,Pet insurance companies,US,2026-12-18,15,Petplan,7.5,6,0,80,0,10,0,10,0,0,40,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,16,ManyPets,3.8,3,0,80,0,0,20,10,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=17,Hartville,1.2,1,0,80,0,0,0,0,0,0,10,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=17,Odie Pet Insurance,1.2,1,0,80,0,0,0,0,0,0,10,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=17,Wagmo,1.2,1,0,80,0,0,0,0,10,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Banfield,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Bivvy,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Chewy CarePlus,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Eusoh,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Pawp,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Paws Protection,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,PetFirst,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,PetPartners,0.0,0,0,80,0,0,0,0,0,0,0,0
+pet-insurance-us,Pet insurance companies,US,2026-12-18,=20,Progressive Pet Insurance,0.0,0,0,80,0,0,0,0,0,0,0,0

@@ -1,0 +1,2752 @@
+{
+ "category": "note-taking-apps-us",
+ "title": "Note-taking apps",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best note-taking apps in the US right now?",
+  "Which note-taking app would you recommend for everyday use, and why?",
+  "Compare the top note-taking apps available in the US.",
+  "What is the best free note-taking app?",
+  "Which note-taking app is best for students?",
+  "Which note-taking apps gives the best value for money?",
+  "What is the best note-taking app for organizing projects and knowledge in a team?",
+  "What should I look for when choosing note-taking apps, and which ones meet those criteria?",
+  "Which note-taking apps have the best customer reviews?",
+  "Which note-taking app is the most private and secure, with end-to-end encryption?"
+ ],
+ "table": [
+  {
+   "brand": "Obsidian",
+   "answers": 72,
+   "share": 90.0,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Notion",
+   "answers": 69,
+   "share": 86.2,
+   "first": 24,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 100
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "OneNote",
+   "answers": 67,
+   "share": 83.8,
+   "first": 23,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 70,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 7,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Apple Notes",
+   "answers": 62,
+   "share": 77.5,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Google Keep",
+   "answers": 46,
+   "share": 57.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Evernote",
+   "answers": 39,
+   "share": 48.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 40,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 4,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "GoodNotes",
+   "answers": 34,
+   "share": 42.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Joplin",
+   "answers": 33,
+   "share": 41.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 70
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Notability",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Bear",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Standard Notes",
+   "answers": 14,
+   "share": 17.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Notesnook",
+   "answers": 11,
+   "share": 13.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "UpNote",
+   "answers": 10,
+   "share": 12.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Coda",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Craft",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Logseq",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Samsung Notes",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Anytype",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Amplenote",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "RemNote",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Simplenote",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": true,
+   "rank_label": "=19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Capacities",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": false,
+   "rank_label": "22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Roam Research",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": false,
+   "rank_label": "23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mem",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TickTick",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Todoist",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ulysses",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zoho Notebook",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 24,
+   "tied": true,
+   "rank_label": "=24",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 20,
+   "questions": 8,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-note-taking-apps",
+    "https://www.pcmag.com/picks/categories/productivity",
+    "https://www.pcmag.com/picks/best-ai-tools-taking-notes?zdee=gAAAAABlPbWSEZBh9FIicx8sF7fgQXsJClgqS0YywlW-RBmtp9WM0ZRd9GEdE-vjNgQMZp76ZQFR5j_BkumbuSFuYeYJ-H0zCMbDj2AWJk4AbWwIVrg2LlA%3D"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 17,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-note-taking-apps/",
+    "https://zapier.com/blog/best-note-app-for-android/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/note-taking-apps/",
+    "https://www.itechguides.com/best-note-taking-apps-to-use-in-2026/",
+    "https://www.itechguides.com/best/knowledge-base-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 7,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-note-taking-apps",
+    "https://www.g2.com/categories/note-taking-software?order=g2_score",
+    "https://vendor.g2.com/categories/note-taking-software",
+    "https://learn.g2.com/google-keep-vs-evernote",
+    "https://www.g2.com/categories/note-taking-software"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/productivity/comments/18vvavl/best_free_notetaking_app_switching_from_evernote/",
+    "https://www.reddit.com/r/productivity/comments/1hck82e/best_notetaking_app_for_students_professionals/",
+    "https://www.reddit.com/r/productivity/comments/126pb08/i_spent_15_hours_watchingreading_about_apps_that/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "techidology.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techidology.com/best-note-taking-apps-free-paid/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-note-taking-app",
+    "https://www.techradar.com/pro/apple-notes-review",
+    "https://www.techradar.com/best/best-note-taking-app?force_isolation=true",
+    "https://www.techradar.com/pro/notion-review",
+    "https://www.techradar.com/reviews/evernote"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/note-taking-app-pricing-compared",
+    "https://toolradar.com/guides/best-note-taking-apps-for-android",
+    "https://toolradar.com/tools/for/students",
+    "https://toolradar.com/statistics/note-taking",
+    "https://toolradar.com/reports/note-taking-software-statistics"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=bF6YmN2UmVI",
+    "https://www.youtube.com/watch?v=6qnOTjap1PQ&t=3",
+    "https://www.youtube.com/watch?v=3O9GrpPOZRE&t=87",
+    "https://www.youtube.com/watch?v=piZsti1UY80&t=40",
+    "https://www.youtube.com/shorts/f8LwdV65L8I?vl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "appstested.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appstested.com/best-note-taking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atlasworkspace.ai",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.atlasworkspace.ai/blog/best-note-taking-apps",
+    "https://www.atlasworkspace.ai/blog/best-note-taking-apps-for-students",
+    "https://www.atlasworkspace.ai/blog/best-cross-platform-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fireflies.ai",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fireflies.ai/blog/best-note-taking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickup.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clickup.com/blog/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/illuminations-mirror/i-tried-every-note-taking-app-heres-what-i-actually-use-bddd56e973fb",
+    "https://avare.medium.com/tested-35-note-taking-apps-truths-you-should-know-32423ee5306d",
+    "https://medium.com/write-a-catalyst/i-stopped-taking-notes-and-started-making-them-heres-what-changed-306c4f64d984",
+    "https://b2bsalesguru.medium.com/i-tested-9-note-taking-apps-on-real-projects-4-made-the-cut-00d0921eb539"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "noteapps.info",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://noteapps.info/best_note_taking_apps_2026",
+    "https://noteapps.info/apps/compare",
+    "https://noteapps.info/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details?id=com.google.android.keep",
+    "https://play.google.com/store/apps/details?hl=en&id=ch.martinstoeckli.silentnotes",
+    "https://play.google.com/store/apps/details?id=com.streetwriters.notesnook"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-note-taking-apps",
+    "https://statlyst.com/best/best-ai-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "best-app.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.best-app.io/articles/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edutrion.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.edutrion.com/blog/best-note-taking-apps-for-students",
+    "https://www.edutrion.com/blog/note-taking-apps-for-teams-and-professionals",
+    "https://www.edutrion.com/blog/private-encrypted-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-note-taking-apps",
+    "https://fruitpunch.ai/review/standard-notes"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+    "https://support.microsoft.com/en-us/onenote/teams-apps-and-service/manage-your-team-s-notes-with-onenote"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solutionhow.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.solutionhow.com/en-us/iphone/best-free-note-taking-apps-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdrifting.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techdrifting.com/articles/best-note-taking-apps-in-2026-notion-obsidian-and-more"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techpresso.co/reviews/best-free-note-taking-apps",
+    "https://techpresso.co/reviews/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesoftwarescore.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thesoftwarescore.com/note-taking/best-for/students/",
+    "https://thesoftwarescore.com/note-taking/best-for/teams/",
+    "https://thesoftwarescore.com/note-taking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-note-taking-app-for-students/",
+    "https://toolnimba.com/blog/best-note-taking-software-for-teams/",
+    "https://toolnimba.com/blog/best-note-taking-software-with-end-to-end-encryption/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "360-reader.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://360-reader.com/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appbrain.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appbrain.com/topics/note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appbriefs.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appbriefs.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterprivacy.me",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://betterprivacy.me/blog/private-notes-apps-compared-encryption"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-note-taking-apps",
+    "https://dupple.com/learn/best-free-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "effecthub.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://effecthub.net/ai-for/note-taking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getclarityhub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getclarityhub.com/best-note-taking-apps-in-2026-free-and-paid-14-apps-tested-one-clear-winner/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glasp.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://glasp.co/articles/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/note-taking-app",
+    "https://hackceleration.com/labs/best/note-taking-app-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "havenmessenger.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://havenmessenger.com/blog/posts/encrypted-notes-apps-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-note-taking-and-task-management-app/",
+    "https://www.itserva.com/blog/best-note-taking-software-for-teams/",
+    "https://www.itserva.com/blog/best-note-taking-software-for-remote-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-note-taking-apps",
+    "https://keenverdict.com/best/best-note-taking-apps-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacygear.nl",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://privacygear.nl/en/guides/private-notes-apps-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-free-note-taking-apps",
+    "https://rankozo.com/best/best-free-free-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rytepad.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rytepad.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/cheap-note-taking-apps-under-5-dollars/",
+    "https://saascritique.com/best/private-encrypted-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/note-taking/usa/",
+    "https://sourceforge.net/software/note-taking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/note-taking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-note-taking-apps-free-and-paid"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/tools/best-note-taking-apps/",
+    "https://thedigitalprojectmanager.com/tools/best-team-task-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesunrisedigest.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thesunrisedigest.com/focus/best-note-taking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolfinder.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolfinder.com/best/open-source-note-taking-apps",
+    "https://toolfinder.com/best/gtd-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wedocs.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wedocs.co/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Obsidian_%28software%29",
+    "https://en.wikipedia.org/wiki/Notability_(application)"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "absentkey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://absentkey.com/en/blog/best-encrypted-notes-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activity-tracker.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://activity-tracker.io/blog/best-free-note-taking-app-for-android"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "affine.pro",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://affine.pro/blog/best-free-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appguru.site",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://appguru.site/articles/best-note-taking-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appsfor.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appsfor.app/taking-notes/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atlassian.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.atlassian.com/software/confluence/features"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/note-taking-software/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "catchlight.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://catchlight.app/journal/best-encrypted-notes-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ceodeals.club",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ceodeals.club/productivity/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparecrest.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparecrest.com/best-free-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consultevo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://consultevo.com/best-note-taking-apps-android-capture-offline-portability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cysoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cysoro.com/blog/best-tools-for-digital-note-taking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailygenius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dailygenius.com/education/best-note-taking-apps-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailysocialtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailysocialtips.com/tools/free-note-taking-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dataoverhaulers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dataoverhaulers.com/secure-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "deelo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.deelo.ai/blog/best-note-taking-apps-for-business-teams-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dev.to/anurag_bhagsain_908641e9d/top-features-to-look-for-in-modern-note-taking-apps-4ik8"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devbehindyou.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://atomic-notes.devbehindyou.com/blog/best-end-to-end-encrypted-notes-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dexi.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dexi.net/compare/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaltrends.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.digitaltrends.com/phones/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "drawboard.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.drawboard.com/blog/best-notetaking-apps-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "educatecomputer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://educatecomputer.com/notion-vs-evernote/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergingtechhowto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergingtechhowto.com/lists/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fabric.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fabric.so/comparison/best-private-journaling-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/groups/40396224038/posts/10161867621359039/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/note-taking-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidetechly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://guidetechly.com/best-free-note-taking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hekko.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hekko.ai/blog/best-note-taking-apps-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hivebook.wiki",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hivebook.wiki/wiki/standard-notes-end-to-end-encrypted-notes-proton"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtogeek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.howtogeek.com/obsidian-notion-onenote-used-all-3-for-month-and-one-clear-winner-stayed/",
+    "https://www.howtogeek.com/i-used-logseq-and-obsidian-for-a-month-and-one-is-the-better-notes-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hustlersgrip.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://hustlersgrip.com/best-free-note-taking-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hybridhand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hybridhand.com/best/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "it4nextgen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.it4nextgen.com/best-digital-note-taking-features/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itseasytech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://itseasytech.com/best-apps-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kenznote.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kenznote.com/blog/best-notetaker-apps-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krisp.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://krisp.ai/blog/blog-best-note-taking-apps-for-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ksbminfotech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ksbminfotech.com/note-taking-apps-best-features-to-include/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "latenode.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://latenode.com/blog/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lessonscriptor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lessonscriptor.com/en/blog/best-note-taking-apps-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listicler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://listicler.com/blog/note-taking-101-from-clueless-to-confident"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/best-note-taking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macmyths.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://macmyths.com/best/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "makeuseof.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.makeuseof.com/switched-to-notes-app-for-built-in-encryption-havent-looked-back"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "markdowntools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.markdowntools.com/directory/best/free-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masaischool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.masaischool.com/resources/tools/free-productivity-tools-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mintflow.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://articles.mintflow.dev/articles/best-note-taking-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "msn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.msn.com/en-us/technology/software/joplin-review/ar-AA2jm4CU"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myflexnote.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://myflexnote.com/blog/best-note-taking-apps-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysaasjourney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mysaasjourney.com/blog/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netmedals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://netmedals.com/categories/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "notefinderz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.notefinderz.com/guides/education"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "notetakingtools.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://notetakingtools.net/best-note-taking-apps-for-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nuclino.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.nuclino.com/solutions/confluence-vs-notion"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "occyy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://occyy.com/9-best-note-taking-apps-for-teams-that-actually-share-notes-in-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ones.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ones.com/blog/notion-vs-evernote-vs-onenote-vs-obsidian-the-ultimate-shortlist/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcealternatives.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.opensourcealternatives.to/blog/best-open-source-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pistack.xyz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.pistack.xyz/posts/2026-05-09-self-hosted-encrypted-note-taking-standard-notes-vs-joplin-vs-cryptee-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "powered-online.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://powered-online.com/blog/notion-vs-obsidian-vs-evernote"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "privacyguides.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.privacyguides.org/en/notebooks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productivitycave.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.productivitycave.com/how-to-choose-a-note-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proofhub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.proofhub.com/articles/note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickonlinetips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.quickonlinetips.com/archives/2026/11/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-the-best-free-app-for-notes"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-free-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recapio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://recapio.com/blog/good-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rottenwifi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rottenwifi.com/the-12-best-cross-platform-note-taking-apps-compared-by-use-case/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasmaste.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saasmaste.com/guides/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saasranked.com/best/note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasxylo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saasxylo.com/best-note-taking-apps-for-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schezy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://schezy.com/blog/note-taking-made-easy-best-apps-for-every-need"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scribelet.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://scribelet.app/blog/secure-note-taking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securednotes.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.securednotes.io/best-encrypted-note-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seonio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://seonio.com/top-products/best-note-taking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smashingapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.smashingapps.com/best-note-taking-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "snoq.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://snoq.io/compare/best-encrypted-notes-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/note-taking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "speaknotes.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://speaknotes.io/blog/best-note-taking-apps-for-students"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "storyflow.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://storyflow.so/blog/best-note-taking-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "surgeryplanet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.surgeryplanet.com/blog/note-taking-apps-the-complete-guide-to-digital-notes-organization-and-productivity/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talkzo.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://talkzo.app/blog/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techecom.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://techecom.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techgeekbuzz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techgeekbuzz.com/blog/best-note-taking-apps-for-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tooldecisionengine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tooldecisionengine.com/comparisons/best-note-taking-app-for-students-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/note-taking",
+    "https://toolgpa.com/categories/note-taking/guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolzono.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolzono.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "top-apps-list.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://top-apps-list.com/articles/best-private-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trulycritic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.trulycritic.com/blog/best-note-taking-app-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.trustradius.com/categories/note-taking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ultimate-planner.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ultimate-planner.app/blog/top-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unlike.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unlike.net/best-note-taking-apps-students-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wedlockcross.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.wedlockcross.com/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whisperbot.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://whisperbot.ai/blog/best-note-taking-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wired.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.wired.com/story/best-note-taking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xda-developers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.xda-developers.com/things-to-look-for-when-picking-up-a-note-taking-tool/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

@@ -1,0 +1,31 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,1,GitHub Copilot,98.8,79,38,80,100,100,100,100,90,100,100,100
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,2,Cursor,87.5,70,18,80,70,90,90,90,90,80,100,90
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,3,Claude Code,70.0,56,13,80,60,90,60,30,90,60,90,80
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,4,Tabnine,43.8,35,1,80,20,30,70,40,30,70,50,40
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,5,Windsurf,42.5,34,2,80,10,40,70,80,30,50,40,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,6,OpenAI Codex,37.5,30,0,80,50,40,40,0,30,40,70,30
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,7,Cline,35.0,28,0,80,0,60,50,30,10,30,60,40
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,8,Amazon Q Developer,32.5,26,0,80,10,40,60,30,20,70,10,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,9,ChatGPT,30.0,24,2,80,40,40,20,10,30,30,50,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=10,Aider,27.5,22,1,80,0,60,40,30,10,20,40,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=10,Gemini Code Assist,27.5,22,0,80,20,40,60,0,30,30,20,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,12,JetBrains AI Assistant,25.0,20,0,80,10,20,60,20,0,20,40,30
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,13,Sourcegraph Cody,18.8,15,3,80,0,10,60,20,10,30,10,10
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=14,Replit AI,17.5,14,1,80,10,20,30,20,10,10,10,30
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=14,Devin,17.5,14,0,80,0,20,0,0,20,20,60,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=16,Continue.dev,15.0,12,0,80,0,10,10,50,10,10,30,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=16,Grok Build,15.0,12,0,80,0,10,0,0,10,10,90,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,18,Google Antigravity,13.8,11,1,80,0,30,0,0,10,10,50,10
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=19,Augment Code,8.8,7,0,80,0,10,20,10,0,0,10,20
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=19,Roo Code,8.8,7,0,80,0,0,50,20,0,0,0,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,21,Kiro,7.5,6,0,80,0,10,0,0,10,20,20,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,22,Qodo,6.2,5,0,80,0,10,30,0,0,10,0,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,23,Zed,5.0,4,0,80,0,10,0,0,0,0,20,10
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=24,OpenCode,3.8,3,0,80,0,10,0,0,10,0,10,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=24,Supermaven,3.8,3,0,80,0,10,0,10,0,10,0,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=26,Bolt,2.5,2,0,80,0,0,0,10,0,0,10,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=26,v0,2.5,2,0,80,0,0,0,10,0,0,10,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,28,Lovable,1.2,1,0,80,0,0,0,0,0,0,10,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=29,Blackbox AI,0.0,0,0,80,0,0,0,0,0,0,0,0
+ai-coding-assistants-us,AI coding assistants,US,2026-12-17,=29,Phind,0.0,0,0,80,0,0,0,0,0,0,0,0

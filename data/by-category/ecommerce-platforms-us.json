@@ -1,0 +1,3070 @@
+{
+ "category": "ecommerce-platforms-us",
+ "title": "Ecommerce platforms",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best ecommerce platforms in the US right now?",
+  "Which ecommerce platform would you recommend for starting an online store, and why?",
+  "Compare the top ecommerce platforms available in the US.",
+  "What is the best ecommerce platform for beginners?",
+  "Which ecommerce platform is best for dropshipping?",
+  "Which ecommerce platforms gives the best value for money?",
+  "What is the best ecommerce platform for scaling a large online business?",
+  "What should I look for when choosing ecommerce platforms, and which ones meet those criteria?",
+  "Which ecommerce platforms have the best customer reviews?",
+  "Which ecommerce platform has the lowest fees and the best customer support?"
+ ],
+ "table": [
+  {
+   "brand": "Shopify",
+   "answers": 78,
+   "share": 97.5,
+   "first": 65,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "WooCommerce",
+   "answers": 66,
+   "share": 82.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "BigCommerce",
+   "answers": 65,
+   "share": 81.2,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Wix eCommerce",
+   "answers": 59,
+   "share": 73.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 50,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 5,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Squarespace Commerce",
+   "answers": 48,
+   "share": 60.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 70,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 7,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Magento",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Square Online",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 20,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 2,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Ecwid",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 30
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Amazon",
+   "answers": 23,
+   "share": 28.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Salesforce Commerce Cloud",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Big Cartel",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 40
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Etsy",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "commercetools",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Shift4Shop",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lightspeed",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SAP Commerce Cloud",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "PrestaShop",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gumroad",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Medusa",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Saleor",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Volusion",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "GoDaddy Online Store",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OpenCart",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Shopware",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webflow",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Weebly",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hostinger Website Builder",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sellfy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zyro",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "ecomm.design",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ecomm.design/best-ecommerce-platforms-for-beginners/",
+    "https://ecomm.design/best-ecommerce-platforms-for-dropshipping/",
+    "https://ecomm.design/best-free-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 8,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-ecommerce-platforms",
+    "https://www.g2.com/categories/e-commerce-platforms",
+    "https://www.g2.com/categories/e-commerce-platforms?order=g2_score&source_location=categories%23show",
+    "https://www.g2.com/categories/e-commerce-platforms?hsCtaTracking=da6e106e-c1d0-4449-bcf0-f892b0bf56b5%7C3f593b27-50c2-4ccd-a771-5658566a3742&amp%3Border=g2_score&amp%3Bpage=10",
+    "https://www.g2.com/categories/e-commerce-platforms?order=g2_score&tab=highest_rated"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicksync.pro",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://quicksync.pro/blog/best-ecommerce-platform-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-ecommerce-platform/",
+    "https://forbes.com/advisor/business/what-is-dropshipping-everything-you-need-to-know"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=JYIOjFevJiY",
+    "https://www.youtube.com/watch?v=sOpQ22ZkBQ4",
+    "https://www.youtube.com/watch?v=FgdViqA_wwY&t=324",
+    "https://www.youtube.com/watch?v=SmQhHHBvfcg&t=162",
+    "https://www.youtube.com/watch?v=n_QciIHY6ss&vl=en&t=38"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ecommerce-platforms.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ecommerce-platforms.com/articles/best-ecommerce-platforms-for-beginners",
+    "https://ecommerce-platforms.com/articles/best-ecommerce-platform-for-dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceviews.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ecommerceviews.com/best-ecommerce-platform-for-dropshipping-in-2026/",
+    "https://ecommerceviews.com/10-best-e-commerce-platforms-for-2026-complete-comparison-guide/",
+    "https://ecommerceviews.com/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-e-commerce-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 4,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/p/225601/WooCommerce/alternatives/",
+    "https://www.capterra.com/compare/83891-131883/Shopify-vs-Bigcommerce",
+    "https://www.capterra.com/ecommerce-software/shortlist/",
+    "https://www.capterra.com/ecommerce-software/",
+    "https://www.capterra.com/compare/83891-225601/Shopify-vs-WooCommerce"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "stripe.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stripe.com/resources/more/ecommerce-platforms",
+    "https://stripe.com/resources/more/ecommerce-platforms-for-small-businesses-a-guide-to-get-started"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teczpert.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://teczpert.com/best-ecommerce-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerce-toolbox.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerce-toolbox.com/ecommerce-platforms/",
+    "https://ecommerce-toolbox.com/best-ecommerce-platforms-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emailvendorselection.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.emailvendorselection.com/best-ecommerce-platforms-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostingseekers.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hostingseekers.com/blog/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "navid.me",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://navid.me/blog/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orienteed.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://orienteed.com/en/the-6-best-ecommerce-platforms-for-large-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/ecommerce/comments/1k9qd6j/best_ecommerce_software_for_beginners_starting_a/",
+    "https://www.reddit.com/r/dropship/comments/1mus8gy/what_is_the_best_platform_for_drop_shipping_in/",
+    "https://www.reddit.com/r/ecommerce/comments/1hhs67g/what_ecommerce_platform_are_you_using/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "retentionedge.co",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://retentionedge.co/articles/ecommerce-platform-market-share-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/commerce/best-ecommerce-platforms-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/ecommerce-platforms/",
+    "https://saascritique.com/best/ecommerce-platforms-for-small-business/",
+    "https://saascritique.com/best/cheap-ecommerce-platforms-with-no-transaction-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smbcompare.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smbcompare.com/compare/e-commerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ssbcrack.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://news.ssbcrack.com/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackreporter.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackreporter.com/ecommerce-platforms/best-ecommerce-platforms",
+    "https://stackreporter.com/ecommerce-platforms/ecommerce-platforms-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uschamber.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.uschamber.com/co/grow/sales/best-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "webcostestimator.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://webcostestimator.com/guides/best-ecommerce-platform-by-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-ecommerce-shopping-cart-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apexbusinesstech.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.apexbusinesstech.com/shopify-vs-woocommerce-vs-bigcommerce-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "athemeart.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://athemeart.com/blog/ecommerce-platforms-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bssoln.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://store.bssoln.com/shopify-vs-woocommerce-vs-bigcommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cartly.pro",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cartly.pro/blog/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/shopify/reviews",
+    "https://checkthat.ai/answers/what-are-the-best-ecommerce-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciopages.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ciopages.com/state-of-play/ecommerce-platform/2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crazyegg.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crazyegg.com/blog/best-ecommerce-website-builders/",
+    "https://www.crazyegg.com/blog/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceceo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.ecommerceceo.com/best-ecommerce-platforms-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elogic.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://elogic.co/blog/enterprise-ecommerce-platform-market-share-by-revenue-band/",
+    "https://elogic.co/ecommerce-platform-selector/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-ecommerce-platform-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "get.store",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://get.store/blog/how-to-choose-an-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gladly.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.gladly.ai/blog/how-to-choose-an-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pagepilot.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pagepilot.ai/blog/8-best-ecommerce-platforms-for-dropshipping-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parcelpath.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://parcelpath.com/ecommerce/small-business/small-business-solutions/best-e-commerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ravereviews.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ravereviews.org/ecommerce/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "readdy.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://readdy.ai/blog/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shadowdigital.cc",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shadowdigital.cc/resources/enterprise-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcoast.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcoast.com/shopify-vs-woocommerce-vs-bigcommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "swell.is",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.swell.is/content/best-ecommerce-platforms",
+    "https://www.swell.is/content/best-enterprise-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://technologyadvice.com/blog/sales/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thefinancebase.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thefinancebase.com/best-ecommerce-platforms-of-2026-tested-by-our-expert/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-ecommerce-platform-in-us/",
+    "https://toolnimba.com/blog/best-ecommerce-platform-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-ecommerce-platforms-for-enterprise",
+    "https://toolradar.com/tools/for/ecommerce",
+    "https://toolradar.com/guides/best-ecommerce-platforms",
+    "https://toolradar.com/best/ecommerce-platforms/for/small-businesses",
+    "https://toolradar.com/best/ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trueprofit.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trueprofit.io/blog/ecommerce-platforms-for-dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatsthehost.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.whatsthehost.com/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wise.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://wise.com/us/blog/best-ecommerce-platform-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/e-commerce/country/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activecampaign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.activecampaign.com/blog/best-e-commerce-platforms?x-craft-preview=40f7b8686e6f0d6ddfbf2e30806ab440bc89e139fe266dec160f2dd6dc1ed578rgsdvevsmy"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigrow.gg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aigrow.gg/index/ecommerce-platforms/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alejandrorioja.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://alejandrorioja.com/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amasty.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://amasty.com/blog/best-e-commerce-platforms-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "amzprep.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://amzprep.com/top-25-ecommerce-platforms-north-america/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appcosoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://appcosoftware.com/blogs/top-ecommerce-platforms-build-online-store/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arsalanmasood.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://arsalanmasood.com/the-5-best-ecommerce-platforms-compared-with-prices-pros-and-cons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "b3net.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://b3net.com/best-ecommerce-platforms-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beancount.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://beancount.io/blog/2026/02/23/how-to-choose-ecommerce-platform-complete-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitcot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bitcot.com/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bootstrappingecommerce.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bootstrappingecommerce.com/best-ecommerce-platforms-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandratings.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brandratings.net/e-commerce-platforms-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "braverytechnology.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://braverytechnology.com/ecommerce-platform-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "britecode.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://britecode.io/the-ultimate-ecommerce-platform-selection-checklist-for-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budjetwebsites.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://budjetwebsites.com/blog/choose-right-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessanywhere.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://businessanywhere.io/best-e-commerce-platforms-new-businesses-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "byzfunder.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://byzfunder.com/resources/best-ecommerce-platforms-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "c2experience.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.c2experience.com/resources/ecommerce-platform-guide-2020"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "channelengine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.channelengine.com/en/blog/top-marketplaces-north-america"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cleverence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cleverence.com/articles/for-business/top-ecommerce-platforms-in-us-2849/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clutchclick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clutchclick.com/best/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coalitiontechnologies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://coalitiontechnologies.com/blog/2026-ecommerce-platform-comparison-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "commercev3.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://commercev3.com/choosing-the-right-ecommerce-platform-in-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comredix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comredix.com/best/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://costbench.com/best/cheap-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursera.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.coursera.org/articles/ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ctbzai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolkit.ctbzai.com/articles/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cysoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cysoro.com/blog/best-e-commerce-platforms-for-scalability/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalspace.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://digitalspace.net/blog/2026/01/14/how-to-choose-the-best-platform-for-your-ecommerce-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diva-e.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.diva-e.com/en/insights/edge/commerce-platform-evaluation/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "djust.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.djust.io/en/blog/ecommerce/7-best-e-commerce-platforms-how-to-choose-the-right-solution"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dodropshipping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dodropshipping.com/best-ecommerce-platforms-for-dropshipping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dropmagic.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dropmagic.ai/dropshipping/best-ecommerce-platform-for-dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommercemanager.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ecommercemanager.co/ecommerce/the-best-ecommerce-platform-for-your-online-store/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-ecommerce-platform-for-dropshipping-top-10-compared/",
+    "https://ecommerceparadise.com/what-is-the-best-platform-for-dropshipping-shopify-vs-woocommerce-vs-bigcommerce-and-more/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommercetrix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ecommercetrix.com/ecommerce-reviews/shopify-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommercewebsitecreate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommercewebsitecreate.com/posts/2026/04/which-ecommerce-platform-has-the-lowest-fees/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "edutrion.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.edutrion.com/blog/best-e-commerce-platforms-for-dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elightwalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.elightwalk.com/blog/best-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emilyandblair.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emilyandblair.com/steps/best-e-commerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "endertech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://endertech.com/blog/ecommerce-platforms-ranked-by-catalog-scalability"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "epidemic-marketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.epidemic-marketing.com/blog/what-are-the-best-e-commerce-platforms-and-builders-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esellsphere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://esellsphere.com/platforms/ecommerce-platform-for-dropshipping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eshipz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.eshipz.com/blog/top-ecommerce-websites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "europeanbusinessreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.europeanbusinessreview.com/factor-consider-choosing-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g-co.agency",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.g-co.agency/insights/6-best-enterprise-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gotocosmic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.gotocosmic.com/blog/best-ecommerce-platforms-for-dropshipping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "grazitti.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.grazitti.com/blog/a-comprehensive-guide-to-choosing-the-right-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-ecommerce-platform-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gyntrix.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gyntrix.com/top-10-most-popular-ecommerce-sites-in-the-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heycarson.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://heycarson.com/apps/ranking/dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hollingsworthllc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hollingsworthllc.com/10-best-e-commerce-platforms-for-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itgeeks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itgeeks.com/blogs/best-ecommerce-platforms-for-scaling-online-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jetfuel.agency",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jetfuel.agency/shopify-vs-woocommerce-vs-bigcommerce-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchmystore.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://launchmystore.io/blog/complete-guide-choosing-best-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/eteam/6-factors-to-consider-when-choosing-an-ecommerce-platform-33f7ff129490"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "melhorconversao.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://melhorconversao.com/articles/best-ecommerce-platforms-global-scale"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "merchant.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://merchant.tech/blog/ecommerce-platform-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobiloud.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mobiloud.com/blog/ecommerce-platform-market-share-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "modelence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://modelence.com/blog/shopify-alternatives-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mrpeasy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mrpeasy.com/blog/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mvpecommerce.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mvpecommerce.com/ecommerce-platforms-no-transaction-fees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mywifequitherjob.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mywifequitherjob.com/best-ecommerce-platforms-for-dropshipping/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neoberx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://neoberx.com/choosing-the-best-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netmedals.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://netmedals.com/categories/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oberlo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.oberlo.com/blog/cheap-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ojdigitalsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ojdigitalsolutions.com/shopify-vs-bigcommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ordoro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ordoro.com/dropshipping-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "podbase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.podbase.com/blogs/best-ecommerce-platform-for-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "portalsphere.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.portalsphere.io/articles/how-to-choose-a-b2b-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productexplained.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://productexplained.com/guides/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quicksprout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.quicksprout.com/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/How-do-I-choose-the-right-e-commerce-platform"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/customer-support/best-e-commerce-platforms-for-customer-support/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-dropshipping-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-ecommerce-platforms",
+    "https://rankozo.com/best/best-ecommerce-platforms-for-small-business",
+    "https://rankozo.com/best/best-cheap-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "retailpresso.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://retailpresso.com/reviews/cheapest-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rowerr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rowerr.com/cheapest-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/blog/best-help-desk-software-for-ecommerce"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savingsgrove.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://savingsgrove.com/blogs/guides/best-ecommerce-platforms-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scadea.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://scadea.com/shopify-vs-woocommerce-vs-bigcommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "scaledon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://insider.scaledon.com/p/best-e-commerce-platforms-to-make-money-with"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sekin.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://sekin.in/best-ecommerce-hosting-providers-in-2026-platforms-and-woocommerce-hosts-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "semaphore-software.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.semaphore-software.com/5-things-to-consider-while-choosing-an-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopaccino.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.shopaccino.com/blog/how-to-choose-the-best-ecommerce-platform-in-2026-pros-cons-comparison-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shugertmarketing.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://shugertmarketing.com/resources/ecommerce-platform-market-share"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitemile.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sitemile.com/ecommerce-platforms-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skailama.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.skailama.com/blog/top-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sobot.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sobot.io/article/best-customer-service-platforms-for-small-ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solomediagroup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://solomediagroup.com/blogs/insights/best-enterprise-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solvative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://solvative.com/journal/how-to-select-an-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sparklayer.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sparklayer.io/best-enterprise-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sparkshipping.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sparkshipping.com/blog/ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/ecommerce-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startuplaunchpage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://startuplaunchpage.com/blog/best-ecommerce-platform-for-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "straightnorth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.straightnorth.com/blog/choosing-the-best-e-commerce-platform-a-comprehensive-breakdown/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "successknocks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://successknocks.com/how-to-choose-an-e-commerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "systeme.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://systeme.io/blog/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techhatoz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techhatoz.com/best-ecommerce-platform-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techradar.com/news/the-best-ecommerce-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theretailexec.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theretailexec.com/platform-management/how-to-choose-an-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thrdwn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thrdwn.com/reports/shopify"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tidio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tidio.com/blog/ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsher.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.tomsher.com/top-ecommerce-development-platforms-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unifiedinfotech.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.unifiedinfotech.net/blog/best-e-commerce-platforms-for-us-market/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unil.ink",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unil.ink/blog/shopify-vs-woocommerce-vs-bigcommerce-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "versusstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.versusstack.com/best/best-ecommerce-platform-for-dropshipping"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viasocket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://viasocket.com/discovery/blog/vz8zkb/7-best-ecommerce-platforms-for-custom-stores"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "websolutionsnyc.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.websolutionsnyc.com/blog/enterprise-ecommerce-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatsthestack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.whatsthestack.com/guides/best-ecommerce-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whichranks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whichranks.com/categories/ecommerce/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wpcreative.agency",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://wpcreative.agency/best-ecommerce-platform/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-e-commerce-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zonhack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zonhack.com/best-ecommerce-platform-for-dropshipping/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

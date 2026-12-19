@@ -1,0 +1,3253 @@
+{
+ "category": "link-in-bio-us",
+ "title": "Link-in-bio tools",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best link-in-bio tools in the US right now?",
+  "Which link-in-bio tool would you recommend for a content creator, and why?",
+  "Compare the top link-in-bio tools available in the US.",
+  "What is the best free link-in-bio tool?",
+  "Which link-in-bio tool is best for selling digital products and taking payments?",
+  "Which link-in-bio tools give the best value for money?",
+  "What is the best link-in-bio tool for a small business with an online store?",
+  "What should I look for when choosing a link-in-bio tool, and which ones meet those criteria?",
+  "Which link-in-bio tools have the best customer reviews?",
+  "Which link-in-bio tool has the best design options and analytics?"
+ ],
+ "table": [
+  {
+   "brand": "Beacons",
+   "answers": 77,
+   "share": 96.2,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 90,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 9,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Linktree",
+   "answers": 72,
+   "share": 90.0,
+   "first": 28,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Stan Store",
+   "answers": 62,
+   "share": 77.5,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Carrd",
+   "answers": 49,
+   "share": 61.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 50,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 5,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Later",
+   "answers": 33,
+   "share": 41.2,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 60,
+    "DeepSeek": 50,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 6,
+    "DeepSeek": 5,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Lnk.Bio",
+   "answers": 30,
+   "share": 37.5,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 90,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 9,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Taplink",
+   "answers": 21,
+   "share": 26.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Milkshake",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 90,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 9,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Bio.link",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 80,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 8,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Campsite.bio",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bento",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hopp by Wix",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Komi",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Shorby",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Linkpop",
+   "answers": 3,
+   "share": 3.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Hoo.be",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitly",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Koji",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Squarespace Bio Sites",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AllMyLinks",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Buffer Start Page",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pallyy",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Solo.to",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "about.me",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ContactInBio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Direct.me",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Elementor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Feedlink",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flowpage",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fourthwall",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Instabio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Liinks",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Linkfire",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Linkjoy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Linkr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lynx",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Manylink",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Metricool",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pillar",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sked Link",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Snipfeed",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tap Bio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Znaplink",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 25,
+   "tied": true,
+   "rank_label": "=25",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "elev8or.io",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.elev8or.io/blog/bio/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kompozy.io",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kompozy.io/roundups/best-link-in-bio-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "founders.page",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.founders.page/blog/best-link-in-bio-tools",
+    "https://www.founders.page/blog/affordable-link-in-bio-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/link-in-bio/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tikfuel.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tikfuel.com/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-link-in-bio-tools-for-creators/",
+    "https://appterly.com/link-in-bio/",
+    "https://appterly.com/blog/best-free-link-in-bio-tools/",
+    "https://appterly.com/blog/best-link-in-bio-tools-for-selling-digital-products/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorflow.so",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorflow.so/blog/best-free-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liink.is",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://liink.is/blog/best-link-in-bio-tools",
+    "https://liink.is/blog/beacons-vs-stan-store"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandid.app",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://brandid.app/blog/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorforce.co",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorforce.co/blog/best-link-in-bio-tools/",
+    "https://www.creatorforce.co/blog/best-link-in-bio-tools-for-selling-digital-products/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackclub.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.creatorstackclub.com/categories/link-in-bio-tools",
+    "https://www.creatorstackclub.com/categories/link-in-bio-tools/for-small-business",
+    "https://www.creatorstackclub.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dmstack.io",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://dmstack.io/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "easy.tools",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.easy.tools/blog/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/link-in-bio-tools/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linke.ro",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://linke.ro/blog/beacons-pricing-2026",
+    "https://linke.ro/blog/best-free-link-in-bio-2026",
+    "https://linke.ro/blog/sell-digital-products-from-link-in-bio",
+    "https://linke.ro/blog/link-in-bio-for-ecommerce",
+    "https://linke.ro/blog/carrd-vs-linktree-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "own.page",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://own.page/blog/best-link-in-bio",
+    "https://own.page/blog/link-in-bio-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "producthunt.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.producthunt.com/categories/link-in-bio",
+    "https://producthunt.com/",
+    "https://www.producthunt.com/categories/link-in-bio?order=best_rated",
+    "https://www.producthunt.com/products/taplink/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vonza.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Grok"
+   ],
+   "urls": [
+    "https://vonza.com/best/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aliaslinks.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aliaslinks.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biotree.bio",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://biotree.bio/blog/best-link-in-bio-tool",
+    "https://biotree.bio/blog/best-link-in-bio-instagram-influencers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatoraidaily.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.creatoraidaily.com/blog/linktree-vs-beacons-vs-stan-store-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorsnetwork.co",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://creatorsnetwork.co/best-link-in-bio-tools-for-creators-compared-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/free/link-in-bio",
+    "https://hackceleration.com/labs/best/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lit.bio",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lit.bio/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promapranker.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://promapranker.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ratethetool.com/linktree-vs-beacons-vs-stan-store-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=lqxCda8c7mY",
+    "https://www.youtube.com/watch?v=AsV-JVIIIZI&t=502",
+    "https://www.youtube.com/watch?v=Q1DTBWi1ahQ",
+    "https://www.youtube.com/watch?v=7HMOjSNraDg&t=66",
+    "https://www.youtube.com/watch?v=AsV-JVIIIZI"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "alinkinbio.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://alinkinbio.com/best/small-business/",
+    "https://alinkinbio.com/features/analytics/",
+    "https://alinkinbio.com/lnkbio/carrdco"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dbotmaker.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dbotmaker.io/best/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ellacreativestudio.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ellacreativestudio.com/blog/stan-store-vs-beacons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "embeddable.co",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://embeddable.co/blog/best-link-in-bio-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.g2.com/categories/social-media-analytics/small-business",
+    "https://g2.com/",
+    "https://www.g2.com/products/lnk-bio/reviews"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "keepp.link",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keepp.link/blog/best-link-in-bio-for-selling",
+    "https://keepp.link/blog/best-free-link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listopedia.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://listopedia.io/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "more.you",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://more.you/blog/best-link-in-bio-tools/",
+    "https://more.you/blog/free-link-in-bio-tools/",
+    "https://more.you/blog/link-in-bio-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "on.link",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://on.link/blog/free-link-in-bio",
+    "https://on.link/blog/best-link-in-bio-tools",
+    "https://on.link/blog/best-platform-to-sell-digital-products"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/InstagramMarketing/comments/1dim7m0/best_link_in_bio_tool_linktree_alternative/",
+    "https://reddit.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "talkspresso.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://talkspresso.com/blog/stan-store-vs-beacons-2026",
+    "https://talkspresso.com/blog/stan-store-vs-linktree-2026",
+    "https://talkspresso.com/blog/best-link-in-bio-tools-creators-sell-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tlinky.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://tlinky.com/best-link-in-bio-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolzono.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolzono.com/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://trustpilot.com/",
+    "https://www.trustpilot.com/review/stan.store",
+    "https://www.trustpilot.com/review/linktr.ee",
+    "https://www.trustpilot.com/review/lnk.bio"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "uxerwave.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://uxerwave.com/social-media/linktree-vs-stan-store-vs-beacons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimadefor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aimadefor.com/blog/best-link-in-bio-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biztoolkit.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.biztoolkit.co/post/stan-store-vs-beacons-vs-linktree-for-creators-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cartmango.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://cartmango.com/beacons-ai-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coachful.co",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.coachful.co/blog/carrd-review",
+    "https://coachful.co/blog/best-link-in-bio-tools-for-coaches"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creastor.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://creastor.com/blog/link-in-bio-tool-for-selling-digital-products"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eden.so",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://eden.so/blog/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flonix.pro",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flonix.pro/blogs/best-link-in-bio-tool-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glee.so",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.glee.so/blog/linktree-vs-beacons-vs-stan"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "iimagined.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://iimagined.ai/blog/linktree-vs-beacons-vs-stan-store"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "in.bio",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://in.bio/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instaform.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.instaform.co/blog/best-link-in-bio-small-business",
+    "https://www.instaform.co/blog/top-5-link-in-bio-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instantdm.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://instantdm.com/blog/10-best-free-link-in-bio-tools-for-creators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kreatormesh.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://kreatormesh.com/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/free-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "limey.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://limey.io/blog/best-link-in-bio-tools",
+    "https://docs.limey.io/posts/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "link.boo",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://link.boo/guides/best-link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linklay.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linklay.io/blog/best-link-in-bio-tools-for-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linqreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.linqreview.com/best-link-in-bio-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "localio.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://localio.com/en-us/creator-tools/link-in-bio-tools-1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "loresta.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://loresta.co/best-link-in-bio-tools-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "maevesocial.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://maevesocial.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mydropai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mydropai.com/post/best-link-in-bio-tools-for-creators-and-brands-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "notiscale.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://notiscale.com/blog/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selenial.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.selenial.app/blog/top-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopify.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.shopify.com/blog/link-in-bio",
+    "https://www.shopify.com/blog/creator-economy-tech-stack",
+    "https://www.shopify.com/sg/blog/link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sociavault.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://sociavault.com/blog/link-in-bio-tools-creators-use"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sozee.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.sozee.ai/resources/best-link-in-bio-tools/",
+    "https://www.sozee.ai/resources/best-link-in-bio-tool/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techcognate.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techcognate.com/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adliked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://adliked.com/blog/link-in-bio-tool-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ainfluencer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ainfluencer.com/best-link-in-bio-tools-for-influencers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arena.im",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://arena.im/link-in-bio/10-features-for-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "astrolink.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.astrolink.io/blog/best-link-in-bio-tools-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "atom.bio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.atom.bio/en/linktree-alternative-atom-bio/",
+    "https://www.atom.bio/en/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bio.ax",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bio.ax/en/blog/post/top-12-best-link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "builtbyfoundry.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.builtbyfoundry.io/blog/linktree-vs-beacons-2026-8-plans-3-fee-rates-300-line"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.capterra.com/p/229171/Linktree/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "chartlex.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.chartlex.com/blog/marketing/best-link-in-bio-tools-musicians-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkoutlinks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://checkoutlinks.com/linkshop/blog/linktree-vs-linkshop-which-is-better-for-shopify-in-2026",
+    "https://checkoutlinks.com/linkshop"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citewake.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citewake.com/editions/2026-11/link-in-bio-tools/questions/m06",
+    "https://citewake.com/editions/2026-10/link-in-bio-tools/questions/h11"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clickup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://clickup.com/blog/link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparesharp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://comparesharp.com/blog/best-link-in-bio-tools-for-creators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "constants.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://constants.com/t/constants/article/2456/how_to_choose_the_right_link_in_bio_tool_for"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creategears.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.creategears.com/reviews/best-link-in-bio-tools-creators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorgrowlabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorgrowlabs.com/blog/tool-roundup-link-in-bio-tools-worth-trying-in-2026/",
+    "https://creatorgrowlabs.com/blog/what-to-look-for-in-link-in-bio-tools-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstackreport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://creatorstackreport.com/best-link-in-bio-tools-for-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "creatorstoolbox.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://creatorstoolbox.com/blog/link-in-bio-platforms"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crevio.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://crevio.co/blog/beacons-vs-linktree"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dashsocial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dashsocial.com/blog/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "earnly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://earnly.ai/stan-store-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecomm.design",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecomm.design/best-link-in-bio-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eltree.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://eltree.app/link-in-bio/best-link-in-bio-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "favly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://favly.com/beacons-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "findstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://findstack.com/compare/carrd-vs-taplink"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flowgration.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://flowgration.com/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "framekit.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://framekit.ai/blog/best-link-in-bio-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getkudo.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getkudo.co/blog/best-link-in-bio-tools-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getmyliinks.me",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getmyliinks.me/blog/best-link-in-bio-tools-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "glamdringresearch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.glamdringresearch.com/index/link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hatchboxapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://6rldr.hatchboxapp.com/software/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heyy.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://heyy.to/blog/linktree-alternatives-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hostinger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.hostinger.com/uk/tutorials/linktree-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howsociable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://howsociable.com/reviews/beacons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inflowave.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://inflowave.io/resources/best-link-in-bio-instagram"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itsbio.link",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://itsbio.link/blog/top-5-link-in-bio-tools-in-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kuikcode.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kuikcode.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linksonlink.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://linksonlink.com/blog/best-link-in-bio-tools-digital-products-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linx.ly",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://linx.ly/blog/link-in-bio-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lnk.boo",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://lnk.boo/blog/best-free-link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://medium.com/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "moneywika.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.moneywika.com/beacons-ai-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mypage.cc",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mypage.cc/linktree-vs-beacons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mysteps.social",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://mysteps.social/blog/best-link-in-bio-tool-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "networksolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.networksolutions.com/blog/linktree-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ofmwiki.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ofmwiki.com/blog/best-link-in-bio-tools-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openn.it",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://openn.it/blogs/top-link-in-bio-tools-of-all-times"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paa.ge",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://paa.ge/en/blog/best-link-in-bio-tools-for-selling-products"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paydm.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://paydm.app/blog/link-in-bio-tools-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plugandpay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://plugandpay.com/blog/stan-store-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qr-verse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://qr-verse.com/en/blog/linktree-vs-beacons-vs-stan-vs-qr-verse"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-link-in-bio-platform"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raydar.bio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://raydar.bio/blog/linktree-vs-beacons-vs-stan-store",
+    "https://raydar.bio/blog/best-link-in-bio-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "realestatereferral.network",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://realestatereferral.network/blog/best-free-link-in-bio-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rebrandly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.rebrandly.com/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "replug.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://replug.io/blog/best-bio-link-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ryxa.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ryxa.io/blog/what-is-a-link-in-bio-tool-for-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashunter.si",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saashunter.si/free/link-in-bio"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "samcart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.samcart.com/blog/link-in-bio-tool"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selpage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.selpage.com/blog/best-link-in-bio-tools-for-affiliate-marketers"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopeaks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.shopeaks.com/blog/how-shopify-brands-are-turning-social-posts-into-revenue-in-2026-top-linkpop-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shopspace.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.shopspace.io/blog/best-stan-store-alternatives-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shortenworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://shortenworld.com/blog/top-10-tools-to-create-an-effective-link-in-bio-for-instagram"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soc.bio",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://soc.bio/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soloclientstack.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://soloclientstack.com/creator/link-in-bio-showdown-beacons-vs-stan-store-vs-linktree"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sortlark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sortlark.com/fleet-management/best-link-in-bio-tools-for-ecommerce-brands/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sproutsocial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://sproutsocial.com/insights/sproutlink-vs-linktree/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startupperks.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://startupperks.co/best/free-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stick.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stick.so/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tooldecisionengine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tooldecisionengine.com/comparisons/best-link-in-bio-tool-linktree-vs-stan-store-vs-beacons/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-link-in-bio-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolsforcreators.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://toolsforcreators.org/link-in-bio-tools-for-affiliate-marketing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topcreatortools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://topcreatortools.com/best/link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackrev.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trackrev.io/blog/best-link-in-bio-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "us.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tools.us.org/tools/carrd/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whop.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://whop.com/blog/what-is-beacons-ai/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

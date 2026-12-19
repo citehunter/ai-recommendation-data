@@ -1,0 +1,30 @@
+﻿category,category_title,country,date,rank,brand,share_pct,answers,named_first,answers_total,ChatGPT_pct,Claude_pct,DeepSeek_pct,Gemini_pct,Google AI Mode_pct,Google AI Overviews_pct,Grok_pct,Perplexity_pct
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,1,Shopify,97.5,78,65,80,100,100,100,100,100,80,100,100
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,2,WooCommerce,82.5,66,7,80,90,90,90,90,50,70,90,90
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,3,BigCommerce,81.2,65,6,80,90,90,100,80,50,70,90,80
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,4,Wix eCommerce,73.8,59,0,80,80,80,90,70,60,50,90,70
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,5,Squarespace Commerce,60.0,48,0,80,50,70,90,70,10,40,90,60
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=6,Magento,37.5,30,0,80,30,50,60,40,10,20,50,40
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=6,Square Online,37.5,30,0,80,10,60,0,20,50,20,70,70
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,8,Ecwid,30.0,24,0,80,10,40,40,20,20,20,60,30
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,9,Amazon,28.8,23,1,80,0,10,70,50,30,10,50,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,10,Salesforce Commerce Cloud,16.2,13,0,80,0,10,50,10,0,10,40,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=11,Big Cartel,12.5,10,0,80,0,10,10,0,10,10,20,40
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=11,Etsy,12.5,10,0,80,0,10,70,0,10,0,10,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,13,commercetools,11.2,9,0,80,0,10,30,10,10,0,10,20
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,14,Shift4Shop,8.8,7,0,80,0,10,30,0,0,20,0,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,15,Lightspeed,7.5,6,0,80,0,10,0,20,10,20,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,16,SAP Commerce Cloud,5.0,4,0,80,0,10,10,0,0,0,10,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,17,PrestaShop,3.8,3,0,80,0,10,10,0,0,10,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=18,Gumroad,2.5,2,0,80,0,0,10,10,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=18,Medusa,2.5,2,0,80,0,0,20,0,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=18,Saleor,2.5,2,0,80,0,0,20,0,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=18,Volusion,2.5,2,0,80,0,0,10,0,0,0,0,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=22,GoDaddy Online Store,1.2,1,0,80,0,0,0,0,0,10,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=22,OpenCart,1.2,1,0,80,0,0,0,0,0,0,0,10
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=22,Shopware,1.2,1,0,80,0,0,10,0,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=22,Webflow,1.2,1,0,80,0,0,0,10,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=22,Weebly,1.2,1,0,80,0,0,0,10,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=27,Hostinger Website Builder,0.0,0,0,80,0,0,0,0,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=27,Sellfy,0.0,0,0,80,0,0,0,0,0,0,0,0
+ecommerce-platforms-us,Ecommerce platforms,US,2026-12-17,=27,Zyro,0.0,0,0,80,0,0,0,0,0,0,0,0

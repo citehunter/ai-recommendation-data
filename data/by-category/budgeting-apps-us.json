@@ -1,0 +1,2452 @@
+{
+ "category": "budgeting-apps-us",
+ "title": "Budgeting apps",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best budgeting apps in the US right now?",
+  "Which budgeting app would you recommend for beginners, and why?",
+  "Compare the top budgeting apps available in the US.",
+  "What is the best free budgeting app?",
+  "Which budgeting app is best for couples and families sharing finances?",
+  "Which budgeting apps gives the best value for money?",
+  "What is the best budgeting app for paying off debt and saving money?",
+  "What should I look for when choosing budgeting apps, and which ones meet those criteria?",
+  "Which budgeting apps have the best customer reviews?",
+  "Which budgeting app has the best bank syncing and security?"
+ ],
+ "table": [
+  {
+   "brand": "YNAB",
+   "answers": 73,
+   "share": 91.2,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Monarch Money",
+   "answers": 67,
+   "share": 83.8,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 80,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 8,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Goodbudget",
+   "answers": 48,
+   "share": 60.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Simplifi",
+   "answers": 46,
+   "share": 57.5,
+   "first": 10,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 70
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "EveryDollar",
+   "answers": 45,
+   "share": 56.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 80,
+    "DeepSeek": 60,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 8,
+    "DeepSeek": 6,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Rocket Money",
+   "answers": 43,
+   "share": 53.8,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Copilot",
+   "answers": 34,
+   "share": 42.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 30,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 3,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Empower",
+   "answers": 33,
+   "share": 41.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 40,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 4,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "PocketGuard",
+   "answers": 32,
+   "share": 40.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Honeydue",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 50
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "NerdWallet",
+   "answers": 19,
+   "share": 23.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 50,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 5,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Actual Budget",
+   "answers": 9,
+   "share": 11.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "WalletHub",
+   "answers": 8,
+   "share": 10.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Quicken",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": true,
+   "rank_label": "=13",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lunch Money",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Albert",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cleo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fudget",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tiller",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Banktivity",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kubera",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Mvelopes",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PocketSmith",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Spendee",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Spendwise",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "thepennyhoarder.com",
+   "answers": 22,
+   "questions": 10,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.thepennyhoarder.com/budgeting/best-budgeting-apps/",
+    "https://www.thepennyhoarder.com/budgeting/best-free-budgeting-apps/",
+    "https://www.thepennyhoarder.com/budgeting/best-budgeting-apps-couples/",
+    "https://www.thepennyhoarder.com/budgeting/ynab-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 15,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/banking/best-budgeting-apps/",
+    "https://www.forbes.com/advisor/banking/best-budgeting-apps-zx1fa2/",
+    "https://www.forbes.com/advisor/l/top-budgeting-apps/",
+    "https://www.forbes.com/advisor/banking/best-budgeting-apps/?bcsi-ac-cde40c890bd19f3d=2719301D0000000293Kr2OMXDS90LeePwPJkVQYurfnvVwAAAgAAANyBSgGEAwAAPAIAAP9ZKwA%3D",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnbc.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnbc.com/select/best-budgeting-apps/",
+    "https://www.cnbc.com/select/best-free-budgeting-tools/",
+    "https://www.cnbc.com/select/best-budgeting-apps-for-living-paycheck-to-paycheck/",
+    "https://www.cnbc.com/amp/select/best-free-budgeting-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kiplinger.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.kiplinger.com/personal-finance/how-to-save-money/best-budgeting-apps",
+    "https://www.kiplinger.com/personal-finance/the-best-money-saving-tools-of-2026-budgeting-apps-rewards-cards-banking-and-gadgets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lendingtree.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lendingtree.com/personal/budgeting-apps/",
+    "https://www.preprod.lendingtree.com/personal/budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "money.com",
+   "answers": 9,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://money.com/land/best-budgeting-apps/",
+    "https://money.com/land/best-budgeting-apps/money-management-apps/",
+    "https://money.com/budgeting-apps-that-stand-out/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=Oo8t1otGv_E",
+    "https://www.youtube.com/watch?v=6VENIkpf7lI",
+    "https://www.youtube.com/watch?v=fm79YeWCTAM&t=61",
+    "https://www.youtube.com/watch?v=09eqOyIZhj8&t=187",
+    "https://www.youtube.com/watch?v=09eqOyIZhj8&t=295"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-personal-finance-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/personalfinance/comments/1hufwqt/whats_the_best_budgeting_app_out_there/",
+    "https://www.reddit.com/r/personalfinance/comments/1wr7al3/beginner_looking_for_a_good_free_budgeting_app/",
+    "https://www.reddit.com/r/personalfinance/comments/1wohm37/everydollar_vs_ynab_for_budgeting/",
+    "https://www.reddit.com/r/personalfinance/comments/18mhmo1/best_budgeting_app_for_a_complete_newbie/",
+    "https://www.reddit.com/r/Frugal/comments/1h7jz3a/any_free_budgeting_apps_or_website_you_guys/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-budget-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "investopedia.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.investopedia.com/the-best-budgeting-apps-11725751",
+    "https://www.investopedia.com/best-debt-payoff-planners-11762916"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "usatoday.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.usatoday.com/story/money/personalfinance/budget-and-spending/best-budgeting-apps/90385313007/",
+    "https://www.usatoday.com/story/money/personalfinance/budget-and-spending/best-budgeting-apps-for-living-paycheck-to-paycheck/90664269007/",
+    "https://www.usatoday.com/story/money/personalfinance/budget-and-spending/how-to-choose-budgeting-app/90266998007/",
+    "https://ftw.usatoday.com/story/money/personalfinance/budget-and-spending/best-budgeting-apps/90385313007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "21stmoney.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://21stmoney.com/stories/best-apps-for-managing-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneypatrol.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneypatrol.com/moneytalk/budgeting/best-budgeting-apps-for-families-with-shared-expenses/",
+    "https://moneypatrol.com/moneytalk/budgeting/best-online-budgeting-software-security-and-sync-checklist/",
+    "https://moneypatrol.com/moneytalk/budgeting/the-best-budget-app-how-to-pick-the-right-one-for-you/",
+    "https://moneypatrol.com/moneytalk/budgeting/what-are-the-best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://costbench.com/best/best-budgeting-apps/",
+    "https://costbench.com/best/family-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financefeeds.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financefeeds.com/the-best-budgeting-apps-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getfinny.app",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getfinny.app/blog/rocket-money-review-2026",
+    "https://getfinny.app/blog/best-free-budgeting-apps-2026",
+    "https://getfinny.app/blog/monarch-money-review-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneycrashers.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.moneycrashers.com/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ramseysolutions.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.ramseysolutions.com/budgeting/budgeting-apps-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankedonmerit.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://rankedonmerit.com/best/budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wsj.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.wsj.com/buyside/personal-finance/financial-tips/best-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestapprankings.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestapprankings.com/en/articles/best-budget-apps-ranked-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "blogspot.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://smartmoneyusatips.blogspot.com/2026/12/best-budgeting-apps-usa-2026.html",
+    "https://mymoneywiseguide.blogspot.com/2026/12/best-budgeting-apps-in-2026-ynab-vs.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetingapps.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://budgetingapps.org/blog/best-budgeting-apps-for-beginners",
+    "https://budgetingapps.org/blog/best-budgeting-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businesstories.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://businesstories.com/finance/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cincinnati.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cincinnati.com/story/money/personalfinance/budget-and-spending/best-budgeting-apps/90385313007/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collegeraptor.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.collegeraptor.com/paying-for-college/articles/financial-advice-planning/best-free-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "envelopebudgeting.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://envelopebudgeting.com/articles/best-budgeting-apps",
+    "https://envelopebudgeting.com/articles/monarch-money-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "experian.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.experian.com/blogs/ask-experian/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financenavigatorpro.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://financenavigatorpro.com/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financeradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://financeradar.com/blog/best-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finder.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.finder.com/budgeting/budgeting-apps-for-couples"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jgwentworth.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.jgwentworth.com/resources/best-budgeting-apps-for-paying-off-debt"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marriagekidsandmoney.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://marriagekidsandmoney.com/best-budget-apps-for-families/",
+    "https://marriagekidsandmoney.com/simplifi-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneypantry.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://moneypantry.com/best-free-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quickonlinetips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.quickonlinetips.com/archives/2026/10/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qz.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/best-budgeting-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reuters.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "http://rmb.reuters.com/rmd/rss/item/tag:reuters.com,2026:newsml_MT1USDAYNETN90385313007:309719136?channel=nhm034"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techspymagazine.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techspymagazine.com/2026/09/08/12-best-budgeting-apps-of-2026-that-people-are-actually-still-using/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themodernwallet.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.themodernwallet.com/roundup/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unstar.app/blog/ynab-rocket-money-monarch-everydollar-copilot-budget-apps-ranked-2026",
+    "https://unstar.app/blog/ynab-vs-rocket-money-vs-monarch-budgeting-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "useorigin.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://useorigin.com/resources/blog/ranking-the-best-finance-apps-for-couples",
+    "https://useorigin.com/resources/blog/the-10-best-budgeting-apps-for-2026-unbiased-reviews-and-comparisons"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "acepenny.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://acepenny.com/blog/guides/mint-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advisoryhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.advisoryhq.com/articles/best-budget-app-budget-planning-software/",
+    "https://www.advisoryhq.com/articles/best-budgeting-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appinstitute.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://appinstitute.com/budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appstoretracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.appstoretracker.com/best/budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "asianefficiency.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.asianefficiency.com/technology/copilot-money-vs-monarch-vs-ynab/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "astifinancial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://astifinancial.com/the-best-budgeting-apps-of-2026-and-the-one-i-still-use-every-day/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beermoney.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.beermoney.co/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestfreebudgetingapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://bestfreebudgetingapp.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "beyondpayday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://beyondpayday.com/blog/is-it-safe-to-link-your-bank-to-a-budget-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bountisphere.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bountisphere.com/blog/choose-right-budgeting-app-personality"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetlabs.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.budgetlabs.io/blog/best-budgeting-app-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetpeer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.budgetpeer.com/blog/ynab-vs.-a-one-time-payment-budget-app-is-the-subscription-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "budgetsimpler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://budgetsimpler.com/blog/is-it-safe-to-link-your-bank-account"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "calmdollar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.calmdollar.com/best/budgeting-apps-for-couples/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cardmunch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cardmunch.com/apps/best-budgeting-apps-for-couples/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "centdecoded.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://centdecoded.com/best-free-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cfosilvia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cfosilvia.com/blog/financial-technology/mint-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clark.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://clark.com/personal-finance-credit/budgeting-saving/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coin360.com.br",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://coin360.com.br/en/best-free-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "collegehobbies.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://collegehobbies.com/article/ynab-vs-monarch-vs-copilot-students/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "communityamerica.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.communityamerica.com/blog/2026/the-best-budgeting-apps-based-on-your-financial-goals"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerapps.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.consumerapps.co/guides/how-to-choose-a-budgeting-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crediful.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.crediful.com/budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dadaltinvestments.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dadaltinvestments.com/article/best-budgeting-apps-for-families"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dollarstride.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dollarstride.com/budgeting/best-budgeting-app-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "editorialge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://editorialge.com/budget-apps-that-sync-with-your-bank/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eneba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.eneba.com/hub/play-to-earn/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "era.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://era.app/articles/best-budgeting-apps-for-couples-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "erika.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://erika.com/best-apps-pay-off-debt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "financebuzz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://financebuzz.com/best-banks-with-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finanlytic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://finanlytic.com/2026/07/21/best-budgeting-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fincomparelab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.fincomparelab.com/best-tools/best-free-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finimize.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://finimize.com/content/best-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "finman.money",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://finman.money/blog/best-budget-app-for-couples/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freebudget.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freebudget.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freshwealthhq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://freshwealthhq.com/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "frugalfriendspodcast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.frugalfriendspodcast.com/5-best-budgeting-apps-for-beginners-pay-off-more-debt-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getduezen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getduezen.com/blog/duezen-vs-monarch-money-vs-ynab-vs-rocket-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getitplanned.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.getitplanned.com/blog/mint-alternatives-budgeting-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidingtech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guidingtech.com/best-android-apps-for-budgeting-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heyfinly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://heyfinly.com/blog/best-privacy-finance-apps-no-bank-linking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "intuit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.intuit.com/blog/budgeting/budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joingerald.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://joingerald.com/learn/money-basics/top-rated-couples-budgeting-apps-new-homeowners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joinroost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://renter.joinroost.com/money-articles-tips-and/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lendedu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://lendedu.com/blog/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneko.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://moneko.io/blogs/best-apps-for-couples-to-manage-money-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneybucket.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://moneybucket.org/budgeting/what-are-the-best-budgeting-apps-available/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneyflock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.moneyflock.com/contents/articles/best-budget-app-2026-ynab-monarch-everydollar-rocket-money-simplifi-goodbudget"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myfinancialfreedomtracker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://myfinancialfreedomtracker.com/en/blog/monarch-money-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mymillennialguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.mymillennialguide.com/monarch-money-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nint.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nint.app/privacy-first-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nowbettermoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://nowbettermoney.com/the-best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nubiapage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nubiapage.com/top-10-best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "occyy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://occyy.com/7-best-apps-for-managing-a-shared-household-budget-with-a-partner/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "paydaysay.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://paydaysay.com/personal-finance-apps-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/editorial?id=mc_apps_top_k_microgenre_money_personal_budgeting_fcp&hl=en",
+    "https://play.google.com/store/apps/editorial?id=mc_apps_editorial_catess_apps_for_budgetting_fcp"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "practicalpicks.guide",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://practicalpicks.guide/comparisons/bank-sync-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promapranker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://promapranker.com/blog/best-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "psyfiapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.psyfiapp.com/blog/best-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qredo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.qredo.com/blog/comparing-ynab-monarch-and-copilot-money-pricing-and-features-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "robberger.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://robberger.com/free-budget-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rokform.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.rokform.com/blogs/rokform-blog/best-apps-for-budgeting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securewealthblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.securewealthblog.com/best-household-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "senki.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.senki.io/post/shared-budget-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sofi.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.sofi.com/coach/budget-planner/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spendalyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spendalyst.com/blog/is-it-safe-to-link-bank-account-to-budgeting-app",
+    "https://spendalyst.com/blog/is-plaid-safe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spendify.money",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://spendify.money/blog/best-debt-payoff-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spendsum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://spendsum.com/blog/is-it-safe-to-link-bank-account-budgeting-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spendtrails.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.spendtrails.com/blog/spendtrails-vs-monarch-ynab-copilot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startdoingwell.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.startdoingwell.com/resource/monarch-app-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subrupt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://subrupt.com/best/budget-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "subsweeper.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.subsweeper.com/post/mint-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "supermoney.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.supermoney.com/reviews/money-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techshout.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techshout.com/best-budgeting-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theblackcurrency.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theblackcurrency.io/blogs/news/16-key-factors-for-choosing-the-best-budgeting-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebudgetsavvybride.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thebudgetsavvybride.com/best-budgeting-apps-for-couples/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toffeefinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.toffeefinance.com/blog/best-budgeting-apps-for-paying-off-debt-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-budgeting-apps-for-couples"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topmoneyapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://topmoneyapps.com/best-budgeting-app-couples.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upskill.biz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://upskill.biz/best-budgeting-apps-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viasocket.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://viasocket.com/discovery/blog/4mnd0d/7-best-personal-finance-apps-for-smarter-budgeting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walletgrower.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://walletgrower.com/compare/ynab-vs-monarch-vs-copilot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wealthmatrixlab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://wealthmatrixlab.com/best-budgeting-apps-families-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whenwespeaktv.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://whenwespeaktv.com/blog/top-budgeting-apps-you-should-consider-using-now/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/articles/readers-choice-2026-personal-finance"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yomio.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://yomio.app/en/blog/best-budgeting-apps-for-couples"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yourmoneyline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.yourmoneyline.com/blog/best-money-budgeting-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zerotowealthpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zerotowealthpro.com/blog/best-budgeting-apps-for-debt-payoff"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {},
+ "financial": true
+}

@@ -1,0 +1,2978 @@
+{
+ "category": "pdf-editors-us",
+ "title": "PDF editors",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best PDF editors in the US right now?",
+  "Which PDF editor would you recommend for a small business, and why?",
+  "Compare the top PDF editors available in the US.",
+  "What is the best free PDF editor?",
+  "Which PDF editor is best for Mac users?",
+  "Which PDF editors give the best value for money?",
+  "What is the best PDF editor for editing scanned documents with OCR?",
+  "What should I look for when choosing a PDF editor, and which ones meet those criteria?",
+  "Which PDF editors have the best customer reviews?",
+  "Which PDF editor is the easiest to use and has the best tools for filling and signing forms?"
+ ],
+ "table": [
+  {
+   "brand": "Adobe Acrobat",
+   "answers": 75,
+   "share": 93.8,
+   "first": 40,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Foxit",
+   "answers": 61,
+   "share": 76.2,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 90,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 50,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 9,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 5,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "PDFgear",
+   "answers": 50,
+   "share": 62.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Nitro",
+   "answers": 40,
+   "share": 50.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "PDF Expert",
+   "answers": 38,
+   "share": 47.5,
+   "first": 7,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 60,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 50,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 6,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 5,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "PDF-XChange Editor",
+   "answers": 38,
+   "share": 47.5,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": true,
+   "rank_label": "=5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "PDFelement",
+   "answers": 35,
+   "share": 43.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 70,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 7,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Apple Preview",
+   "answers": 26,
+   "share": 32.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 40,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 4,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Smallpdf",
+   "answers": 25,
+   "share": 31.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 40,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 4,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Sejda",
+   "answers": 23,
+   "share": 28.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "ABBYY FineReader",
+   "answers": 20,
+   "share": 25.0,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 50
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "PDF24",
+   "answers": 18,
+   "share": 22.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 40,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 4,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "iLovePDF",
+   "answers": 14,
+   "share": 17.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "UPDF",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "LibreOffice Draw",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "pdfFiller",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 30,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": false,
+   "rank_label": "16",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 3,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "EaseUS PDF Editor",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kofax Power PDF",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": true,
+   "rank_label": "=17",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Stirling-PDF",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DocHub",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": false,
+   "rank_label": "20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Xodo",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": false,
+   "rank_label": "21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDF Studio",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDFsam",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Skim",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Inkscape",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "KDAN PDF Reader",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lumin",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Master PDF Editor",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDFescape",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDFpen",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Soda PDF",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SwifDoo PDF",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Tenorshare PDNob",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bluebeam",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Drawboard PDF",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Icecream PDF Editor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LightPDF",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Okular",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDF Candy",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "pdf.net",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDF2Go",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "PDFAid",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Scribus",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Sizle",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 35,
+   "tied": true,
+   "rank_label": "=35",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "pcmag.com",
+   "answers": 19,
+   "questions": 10,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-pdf-editor",
+    "https://pcmag.com/",
+    "https://www.pcmag.com/reviews/abbyy-finereader",
+    "https://uk.pcmag.com/productivity/158535/the-best-pdf-editor",
+    "https://au.pcmag.com/productivity/111519/the-best-pdf-editor-for-2025"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 15,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/pdf-editors",
+    "https://www.techradar.com/best/free-pdf-editor",
+    "https://www.techradar.com/reviews/foxit-pdf-editor-12",
+    "https://www.techradar.com/pro/is-adobe-acrobat-pros-3-year-license-worth-it-heres-how-it-beats-the-subscription",
+    "https://www.techradar.com/pro/software-services/pdfgear-review?trk=public_post_comment-text"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 12,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-pdf-editor",
+    "https://www.g2.com/categories/pdf-editor/small-business",
+    "https://www.g2.com/categories/pdf-editor",
+    "https://www.g2.com/products/foxit-pdf-editor/reviews",
+    "https://www.g2.com/categories/pdf-editor/f/all-in-one-pdf-tool"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 12,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-pdf-editor-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcworld.com",
+   "answers": 11,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcworld.com/article/407214/best-pdf-editors.html",
+    "https://www.pcworld.com/article/407214/best-pdf-editors.html?q=excell+microsoft"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guidingtech.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guidingtech.com/best-pdf-editors-in-2026-free-vs-paid-options-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/pdf-editors/",
+    "https://www.itechguides.com/best-pdf-editors-for-small-businesses/",
+    "https://www.itechguides.com/best-free-pdf-editor-2026-top-picks-tested-for-pc-mobile/",
+    "https://www.itechguides.com/best/pdf-software/",
+    "https://www.itechguides.com/the-3-best-pdf-ocr-tools-for-making-scanned-files-searchable/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pdfeditify.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pdfeditify.com/blog/best-pdf-editors-features-pricing",
+    "https://pdfeditify.com/blog/best-pdf-editor-for-small-business",
+    "https://pdfeditify.com/blog/best-pdf-editor-for-mac",
+    "https://pdfeditify.com/blog/best-ocr-software-for-scanned-pdfs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebusinessdive.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thebusinessdive.com/best-pdf-editors",
+    "https://thebusinessdive.com/pdf-editors-for-windows",
+    "https://thebusinessdive.com/free-pdf-editors",
+    "https://thebusinessdive.com/best-pdf-editor-for-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "360-reader.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://360-reader.com/pdf-editors/",
+    "https://360-reader.com/best-pdf-editors-windows/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-pdf-editor-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "howtogeek.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.howtogeek.com/tested-these-free-pdf-editors-on-windows-one-replaced-adobe-acrobat-good/",
+    "https://www.howtogeek.com/ditched-subscription-pdf-editors-for-free-desktop-tools-do-exact-same/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "avs4you.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.avs4you.com/blog/top-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/office-technology/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/feature/pdf-editor-ocr",
+    "https://hackceleration.com/labs/best/pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/sysadmin/comments/1foeprp/alternative_to_adobe_and_foxit/",
+    "https://www.reddit.com/r/legaltech/comments/1sy6myl/best_pdf_solution_for_a_very_small_firm/",
+    "https://www.reddit.com/r/PDFgear/comments/1csfkap/it_must_be_the_best_free_pdf_editor_you_can_find/",
+    "https://www.reddit.com/r/doctorapple/comments/ykya05/choosing_the_best_pdf_editor_for_mac/",
+    "https://www.reddit.com/r/pdf/comments/1jx7qqk/best_pdf_editor_to_edit_english_text/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "sfdify.com",
+   "answers": 4,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sfdify.com/blog/best-pdf-editor-for-business",
+    "https://www.sfdify.com/blog/nitro-pdf-pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=QWKSjn050Fc",
+    "https://www.youtube.com/watch?v=4gHLYphq8E4",
+    "https://www.youtube.com/watch?v=SqoPngWZVUQ",
+    "https://www.youtube.com/watch?v=MQe2n8S-gm4",
+    "https://www.youtube.com/watch?v=3wDAmIaeV68"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://capterra.com/",
+    "https://www.capterra.com/p/251329/Adobe-Acrobat-DC/alternatives/",
+    "https://www.capterra.com/pdf-editor-software/",
+    "https://www.capterra.com/pdf-editor-software/s/mac/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ranknyx.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ranknyx.com/blog/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/pdf-editor-software/",
+    "https://saascritique.com/best/online-pdf-editors/",
+    "https://saascritique.com/categories/pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thelocalnews.news",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thelocalnews.news/2026/10/15/best-pdf-editors-for-small-businesses-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesolotoolbox.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thesolotoolbox.com/free-pdf-editor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-pdf-editors",
+    "https://www.tomsguide.com/computing/software/looking-for-an-easy-to-use-pdf-editor-heres-why-nitro-stands-out-article"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiproductivity.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aiproductivity.ai/blog/best-pdf-editors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "berlios.de",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://berlios.de/software/pdf-editor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandjet.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.brandjet.ai/blog/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailytut.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.dailytut.com/apple/best-pdf-editors-for-mac.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dirhuntai.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://dirhuntai.com/blog/best-pdf-editing-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filecenter.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.filecenter.com/feeds/blog/best-pdf-editor",
+    "https://www.filecenter.com/blog/identify-the-pdf-editor-features-you-need-with-these-6-questions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inferse.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.inferse.com/867728/how-much-do-pdf-editors-cost-for-small-businesses-pricing-compared/",
+    "https://www.inferse.com/867695/best-pdf-editors-for-small-businesses-november/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ivertech.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://software.ivertech.com/article/22/best-ocr-pdf-editors-for-scanned-documents-on-windows"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macworld.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.macworld.com/article/2408950/best-pdf-editor-for-mac.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "oleohub.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://oleohub.com/best-pdf-editors-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/top-10-pdf-software",
+    "https://rankite.com/blog/best-software-to-edit-pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selectpdf.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://selectpdf.com/pdf-editor/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/content-collaboration/adobe-acrobat-dc-profile/vs/foxit-pdf-editor/",
+    "https://www.softwareadvice.com/pdf-editor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/pdf/usa/",
+    "https://sourceforge.net/software/pdf-editors/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/pdf-editor-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techdows.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://techdows.com/12-best-free-pdf-editors-in-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techpresso.co/blog/adobe-acrobat-pricing",
+    "https://techpresso.co/reviews/best-free-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesovora.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://thesovora.com/articles/best-free-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wps.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wps.com/office-quick-solution/pdf-troubleshooting/how-to-ocr-and-edit-text-in-scanned-pdfs-with-adobe-acrobat/",
+    "https://www.wps.com/topic/best-program-to-fill-out-pdf-forms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yaabot.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://yaabot.com/43212/best-pdf-editors-for-mac-explained/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "accio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.accio.com/biz-cheap/low-cost-pdf-editing-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activepieces.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.activepieces.com/blog/adobe-acrobat-pricing-2026-plans-costs-and-options"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiagentsdirectory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aiagentsdirectory.com/blog/what-to-look-for-in-a-pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aistudymaster.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aistudymaster.com/adobe-acrobat-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apptierlist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://apptierlist.com/best/form-filling/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "audeus.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.audeus.com/product-reviews/adobe-vs-pdfgear"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestocrpdf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bestocrpdf.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bettertechtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bettertechtips.com/windows/pdf-editors-for-windows/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggrand.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bloggrand.com/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/foxit/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citatio.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citatio.ai/best-pdf-converter/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailyvibs.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://dailyvibs.co.uk/the-6-best-pdf-signing-and-sharing-tools-to-edit-pdf-online-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datanumen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.datanumen.com/blogs/11-best-pdf-signer-tools-free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/duaction/10-best-free-pdf-editors-complete-guide-5e66"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "docusign.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.docusign.com/products/pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eddocu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://eddocu.com/blog/best-free-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emelia.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emelia.io/hub/best-pdf-editing-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fdaytalk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.fdaytalk.com/best-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fillandsigntools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://fillandsigntools.com/best-fill-and-sign-tools-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gartner.com/reviews/market/workplace-social-software/compare/product/adobe-acrobat-vs-foxit-pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getinklight.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://getinklight.com/guides/best-ocr-software-searchable-pdf/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "honestbrandreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.honestbrandreviews.com/best/pdf-editors-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "irongateops.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://irongateops.com/business-services/foxit-pdf-editor-smb-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-pdf-software-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keyupmart.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://keyupmart.com/best-alternatives-to-adobe-acrobat-pro-in-2026-and-why-a-lifetime-license-still-wins/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://kurums.com/best-pdf-editor-software-2026-comparison/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "layer3labs.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.layer3labs.io/guides/is-foxit-worth-it"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifewire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lifewire.com/best-free-pdf-editors-4147622"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/best-pdf-editor-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "machow2.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://machow2.com/best-pdf-mac/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macobserver.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.macobserver.com/macos/best-software/best-pdf-editors-mac-without-subscription/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "macpaw.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://macpaw.com/reviews/best-pdf-editor-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://medium.com/@yulia.savliuk/pdf-editor-tools-for-mac-3590cb4de1c0"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "microsoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://learn.microsoft.com/en-us/answers/questions/2391826/open-and-read-pdfs-in-windows-11"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "neatnettricks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.neatnettricks.com/foxit-pdf-editor-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdbible.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nerdbible.com/pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdused.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.nerdused.com/blogs/guides/nitro-pdf-vs-adobe-acrobat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noteocr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://noteocr.com/edit-pdf"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "online-tech-tips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.online-tech-tips.com/best-online-pdf-editors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parchpdf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://parchpdf.com/best-pdf-editor.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pdfbetter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pdfbetter.com/blog/best-pdf-form-fillers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pdftomdconverter.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://pdftomdconverter.app/blog/best-ocr-pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "perfectgeeks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://perfectgeeks.com/best-free-pdf-editors/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "phandroid.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://phandroid.com/2021/04/27/free-pdf-editor/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pocket-lint.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pocket-lint.com/apps/news/143065-top-5-pdf-editors-for-mac-in-2020/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-features-should-I-look-for-in-a-PDF-editing-tool"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-pdf-editors",
+    "https://rankozo.com/best/cheapest-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reverbico.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://reverbico.com/blog/best-all-in-one-pdf-tool-suites/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspicks.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://saaspicks.org/blog/best-pdf-readers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "setapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://setapp.com/how-to/best-pdf-editor-for-mac",
+    "https://setapp.com/app-reviews/best-adobe-acrobat-alternative-for-mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplepdf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://simplepdf.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softlookup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.softlookup.com/best-free-pdf-editor.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareworld.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareworld.co/free-pdf-editor-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "startsitenow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://startsitenow.com/best-pdf-editors-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-free-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techbloat.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.techbloat.com/best-pdf-editors-for-small-businesses.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techjockey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techjockey.com/us/category/pdf-tools/mac"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/news-best-free-pdf-editors-2026-privacy-limits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techtimes.com/articles/331507/20261126/best-pdf-editors-you-can-use-before-2026-ends.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtippr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techtippr.com/best-free-pdf-editors-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/best-pdf-editors-for-windows-free-and-paid-options/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "therepairdepot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.therepairdepot.com/blog/post/best-free-pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theusefulmedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theusefulmedia.com/apps/best/pdf/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/pdf-editors",
+    "https://toolgpa.com/categories/pdf-editors"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "torrentmac.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.torrentmac.net/best/pdf-editors-for-mac/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/smallpdf.com",
+    "https://uk.trustpilot.com/review/pdfgear.com"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "trustradius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.trustradius.com/products/nitro-productivity-suite/pricing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unio.digital",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unio.digital/compare/foxit-vs-adobe-acrobat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://s.veneneo.workers.dev/https/www.pcmag.com/picks/the-best-pdf-editor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worldmetrics.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://worldmetrics.org/best/form-filler-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xda-developers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.xda-developers.com/i-tried-a-dozen-free-pdf-editors-and-finally-found-the-best-one/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zipdo.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zipdo.co/best/form-fill-software/"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

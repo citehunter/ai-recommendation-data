@@ -1,0 +1,2879 @@
+{
+ "category": "hr-software-us",
+ "title": "HR software",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best HR software in the US right now?",
+  "Which HR software would you recommend for a small business, and why?",
+  "Compare the top HR software available in the US.",
+  "What is the best free or low-cost HR software?",
+  "Which HR software is best for managing hiring, onboarding and performance reviews?",
+  "Which HR software gives the best value for money?",
+  "What is the best HR software for a growing company of 50 to 200 employees?",
+  "What should I look for when choosing HR software, and which ones meet those criteria?",
+  "Which HR software have the best customer reviews?",
+  "Which HR software has the easiest setup and the best customer support?"
+ ],
+ "table": [
+  {
+   "brand": "BambooHR",
+   "answers": 73,
+   "share": 91.2,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Rippling",
+   "answers": 69,
+   "share": 86.2,
+   "first": 22,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Gusto",
+   "answers": 66,
+   "share": 82.5,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Deel",
+   "answers": 46,
+   "share": 57.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 50,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 5,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "ADP",
+   "answers": 44,
+   "share": 55.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 60,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 60,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 6,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 6,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Workday",
+   "answers": 40,
+   "share": 50.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 60,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 6,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "HiBob",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 80,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 8,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Paylocity",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 60,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 50,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 6,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 5,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Zoho People",
+   "answers": 24,
+   "share": 30.0,
+   "first": 9,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 60,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 6,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "UKG",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 40,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 4,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Justworks",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Paycor",
+   "answers": 15,
+   "share": 18.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 50,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 50,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 11,
+   "tied": true,
+   "rank_label": "=11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 5,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 5,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "SAP SuccessFactors",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Homebase",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 30
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Paycom",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": true,
+   "rank_label": "=14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "OrangeHRM",
+   "answers": 9,
+   "share": 11.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Greenhouse",
+   "answers": 9,
+   "share": 11.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Personio",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 40,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 4,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Paychex",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Connecteam",
+   "answers": 7,
+   "share": 8.8,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Factorial",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 30,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 3,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Oracle HCM",
+   "answers": 7,
+   "share": 8.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 50,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 5,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "TriNet",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dayforce",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lattice",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 23,
+   "tied": true,
+   "rank_label": "=23",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OnPay",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": false,
+   "rank_label": "26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "15Five",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "HR Cloud",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Leapsome",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Sage HR",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Culture Amp",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Namely",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 31,
+   "tied": true,
+   "rank_label": "=31",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Zenefits",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": false,
+   "rank_label": "33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Freshteam",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Insperity",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 34,
+   "tied": true,
+   "rank_label": "=34",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "g2.com",
+   "answers": 19,
+   "questions": 8,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/hr-software-for-mid-sized-companies",
+    "https://www.g2.com/categories/hcm-software/enterprise?order=g2_score&selected_view=grid",
+    "https://www.g2.com/categories/core-hr/small-business?open_modal_url=%2Ffr%2Fproducts%2Ftrinet%2Fwishlists%3Fhost_path%3D%252Fcategories%252Fcore-hr%252Fsmall-business%26source%3Dcategory",
+    "https://www.g2.com/articles/best-core-hr-software",
+    "https://learn.g2.com/free-hr-software"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 18,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/software/best-human-resource-management-systems/",
+    "https://www.forbes.com/advisor/business/software/hris-systems/",
+    "https://www.forbes.com/advisor/business/software/best-cloud-hr-software/",
+    "https://forbes.com/",
+    "https://www.forbes.com/advisor/business/software/bamboohr-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 13,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.capterra.com/human-resource-software/",
+    "https://www.capterra.com/human-resource-software/trending-topics/what-is-the-best-hr-software-for-an-11-50-person-company-replacing-paper-and-email/",
+    "https://www.capterra.com/human-resource-software/shortlist/",
+    "https://www.capterra.com/resources/compare-ai-hr-software-features-gusto-bamboohr-rippling/",
+    "https://www.capterra.com/resources/free-applicant-tracking-system-reviews-analysis/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "sitepoint.com",
+   "answers": 12,
+   "questions": 6,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sitepoint.com/best-hr-software-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technologyadvice.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://technologyadvice.com/human-resources-software/",
+    "https://technologyadvice.com/blog/human-resources/best-hr-software-for-enterprises/",
+    "https://technologyadvice.com/blog/human-resources/best-hr-software-for-small-business/",
+    "https://technologyadvice.com/blog/human-resources/top-hris-systems/",
+    "https://technologyadvice.com/products/bamboohr-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrtally.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hrtally.com/best-hr-software/",
+    "https://www.hrtally.com/best-hr-software/small-business/",
+    "https://www.hrtally.com/best-hr-software/startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/hr-software/",
+    "https://www.itechguides.com/best/hris-software/",
+    "https://www.itechguides.com/best/human-resources-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peoplemanagingpeople.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://peoplemanagingpeople.com/tools/hr-software/",
+    "https://peoplemanagingpeople.com/tools/best-affordable-hr-software/",
+    "https://peoplemanagingpeople.com/tools/best-free-hr-software/",
+    "https://peoplemanagingpeople.com/tools/best-all-in-one-hr-software/",
+    "https://peoplemanagingpeople.com/tools/recruiting-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airmason.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.airmason.com/blog/top-hr-software-platforms-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-hr-software",
+    "https://rankite.com/blog/best-software-for-hr-management",
+    "https://rankite.com/blog/best-hr-software-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/Software_Finder/comments/1vx81jc/what_hr_software_are_you_using_in_2026_and_is_it/",
+    "https://www.reddit.com/r/rippling/comments/1nwzqdz/rippling_hr_software_reviews/",
+    "https://www.reddit.com/r/msp/comments/1i8l650/any_free_or_affordable_hr_management_systems_out/",
+    "https://www.reddit.com/r/recruiting/comments/1j192ua/best_hr_software_for_onboarding_rippling_bamboohr/",
+    "https://www.reddit.com/r/askmanagers/comments/1s8sp65/top_hris_platforms_that_hold_up_for_200_employees/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/hr-software/",
+    "https://saascritique.com/best/cheap-hr-software-for-small-teams/",
+    "https://saascritique.com/best/free-hris-software-for-startups/",
+    "https://saascritique.com/best/hr-software-for-mid-size-companies/",
+    "https://saascritique.com/best/hr-software-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/hr-software",
+    "https://www.spotsaas.com/blog/best-hr-software-complete-guide-2026",
+    "https://www.spotsaas.com/list/hr-software-with-onboarding-feature",
+    "https://www.spotsaas.com/list/hr-software-with-reporting-feature"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theundercoverrecruiter.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theundercoverrecruiter.com/best-hr-software-solutions/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "business.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.business.com/hr-software/best/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-hris-for-small-business",
+    "https://dupple.com/learn/best-hr-software-small-business",
+    "https://dupple.com/learn/best-hris-midsize-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasworthy.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saasworthy.com/blog/best-hr-software-for-small-businesse-teams",
+    "https://www.saasworthy.com/blog/hr-software-with-payroll-integration"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareadvice.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwareadvice.com/hr/talenthr-profile/",
+    "https://www.softwareadvice.com/hr/",
+    "https://www.softwareadvice.com/hr/adp-workforce-now-profile/vs/ukg-pro/",
+    "https://www.softwareadvice.com/hr-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/guides/best-hr-software",
+    "https://toolradar.com/guides/best-hris-systems",
+    "https://toolradar.com/best/free/hr-recruiting"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://whatarethebest.com/hr-management-and-hcm-software/",
+    "https://whatarethebest.com/hris-human-resources-information-systems/",
+    "https://whatarethebest.com/employee-onboarding-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=SILCenqrDb8",
+    "https://www.youtube.com/watch?v=Z1CA1dn9Chc",
+    "https://www.youtube.com/watch?v=jZNHKp5XhtI&t=193",
+    "https://www.youtube.com/watch?v=SILCenqrDb8&t=295",
+    "https://www.youtube.com/watch?v=4qqNMRsgjvk"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gartner.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gartner.com/reprints/?id=00ThR00000CS1goUAD&ct=260826&st=sb",
+    "https://www.gartner.com/en/documents/8319653",
+    "https://www.gartner.com/reviews/market/hcm-suites-for-1000-employee-enterprises"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodday.work",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.goodday.work/blog/best-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackernoon.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hackernoon.com/best-hr-software-for-midsize-companies-in-2026",
+    "https://hackernoon.com/best-hr-software-of-2026",
+    "https://hackernoon.com/best-hr-and-payroll-software-for-mid-market-companies-200-1000"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-hris-software-for-small-business",
+    "https://keenverdict.com/best/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "myshortlister.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.myshortlister.com/hris-systems/vendor-list",
+    "https://www.myshortlister.com/human-resources-software/compare"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smbhrreviews.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://smbhrreviews.com/guides/hr-software-with-best-customer-support.html",
+    "https://smbhrreviews.com/guides/most-affordable-hr-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackreporter.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackreporter.com/hr-software/best-free-hr-software",
+    "https://stackreporter.com/hr-software/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtarget.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techtarget.com/news/How-to-choose-an-HR-software-system-in-2026-A-complete-guide/848371/",
+    "https://www.techtarget.com/news/20-must-have-HR-software-features-and-system-requirements/848539/",
+    "https://www.techtarget.com/searchhrsoftware/tip/15-must-have-HR-software-features-and-system-requirements",
+    "https://www.techtarget.com/searchhrsoftware/How-to-choose-an-HR-software-system",
+    "https://www.techtarget.com/news/12-top-HR-software-and-tool-options-to-consider-in-2025/848433/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "themepatio.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://themepatio.com/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thenextweb.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thenextweb.com/news/best-global-hr-software-2027",
+    "https://thenextweb.com/news/best-hr-management-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trialitfirst.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://trialitfirst.com/blog/best-hr-software-small-mid-sized-businesses",
+    "https://trialitfirst.com/blog/best-hr-software-for-growing-companies-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workintelhub.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://workintelhub.com/tools/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "altaitools.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://altaitools.com/top/best-value-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appintent.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.appintent.com/software/human-resources/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "businessnewsdaily.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.businessnewsdaily.com/16122-best-hr-software.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "darwinbox.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://darwinbox.com/blog/best-hrms-software-us",
+    "https://darwinbox.com/blog/best-hris-systems-us",
+    "https://darwinbox.com/blog/best-hr-software-us",
+    "https://www.darwinbox.com/blog/best-hcm-platforms-us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "effy.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.effy.ai/blog/hr-systems-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fitsmallbusiness.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fitsmallbusiness.com/best-hris-hrms-software-for-small-business/",
+    "https://fitsmallbusiness.com/best-free-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrcompared.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hrcompared.com/guides/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newsweek.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.newsweek.com/readerschoice/best-small-business-hr-software-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peopleopsclub.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://peopleopsclub.com/categories/hr-software/free",
+    "https://peopleopsclub.com/blog/best-hr-software-for-growing-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reuters.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.reuters.com/press-releases/adp-voted-best-hr-software-small-businesses-newsweek-2026-2026-12-10/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasrat.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saasrat.com/blog/best-hr-software-for-startups/",
+    "https://saasrat.com/blog/best-hr-software-small-business-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarefinder.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwarefinder.com/resources/best-hr-software-for-medium-business",
+    "https://softwarefinder.com/resources/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sonary.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://sonary.com/hr/free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teamleasedigital.global",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://teamleasedigital.global/blog/top-hr-management-software-picks-in-us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thrivea.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thrivea.com/blog/how-to-choose-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-value-hr-software-pricing/",
+    "https://toolnimba.com/blog/best-human-resources-management-software/",
+    "https://toolnimba.com/blog/which-hr-software-has-the-best-user-reviews/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolscore.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.toolscore.io/best-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "treegarden.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://treegarden.io/blog/best-hr-software-50-200-employees/",
+    "https://treegarden.io/blog/best-hris-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workinsiders.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://workinsiders.com/best-hris-for-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-hr-software-for-small-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "activepieces.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.activepieces.com/blog/rippling-pricing-2026-what-each-module-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advertiserreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://advertiserreview.com/softwares/hr/for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigetpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aigetpro.com/best-hr-software-mid-size-companies/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimadefor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aimadefor.com/blog/rippling-pricing-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airahrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.airahrm.com/en/blog/10-critical-criteria-to-consider-when-choosing-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/best-hr-software-2026-tested-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "besthrsoftwareforsmallbusiness.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.besthrsoftwareforsmallbusiness.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biznussoft.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.biznussoft.com/post/best-hr-software-mid-market-g2-fall-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buddieshr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.buddieshr.com/what-is-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "candoriq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.candoriq.com/blog/choosing-right-hr-software-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "caseiq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.caseiq.com/resources/articles/17-of-the-best-hr-software-solutions"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ciroapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ciroapp.com/cheapest/human-resources-management-system"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clearcompany.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://clearcompany.com/resources/blog/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "codeeo.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://codeeo.us/blog/best-hr-software-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compackage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.compackage.com/feeds/blog/best-hr-software-200-employees"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "costbench.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://costbench.com/software/hr/compare-all/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crowdreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.crowdreviews.com/best-human-resource-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "e-marketingassociates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.e-marketingassociates.com/blog/top-human-resources-software-reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emirateshrm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.emirateshrm.com/blog/25-top-features-that-every-hrms-software-should-have"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "employerscouncil.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.employerscouncil.org/resources/steps-to-choosing-an-hr-software-solution/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "employsome.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://employsome.com/best/hris-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enterpret.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.enterpret.com/guides/g2-vs-capterra----the-6-top-rated-feedback-management-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firsthr.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://firsthr.app/compare/core-hr/hr-software-for-medium-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flowhcm.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://flowhcm.com/what-to-look-in-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "furious-squad.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.furious-squad.com/en/hr-software-selection-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getapp.com/hr-employee-management-software/job-evaluation/f/hr-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "headcountjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://headcountjournal.com/best-hr-software-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "helixtahr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.helixtahr.com/blog/hr-software-comparison-checklist/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hiringaiguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://hiringaiguide.com/blog/rippling-vs-bamboohr-vs-gusto-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hr.university",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://hr.university/tools/onboarding-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hradvice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hradvice.com/best-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrmsworld.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hrmsworld.com/ukg-vs-adp.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrofficials.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hrofficials.com/best-hr-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hropslab.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hropslab.com/performance-management-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrsoftwarepick.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hrsoftwarepick.com/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrstacks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hrstacks.com/best-hris-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hrstacksolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hrstacksolutions.com/blog/employee-onboarding-software-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hryp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://hryp.com/best-free-hr-software-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubstaff.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://hubstaff.com/blog/hr-software-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "humand.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://humand.co/en/compare/best-hr-management-platforms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "indeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.indeed.com/hire/c/info/free-payroll-software-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jazzhr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.jazzhr.com/insights/best-hr-software-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "juicebox.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://juicebox.ai/blog/8-best-hr-software-platforms-in-2026-tools-every-hr-team-should-know-juicebox-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keka.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.keka.com/us/best-hris-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kenjo.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://blog.kenjo.io/how-to-choose-hr-software-thats-right-for-your-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kurums.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kurums.com/free-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "logicalrefer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.logicalrefer.com/articles/best-hr-software-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ones.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ones.com/blog/6-best-hr-software-for-small-business-in-2026-top-picks/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orbitaltechltd.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.orbitaltechltd.com/insights/hr-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "outsourcetovietnam.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://outsourcetovietnam.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "performancereviewssoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.performancereviewssoftware.com/blog/best-free-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pin.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pin.com/blog/bamboohr-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "plainenglish.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://plainenglish.io/software/best-value-hris-options-for-small-businesses"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pmworld360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.pmworld360.com/rippling-hr-payroll-software-review-pricing-features-ratings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prajjo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.prajjo.com/blog/hrms-software-features-for-mid-sized-companies"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prnewswire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.prnewswire.com/news-releases/oracle-named-a-leader-in-the-2026-gartner-magic-quadrant-for-hcm-suites-for-1-000-employee-enterprises-302885781.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "probill.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://probill.com/free-hr-software-solutions-list/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "procurementvms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://procurementvms.com/vendors/hr-software-pricing-guide.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-are-7-tips-to-find-the-right-HR-management-software",
+    "https://www.quora.com/How-should-I-evaluate-and-choose-the-right-HR-software-Product-features-or-pricing"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/ai-tools/best-ai-tools-for-hr-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saassoftware.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saassoftware.org/best/human-resource-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selecthub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.selecthub.com/talent-management-system/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selectsoftwarereviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.selectsoftwarereviews.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "serchen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.serchen.com/reviews/bamboohr"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sfdify.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sfdify.com/blog/best-hris-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softabase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://softabase.com/guides/mid-market-hr-software-selection"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarecronichle.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwarecronichle.com/how-to-choose-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareindustryreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.softwareindustryreviews.com/pages/best-hr-software-small-business.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwareworld.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.softwareworld.co/human-resource-software-usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "soteriahr.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://soteriahr.com/what-features-should-i-look-for-in-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squeezegrowth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://squeezegrowth.com/hr-software-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "streetinsider.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://streetinsider.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.techrepublic.com/article/best-hr-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetechhacker.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://thetechhacker.com/2026/11/08/best-hr-software-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinyteam.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tinyteam.io/blog/gusto-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/hr-software",
+    "https://toolgpa.com/categories/hr-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolspherehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolspherehq.com/post/best-hr-software-small-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "walkme.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.walkme.com/blog/recruitment-and-onboarding-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wisemonk.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wisemonk.io/blogs/best-hr-management-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "witho2.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://witho2.com/business-software/rippling-vs-gusto-vs-bamboohr-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.workable.com/features"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

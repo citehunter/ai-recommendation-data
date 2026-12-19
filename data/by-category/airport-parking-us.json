@@ -1,0 +1,2922 @@
+{
+ "category": "airport-parking-us",
+ "title": "Airport parking services",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best airport parking services in the US right now?",
+  "Which site would you recommend for reserving airport parking for a week-long trip, and why?",
+  "Compare the top airport parking services available in the US.",
+  "Where can I find the cheapest long-term airport parking?",
+  "Which airport parking service is best for comparing off-airport lots with shuttle service?",
+  "Which airport parking services give the best value for money?",
+  "What is the best way to book covered or valet parking near a major US airport?",
+  "What should I look for when choosing an airport parking service, and which ones meet those criteria?",
+  "Which airport parking services have the best customer reviews?",
+  "Which airport parking service has the most reliable shuttles and the easiest cancellation?"
+ ],
+ "table": [
+  {
+   "brand": "SpotHero",
+   "answers": 59,
+   "share": 73.8,
+   "first": 21,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 70,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 7,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "The Parking Spot",
+   "answers": 50,
+   "share": 62.5,
+   "first": 26,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 90,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 60
+   },
+   "rank": 2,
+   "tied": true,
+   "rank_label": "=2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 9,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "AirportParkingReservations.com",
+   "answers": 50,
+   "share": 62.5,
+   "first": 13,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 40,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 70
+   },
+   "rank": 2,
+   "tied": true,
+   "rank_label": "=2",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 4,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Way.com",
+   "answers": 32,
+   "share": 40.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 20,
+    "Gemini": 80,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 2,
+    "Gemini": 8,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Park 'N Fly",
+   "answers": 26,
+   "share": 32.5,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 20,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 10
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 2,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ParkWhiz",
+   "answers": 24,
+   "share": 30.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 70,
+    "Perplexity": 20
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 7,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Fast Park & Relax",
+   "answers": 23,
+   "share": 28.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 80,
+    "Google AI Mode": 40,
+    "Google AI Overviews": 40,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 8,
+    "Google AI Mode": 4,
+    "Google AI Overviews": 4,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "WallyPark",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 60,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 40,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 6,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 4,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "PreFlight Airport Parking",
+   "answers": 12,
+   "share": 15.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "On Air Parking",
+   "answers": 11,
+   "share": 13.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "ParkSleepFly",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Holiday Extras",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Parking Access",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 0
+   },
+   "rank": 12,
+   "tied": true,
+   "rank_label": "=12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ParkON",
+   "answers": 6,
+   "share": 7.5,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "CheapAirportParking",
+   "answers": 4,
+   "share": 5.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "OneStopParking",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Rightway Parking",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "BestParking",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "TakeOffPark",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Global Airport Parking",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Groupon",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "LAZ Parking",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Parking.com",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Parkos",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SP+",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Peachy Airport Parking",
+   "answers": 1,
+   "share": 1.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ABM Parking",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BuyReservations",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Looking4.com",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Park 'N Go",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Park Ride Fly",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "QuikPark",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 26,
+   "tied": true,
+   "rank_label": "=26",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "AirGarage",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Airport Parking Helper",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "EZ Way Parking",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "InstaPark",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jiffy Airport Parking",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "JustPark",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Noson",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Parclick",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Park Shuttle & Fly",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ParkFellows",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ParkMobile",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Parkway Parking",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pavemint",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Premium Parking",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Propark",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "SpotAngels",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "StayParkTravel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 33,
+   "tied": true,
+   "rank_label": "=33",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "trustpilot.com",
+   "answers": 15,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/categories/airports_parking",
+    "https://www.trustpilot.com/review/theparkingspot.com",
+    "https://www.trustpilot.com/categories/parking_lot",
+    "https://www.trustpilot.com/review/www.airportparkingreservations.com",
+    "https://www.trustpilot.com/categories/parking_garage?page=3"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "hearsmart.org",
+   "answers": 10,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hearsmart.org/best/best-airport-parking-sites",
+    "https://hearsmart.org/best/best-parking-apps",
+    "https://hearsmart.org/best/best-airport-parking-apps-for-lax"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "off-airportparking.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://off-airportparking.com/reserve-airport-parking-at-the-best-rates/",
+    "https://off-airportparking.com/book-airport-parking/",
+    "https://off-airportparking.com/long-term-airport-parking/",
+    "https://off-airportparking.com/park-n-fly-by-the-parking-spot/",
+    "https://off-airportparking.com/airport-parking-rates/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "yelp.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://m.yelp.com/search?find_desc=Long+Term+Airport+Parking&find_loc=Buena+Vista%2C+San+Jose%2C+CA",
+    "https://m.yelp.com/search?find_desc=Cheap+Airport+Parking&find_loc=Scottsdale%2C+AZ",
+    "https://www.yelp.com/biz/park-n-fly-bloomington-2",
+    "https://www.yelp.com/search?find_desc=Airport-parking-&find_loc=Houston%2C+TX",
+    "https://m.yelp.com/search?find_desc=Parking+Airport&find_loc=San+Diego%2C+CA"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "betterwander.com",
+   "answers": 9,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.betterwander.com/how-to-travel/airport-parking-websites/",
+    "https://www.betterwander.com/travel-finance/airport-parking-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 9,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/what-are-the-best-airport-parking-booking-sites-in-the-us/",
+    "https://www.facebook.com/fb-answers/best-rate-airport-parking-comparison/",
+    "https://www.facebook.com/fb-answers/which-companies-operate-parking-at-major-us-airports/",
+    "https://www.facebook.com/fb-answers/best-airport-parking-options-for-long-stay/",
+    "https://www.facebook.com/TheFastPark/posts/experience-the-fast-park-difference-when-you-travel-with-fast-park-these-are-jus/1236549835185022/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "which.co.uk",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.which.co.uk/reviews/airports/article/airport-parking/best-airport-parking-aXleY8Z9aFm3",
+    "https://www.which.co.uk/reviews/airports/article/airport-parking/best-airport-parking-aXleY8Z9aFm3?source_code=X21AAA&gclsrc=aw.ds&gad_source=1&gclsrc=aw.ds"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triplypro.com",
+   "answers": 8,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.triplypro.com/blog/ord-off-airport-parking",
+    "https://www.triplypro.com/blog/o-hare-airport-weekly-parking",
+    "https://www.triplypro.com/blog/pdx-long-term-parking-reservation",
+    "https://www.triplypro.com/blog/ord-airport-parking-long-term",
+    "https://www.triplypro.com/blog/iah-airport-parking-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theparkingstation.com",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theparkingstation.com/blog/best-airport-parking-websites-in-the-usa-2026-guide",
+    "https://theparkingstation.com/blog/how-to-spot-reliable-airport-parking-services"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "windyparking.com",
+   "answers": 7,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.windyparking.com/airport-parking/",
+    "https://www.windyparking.com/den-offsite-parking/",
+    "https://www.windyparking.com/blog/is-dia-parking-worth-it/",
+    "https://www.windyparking.com/the-parking-spot-denver/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "busynessprofile.com",
+   "answers": 6,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://busynessprofile.com/best/airport-parking-tools/",
+    "https://busynessprofile.com/best/alternatives/airport-parking-reservations/",
+    "https://busynessprofile.com/best/alternatives/the-parking-spot/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://reddit.com/",
+    "https://www.reddit.com/r/Atlanta/comments/1dco5jf/best_offsite_airport_parking_for_extended_stay/",
+    "https://www.reddit.com/r/VanLife/comments/1b11w80/has_anyone_ever_used_this_site_for_parking/",
+    "https://www.reddit.com/r/Atlanta/comments/1uf6nef/airport_parking_recs/",
+    "https://www.reddit.com/r/houston/comments/1eoe7rh/whats_the_best_iah_parking_shuttle/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "withautopilot.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://withautopilot.com/blog/airport-parking-guide",
+    "https://www.withautopilot.com/blog/airport-parking-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=X4rQeFQ4JvU",
+    "https://www.youtube.com/watch?v=Xm4pDv3Sej8",
+    "https://www.youtube.com/shorts/JzvJb7p3ZTo"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aaa.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ace.aaa.com/discounts/advocacy/freebies-free-benefits.html",
+    "https://cluballiance.aaa.com/discounts/the-parking-spot",
+    "https://discounts.aaa.com/travel/theparkingspot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airportparkingrates.org",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://airportparkingrates.org/",
+    "https://airportparkingrates.org/cheapest-airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aph.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aph.com/community/holidays/aph-reviews/",
+    "https://www.aph.com/community/blog/10-ways-to-find-safe-reputable-airport-parking/",
+    "https://www.aph.com/community/blog/10-ways-to-find-safe-reputable-airport-parking/amp/",
+    "https://www.aph.com/community/holidays/15-years-running-aph-celebrates-another-british-travel-award-as-the-uks-best-airport-parking-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apple.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://apps.apple.com/us/story/id1331577881"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "casterr.co",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://casterr.co/top-picks/travel-picks-2026-11-23-best-sites-to-book-cheap-airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parknjet.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.parknjet.org/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parksy.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.parksy.com/blog/travelers-guide-long-term-parking-airport",
+    "https://www.parksy.com/blog/the-parking-spot-united-states-parking-review",
+    "https://www.parksy.com/blog/wallypark-united-states-parking-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelestapp.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelestapp.com/46376/7-best-airport-parking-apps-for-prepaid-reservations-savvy-travelers-use/",
+    "https://www.travelestapp.com/7951/4-best-airport-parking-reservations-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wikipedia.org",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://en.wikipedia.org/wiki/Logan_Express",
+    "https://en.wikipedia.org/wiki/Park_%27N_Fly"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "airportguideusa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.airportguideusa.com/parking-at-us-airports-cheapest-and-best-options-explained-2026-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "birdeye.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://birdeye.com/",
+    "https://reviews.birdeye.com/ez-air-park-149842624136917"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carparking.us",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://carparking.us/where-to-park-in-2026-s-hottest-destinations-and-how-to-pre-",
+    "https://carparking.us/on-site-vs-off-site-vs-valet-choosing-the-best-airport-parki"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "floridatrend.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.floridatrend.com/article/23584/the-cheapest--and-most-expensive--airport-parking-in-america/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flysfo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.flysfo.com/to-from/parking",
+    "https://parking.flysfo.com/book/SFO/Parking?parkingCmd=collectParkingDetails",
+    "https://www.flysfo.com/passengers/parking/long-term"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "instagram.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.instagram.com/reel/Df0BH3Nonsf/",
+    "https://www.instagram.com/reel/Dbd0qTbsLeY/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "mspairport.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.mspairport.com/parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "on-magazine.co.uk",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.on-magazine.co.uk/travel/holidays/9-airport-parking-comparison-sites-worth-checking-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ontimeairportparking.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ontimeairportparking.com/",
+    "https://ontimeairportparking.com/guides/on-airport-vs-off-airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ourglobetrotters.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.ourglobetrotters.com/best-airport-parking-providers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parknboston.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://parknboston.com/airport-parking-tips-to-save-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pissedconsumer.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airport-parking-reservations.pissedconsumer.com/review.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "skyparksecure.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.skyparksecure.com/blog/airport-parking-scams-how-to-choose-a-legitimate-company/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedroidguy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thedroidguy.com/parking-apps-find-pay-1295768"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thepointsguy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thepointsguy.com/airline/ten-ways-to-save-on-airport-parking",
+    "https://thepointsguy.com/news/airport-parking-shortage"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ubigi.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cellulardata.ubigi.com/blog/articles/airport-parking-guide-cheap-and-convenient-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "winsparking.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://winsparking.com/airport-parking-rates"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "10xtravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://10xtravel.com/8-websites-that-help-you-find-airport-parking-for-cheap/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airportparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://airportparking.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airportparkingauthority.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.airportparkingauthority.com/vendor/Self-Park-FLL-151-airport-parking-vendor"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "airportsranked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://airportsranked.com/compare/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bbb.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.bbb.org/us/fl/tampa/profile/parking-facilities/rightway-parking-0653-90292845/customer-reviews?page=1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boardinggate.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://boardinggate.io/tools/airport-parking-cost-calculator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bookparkngo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.bookparkngo.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cambridgeindependent.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.cambridgeindependent.co.uk/news/native/planning-a-late-escape-make-sure-you-avoid-the-parking-cowb-9479615/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "carparking.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://carparking.app/compare-airport-parking-options"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkbook.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.checkbook.org/national/best-parking-rates"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareflights.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://compareflights.net/advice/airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "comparison411.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.comparison411.com/airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "danavento.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://danavento.com/3-airport-parking-hacks-for-the-last-minute-traveler/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "davidsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://davidsguide.com/airport-park-and-fly-worth-it/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "daytonparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://daytonparking.com/what-to-look-for-in-an-airport-parking-service-dayton-airport/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dfwairport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.dfwairport.com/park/valet/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "discoverairports.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://discoverairports.com/parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enjoytravel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.enjoytravel.com/us/airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "everyday-guide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.everyday-guide.com/cheap-airport-parking-tips/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fineairportparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fineairportparking.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flightsinusa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://flightsinusa.com/blog/airport-parking-cost/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fly2houston.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.fly2houston.com/hou/parking/ecopark/",
+    "https://www.fly2houston.com/iah/parking/terminal-parking/",
+    "https://www.fly2houston.com/iah/related-content/how-to-park/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flylax.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://parking.flylax.com/lax-budget.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flysatparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.flysatparking.com/parking-amenities"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/emmajohnson/2014/12/18/5-parking-apps-that-help-you-save-time-and-money/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gateguides.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://gateguides.com/guides/parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gecpr.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://gecpr.co.uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hometownstation.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.hometownstation.com/news-articles/8-websites-that-help-you-find-cheap-airport-parking-for-phoenix-phx-448802"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "indeed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://indeed.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "islands.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.islands.com/2219501/best-worst-us-airports-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkcentre.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.linkcentre.com/travel-tourism/transportation/airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lotandlounge.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://lotandlounge.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "luxurytravelmagazine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.luxurytravelmagazine.com/news-articles/best-airport-parking-and-shuttle-companies-with-green-fleets"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "moneysavingexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://blog.moneysavingexpert.com/travel/cheap-airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "motorbiscuit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.motorbiscuit.com/5-best-parking-apps-save-money-city-airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "newarkairport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.newarkairport.com/transportation/airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlocationexp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onlocationexp.com/anthony-travel/the-parking-spot"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "park4travels.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.park4travels.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parkplatzvergleich.de",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.parkplatzvergleich.de/parken-flughafen-frankfurt/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parkzipply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://parkzipply.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "piccavey.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://piccavey.com/airport-parking-services/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "planningtank.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://planningtank.com/transportation/top-parking-facility-management-companies-in-the-usa"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prked.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://prked.com/post/the-ultimate-guide-to-finding-affordable-long-term-airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "producthunt.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.producthunt.com/products/on-air-parking/reviews?review=1276599"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "purpleparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.purpleparking.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quora.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.quora.com/What-is-a-good-online-site-for-my-airport-parking"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "renoairport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.renoairport.com/parking-transportation/parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "revenuebase.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://revenuebase.ai/companies/airport-parking-operators/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ricksteves.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://community.ricksteves.com/travel-forum/transportation/solid-long-term-parking-at-atlanta-airport"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selfparkfll.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.selfparkfll.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "simplyparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "http://www.simplyparking.com/info/us-airport-parking.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slcairport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://slcairport.com/parking-and-transportation/parking/economy-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stowit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.stowit.com/blog/is-off-airport-parking-safe"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sussexexpress.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://sussexexpress.co.uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tampaairport.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.tampaairport.com/news/holiday-fall-parking-guide-tampa-international-airport"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tenmomo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tenmomo.com/research/airport-hotel-valet-parking-fees-index-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "terminalcompass.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://terminalcompass.com/jfk/parking/",
+    "https://terminalcompass.com/jfk/long-term-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thetraveler.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thetraveler.org/spothero-review-airport-vs-city-parking-after-real-world-testing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theweek.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://theweek.com/business/personal-finance/961345/how-to-cut-your-airport-parking-costs"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "traveldojo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.traveldojo.com/travel-websites/airport-parking/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelsfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.travelsfo.com/guides/sfo-parking-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travelzoo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.travelzoo.com/uk/blog/10-tips-for-doing-airport-parking-like-a-pro/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "travmedia.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://travmedia.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripadvisor.co.nz",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tripadvisor.co.nz/Attraction_Review-g60898-d24074887-Reviews-Park_n_Fly-Atlanta_Georgia.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripadvisor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://tripadvisor.com/ShowUserReviews-g60898-d24074887-r961910018-Park_n_Fly-Atlanta_Georgia.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tripadvisor.com.hk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://en.tripadvisor.com.hk/ShowTopic-g55229-i154-k14818487-Best_place_park_long_term_Nashville_airport-Nashville_Davidson_County_Tennessee.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "triplolo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://triplolo.com/best-airport-parking-reservation-platforms-for-global-travelers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tropicalparking.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://tropicalparking.com/blog/what-to-look-for-in-airport-parking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ujeebu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://ujeebu.com/data/cheapest-airport-parking-busiest-us-airports-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uponarriving.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.uponarriving.com/prepaid-parking-at-the-airport/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wanderlog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://wanderlog.com/place/details/904040/fast-park--relax-mco"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

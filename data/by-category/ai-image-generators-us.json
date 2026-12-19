@@ -1,0 +1,3348 @@
+{
+ "category": "ai-image-generators-us",
+ "title": "AI image generators",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best AI image generators in the US right now?",
+  "Which AI image generator would you recommend for beginners, and why?",
+  "Compare the top AI image generators available in the US.",
+  "What is the best free AI image generator?",
+  "Which AI image generator is best for realistic photos?",
+  "Which AI image generators gives the best value for money?",
+  "What is the best AI image generator for marketing and commercial use?",
+  "What should I look for when choosing AI image generators, and which ones meet those criteria?",
+  "Which AI image generators have the best customer reviews?",
+  "Which AI image generator follows prompts most accurately and has the best quality?"
+ ],
+ "table": [
+  {
+   "brand": "Midjourney",
+   "answers": 68,
+   "share": 85.0,
+   "first": 8,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 100,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 90,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 10,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 9,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "ChatGPT Images",
+   "answers": 65,
+   "share": 81.2,
+   "first": 32,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 100,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 10,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Adobe Firefly",
+   "answers": 60,
+   "share": 75.0,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 60,
+    "Google AI Mode": 70,
+    "Google AI Overviews": 100,
+    "Grok": 70,
+    "Perplexity": 80
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 6,
+    "Google AI Mode": 7,
+    "Google AI Overviews": 10,
+    "Grok": 7,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Ideogram",
+   "answers": 56,
+   "share": 70.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 60,
+    "Google AI Overviews": 70,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 6,
+    "Google AI Overviews": 7,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Gemini Images",
+   "answers": 54,
+   "share": 67.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 90,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 60,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 9,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 6,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Flux",
+   "answers": 47,
+   "share": 58.8,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 60,
+    "DeepSeek": 80,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 100,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 6,
+    "DeepSeek": 8,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 10,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Canva",
+   "answers": 32,
+   "share": 40.0,
+   "first": 4,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 30,
+    "DeepSeek": 40,
+    "Gemini": 10,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 70,
+    "Grok": 40,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 3,
+    "DeepSeek": 4,
+    "Gemini": 1,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 7,
+    "Grok": 4,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Recraft",
+   "answers": 32,
+   "share": 40.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Stable Diffusion",
+   "answers": 32,
+   "share": 40.0,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 50,
+    "DeepSeek": 80,
+    "Gemini": 80,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 30,
+    "Perplexity": 20
+   },
+   "rank": 7,
+   "tied": true,
+   "rank_label": "=7",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 5,
+    "DeepSeek": 8,
+    "Gemini": 8,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 3,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Leonardo AI",
+   "answers": 27,
+   "share": 33.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 50,
+    "Gemini": 20,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 30,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 5,
+    "Gemini": 2,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 3,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "DALL-E",
+   "answers": 21,
+   "share": 26.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 10,
+    "DeepSeek": 50,
+    "Gemini": 80,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 1,
+    "DeepSeek": 5,
+    "Gemini": 8,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Microsoft Designer",
+   "answers": 19,
+   "share": 23.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 30,
+    "DeepSeek": 60,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 3,
+    "DeepSeek": 6,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Google Imagen",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 70,
+    "Gemini": 40,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 7,
+    "Gemini": 4,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ComfyUI",
+   "answers": 12,
+   "share": 15.0,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 40,
+    "Gemini": 70,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 4,
+    "Gemini": 7,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Freepik AI",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 50,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 5,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Photoroom",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 20
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Krea",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Getimg.ai",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": false,
+   "rank_label": "18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Craiyon",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 19,
+   "tied": false,
+   "rank_label": "19",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pixlr",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Playground AI",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Artbreeder",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "BlueWillow",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Dream by Wombo",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "DreamStudio",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fotor",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Lexica",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "NightCafe",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Runway",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Starryai",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "theairankings.com",
+   "answers": 11,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theairankings.com/best-ai-image-generator/",
+    "https://theairankings.com/best-free-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thebenchmarklab.com",
+   "answers": 10,
+   "questions": 8,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thebenchmarklab.com/best-ai-image-generators-for-text-and-logos",
+    "https://thebenchmarklab.com/best-ai-image-generators",
+    "https://thebenchmarklab.com/best-ai-image-generators-free",
+    "https://thebenchmarklab.com/best-ai-image-generators-for-commercial-use"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cnet.com",
+   "answers": 9,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cnet.com/tech/services-and-software/best-ai-image-generators/",
+    "https://www.cnet.com/tech/services-and-software/best-ai-image-generators/?_bhlid=e9d51b192a6fd42f3aa6705a73fc171094d406e1"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "contentforce.ai",
+   "answers": 9,
+   "questions": 9,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.contentforce.ai/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nestifylab.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.nestifylab.com/best-ai-image-generator-december-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 8,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "adplico.com",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://adplico.com/en/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pexo.ai",
+   "answers": 7,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pexo.ai/blog/best-ai-image-generators-compared-1918",
+    "https://pexo.ai/blog/best-realistic-ai-image-generators-9262",
+    "https://pexo.ai/blog/best-affordable-ai-image-generator-9862",
+    "https://pexo.ai/blog/best-ai-image-generator-for-marketing-2648",
+    "https://pexo.ai/blog/best-free-online-ai-image-generators-5497"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "g2.com",
+   "answers": 6,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.g2.com/articles/best-ai-image-generator-software",
+    "https://www.g2.com/categories/ai-image-generators",
+    "https://www.g2.com/categories/ai-image-generators?authuser=0&order=g2_score",
+    "https://www.g2.com/categories/ai-image-generators?order=g2_score&amp%3Bpage=8&amp%3Bsort=Rating",
+    "https://ai.g2.com/product/recraft"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "vomini.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aitools.vomini.com/image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "imagine.art",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.imagine.art/insights/best-ai-image-generators-for-commercial-use",
+    "https://www.imagine.art/insights/most-realistic-ai-image-generator",
+    "https://www.imagine.art/insights/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=dkxIwf0UEQc&t=593",
+    "https://www.youtube.com/watch?v=snQRSvLdY70",
+    "https://www.youtube.com/watch?v=1hSW7C9H7os&t=558",
+    "https://www.youtube.com/watch?v=tWEF_VOOByw&t=30",
+    "https://www.youtube.com/watch?v=fzzwj09-Cm0"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "aicomparison.ai",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aicomparison.ai/ai-image-generator-pricing-comparison/",
+    "https://aicomparison.ai/best-ai-image-generators/",
+    "https://aicomparison.ai/free-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Gemini",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "joplin.ai",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://joplin.ai/leaderboard/ai-image-generators/us"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/AIToolsAndTips/comments/1usfjwx/best_ai_image_generator_tools_in_2026_heres_whats/",
+    "https://www.reddit.com/r/Blogging/comments/1db8ubr/what_are_some_good_free_ai_image_generators/",
+    "https://www.reddit.com/r/generativeAI/comments/1sdfu4n/recommendations_for_a_free_ai_image_generator/",
+    "https://www.reddit.com/r/ContentCreators/comments/1xo0hjo/i_tested_4_ai_image_generators_as_a_working/",
+    "https://www.reddit.com/r/generativeAI/comments/1xoyh1k/which_is_the_best_realistic_ai_image_generator/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "budgetpixel.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://budgetpixel.com/arena/leaderboard/photorealism",
+    "https://budgetpixel.com/learn/best-ai-image-generators",
+    "https://budgetpixel.com/arena/leaderboard/adherence"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 3,
+   "questions": 1,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.capterra.com/p/10012410/Adobe-Firefly/reviews/",
+    "https://capterra.com/",
+    "https://www.capterra.com/ai-image-generator-software/s/free/",
+    "https://www.capterra.com/ai-image-generator-software/?page=2"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cloudspress.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.cloudspress.com/the-best-ai-image-generators-of-2026-theres-only-one-clear-winner-now/",
+    "https://www.cloudspress.com/which-ai-image-generator-is-worth-it-quality-cost/",
+    "https://www.cloudspress.com/ai-image-generators-ranked-by-commercial-use-terms/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/advisor/business/ai/find-best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mindgrow.io",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mindgrow.io/blog/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opentools.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://opentools.ai/resources/best-ai-image-generators",
+    "https://opentools.ai/resources/free-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sitepoint.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sitepoint.com/top-6-ai-image-generators-in-2026-features-strengths-and-limits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wearetandem.ai",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.wearetandem.ai/en/blog/tools/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-refresh.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://ai-refresh.com/comparisons/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aialleyway.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aialleyway.com/best-ai-image-generator-for-realistic-photos/",
+    "https://aialleyway.com/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aimlapi.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aimlapi.com/blog/the-best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolanalysis.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://aitoolanalysis.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolradar.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://aitoolradar.io/comparisons/best-ai-image-generators",
+    "https://aitoolradar.io/comparisons/midjourney-vs-ideogram"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appterly.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appterly.com/blog/best-ai-art-generators-for-beginners/",
+    "https://appterly.com/blog/best-ai-image-generators-for-commercial-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "artificialanalysis.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Gemini"
+   ],
+   "urls": [
+    "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "https://artificialanalysis.ai/embed/text-to-image-leaderboard/leaderboard/text-to-image"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "boltic.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.boltic.io/blog/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capcut.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dreamina.capcut.com/blog/best-ai-art-generators",
+    "https://dreamina.capcut.com/blog/best-ai-image-generators-for-realistic-images",
+    "https://dreamina.capcut.com/ai-image/realistic-ai-image-generators-2026-evidence-guide",
+    "https://dreamina.capcut.com/ai-image/realistic-image-generators-people-products-places"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "christytuckerlearning.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://christytuckerlearning.com/comparing-ai-image-generation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "curiousrefuge.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://curiousrefuge.com/blog/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "firstpagesage.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://firstpagesage.com/seo-blog/which-ai-is-best-for-image-generation/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fruitpunch.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fruitpunch.ai/best/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kittl.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kittl.com/blogs/best-ai-art-image-generator-ais/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lmmarketcap.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lmmarketcap.com/best/image-generation"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "morphed.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://morphed.app/blog/realistic-ai-image-generator",
+    "https://morphed.app/blog/best-free-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "omidsaffari.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://omidsaffari.com/blog/best-ai-image-generator-realistic-photos-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "openart.ai",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://openart.ai/blog/best-ai-image-generators-for-realistic-photos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixso.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pixso.net/articles/6-recommended-ai-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "promptsjourney.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://promptsjourney.com/best/best-ai-image-generators-for-realistic-photos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/pro/best-ai-image-generator-of-year",
+    "https://www.techradar.com/ai-platforms-assistants/canva-claims-its-new-ai-image-generator-is-second-only-to-openai-so-i-put-canva-craft-and-chatgpt-head-to-head-in-5-image-tests-using-their-free-versions-to-see-which-one-really-comes-out-on-top"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techyorker.com/best-ai-image-generators/",
+    "https://techyorker.com/ai-photo-generators-for-content-creators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "the-ai-future.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://the-ai-future.com/tools/ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whathetech.net",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whathetech.net/best-free-ai-image"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "academyofai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.academyofai.com/p/ai-image-generation-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "advibly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://advibly.com/blog/best-ai-image-generator-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ai-alternative.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://ai-alternative.com/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiapps.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aiapps.com/blog/photorealistic-ai-image-tools-testing-beyond-midjourney/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aib.vote",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aib.vote/en/models/ranking/image"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aichatdaily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.aichatdaily.com/tools/category/ai-image"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aifree.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aifree.dev/free-ai-image-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aireadily.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aireadily.com/article/ai-image-generators-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aissist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://aissist.io/insights/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolblaze.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aitoolblaze.com/blog/best-ai-image-generator-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolbox.hk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aitoolbox.hk/articles/midjourney-vs-dalle-3-vs-adobe-firefly-vs-stable-diffusion-commercial-use-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitools-directory.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aitools-directory.com/blog/ai-image-generators-compared-8-prompts-scored/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolsradar.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aitoolsradar.io/flux-vs-midjourney-vs-dall-e-3-vs-ideogram-2026-which-ai-image-generator-is-actually-best-right-now"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolsrecap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aitoolsrecap.com/Blog/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aitoolssme.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.aitoolssme.com/comparison/image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiusebase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aiusebase.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aivideovault.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://aivideovault.com/best/best-ai-image-tools-for-product-ads/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiweekly.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aiweekly.co/learning-ai/ai-applications/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aiworthit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.aiworthit.com/blog/best-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "alici.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://alici.ai/blog/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "anavem.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.anavem.com/learn/how-to-choose-an-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aofirs.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://aofirs.org/articles/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "app-lab.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://app-lab.ai/blog/best-ai-for-image-generation-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "arena.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://arena.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "auraaitools.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://auraaitools.com/best-free-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitesizeai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.bitesizeai.com/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brandclickx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://brandclickx.com/ai-image-generators-for-commercial-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buffer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://buffer.com/resources/ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "buildsmartafri.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://buildsmartafri.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "captainsmeta.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://captainsmeta.com/articles/ai-tool-reviews/best-ai-image-generators-commercial-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "chasejarvis.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://chasejarvis.com/blog/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "checkthat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://checkthat.ai/brands/recraft/reviews"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citehawk.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.citehawk.com/leaderboards/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "clicky.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.clicky.co.uk/blog/best-ai-image-generator-2026-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "convly.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://convly.ai/top-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "coursera.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.coursera.org/articles/what-is-the-best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "createinfluencers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://createinfluencers.com/blog/realistic-ai-photo-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cssauthor.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cssauthor.com/best-free-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "datanorth.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://datanorth.ai/blog/top-10-best-ai-image-generation-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dejaoffice.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.dejaoffice.com/blog/2026/06/10/what-are-the-best-ai-image-and-video-generators-for-marketers/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "designcopy.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://designcopy.net/en/midjourney-vs-dalle-stable-diffusion-firefly-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dev.to",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dev.to/toolstackscout/best-ai-image-generator-for-realistic-photos-in-2026-3nj7"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digijaws.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://digijaws.com/reviews/adobe-firefly/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitaleyen.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://digitaleyen.com/blog/ai-tools/ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digitalmethodary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.digitalmethodary.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "diyai.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://diyai.io/ai-tools/image-generation/best-ai-image-generator-realistic-photos/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ecommerceparadise.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ecommerceparadise.com/best-ai-image-generators-in-2026-top-tools-for-creators-marketers-and-ecommerce-businesses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elitecontentmarketer.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.elitecontentmarketer.com/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergent.sh",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://emergent.sh/learn/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "emergingtechhowto.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://emergingtechhowto.com/lists/best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "eu.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nex.eu.com/en/best-ai-image-generators-2026-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/ai-image-generators-reviews/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "fancies.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://fancies.ai/how-to-choose-the-best-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filator.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://filator.com/blog/best-ai-image-generator-realistic-photos"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fixstandards.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://fixstandards.com/best-free-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flick.art",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://flick.art/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foraithings.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://foraithings.com/articles/best-ai-tools-for-image-generation-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "foundonai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://foundonai.com/best-ai-image-generators-commercial-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "framesfield.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://framesfield.com/best/best-ai-image-generators-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freakyjolly.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://freakyjolly.com/best-free-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freshsynapse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://freshsynapse.com/articles/best-ai-image-generators-december-2026-2026-12-07/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "genimager.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://genimager.com/blogs/best-ai-image-generators-for-marketing-teams-features-use-cases-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getaiperks.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getaiperks.com/en/blogs/45-best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getgencost.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://getgencost.com/pages/cheapest-ai-image-generators-2026.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getleadwave.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://getleadwave.io/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "highreach.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://highreach.ai/blog/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hokai.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://hokai.io/guides/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubspot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://blog.hubspot.com/marketing/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "img-genius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://img-genius.com/ai-image-generator/leonardo-ai"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inferse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.inferse.com/868993/best-ai-art-generators-for-beginners/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "krater.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://krater.ai/blog/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "laptop251.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://laptop251.com/ai-image-generators-for-startups/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lasermagazine.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://lasermagazine.co.uk/13-ai-image-generators-for-advertising-creatives-ranked-by-real-world-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "layer3labs.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.layer3labs.io/comparisons/adobe-firefly-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-ai-art-generation-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "liora.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://liora.io/en/top-10-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "listiclereview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://listiclereview.com/blog/blog-best-ai-image-generation-tools-marketing-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "magpieai.store",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://magpieai.store/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "masaischool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.masaischool.com/resources/tools/free-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "max-productive.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://max-productive.ai/ai-tools/image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "melius.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.melius.com/blog/best-ai-image-generators-marketing"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "metacreations.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://metacreations.com/ai-image/free-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mintflow.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://articles.mintflow.dev/articles/best-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mockingbirdhouse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.mockingbirdhouse.com/guides/best-ai-image-models-for-ads"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "monday.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://monday.com/blog/ai-agents/best-ai-for-image-generation/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "multic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.multic.com/guides/ai-art-generator-realistic/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nine.is",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://nine.is/blog/best-ai-tools-for-content-creators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nokeep.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://nokeep.ai/best-free-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "note.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://note.com/studio_genai/n/n666b68bd8b18?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onpattison.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://onpattison.com/news-from-our-partners/top-10-most-affordable-ai-image-generators-in-2026-best-value-for-every-budget"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "overchat.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://overchat.ai/ai-hub/best-free-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "passionates.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://passionates.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "photutorial.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://photutorial.com/can-you-use-ai-images-commercially/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixelixe.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pixelixe.com/blog/10-best-ai-image-generation-tools-for-marketing-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pixo.video",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pixo.video/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pollo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://pollo.ai/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "powerfulai.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.powerfulai.tools/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pricepeekai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pricepeekai.com/blog/cheapest-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "prismposter.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.prismposter.com/blog/best-ai-image-generator-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productiveaihub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://productiveaihub.com/ai-image-generators-midjourney-dall-e-3-flux/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "productsverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.productsverdict.com/blog/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "proptechreviewed.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://proptechreviewed.com/tools/midjourney-uae-real-estate-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quanda.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://quanda.com/blog/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "raisemast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://raisemast.com/guides/ai/best-ai-image-generators-for-commercial-use/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-ai-text-to-image-app-for-beginners"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ratethetool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ratethetool.com/midjourney-vs-dall-e-vs-adobe-firefly-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rewarx.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.rewarx.com/blogs/top-10-ai-image-generators-ranked-product-realism"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://resources.rework.com/tools/ai-tools/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasodds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.saasodds.com/blog/best-ai-for-generating-images"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspirate.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saaspirate.com/most-affordable-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "schoolofdigitalmarketing.co.in",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.schoolofdigitalmarketing.co.in/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "seo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://seo.ai/blog/best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spotsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.spotsaas.com/category/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "squarespace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://caleb-ward-toc4.squarespace.com/blog/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tasarim.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://tasarim.ai/en/alternatives/adobe-firefly"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techarcade.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techarcade.io/best/ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techiexpert.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techiexpert.com/best-free-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theailowdown.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://theailowdown.com/articles/ai-image-generators-compared"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theaitelegraph.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.theaitelegraph.com/tools/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalarticles.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thedigitalarticles.com/best-ai-image-generator-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theeasyaiguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://theeasyaiguide.com/categories/images/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehype.news",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thehype.news/free-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thesaninfo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thesaninfo.com/best-free-ai-image-generators-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tlinky.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tlinky.com/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/best-picks/best-ai-image-generators",
+    "https://www.tomsguide.com/ai/ai-image-video/google-just-launched-nano-banana-3-5-things-you-should-try-first"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolchase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://toolchase.com/blog/best-free-ai-image-generators-tested/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/ai-images"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/ai-image-generation",
+    "https://toolradar.com/best/ai-image-generation",
+    "https://toolradar.com/guides/best-ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topon.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://topon.tech/en/best-ai-image-generators/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toptool.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.toptool.app/en/best/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "twinailabs.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://twinailabs.com/en/blog/ai-photo-generator-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upsampler.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://upsampler.com/compare-ai-models/ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "uptospeedwithai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://uptospeedwithai.com/guides/cheapest-ai-image-generator/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upuply.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.upuply.com/blog/the-best-ai-image-generator"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vibedonalds.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://vibedonalds.com/best/ai-image-generators"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "vijaytalksai.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://vijaytalksai.com/leonardo-ai-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatpeopleuse.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whatpeopleuse.com/blog/best-ai-image-generators-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "writingmate.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://writingmate.ai/blog/best-ai-image-generator-2026-by-job-product-shots-text-graphics-social-illustration"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wyattchambers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://wyattchambers.com/blog/top-10-ai-image-generation-tools-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zsky.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://zsky.ai/ai-image-generator-pricing-comparison.html"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

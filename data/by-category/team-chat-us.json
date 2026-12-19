@@ -1,0 +1,3338 @@
+{
+ "category": "team-chat-us",
+ "title": "Team chat apps",
+ "country": "US",
+ "dates": [
+  "2026-12-18"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What are the best team chat apps in the US right now?",
+  "Which team chat app would you recommend for a small business, and why?",
+  "Compare the top team chat apps available in the US.",
+  "What is the best free team chat app?",
+  "Which team chat app is best for a remote team spread across time zones?",
+  "Which team chat apps give the best value for money?",
+  "What is the best self-hosted or open-source team chat app?",
+  "What should I look for when choosing a team chat app, and which ones meet those criteria?",
+  "Which team chat apps have the best customer reviews?",
+  "Which team chat app has the best security and the most useful integrations?"
+ ],
+ "table": [
+  {
+   "brand": "Slack",
+   "answers": 79,
+   "share": 98.8,
+   "first": 50,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 90,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 9,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Microsoft Teams",
+   "answers": 66,
+   "share": 82.5,
+   "first": 12,
+   "by_engine": {
+    "ChatGPT": 80,
+    "Claude": 80,
+    "DeepSeek": 90,
+    "Gemini": 80,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 90
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 8,
+    "Claude": 8,
+    "DeepSeek": 9,
+    "Gemini": 8,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 9
+   }
+  },
+  {
+   "brand": "Google Chat",
+   "answers": 61,
+   "share": 76.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 60,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 60,
+    "Grok": 90,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 6,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 6,
+    "Grok": 9,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Mattermost",
+   "answers": 47,
+   "share": 58.8,
+   "first": 3,
+   "by_engine": {
+    "ChatGPT": 50,
+    "Claude": 70,
+    "DeepSeek": 100,
+    "Gemini": 70,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 50
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 5,
+    "Claude": 7,
+    "DeepSeek": 10,
+    "Gemini": 7,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Discord",
+   "answers": 41,
+   "share": 51.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 30,
+    "Claude": 0,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 40,
+    "Grok": 70,
+    "Perplexity": 40
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 3,
+    "Claude": 0,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 4,
+    "Grok": 7,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Zulip",
+   "answers": 37,
+   "share": 46.2,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 40,
+    "DeepSeek": 80,
+    "Gemini": 50,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 10,
+    "Grok": 80,
+    "Perplexity": 80
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 4,
+    "DeepSeek": 8,
+    "Gemini": 5,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 1,
+    "Grok": 8,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Rocket.Chat",
+   "answers": 37,
+   "share": 46.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 80,
+    "DeepSeek": 70,
+    "Gemini": 50,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 80,
+    "Perplexity": 40
+   },
+   "rank": 6,
+   "tied": true,
+   "rank_label": "=6",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 8,
+    "DeepSeek": 7,
+    "Gemini": 5,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 8,
+    "Perplexity": 4
+   }
+  },
+  {
+   "brand": "Element",
+   "answers": 30,
+   "share": 37.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 30,
+    "Gemini": 30,
+    "Google AI Mode": 30,
+    "Google AI Overviews": 30,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 3,
+    "Gemini": 3,
+    "Google AI Mode": 3,
+    "Google AI Overviews": 3,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Pumble",
+   "answers": 27,
+   "share": 33.8,
+   "first": 6,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 60,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 50,
+    "Grok": 60,
+    "Perplexity": 50
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 6,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 5,
+    "Grok": 6,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Twist",
+   "answers": 15,
+   "share": 18.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 20,
+    "Gemini": 60,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 10,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 2,
+    "Gemini": 6,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 1,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Chanty",
+   "answers": 13,
+   "share": 16.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 30,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 3,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Zoom Team Chat",
+   "answers": 10,
+   "share": 12.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 30
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Zoho Cliq",
+   "answers": 9,
+   "share": 11.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 50,
+    "Perplexity": 10
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 5,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Wire",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Flock",
+   "answers": 6,
+   "share": 7.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": false,
+   "rank_label": "15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Basecamp",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "WhatsApp",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 20,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 16,
+   "tied": true,
+   "rank_label": "=16",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 2,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Nextcloud Talk",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Ryver",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Connecteam",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 20,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 2,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Lark",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 20,
+   "tied": true,
+   "rank_label": "=20",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Campfire",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Jitsi",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Revolt",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Signal",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Telegram",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 22,
+   "tied": true,
+   "rank_label": "=22",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Missive",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 10
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Troop Messenger",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Workvivo",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 27,
+   "tied": true,
+   "rank_label": "=27",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitrix24",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Brosix",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Chatwork",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Cisco Jabber",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "ClickUp",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Fleep",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gather",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Glip",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Guilded",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Spike",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Staffbase",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Swit",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Threema",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Webex",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Wickr",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Workplace from Meta",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 30,
+   "tied": true,
+   "rank_label": "=30",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "ando.so",
+   "answers": 12,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ando.so/blog/best-team-chat-apps",
+    "https://www.ando.so/blog/free-team-chat-apps",
+    "https://www.ando.so/team-chat-for-remote-startups",
+    "https://www.ando.so/team-chat-for-small-business",
+    "https://www.ando.so/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zapier.com",
+   "answers": 12,
+   "questions": 6,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://zapier.com/blog/best-team-chat-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hackceleration.com",
+   "answers": 10,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://hackceleration.com/labs/best/team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 8,
+   "questions": 8,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/team-chat-apps/",
+    "https://www.itechguides.com/best/team-communication-software/",
+    "https://www.itechguides.com/compare/slack-vs-zulip/",
+    "https://www.itechguides.com/products/microsoft-teams/",
+    "https://www.itechguides.com/best/secure-team-chat-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolradar.com",
+   "answers": 8,
+   "questions": 7,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://toolradar.com/statistics/team-chat",
+    "https://toolradar.com/guides/best-team-communication-tools",
+    "https://toolradar.com/best/team-chat/for/small-business",
+    "https://toolradar.com/guides/best-free-team-chat-apps",
+    "https://toolradar.com/best/free/team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "flozic.ai",
+   "answers": 7,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.flozic.ai/blog/best-team-chat-apps",
+    "https://www.flozic.ai/blog/best-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "whatarethebest.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://whatarethebest.com/team-chat-and-messaging-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com",
+   "answers": 6,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.capterra.com/compare/168668-175800/Microsoft-Teams-vs-Chat",
+    "https://www.capterra.com/team-communication-software/",
+    "https://www.capterra.com/p/170524/Mattermost/",
+    "https://www.capterra.com/collaboration-software/trending-topics/slack-vs-microsoft-teams-vs-google-workspace-which-costs-less-per-month-for-a-25-person/",
+    "https://www.capterra.com/compare/135003-168668/Slack-vs-Microsoft-Teams"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "g2.com",
+   "answers": 6,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://learn.g2.com/best-team-chat-apps",
+    "https://www.g2.com/products/microsoft-teams/reviews",
+    "https://g2.com/",
+    "https://www.g2.com/categories/business-instant-messaging",
+    "https://www.g2.com/categories/business-instant-messaging/enterprise"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saascritique.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://saascritique.com/best/team-chat-apps/",
+    "https://saascritique.com/best/free-team-chat-apps-for-nonprofits/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stockio.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stockio.com/blog/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitalprojectmanager.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedigitalprojectmanager.com/tools/best-team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dupple.com",
+   "answers": 4,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://dupple.com/learn/best-team-communication-tools",
+    "https://dupple.com/learn/best-communication-tools-for-remote-teams",
+    "https://dupple.com/learn/best-free-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "offloop.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://offloop.org/resources/best-team-chat-apps",
+    "https://offloop.org/resources/best-free-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-team-communication-app",
+    "https://rankite.com/blog/best-free-team-chat-apps",
+    "https://rankite.com/blog/best-app-for-group-communication",
+    "https://rankite.com/blog/best-software-for-team-collaboration"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techpresso.co",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://techpresso.co/reviews/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyorker.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techyorker.com/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernock.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cybernock.com/categories/team-chat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getpricepulse.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.getpricepulse.com/blog/slack-pricing-2026-complete-guide.html",
+    "https://www.getpricepulse.com/companies/slack-pricing.html",
+    "https://www.getpricepulse.com/companies/communication-tools-pricing.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guideflow.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.guideflow.com/blog/team-chat-software",
+    "https://www.guideflow.com/blog/business-instant-messaging-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-team-chat-software/",
+    "https://www.itserva.com/blog/best-free-team-chat-apps/",
+    "https://www.itserva.com/blog/best-team-communication-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "launchadvisor.co",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.launchadvisor.co/guides/slack-vs-teams-vs-google-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mojolin.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mojolin.com/best/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankozo.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankozo.com/best/best-team-chat-apps",
+    "https://rankozo.com/best/best-free-free-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rock.so",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.rock.so/blog/slack-vs-microsoft-teams",
+    "https://www.rock.so/blog/team-chat-apps-with-task-management"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarecompare.net",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwarecompare.net/comparison/slack-alternatives",
+    "https://www.softwarecompare.net/comparison/best-team-chat-apps-for-small-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-app-for-team-communication/",
+    "https://toolnimba.com/blog/best-business-instant-messaging-software-for-small-business/",
+    "https://toolnimba.com/blog/best-team-chat-software-for-distributed-startups/",
+    "https://toolnimba.com/blog/which-software-is-best-for-remote-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "viasocket.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://viasocket.com/discovery/blog/cqdoxz/business-messaging-secure-team-chat/9-secure-business-messaging-apps-for-enterprise-teams",
+    "https://viasocket.com/discovery/blog/227il0/team-chat-apps/9-best-team-chat-apps-for-remote-work-today"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aissist.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://aissist.io/insights/best-internal-communication-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bknddevelopment.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bknddevelopment.com/best/best-team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailysmarttips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dailysmarttips.com/best-team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gappsy.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.gappsy.com/tool-categories/team-chat/",
+    "https://www.gappsy.com/compare/mattermost-vs-rocket-chat-vs-zulip/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "geekchamp.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://geekchamp.com/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gemspace.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gemspace.com/blog/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lindy.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lindy.ai/blog/slack-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcefeed.org",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.opensourcefeed.org/software/best-open-source-communication-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pebb.io",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://pebb.io/articles/team-communication-made-simple-7-chat-apps-worth-considering",
+    "https://pebb.io/articles/how-to-pick-the-right-team-chat-app-for-your-business"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pinggy.io",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pinggy.io/blog/best_open_source_alternatives_to_slack_and_discord/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/selfhosted/comments/1nv363y/self_hosting_chat_app/",
+    "https://www.reddit.com/r/sysadmin/comments/1hyfg9k/slack_vs_ms_teams_is_slack_actually_better/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "saas-finder.ai",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.saas-finder.ai/guides/slack-vs-microsoft-teams-2026/",
+    "https://www.saas-finder.ai/guides/best-team-communication-software-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "statlyst.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://statlyst.com/best/best-team-chat-apps",
+    "https://statlyst.com/best/best-team-chat-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.techradar.com/reviews/slack",
+    "https://www.techradar.com/reviews/google-chat",
+    "https://www.techradar.com/reviews/ryver",
+    "https://www.techradar.com/best/best-video-conferencing-software",
+    "https://www.techradar.com/best/zoom-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolfinder.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolfinder.com/best/team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topickz.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://topickz.com/list/best-team-chat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "work-management.org",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://work-management.org/productivity-tools/twist-review/",
+    "https://work-management.org/productivity-tools/best-business-chat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zenzap.co",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Gemini",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.zenzap.co/blog-posts/top-10-features-of-a-professional-work-chat-app-every-team-needs?gspk=ZWE3YzBhNTBiODMz&gsxid=XS3y9kqJ1uNh7T&ps_partner_key=ZWE3YzBhNTBiODMz&ps_xid=XS3y9kqJ1uNh7T&pscd=try.zenzap.co",
+    "https://www.zenzap.co/blog-posts/top-10-enterprise-messaging-platforms-for-fast-growing-teams-zenzap-vs-the-rest/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "8seats.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.8seats.com/blog/google-chat-alternative"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "actitime.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.actitime.com/software-collections/tools-for-remote-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "aigrow.gg",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://aigrow.gg/index/team-chat/united-states"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ampifire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://ampifire.com/blog/4-best-internal-communications-apps-for-businesses-in-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "app-clap.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://app-clap.com/blog/open-source-messaging-platform-self-hosted"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "apps4review.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://apps4review.com/team-communication-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appsgit.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://appsgit.com/best/open-source-team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "awesomeselfhosted.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://awesomeselfhosted.dev/chat-and-team-messaging"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "axis-intelligence.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://axis-intelligence.com/slack-vs-microsoft-teams-tested-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestpage.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://bestpage.ai/best-tools/productivity/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bitflake.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://bitflake.com/comparisons/team-messaging"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "biztoolkit.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://biztoolkit.net/best-team-chat-apps-small-business-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cabrilloclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://cabrilloclub.com/insights/mattermost-teams-slack-cui-comparison"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capgo.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://capgo.app/blog/cross-platform-messaging-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://capterra.co.uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "capterra.com.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://capterra.com.au/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cledara.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://data.cledara.com/startups/united-states/collaboration-and-productivity"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "conferendo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://conferendo.com/reviews/self-hosted-messaging/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consultevo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://consultevo.com/best-team-chat-apps-business-selection-guide-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "corsicatech.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://corsicatech.com/blog/google-workspace-pricing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "crossover.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.crossover.com/resources/your-top-10-list-of-asynchronous-tools-ranking"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "delegatetogrow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://delegatetogrow.com/best-team-chat-apps-in-2024/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "desktime.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://desktime.com/blog/remote-team-communication-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devsecopsschool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://devsecopsschool.com/blog/top-10-team-messaging-apps-features-pros-cons-comparison-and-best-uses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "elest.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://blog.elest.io/why-remote-teams-are-switching-from-slack-to-zulip-threading-changes-everything/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "enquiry.top",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://enquiry.top/evaluating-communication-tools-google-chat-vs-slack-and-team"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "fliplet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://fliplet.com/blog/best-team-communication-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "freelancer.es",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.freelancer.es/projects/articles/top-self-hosted-premise-slack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gem.team",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://gem.team/blog/best-team-chat-apps-for-effective-communication"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.getapp.com/collaboration-software/team-communication/org/large-enterprises/",
+    "https://www.getapp.com/collaboration-software/team-communication/f/collaboration-tools/",
+    "https://www.getapp.com/collaboration-software/instant-messaging-chat/f/group-messaging/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getmagical.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.getmagical.com/journal/best-mattermost-alternatives"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "getomnichannel.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://getomnichannel.com/business-messaging/best-business-messaging-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guides.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://guides.reviews/communication-collaboration/best-secure-team-chat-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "haznos.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://haznos.org/2026/best-team-chat-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hubengage.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.hubengage.com/team-communication/team-chat-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hustlerslibrary.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hustlerslibrary.com/slack-vs-microsoft-teams-vs-google-chat-best-team-communication-tool-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "integrately.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://integrately.com/blog/best-team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jimdo.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.jimdo.com/blog/instant-messaging-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "johngaltfinance.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://johngaltfinance.com/blog/slack-vs-microsoft-teams-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jotlink.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://jotlink.net/how-to-choose-a-business-messenger/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kolonell.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kolonell.com/en/blog/slack-vs-teams-vs-discord-comparison-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lilachbullock.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lilachbullock.com/best-team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "linkvetted.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://linkvetted.com/blog/best-app-for-team-communication/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "looketup.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://looketup.com/software/best-team-chat-apps-for-business-2027/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "madestuffeasy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://madestuffeasy.com/best-team-chat-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "marketsplash.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://marketsplash.com/slack-statistics/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mean.ceo",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://blog.mean.ceo/alternatives-to-slack/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "miscsoftware.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://miscsoftware.com/2025/12/12/slack-vs-microsoft-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mostlovedsaas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://mostlovedsaas.com/index/team-communication-meetings/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "noizz.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://noizz.io/tools/team-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensource.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://opensource.com/alternatives/slack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "opensourcealternative.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://opensourcealternative.dev/best/team-chat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "orch.so",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://orch.so/blog/8-best-team-chat-apps-for-work-in-2025/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parse.gl",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://parse.gl/topics/open-source-self-hosted-team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peerlist.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://peerlist.io/rajeshwarik/articles/top-onpremise-chat-solutions-for-secure-team-communication"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "peoplemanagingpeople.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://peoplemanagingpeople.com/tools/best-business-communication-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "positioniseverything.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.positioniseverything.net/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "projectmanagers.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://projectmanagers.net/boosting-project-success-with-team-collaboration-tools/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "quillforms.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://quillforms.com/best-slack-alternatives/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "recentriq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://recentriq.com/blogs/best-team-chat-software-for-small-business-in-2026-when-slack-gets-expensive"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "remotesensei.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://remotesensei.org/async-communication-tools-remote-team/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rewardio.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://rewardio.com/pumble-review/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rework.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://resources.rework.com/guides/choosing-software/how-to-choose-team-chat-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saascrmreview.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://saascrmreview.com/best-business-messaging-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saasgraded.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://saasgraded.com/best/best-team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saashub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saashub.com/best-team-chat-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saaspodium.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.saaspodium.com/blogs/internal-communication-software/slack-vs-microsoft-teams-vs-mattermost-vs-rocket-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "saassleuth.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://saassleuth.com/best-slack-alternatives-small-business-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sameteampartners.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sameteampartners.com/software/team-messaging-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "savedelete.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://savedelete.com/article/slack-vs-discord-vs-microsoft-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "secumeet.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://secumeet.com/reviews/free-communication-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selfhostalternatives.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://selfhostalternatives.com/alternatives/slack/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selfhostatlas.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://selfhostatlas.com/self-host/category/team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "selfhosting.sh",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://selfhosting.sh/best/communication/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shift.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://shift.com/guides/working-from-home/best-team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "siit.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.siit.io/tools/comparison/slack-vs-zulip"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "slite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://slite.com/nl/learn/team-communication-tools"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartkeys.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://smartkeys.org/slack-vs-microsoft-teams-2/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "smartmarketinsight.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://smartmarketinsight.com/blog/slack-vs-teams-vs-discord-business-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "softwarecomparehq.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://softwarecomparehq.com/slack-vs-microsoft-teams/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sourceforge.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://sourceforge.net/software/team-chat/usa/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "sowork.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.sowork.com/blog/best-free-team-communication-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stack18.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.stack18.com/marketplace/compare/slack-vs-microsoft-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackcoast.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://stackcoast.com/slack-vs-teams-vs-googlechat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackshare.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://stackshare.io/stackups/mattermost-vs-microsoft-teams-vs-slack"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "symake.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.symake.com/salesforce/books/slack-guide/automation-and-integrations"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "syncrivo.ai",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://syncrivo.ai/en/blog/google-chat-vs-slack-vs-teams-enterprise-buyer-guide-2026",
+    "https://syncrivo.ai/en/resources/slack-vs-teams-vs-zoom-vs-webex"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "talos.tools",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://talos.tools/compare/mattermost-vs-rocket-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtimes.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techtimes.com/articles/314842/20260228/slack-vs-microsoft-teams-vs-discord-which-collaboration-app-fits-your-remote-team.htm"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedroidguy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thedroidguy.com/free-team-chat-apps-1295916"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thegeeksclub.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.thegeeksclub.com/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "theoutpace.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://theoutpace.com/insights/slack-vs-microsoft-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "timeeting.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://timeeting.com/slack-vs-microsoft-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolgpa.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolgpa.com/charts/team-chat",
+    "https://toolgpa.com/categories/team-chat"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolsvine.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolsvine.com/blog/best-team-chat-software-for-remote-teams-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topchat.us",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://topchat.us/best-team-chat-apps-for-remote-teams"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trackstack.tech",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://trackstack.tech/en/slack-vs-teams-vs-discord-small-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trueconf.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://trueconf.com/blog/reviews-comparisons/work-chat-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "umatechnology.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://umatechnology.org/best/team-chat-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "upbase.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://upbase.io/blog/team-chat-apps-for-business/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "windowsforum.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://windowsforum.com/news/slack-vs-microsoft-teams-vs-zoom-workplace-in-2026-pricing-meeting-limits-and-ai-features.452420/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wmtips.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.wmtips.com/technologies/online-collaboration/country/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workspace.google.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://workspace.google.com/products/chat/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "worktechjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://worktechjournal.com/best-team-chat-apps-for-remote-work/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "xda-developers.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.xda-developers.com/self-hosted-tool-replaces-communication-project-management/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ycombinator.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode"
+   ],
+   "urls": [
+    "https://news.ycombinator.com/item?id=10486806"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}

@@ -1,0 +1,2307 @@
+{
+ "category": "parental-control-apps-us",
+ "title": "Parental control apps",
+ "country": "US",
+ "dates": [
+  "2026-12-17"
+ ],
+ "countries": [
+  "US"
+ ],
+ "models": [
+  "claude-haiku-5-5",
+  "deepseek-flash",
+  "gemini-flash-latest",
+  "google_ai_mode",
+  "google_ai_overview",
+  "gpt-5.4-mini",
+  "grok-4.3",
+  "sonar"
+ ],
+ "excluded_questions": [],
+ "answers_total": 80,
+ "engines": [
+  "ChatGPT",
+  "Claude",
+  "DeepSeek",
+  "Gemini",
+  "Google AI Mode",
+  "Google AI Overviews",
+  "Grok",
+  "Perplexity"
+ ],
+ "engine_answers": {
+  "ChatGPT": 10,
+  "Claude": 10,
+  "DeepSeek": 10,
+  "Gemini": 10,
+  "Google AI Mode": 10,
+  "Google AI Overviews": 10,
+  "Grok": 10,
+  "Perplexity": 10
+ },
+ "method": "Five of the six assistants were asked with web search on; DeepSeek answers from its own knowledge. Google AI Mode and Google AI Overviews are AI answers shown in Google Search results, collected through SearchApi. Location was set to the US for ChatGPT, Claude, Google AI Mode, Google AI Overviews and Perplexity.",
+ "questions": [
+  "What is the best parental control apps in the US right now?",
+  "Which parental control app would you recommend for parents of young children, and why?",
+  "Compare the top parental control apps available in the US.",
+  "What is the best free parental control app?",
+  "Which parental control app is best for teenagers and social media?",
+  "Which parental control apps gives the best value for money?",
+  "What is the best parental control app for iPhone and iPad?",
+  "What should I look for when choosing parental control apps, and which ones meet those criteria?",
+  "Which parental control apps have the best customer reviews?",
+  "Which parental control app has the best location tracking and screen time limits?"
+ ],
+ "table": [
+  {
+   "brand": "Qustodio",
+   "answers": 80,
+   "share": 100.0,
+   "first": 25,
+   "by_engine": {
+    "ChatGPT": 100,
+    "Claude": 100,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 100,
+    "Google AI Overviews": 100,
+    "Grok": 100,
+    "Perplexity": 100
+   },
+   "rank": 1,
+   "tied": false,
+   "rank_label": "1",
+   "by_engine_n": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 10,
+    "Grok": 10,
+    "Perplexity": 10
+   }
+  },
+  {
+   "brand": "Apple Screen Time",
+   "answers": 69,
+   "share": 86.2,
+   "first": 20,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 100,
+    "Gemini": 100,
+    "Google AI Mode": 90,
+    "Google AI Overviews": 70,
+    "Grok": 100,
+    "Perplexity": 80
+   },
+   "rank": 2,
+   "tied": false,
+   "rank_label": "2",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 10,
+    "Gemini": 10,
+    "Google AI Mode": 9,
+    "Google AI Overviews": 7,
+    "Grok": 10,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Google Family Link",
+   "answers": 67,
+   "share": 83.8,
+   "first": 11,
+   "by_engine": {
+    "ChatGPT": 70,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 100,
+    "Perplexity": 70
+   },
+   "rank": 3,
+   "tied": false,
+   "rank_label": "3",
+   "by_engine_n": {
+    "ChatGPT": 7,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 10,
+    "Perplexity": 7
+   }
+  },
+  {
+   "brand": "Bark",
+   "answers": 66,
+   "share": 82.5,
+   "first": 14,
+   "by_engine": {
+    "ChatGPT": 60,
+    "Claude": 90,
+    "DeepSeek": 90,
+    "Gemini": 90,
+    "Google AI Mode": 80,
+    "Google AI Overviews": 80,
+    "Grok": 90,
+    "Perplexity": 80
+   },
+   "rank": 4,
+   "tied": false,
+   "rank_label": "4",
+   "by_engine_n": {
+    "ChatGPT": 6,
+    "Claude": 9,
+    "DeepSeek": 9,
+    "Gemini": 9,
+    "Google AI Mode": 8,
+    "Google AI Overviews": 8,
+    "Grok": 9,
+    "Perplexity": 8
+   }
+  },
+  {
+   "brand": "Norton Family",
+   "answers": 47,
+   "share": 58.8,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 70,
+    "DeepSeek": 60,
+    "Gemini": 40,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 80,
+    "Perplexity": 60
+   },
+   "rank": 5,
+   "tied": false,
+   "rank_label": "5",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 7,
+    "DeepSeek": 6,
+    "Gemini": 4,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 8,
+    "Perplexity": 6
+   }
+  },
+  {
+   "brand": "Aura Parental Controls",
+   "answers": 36,
+   "share": 45.0,
+   "first": 5,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 50,
+    "DeepSeek": 50,
+    "Gemini": 30,
+    "Google AI Mode": 50,
+    "Google AI Overviews": 70,
+    "Grok": 50,
+    "Perplexity": 50
+   },
+   "rank": 6,
+   "tied": false,
+   "rank_label": "6",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 5,
+    "DeepSeek": 5,
+    "Gemini": 3,
+    "Google AI Mode": 5,
+    "Google AI Overviews": 7,
+    "Grok": 5,
+    "Perplexity": 5
+   }
+  },
+  {
+   "brand": "Net Nanny",
+   "answers": 21,
+   "share": 26.2,
+   "first": 2,
+   "by_engine": {
+    "ChatGPT": 40,
+    "Claude": 50,
+    "DeepSeek": 20,
+    "Gemini": 20,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 40,
+    "Perplexity": 30
+   },
+   "rank": 7,
+   "tied": false,
+   "rank_label": "7",
+   "by_engine_n": {
+    "ChatGPT": 4,
+    "Claude": 5,
+    "DeepSeek": 2,
+    "Gemini": 2,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 4,
+    "Perplexity": 3
+   }
+  },
+  {
+   "brand": "Mobicip",
+   "answers": 17,
+   "share": 21.2,
+   "first": 1,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 30,
+    "Grok": 90,
+    "Perplexity": 20
+   },
+   "rank": 8,
+   "tied": false,
+   "rank_label": "8",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 3,
+    "Grok": 9,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Microsoft Family Safety",
+   "answers": 16,
+   "share": 20.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 10,
+    "Google AI Overviews": 0,
+    "Grok": 50,
+    "Perplexity": 20
+   },
+   "rank": 9,
+   "tied": false,
+   "rank_label": "9",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 1,
+    "Google AI Overviews": 0,
+    "Grok": 5,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "OurPact",
+   "answers": 14,
+   "share": 17.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 20,
+    "Gemini": 30,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 60,
+    "Perplexity": 10
+   },
+   "rank": 10,
+   "tied": false,
+   "rank_label": "10",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 2,
+    "Gemini": 3,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 6,
+    "Perplexity": 1
+   }
+  },
+  {
+   "brand": "Canopy",
+   "answers": 11,
+   "share": 13.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 20,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 20,
+    "Grok": 20,
+    "Perplexity": 20
+   },
+   "rank": 11,
+   "tied": false,
+   "rank_label": "11",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 2,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 2,
+    "Grok": 2,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "FamilyTime",
+   "answers": 8,
+   "share": 10.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 20,
+    "Claude": 0,
+    "DeepSeek": 30,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 10,
+    "Perplexity": 20
+   },
+   "rank": 12,
+   "tied": false,
+   "rank_label": "12",
+   "by_engine_n": {
+    "ChatGPT": 2,
+    "Claude": 0,
+    "DeepSeek": 3,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 1,
+    "Perplexity": 2
+   }
+  },
+  {
+   "brand": "Life360",
+   "answers": 5,
+   "share": 6.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 30,
+    "Gemini": 10,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 13,
+   "tied": false,
+   "rank_label": "13",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 3,
+    "Gemini": 1,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "FamiSafe",
+   "answers": 4,
+   "share": 5.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 40,
+    "Perplexity": 0
+   },
+   "rank": 14,
+   "tied": false,
+   "rank_label": "14",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 4,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Boomerang",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 10,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 10,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 1,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 1,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kaspersky Safe Kids",
+   "answers": 3,
+   "share": 3.8,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 20,
+    "Perplexity": 0
+   },
+   "rank": 15,
+   "tied": true,
+   "rank_label": "=15",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 2,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "mSpy",
+   "answers": 2,
+   "share": 2.5,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 20,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 17,
+   "tied": false,
+   "rank_label": "17",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 2,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Eyezy",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Kidslox",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 10,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 1,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Screen Time Parental Control",
+   "answers": 1,
+   "share": 1.2,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 10,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 18,
+   "tied": true,
+   "rank_label": "=18",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 1,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Bitdefender Parental Control",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Gabb",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Linewize",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "McAfee Safe Family",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Pinwheel",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  },
+  {
+   "brand": "Securly",
+   "answers": 0,
+   "share": 0.0,
+   "first": 0,
+   "by_engine": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   },
+   "rank": 21,
+   "tied": true,
+   "rank_label": "=21",
+   "by_engine_n": {
+    "ChatGPT": 0,
+    "Claude": 0,
+    "DeepSeek": 0,
+    "Gemini": 0,
+    "Google AI Mode": 0,
+    "Google AI Overviews": 0,
+    "Grok": 0,
+    "Perplexity": 0
+   }
+  }
+ ],
+ "sources": [
+  {
+   "domain": "allaboutcookies.org",
+   "answers": 26,
+   "questions": 9,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://allaboutcookies.org/best-parental-control-apps",
+    "https://allaboutcookies.org/best-parental-control-app-for-teenagers",
+    "https://allaboutcookies.org/",
+    "https://allaboutcookies.org/aura-parental-controls-vs-qustodio",
+    "https://allaboutcookies.org/aura-parental-controls-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pcmag.com",
+   "answers": 22,
+   "questions": 8,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.pcmag.com/picks/the-best-parental-control-software",
+    "https://www.pcmag.com/picks/apple-vs-google-vs-microsoft-who-has-the-best-free-parental-controls",
+    "https://pcmag.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techradar.com",
+   "answers": 16,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.techradar.com/best/best-parental-control-app-of-year",
+    "https://www.techradar.com/best/free-parental-control-app",
+    "https://www.techradar.com/reviews/qustodio-parental-control-software",
+    "https://www.techradar.com/reviews/google-family-link-parental-control-software",
+    "https://www.techradar.com/reviews/norton-family-parental-control-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nytimes.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.nytimes.com/wirecutter/reviews/best-apps-to-manage-your-kids-phone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thehightechsociety.com",
+   "answers": 14,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://thehightechsociety.com/best-parental-control-app/",
+    "https://thehightechsociety.com/best-parental-control-app-for-teenager/",
+    "https://thehightechsociety.com/best-free-parental-control-app/",
+    "https://thehightechsociety.com/best-parental-control-app-for-iphone/",
+    "https://thehightechsociety.com/qustodio-vs-life360/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "forbes.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Gemini",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.forbes.com/sites/forbes-personal-shopper/article/best-parental-control-app/",
+    "https://forbes.com/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safewise.com",
+   "answers": 12,
+   "questions": 8,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.safewise.com/kids-safety/parental-control-apps/",
+    "https://www.safewise.com/resources/parental-control-filters-buyers-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "security.org",
+   "answers": 12,
+   "questions": 7,
+   "engines": [
+    "ChatGPT",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.security.org/parental-controls/best/",
+    "https://www.security.org/parental-controls/best/free/",
+    "https://www.security.org/parental-controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inboxfamily.com",
+   "answers": 10,
+   "questions": 9,
+   "engines": [
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://inboxfamily.com/guides/parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safetydetectives.com",
+   "answers": 9,
+   "questions": 6,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Grok"
+   ],
+   "urls": [
+    "https://www.safetydetectives.com/best-parental-control/",
+    "https://www.safetydetectives.com/best-parental-control/android/",
+    "https://www.safetydetectives.com/blog/best-parental-controls-for-teenagers/",
+    "https://www.safetydetectives.com/best-parental-control/ios/",
+    "https://en.safetydetectives.com/faq/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nordvpn.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nordvpn.com/blog/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tomsguide.com",
+   "answers": 7,
+   "questions": 5,
+   "engines": [
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.tomsguide.com/us/best-parental-control-apps,review-2258.html",
+    "https://www.tomsguide.com/us/best-parental-control-apps%2Creview-2258.html",
+    "https://tomsguide.com/us/zift-app,review-6136.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "appbrain.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.appbrain.com/topics/parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hp.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.hp.com/us-en/tech-takes/software/best/best-parental-control-apps.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itechguides.com",
+   "answers": 6,
+   "questions": 6,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.itechguides.com/best/parental-control-apps/",
+    "https://www.itechguides.com/the-best-parental-control-apps-of-2026-tested-by-family-need/",
+    "https://www.itechguides.com/best-parental-control-apps-for-iphone-and-ipad-in-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "play.google.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "ChatGPT",
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.kids.familylink",
+    "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.google.android.apps.kids.familylink",
+    "https://play.google.com/store/apps/category/PARENTING?hl=en",
+    "https://play.google.com/store/apps?hl=en_GB",
+    "https://play.google.com/store/apps/details?id=com.google.android.apps.kids.familylink&hl=en"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "reddit.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.reddit.com/r/software/comments/1l4rouh/what_is_the_best_parental_control_app_in_2025/",
+    "https://reddit.com/",
+    "https://www.reddit.com/r/familylink/comments/1k3kf4z/qustodio_vs_family_link_which_is_better/",
+    "https://www.reddit.com/r/Parenting/comments/1wawepx/apps_for_screentime_location/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "softwr.com",
+   "answers": 6,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.softwr.com/news/best-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "youtube.com",
+   "answers": 6,
+   "questions": 5,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.youtube.com/watch?v=E4D1h7LOloU",
+    "https://www.youtube.com/watch?v=RSX4d9b1vsM",
+    "https://www.youtube.com/watch?v=ib-R6Wxy-nY&vl=en",
+    "https://www.youtube.com/watch?v=9M7yQolfu8Y&vl=en&t=81",
+    "https://www.youtube.com/watch?v=_uyV-xpBB2E"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "cineparenting.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://cineparenting.com/best-parental-control-apps-of-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybernews.com",
+   "answers": 5,
+   "questions": 4,
+   "engines": [
+    "Gemini",
+    "Google AI Overviews",
+    "Grok"
+   ],
+   "urls": [
+    "https://cybernews.com/",
+    "https://cybernews.com/best-parental-control-apps/teenager/",
+    "https://cybernews.com/best-parental-control-apps/bark-vs-aura/",
+    "https://cybernews.com/best-parental-control-apps/free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "healthcarter.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.healthcarter.com/en-us/childrens-health/screen-time-apps-for-parents/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "impulsec.com",
+   "answers": 5,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://impulsec.com/parental-control-software/best-parental-control-apps-by-age/",
+    "https://impulsec.com/parental-control-software/best-parental-control-app-for-teenager/",
+    "https://impulsec.com/parental-control-software/parental-control-app-privacy-guide/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ispyer.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ispyer.com/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "qz.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://qz.com/best-parental-control-apps-kids-phones-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "zdnet.com",
+   "answers": 5,
+   "questions": 5,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.zdnet.com/article/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bestrankedsoftware.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bestrankedsoftware.com/best/parental-control-apps",
+    "https://bestrankedsoftware.com/alternatives/parental-control-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parentsimple.org",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.parentsimple.org/articles/best-parental-control-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "primedigger.com",
+   "answers": 4,
+   "questions": 4,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://primedigger.com/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "brainstamped.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://brainstamped.com/digital-wellness/guides/best-parental-control-apps-2026/",
+    "https://brainstamped.com/emergency-readiness/guides/bark-vs-qustodio-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kids360.app",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Claude",
+    "Gemini"
+   ],
+   "urls": [
+    "https://kids360.app/blog/free-parental-control-app-for-android/",
+    "https://kids360.app/blog/best-free-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kivios.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://kivios.com/parents/safety/parental-control/",
+    "https://kivios.com/parents/safety/best-parental-control-app-for-teenager/",
+    "https://kivios.com/parents/safety/best-parental-control-app-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "medium.com",
+   "answers": 3,
+   "questions": 3,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://medium.com/@momsync01/5-free-parental-control-tools-that-work-anywhere-test-first-then-decide-9736c5b31952",
+    "https://medium.com/@anycontrolsocial/top-8-parental-control-apps-to-safeguard-your-childs-online-experience-76b1afc8243a",
+    "https://janetcpatterson.medium.com/choosing-the-right-parental-monitoring-software-a-simple-guide-for-non-techy-parents-93b66d048fb3"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "support.google.com",
+   "answers": 3,
+   "questions": 2,
+   "engines": [
+    "ChatGPT",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://support.google.com/families/answer/16398726?hl=en",
+    "https://support.google.com/families/answer/7101025/getting-started-with-family-link?hl=en"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cloudwards.net",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Claude",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.cloudwards.net/best-parental-control-app-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "dailysmarttips.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://dailysmarttips.com/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "ftc.net",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.ftc.net/blog/parental-control-tools-for-family-devices/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "gigabitiq.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.gigabitiq.com/10-best-parental-monitoring-apps-for-keeping-kids-safe-online/",
+    "https://www.gigabitiq.com/10-essential-apps-to-control-kids-phones-safely/",
+    "https://www.gigabitiq.com/best-application-monitoring-tools-for-family-safety-a-comparison/",
+    "https://www.gigabitiq.com/10-essential-parent-control-apps-for-safe-online-browsing/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "heyotto.app",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.heyotto.app/best-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "humbaa.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://humbaa.com/blog/best-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "internetsafetyforchildren.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://internetsafetyforchildren.com/best-parental-control-apps-for-iphone-and-android-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "itserva.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.itserva.com/blog/best-parental-monitoring-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jamanetwork.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2799042",
+    "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2833506",
+    "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2792736",
+    "https://jamanetwork.com/journals/jama/fullarticle/2848627"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kidgy.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Google AI Mode",
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://kidgy.com/forum/t/what-is-the-best-free-parental-control-app-right-now/369"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kidsonscreens.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://kidsonscreens.com/parental-controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "memeburn.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://memeburn.com/best-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "onlinesafetychecker.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://onlinesafetychecker.com/parental-controls/Best-Parental-Control-Apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "pickclarity.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://pickclarity.com/categories/parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "reverbico.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://reverbico.com/blog/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "screenwiseapp.com",
+   "answers": 2,
+   "questions": 1,
+   "engines": [
+    "Grok",
+    "Perplexity"
+   ],
+   "urls": [
+    "https://screenwiseapp.com/guides/the-best-parental-control-apps-for-teens-and-kids-ultimate-guide"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techyjar.com",
+   "answers": 2,
+   "questions": 2,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://techyjar.com/best-parental-control/free/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "awiredfamily.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://awiredfamily.org/2025/10/16/mitigate-the-risk-navigating-social-media-parental-controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "bloggingrepublic.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://bloggingrepublic.com/10-best-parental-control-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "childrenofthedigitalage.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://childrenofthedigitalage.org/resources-for-parents/device-safety-parental-controls/parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "citegist.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://citegist.com/p/which-parental-control-app-is-the-best"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "compareparentalcontrols.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://compareparentalcontrols.com/apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "connectsafely.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://connectsafely.org/controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumerapps.co",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.consumerapps.co/listicles/best-parental-control-apps-in-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "consumervoice.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.consumervoice.org/top-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "craftplaylearn.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.craftplaylearn.com/top-10-parental-control-apps-to-manage-screen-time/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cyboardschool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://cyboardschool.com/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "cybrpro.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://cybrpro.com/10-features-parent-control-apps-change-everything/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "devsecopsschool.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://devsecopsschool.com/blog/top-10-parental-control-software-features-pros-cons-comparison-best-uses/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "digipalz.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Gemini"
+   ],
+   "urls": [
+    "https://www.digipalz.io/blog/best-parental-control-apps-for-kids-in-2026-what-actually-works-and-whats-a-waste-of-money"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "esafety.gov.au",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.esafety.gov.au/parents/issues-and-advice/parental-controls"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "facebook.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.facebook.com/fb-answers/parental-control-features-comparison-chart/"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "familyonlinesafety.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.familyonlinesafety.com/best-paretnal-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "filterfreeparents.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://filterfreeparents.com/3-must-have-parental-control-apps-to-keep-kids-safe-online/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "followinsta.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://us.followinsta.org/7195/parental-control-app-protecting-childrens-online-activity/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "goodbuyjournal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.goodbuyjournal.com/software/bark-review"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "govinfo.gov",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.govinfo.gov/content/pkg/CHRG-119hhrg60034/pdf/CHRG-119hhrg60034.pdf#page=79"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "guides.reviews",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://guides.reviews/cybersecurity-privacy/best-parental-control-apps-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "hoverwatch.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.hoverwatch.com/blog/tools-apps/parental-control-apps-for-android/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "igeeksblog.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.igeeksblog.com/best-ipad-iphone-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "inmyarea.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.inmyarea.com/internet/guide/parental-control-internet-filtering"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "internetmatters.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.internetmatters.org/parental-controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "jelliesapp.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://jelliesapp.com/blog/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "keenverdict.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://keenverdict.com/best/best-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "kidsafe360.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.kidsafe360.com/best-parental-control-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "lifewire.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.lifewire.com/best-parental-control-apps-11910042"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mashable.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://mashable.com/roundup/best-parental-control-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "metadesignsolutions.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://metadesignsolutions.com/blog/top-features-every-parental-control-app-must-have"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "mobilestalk.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://mobilestalk.net/best/best-free-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nerdbible.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://nerdbible.com/parental-control"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "netspy.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://netspy.net/2026/10/02/how-to-choose-a-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "nexspy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://nexspy.com/blog/best-free-parental-control-apps"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "parentsarena.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://parentsarena.com/blogs/10-best-parental-control-apps-for-2025-26"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rankite.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rankite.com/blog/best-parental-control-software"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rashicode.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://rashicode.com/google-family-link-vs-qustodio-vs-bark/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "rated.ly",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://rated.ly/parental-control"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safelagoon.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://safelagoon.com/en/blog/compare/parental-control-apps-compared/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "safetysift.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://safetysift.com/blog/comparing-different-parental-control-software/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "securityhero.io",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.securityhero.io/best-parental-control-app-for-iphone/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "shieldcue.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://shieldcue.com/providers/best/parental-controls/us/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "silentsecurity.net",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://silentsecurity.net/resources/best-parental-controls/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "solutionhow.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.solutionhow.com/en-us/security/best-free-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "spinsafebrowser.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://spinsafebrowser.com/article/best-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "stackarsenal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://stackarsenal.com/best-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "t2conline.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://t2conline.com/top-5-parental-control-apps-to-protect-kids/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "teachkidshabits.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://teachkidshabits.com/blog/best-parental-control-apps.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techlockdown.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://www.techlockdown.com/articles/parental-monitoring-apps-iphone"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "technoven.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://www.technoven.com/best-parental-control-apps/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "techtalkiz.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://techtalkiz.com/best-parental-control-apps-2026/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thedigitaldad.co.uk",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "https://thedigitaldad.co.uk/best-free-parental-control-apps-uk/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "thescreentimeconsultant.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://thescreentimeconsultant.com/resources/essays/which-parental-controls-do-i-recommend"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "tinypal.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Google AI Overviews"
+   ],
+   "urls": [
+    "https://tinypal.com/blog/best-parental-control-apps-to-manage-screen-time/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "toolnimba.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://toolnimba.com/blog/best-parental-control-app/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "topconsumerreviews.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Perplexity"
+   ],
+   "urls": [
+    "https://www.topconsumerreviews.com/best-internet-filters/index.php"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "trustpilot.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://www.trustpilot.com/review/www.qustodio.com",
+    "https://www.trustpilot.com/review/www.netnanny.com",
+    "https://www.trustpilot.com/review/bark.us"
+   ],
+   "platform": true
+  },
+  {
+   "domain": "ultimatephonespy.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://ultimatephonespy.com/blog/best-parental-control-app"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "unstar.app",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://unstar.app/blog/bark-qustodio-aura-net-nanny-mspy-parental-control-apps-ranked-2026"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "weiyandayi.org",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Grok"
+   ],
+   "urls": [
+    "http://weiyandayi.org/index-868.html"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "wizcase.com",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "Claude"
+   ],
+   "urls": [
+    "https://www.wizcase.com/blog/best-parental-control-apps-for-ios/"
+   ],
+   "platform": false
+  },
+  {
+   "domain": "workers.dev",
+   "answers": 1,
+   "questions": 1,
+   "engines": [
+    "ChatGPT"
+   ],
+   "urls": [
+    "https://s.veneneo.workers.dev/https/www.pcmag.com/picks/apple-vs-google-vs-microsoft-who-has-the-best-free-parental-controls"
+   ],
+   "platform": false
+  }
+ ],
+ "engines_no_answer": [],
+ "ai_answer_coverage": {
+  "Google AI Mode": {
+   "answered": 10,
+   "asked": 10
+  },
+  "Google AI Overviews": {
+   "answered": 10,
+   "asked": 10
+  }
+ },
+ "no_ai_answer": {}
+}
